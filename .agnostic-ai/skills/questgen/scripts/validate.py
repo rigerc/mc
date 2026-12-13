@@ -1,0 +1,818 @@
+#!/usr/bin/env python3
+"""Validator + mechanical reward audit for Questlog quest books.
+
+Used by the questgen skill (workflow step 7). Checks quest and
+chapter JSON structurally, then audits item rewards mechanically: namespace
+match, tier vs. depth window, junk blacklist, inventory existence, and the
+capability/material interleave share per chapter.
+
+When the quest graph carries a `questlog_schema` section (extracted from the
+Questlog mod's jar by pack_graph.py), book objective/reward types are
+cross-checked against the types the mod actually registers, and field keys
+are checked against the mod's field vocabulary; a graph whose schema says
+the Questlog mod is absent is an error.
+
+Usage:
+    python3 validate.py <instance-or-minecraft-or-config-dir> [quest_graph.json]
+                        [-o report.json]
+    python3 validate.py <instance-or-minecraft-or-config-dir> <quest_graph.json>
+                        --check-ids <quest.json-or-dir>
+
+Exit code 0 = no errors (warnings allowed), 1 = errors found, 2 = usage error
+(no questlog/ directory found). Without a quest graph, inventory/tier/interleave
+checks degrade to warnings.
+"""
+
+import json
+import re
+import sys
+from pathlib import Path
+
+# objective/reward types registered by Questlog (QuestObjectiveRegistry /
+# QuestRewardRegistry), with their required definition fields.
+OBJ_FIELDS = {
+    "block_mine": ("block",),
+    "block_place": ("block",),
+    "block_interact": ("block",),
+    "entity_breed": ("entity",),
+    "entity_death": ("entity",),
+    "entity_kill": ("entity",),
+    "entity_tame": ("entity",),
+    "entity_approach": ("entity",),
+    "item_craft": ("item",),
+    "item_drop": ("item",),
+    "item_equip": ("item",),
+    "item_obtain": ("item",),
+    "item_use": ("item",),
+    "stat": ("stat",),
+    "trample": ("block",),
+    "enchant": (),
+    "effect_added": ("effect",),
+    "visit_biome": ("biome",),
+    "visit_dimension": ("dimension",),
+    "visit_position": (),
+    "visit_structure": ("structure",),
+    "quest_complete": ("quest",),
+    "read": (),
+    "advancement": ("advancement",),
+    "unobtainable": (),
+    "origin": ("origin",),
+    "and": (),
+    "or": (),
+    "not": (),
+}
+REWARD_FIELDS = {
+    "item": ("item",),
+    "command": ("command",),
+    "experience": ("experience",),
+    "loot_table": ("loot_table",),
+    "choice": (),
+    "random": (),
+}
+_KNOWN_OBJECTIVES = {"questlog:" + k: v for k, v in OBJ_FIELDS.items()}
+_KNOWN_REWARDS = {"questlog:" + k: v for k, v in REWARD_FIELDS.items()}
+
+JUNK_PATTERNS = (
+    "music_disc",
+    "spawn_egg",
+    "_statue",
+    "_banner",
+    "_trophy",
+    "terrarium",
+    "floating_",
+    "miniature",
+    "_logo",
+    "_hand",
+    "_gui",
+    "_in_hand",
+    "_icon",
+    "_placeholder",
+    "command_block",
+    "_xmas",
+    "_christmas",
+    "_halloween",
+    "_easter",
+    "_valentine",
+    "_birthday",
+    "_anniversary",
+    "_spooky",
+    "april_fools",
+    "debug",
+    "test_",
+    "unknown_",
+    "_variant",
+)
+COLOURS = (
+    "white",
+    "orange",
+    "magenta",
+    "light_blue",
+    "yellow",
+    "lime",
+    "pink",
+    "gray",
+    "light_gray",
+    "cyan",
+    "purple",
+    "blue",
+    "brown",
+    "green",
+    "red",
+    "black",
+)
+
+CAPABILITY = (
+    "machine",
+    "engine",
+    "controller",
+    "mechanism",
+    "reactor",
+    "generator",
+    "altar",
+    "pedestal",
+    "catalyst",
+    "spellbook",
+    "grimoire",
+    "codex",
+    "sword",
+    "pickaxe",
+    "axe",
+    "bow",
+    "crossbow",
+    "hammer",
+    "staff",
+    "wand",
+    "scythe",
+    "spear",
+    "trident",
+    "shield",
+    "helmet",
+    "chestplate",
+    "leggings",
+    "boots",
+    "backpack",
+    "jetpack",
+    "totem",
+    "relic",
+    "amulet",
+    "ring",
+    "charm",
+    "talisman",
+    "processor",
+    "monitor",
+    "grid",
+    "drive",
+    "crafter",
+    "autocrafter",
+    "manager",
+    "upgrade",
+    "drill",
+    "press",
+)
+
+errors, warnings = [], []
+
+
+def err(quest, msg):
+    errors.append("%s: %s" % (quest, msg))
+
+
+def warn(quest, msg):
+    warnings.append("%s: %s" % (quest, msg))
+
+
+def norm_type(t, prefix="questlog:"):
+    t = str(t)
+    return t if ":" in t else prefix + t
+
+
+def chapter_id(q):
+    ch = q.get("chapter", "questlog:main")
+    return ch if ":" in ch else "questlog:" + ch
+
+
+def is_junk(item_id):
+    short = item_id.split(":", 1)[-1]
+    if "." in short:
+        return True
+    low = short.lower()
+    if any(p in low for p in JUNK_PATTERNS):
+        return True
+    return low.split("_")[0] in COLOURS
+
+
+def is_capability(item_id):
+    short = item_id.split(":", 1)[-1].lower()
+    return any(re.search(r"(?:^|_)%s(?:_|$)" % re.escape(m), short) for m in CAPABILITY)
+
+
+def find_questlog_dir(target):
+    p = Path(target)
+    for cand in (
+        p,
+        p / "config",
+        p / "minecraft" / "config",
+        p / ".minecraft" / "config",
+    ):
+        if (cand / "questlog").is_dir():
+            return cand / "questlog"
+    if p.name == "questlog" and p.is_dir():
+        return p
+    return None
+
+
+def load_book(qdir):
+    quests, chapters, broken = {}, {}, []
+    for f in sorted((qdir / "quests").rglob("*.json")):
+        qid = "questlog:" + f.relative_to(qdir / "quests").with_suffix("").as_posix()
+        try:
+            quests[qid] = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            broken.append("%s: JSON parse error: %s" % (qid, e))
+    for f in sorted((qdir / "chapters").glob("*.json")):
+        try:
+            chapters["questlog:" + f.stem] = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            broken.append("chapter questlog:%s: JSON parse error: %s" % (f.stem, e))
+    return quests, chapters, broken
+
+
+def mod_registry(schema, kind):
+    """Normalized type ids the pack's Questlog mod registers ("" when unknown)."""
+    if not schema:
+        return set()
+    return {norm_type(t) for t in (schema.get(kind + "_types") or [])}
+
+
+def schema_vocabulary(schema, kind):
+    """Allowed field keys per the mod jar's schema (empty set when unknown)."""
+    if not schema:
+        return set()
+    allowed = set(schema.get(kind + "_common") or [])
+    for v in (schema.get(kind + "_fields") or {}).values():
+        allowed.update(v)
+    return allowed
+
+
+def check_structure(quests, chapters, schema=None):
+    for qid, q in quests.items():
+        if not isinstance(q.get("title"), str) or not q["title"].strip():
+            err(qid, "missing or empty title")
+        d = q.get("description")
+        if isinstance(d, list):
+            if any(isinstance(x, str) for x in d):
+                err(
+                    qid,
+                    "description is an array containing plain strings - Questlog "
+                    "cannot parse this and the quest loads as 'Broken Quest'; "
+                    "use a plain string or JSON text components",
+                )
+            elif not d:
+                err(qid, "description array is empty")
+        elif not isinstance(d, str):
+            err(qid, "missing description")
+        icon = q.get("icon")
+        if icon is not None and not (
+            isinstance(icon, str)
+            or (isinstance(icon, dict) and ("item" in icon or "texture" in icon))
+        ):
+            err(qid, "icon must be an item-ID string or {item|texture} object")
+        so = q.get("sort_order", q.get("order"))
+        if so is not None and not isinstance(so, int):
+            err(qid, "sort_order must be an integer")
+        ch = q.get("chapter", "questlog:main")
+        ch_id = chapter_id(q)
+        if ch_id not in chapters:
+            err(qid, "chapter %r has no chapter file" % ch)
+
+        for r in q.get("prerequisites", q.get("requirements", [])) or []:
+            if not isinstance(r, dict):
+                err(qid, "prerequisite is not an object: %r" % (r,))
+                continue
+            rt = norm_type(r.get("type", ""))
+            if rt != "questlog:quest_complete":
+                if "type" not in r:
+                    err(qid, "prerequisite object without type")
+                continue
+            target = r.get("quest")
+            if not target:
+                err(qid, "quest_complete prerequisite without quest field")
+            elif target not in quests:
+                err(qid, "prerequisite references unknown quest %r" % target)
+
+        objs = q.get("objectives", [])
+        if not objs:
+            warn(qid, "no objectives - completes instantly (OK only for lore quests)")
+        for i, o in enumerate(objs):
+            check_objective(qid, o, "[%d]" % i, quests, schema)
+        for f in q.get("failures", []) or []:
+            check_objective(qid, f, "failure", quests, schema)
+        for i, r in enumerate(q.get("rewards", []) or []):
+            check_reward(qid, r, "[%d]" % i, schema)
+
+    # per-chapter sort_order duplicates
+    by_ch = {}
+    for qid, q in quests.items():
+        by_ch.setdefault(chapter_id(q), []).append(qid)
+    for ch, members in by_ch.items():
+        orders = [quests[m].get("sort_order", 0) for m in members]
+        if len(orders) != len(set(orders)):
+            warn(ch, "duplicate sort_order values in chapter")
+
+    # Book-level reachability. A quest is an entry if no prerequisite is a
+    # known quest; everything reachable from the entries (following
+    # quest_complete chains across chapters) is fine. A chapter entered
+    # entirely through another chapter's milestone chain is legitimate -
+    # chapters are organizational, and the skill explicitly endorses
+    # cross-chapter quest_complete chaining - so only quests reachable from
+    # NO entry are an error (cycle or bad prerequisite).
+    def has_quest_req(q):
+        return any(
+            isinstance(r, dict) and r.get("quest") in quests
+            for r in q.get("prerequisites", q.get("requirements", [])) or []
+        )
+
+    entries = [qid for qid, q in quests.items() if not has_quest_req(q)]
+    reachable = set()
+    stack = list(entries)
+    while stack:
+        cur = stack.pop()
+        if cur in reachable:
+            continue
+        reachable.add(cur)
+        for other, oq in quests.items():
+            if other not in reachable and any(
+                isinstance(r, dict) and r.get("quest") == cur
+                for r in oq.get("prerequisites", oq.get("requirements", [])) or []
+            ):
+                stack.append(other)
+    dead = set(quests) - reachable
+    if dead:
+        err(
+            "(book)",
+            "unreachable quests (cycle or bad prerequisite): %s"
+            % ", ".join(sorted(dead)),
+        )
+
+
+def check_objective(qid, o, label, quests, schema=None):
+    if not isinstance(o, dict) or "type" not in o:
+        err(qid, "objective %s without type" % label)
+        return
+    t = norm_type(o["type"])
+    base = t.split(":", 1)[1]
+    registered = mod_registry(schema, "objective")
+    if t not in _KNOWN_OBJECTIVES:
+        if registered and t in registered:
+            pass  # registered by the pack's Questlog even if this table is older
+        else:
+            err(qid, "objective %s has unknown type %r" % (label, t))
+            return
+    elif registered and t not in registered:
+        warn(
+            qid,
+            "objective %s type %r is not registered by the pack's Questlog "
+            "%s - typo or mod-version mismatch?"
+            % (label, t, (schema or {}).get("version") or "(unknown version)"),
+        )
+    for field in _KNOWN_OBJECTIVES.get(t, ()):
+        if not o.get(field):
+            err(qid, "objective %s (%s) missing field %r" % (label, base, field))
+    if base == "quest_complete":
+        target = o.get("quest")
+        if target and target not in quests:
+            err(qid, "objective %s references unknown quest %r" % (label, target))
+    if base in ("and", "or") and not o.get("objectives"):
+        err(qid, "objective %s (%s) has empty objectives list" % (label, base))
+    if base == "not" and "objective" not in o:
+        err(qid, "objective %s (not) missing child objective" % label)
+    allowed = schema_vocabulary(schema, "objective")
+    if allowed:
+        for k in o:
+            if k != "type" and k not in allowed:
+                warn(
+                    qid,
+                    "objective %s (%s) field %r is not in Questlog %s's schema"
+                    % (label, base, k, (schema or {}).get("version") or "jar"),
+                )
+
+
+def check_reward(qid, r, label, schema=None):
+    if not isinstance(r, dict) or "type" not in r:
+        err(qid, "reward %s without type" % label)
+        return
+    t = norm_type(r["type"])
+    base = t.split(":", 1)[1]
+    registered = mod_registry(schema, "reward")
+    if t not in _KNOWN_REWARDS:
+        if registered and t in registered:
+            pass  # registered by the pack's Questlog even if this table is older
+        else:
+            err(qid, "reward %s has unknown type %r" % (label, t))
+            return
+    elif registered and t not in registered:
+        warn(
+            qid,
+            "reward %s type %r is not registered by the pack's Questlog %s "
+            "- typo or mod-version mismatch?"
+            % (label, t, (schema or {}).get("version") or "(unknown version)"),
+        )
+    for field in _KNOWN_REWARDS.get(t, ()):
+        if not r.get(field):
+            err(qid, "reward %s (%s) missing field %r" % (label, base, field))
+    allowed = schema_vocabulary(schema, "reward")
+    if allowed:
+        for k in r:
+            if k != "type" and k not in allowed:
+                warn(
+                    qid,
+                    "reward %s (%s) field %r is not in Questlog %s's schema"
+                    % (label, base, k, (schema or {}).get("version") or "jar"),
+                )
+    if base == "random":
+        entries = r.get("entries") or []
+        if not entries:
+            err(qid, "reward %s (random) has no entries" % label)
+        for j, e in enumerate(entries):
+            if not isinstance(e, dict) or "reward" not in e:
+                err(
+                    qid,
+                    "random entry %d of reward %s lacks a reward object" % (j, label),
+                )
+            elif (
+                not isinstance(e.get("weight", 1), (int, float))
+                or e.get("weight", 1) < 0
+            ):
+                err(qid, "random entry %d of reward %s has invalid weight" % (j, label))
+        empty = r.get("empty_weight", 0)
+        if isinstance(empty, (int, float)) and empty > 0:
+            heaviest = max(
+                (e.get("weight", 1) for e in entries if isinstance(e, dict)), default=0
+            )
+            if empty >= heaviest:
+                warn(
+                    qid,
+                    "random reward %s: empty_weight >= heaviest entry - "
+                    "nothing may be the most likely outcome" % label,
+                )
+    if base == "choice" and not r.get("choices"):
+        err(qid, "reward %s (choice) has no choices" % label)
+
+
+def check_packwiz(quests, graph, target):
+    """Packwiz-aware checks; only runs when the graph carries a `packwiz` section."""
+    pw = graph.get("packwiz") if graph else None
+    if not pw:
+        return
+    unresolved = pw.get("unresolved") or []
+    if unresolved:
+        warn(
+            "(packwiz)",
+            "graph is partial: %d mod(s) could not be downloaded (%s) - item "
+            "existence/tier checks for their namespaces may false-positive"
+            % (len(unresolved), ", ".join(u["filename"] for u in unresolved)),
+        )
+    # staleness: has the pack's mod set changed since the graph was built?
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import packwiz_resolve as pwz
+
+        root = pwz.find_pack_root(target)
+        if root and pw.get("signature") and pwz.mods_signature(root) != pw["signature"]:
+            warn(
+                "(packwiz)",
+                "the pack's mods changed since the graph was built "
+                "(staged %s) - rerun pack_graph.py" % pw.get("staged_at", "?"),
+            )
+        mc = (pw.get("pack") or {}).get("minecraft")
+        ql_mc = ((graph.get("questlog_schema") or {}).get("minecraft_version") or "")
+        if mc and ql_mc and mc != ql_mc:
+            warn("(packwiz)", "pack targets Minecraft %s but the Questlog schema reports %s" % (mc, ql_mc))
+    except Exception as e:  # never let a stale-check problem block validation
+        warn("(packwiz)", "staleness check skipped: %s" % e)
+
+    # namespace -> (side, optional) via the annotated mod entries
+    ns_info = {}
+    for m in graph.get("mods") or []:
+        info = m.get("packwiz")
+        if info and m.get("id"):
+            ns_info[str(m["id"]).lower()] = (m.get("name") or m["id"], info)
+    for qid, q in quests.items():
+        ids = []
+        collect_item_ids(q, ids)
+        for ns in sorted({i.split(":", 1)[0].lower() for i in ids}):
+            hit = ns_info.get(ns)
+            if not hit:
+                continue
+            name, info = hit
+            if info.get("optional"):
+                warn(
+                    qid,
+                    "uses items from optional mod %s (%s) - players who disable it "
+                    "cannot complete or claim this" % (name, ns),
+                )
+            if info.get("side") == "client":
+                warn(qid, "uses items from client-only mod %s (%s) - not present on a dedicated server" % (name, ns))
+            elif info.get("side") == "server":
+                warn(qid, "uses items from server-only mod %s (%s) - not present on clients" % (name, ns))
+
+
+def default_chapter_id(chapters):
+    """ID of the chapter flagged default_chapter (None when not marked)."""
+    for cid, c in chapters.items():
+        if isinstance(c, dict) and c.get("default_chapter"):
+            return cid
+    return None
+
+
+def vanilla_coverage(items):
+    """'full' | 'partial' coverage of vanilla item IDs in a graph inventory.
+
+    pack_graph.py only includes vanilla items it can reach from mod recipes
+    or loot unless --vanilla-dir was passed, so a missing common ID doesn't
+    mean the ID is wrong. A handful of sentinels that exist in every game
+    tell the two cases apart.
+    """
+    if not items:
+        return "partial"
+    sentinels = (
+        "minecraft:torch",
+        "minecraft:oak_log",
+        "minecraft:iron_pickaxe",
+        "minecraft:campfire",
+        "minecraft:apple",
+    )
+    return "full" if all(s in items for s in sentinels) else "partial"
+
+
+def reward_audit(quests, graph, default_chapter=None):
+    noted = {}  # one-shot notes (vanilla coverage) shared across quests
+    items = set()
+    for ns, lst in (graph.get("items") or {}).items():
+        items.update(lst)
+    tiers = graph.get("tiers") or {}
+    palettes = graph.get("palettes") or {}
+
+    for qid, q in sorted(
+        quests.items(),
+        key=lambda kv: (kv[1].get("chapter", ""), kv[1].get("sort_order", 0)),
+    ):
+        obj_ns = {
+            (o.get("item", "").split(":", 1)[0]).lstrip("#")
+            for o in q.get("objectives", [])
+            if isinstance(o.get("item"), str)
+        }
+        for r in q.get("rewards", []) or []:
+            it = r.get("item")
+            if norm_type(r.get("type", "questlog:item")) != "questlog:item":
+                continue
+            if not isinstance(it, str):
+                continue
+            ns = it.split(":", 1)[0]
+            if items and it not in items:
+                if ns == "minecraft" and vanilla_coverage(items) == "partial":
+                    if not noted.get("vanilla"):
+                        noted["vanilla"] = True
+                        warn(
+                            "(graph)",
+                            "vanilla coverage incomplete (graph built without "
+                            "--vanilla-dir) - minecraft: reward IDs are not "
+                            "verified against the inventory",
+                        )
+                else:
+                    warn(qid, "reward item %r not found in scanned inventory" % it)
+            if is_junk(it):
+                warn(qid, "reward %r matches the junk blacklist" % it)
+            if obj_ns and ns not in obj_ns:
+                warn(
+                    qid,
+                    "reward %r namespace %s does not match objective namespaces %s"
+                    % (it, ns, sorted(obj_ns)),
+                )
+            if tiers:
+                t = tiers.get(it)
+                if t is None:
+                    # uncraftable via the recipe graph - is it at least a loot drop?
+                    loot_sources = (graph.get("obtainable_from_loot") or {}).get(it)
+                    if loot_sources:
+                        pass  # legitimately loot-only (boss drops, chest uniques)
+                    elif ns == "minecraft" and vanilla_coverage(items) == "partial":
+                        pass  # vanilla data not scanned - tier unknown, not suspicious
+                    else:
+                        warn(
+                            qid,
+                            "reward %r has no recipe-graph tier and no loot "
+                            "source - how does the player obtain it?" % it,
+                        )
+
+    # interleave share per chapter (capability vs. non-capability item rewards)
+    # Two exemptions where the ~40% capability target legitimately can't
+    # apply: the default chapter (the vanilla-basics tutorial) and chapters
+    # whose item rewards are all vanilla. Warn, don't error - a chapter with
+    # a legitimate reason to deviate may waive this with a stated reason.
+    if palettes:
+        by_ch = {}
+        for qid, q in quests.items():
+            by_ch.setdefault(chapter_id(q), []).append(qid)
+        for ch, members in by_ch.items():
+            if ch == default_chapter:
+                continue
+            caps, total, non_vanilla = 0, 0, 0
+            for m in members:
+                for r in quests[m].get("rewards", []) or []:
+                    if norm_type(r.get("type", "")) == "questlog:item" and isinstance(
+                        r.get("item"), str
+                    ):
+                        total += 1
+                        caps += 1 if is_capability(r["item"]) else 0
+                        if not r["item"].startswith("minecraft:"):
+                            non_vanilla += 1
+            if total >= 4 and non_vanilla:
+                share = caps / total
+                if abs(share - 0.41) > 0.25:
+                    warn(
+                        ch,
+                        "capability reward share %.0f%% over %d item rewards "
+                        "(target ~40%%, i.e. mostly materials with ~1 shiny per 3)"
+                        % (share * 100, total),
+                    )
+
+
+def collect_item_ids(node, out):
+    """Recursively gather every item-ID string found under an `item` key."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if (
+                k == "item"
+                and isinstance(v, str)
+                and ":" in v
+                and not v.startswith("#")
+            ):
+                out.append(v)
+            else:
+                collect_item_ids(v, out)
+    elif isinstance(node, list):
+        for x in node:
+            collect_item_ids(x, out)
+
+
+def check_ids(paths, graph):
+    """Draft-time item-ID check: only verifies IDs against the inventory.
+
+    Returns exit code: 1 if any ID is unknown, else 0.
+    """
+    items = set()
+    if graph is None:
+        print(
+            "error: quest_graph.json could not be loaded - cannot check IDs "
+            "against the pack inventory",
+            file=sys.stderr,
+        )
+        return 2
+    for ns, lst in (graph.get("items") or {}).items():
+        items.update(lst)
+    partial_vanilla = vanilla_coverage(items) == "partial"
+    if partial_vanilla:
+        print(
+            "note: vanilla coverage incomplete (graph built without "
+            "--vanilla-dir) - minecraft: IDs are not verified"
+        )
+    files = []
+    for p in paths:
+        p = Path(p)
+        if p.is_dir():
+            files.extend(sorted(p.rglob("*.json")))
+        else:
+            files.append(p)
+    bad = 0
+    for f in files:
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            print("ERROR %s: JSON parse error: %s" % (f, e))
+            bad += 1
+            continue
+        ids = []
+        collect_item_ids(data, ids)
+        for i in sorted(set(ids)):
+            if i not in items:
+                if partial_vanilla and i.startswith("minecraft:"):
+                    continue  # graph can't see vanilla - not verifiable here
+                print("ERROR %s: item %r not in pack inventory" % (f, i))
+                bad += 1
+            elif is_junk(i):
+                print("WARN  %s: item %r matches the junk blacklist" % (f, i))
+    print(
+        "check-ids: %d file(s), %d unknown ID(s), %d inventory items"
+        % (len(files), bad, len(items))
+    )
+    return 1 if bad else 0
+
+
+def main():
+    import argparse
+
+    ap = argparse.ArgumentParser(description="Validate a Questlog quest book")
+    ap.add_argument(
+        "target", help="instance, minecraft dir, or config dir containing questlog/"
+    )
+    ap.add_argument(
+        "graph",
+        nargs="?",
+        default=None,
+        help="quest_graph.json from recipe_graph.py (enables reward audit)",
+    )
+    ap.add_argument("-o", "--out", default=None, help="write full report JSON here")
+    ap.add_argument(
+        "--check-ids",
+        nargs="+",
+        default=None,
+        metavar="FILE_OR_DIR",
+        help="draft-time check: verify item IDs in the given quest JSON "
+        "file(s)/folder against the graph inventory, then exit (skips the "
+        "full book validation)",
+    )
+    args = ap.parse_args()
+
+    graph = None
+    if args.graph:
+        try:
+            with open(args.graph, encoding="utf-8") as fh:
+                graph = json.load(fh)
+        except Exception as e:
+            warn("(graph)", "could not load %s: %s" % (args.graph, e))
+    elif args.check_ids:
+        print(
+            "error: --check-ids needs a quest_graph.json (positional argument 2)",
+            file=sys.stderr,
+        )
+        return 2
+
+    if args.check_ids:
+        return check_ids(args.check_ids, graph)
+
+    qdir = find_questlog_dir(args.target)
+    if not qdir:
+        print(
+            "error: no questlog/ directory found under %r" % args.target,
+            file=sys.stderr,
+        )
+        return 2
+
+    quests, chapters, parse_broken = load_book(qdir)
+    print("book: %s | quests: %d | chapters: %d" % (qdir, len(quests), len(chapters)))
+    for b in parse_broken:
+        err("(parse)", b)
+
+    if graph is None:
+        warn(
+            "(graph)",
+            "no quest_graph.json given - reward inventory/tier checks skipped",
+        )
+    schema = None
+    if graph is not None:
+        schema = graph.get("questlog_schema")
+        if schema is None:
+            warn(
+                "(schema)",
+                "graph has no questlog_schema (older pack_graph run?) - rerun "
+                "pack_graph.py to enable mod-schema checks",
+            )
+        elif not schema.get("jar"):
+            err(
+                "(schema)",
+                "Questlog mod not found among the scanned mods - quest "
+                "definitions will not load in this pack",
+            )
+        else:
+            print(
+                "questlog mod: %s (v%s) | %d objective types, %d reward types "
+                "read from the mod jar"
+                % (
+                    schema.get("jar"),
+                    schema.get("version") or "?",
+                    len(schema.get("objective_types") or []),
+                    len(schema.get("reward_types") or []),
+                )
+            )
+    if graph is not None:
+        reward_audit(quests, graph, default_chapter=default_chapter_id(chapters))
+        check_packwiz(quests, graph, args.target)
+
+    check_structure(quests, chapters, schema)
+
+    for w in warnings:
+        print("WARN  " + w)
+    for e in errors:
+        print("ERROR " + e)
+    print("result: %d error(s), %d warning(s)" % (len(errors), len(warnings)))
+
+    if args.out:
+        with open(args.out, "w", encoding="utf-8") as fh:
+            json.dump({"errors": errors, "warnings": warnings}, fh, indent=2)
+        print("report -> %s" % args.out)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
