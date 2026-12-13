@@ -36,7 +36,7 @@ For more details on how to set up these workflows, please refer to [**Enabling G
 > Using `packwiz pin <mod>` pins the mod to its current version. This prevents it from being updated by `packwiz update` and the GitHub Actions workflow.
 
 > ### packwiz-refresh.yml
-> This workflow runs `packwiz refresh` on the `/packwiz/` folder whenever a push is made to the branch. This ensures that the packwiz metadata is always up to date. This also runs on pull requests targeting the branch to ensure consistency before merging.
+> This workflow runs `packwiz refresh` on every pack folder in `/packs/` whenever a push is made to the branch. This ensures that the packwiz metadata is always up to date. This also runs on pull requests targeting the branch to ensure consistency before merging.
 
 > ### packwiz-update-modloader.yml
 > This workflow checks for updates to the modloader (NeoForge) every Monday. If an update is found, it automatically creates a pull request to update the modloader version in your modpack.

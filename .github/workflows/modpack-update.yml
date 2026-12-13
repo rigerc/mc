@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
-      - name: List packs (packwiz/ and packs/*/)
+      - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
 
@@ -50,8 +50,7 @@ jobs:
           sanitized_branch=$(printf '%s' "${{ github.ref_name }}" | sed 's/\./-/g')
           branch="github-actions/${sanitized_branch}/${{ matrix.pack }}/update/mods"
           echo "update-branch=$branch" >> $GITHUB_OUTPUT
-          if [ "${{ matrix.pack }}" = packwiz ]; then suffix=""; else suffix=" (${{ matrix.pack }})"; fi
-          echo "title-suffix=$suffix" >> $GITHUB_OUTPUT
+          echo "title-suffix= (${{ matrix.pack }})" >> $GITHUB_OUTPUT
 
       - name: Pull existing PR branch
         run: |

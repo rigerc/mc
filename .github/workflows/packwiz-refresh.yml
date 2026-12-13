@@ -8,13 +8,11 @@ on:
   push:
     branches: [ 1.21.1-NeoForge ]
     paths:
-      - 'packwiz/**'
       - 'packs/**'
       - '.github/workflows/packwiz-refresh.yml'
   pull_request:
     branches: [ 1.21.1-NeoForge ]
     paths:
-      - 'packwiz/**'
       - 'packs/**'
       - '.github/workflows/packwiz-refresh.yml'
 
@@ -31,7 +29,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
-      - name: List packs (packwiz/ and packs/*/)
+      - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
 

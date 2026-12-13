@@ -7,7 +7,7 @@ description: Launch, test and debug this packwiz modpack locally. Use when asked
 
 ## Launch and test
 
-Always go through `tools/local/mcdev.sh` from the repo root. It works on one pack at a time: the primary pack `packwiz/` by default, or any pack in `packs/<id>/` with `--pack <id>` (or `MCDEV_PACK`). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]` creates `packs/<id>/` with the primary pack's versions by default. Downloaded jars are shared; logs and check scratch dirs are per pack. CI builds every pack (`.github/scripts/list-packs.sh` lists them for the workflow matrices).
+Always go through `tools/local/mcdev.sh` from the repo root. It works on one pack at a time, a folder in `packs/<id>/`: with exactly one pack it is used automatically, otherwise pass `--pack <id>` (or set `MCDEV_PACK`). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]` creates `packs/<id>/`, copying the Minecraft and NeoForge versions from `--from` or the selected pack by default. Downloaded jars are shared; logs and check scratch dirs are per pack. CI builds every pack (`.github/scripts/list-packs.sh` lists them for the workflow matrices).
 
 | Goal | Command |
 |---|---|
@@ -27,7 +27,7 @@ Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there
 - `reset` deletes saves. Ask first.
 - Mods CurseForge will not serve through its API are copied from `tools/local/manual/` automatically. If `mcdev` prints "manual downloads needed", give the user the exact URL and filename it prints; do not look for another source.
 - `check` verifies freshly installed, never-launched directories. Config hashes in the played dev instance legitimately differ because mods rewrite their configs; do not report those as failures.
-- The repo pack in git can differ from the local one: the local refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows `packwiz/index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
+- The repo pack in git can differ from the local one: the local refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows `packs/<id>/index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
 
 ## Bridge mod and the `minecraft` MCP server
 

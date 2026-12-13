@@ -43,6 +43,6 @@ You can add additional files to the `server/` folder as needed for your modpack'
 - *`world/`* folder - The server's world data will be generated when the server is first run. Including it would bloat the server .zip file and is not recommended, unless your modpack specifically requires a pre-generated world, ala [Blightfall](https://www.technicpack.net/modpack/blightfall.592618).
 - *`banned-ips.json`* - This file contains the list of banned IP addresses. On top of being recommended to let server operators manage this themselves, it can also contain sensitive information.
 - *`eula.txt`* - Including this is a violation of the Minecraft EULA. This file will be automatically generated when the server is first run and needs to be manually accepted by the server operator.
-- *Files already in the `packwiz/` folder* - These files are already included in the server .zip file when built, so including them again in the `server/` folder would be redundant and may cause conflicts if versions or filenames differ.
+- *Files already in the pack folder (`packs/<id>/`)* - These files are already included in the server .zip file when built, so including them again in the `server/` folder would be redundant and may cause conflicts if versions or filenames differ.
 
 Any files not mentioned above should be evaluated on a case-by-case basis to determine if they are necessary for the server setup and do not violate any distribution policies.

@@ -28,7 +28,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
-      - name: List packs (packwiz/ and packs/*/)
+      - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
 

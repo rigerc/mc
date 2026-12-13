@@ -31,13 +31,12 @@ mods**; lore and challenge come second. Keep that framing in every decision.
 
 - `<config>` is the game's `config/` directory (server-side in multiplayer; the
   server loads the files and syncs them to clients).
-- **In this repo `<config>` is `<pack>/config`**, where `<pack>` is `packwiz` (the
-  primary pack) or `packs/<id>`: save quests to
+- **In this repo `<config>` is `<pack>/config`**, where `<pack>` is `packs/<id>`: save quests to
   `<pack>/config/questlog/quests/<chapter>/<id>.json` and chapters to
   `<pack>/config/questlog/chapters/<id>.json`. Ask which pack if it is unclear.
 - **In this repo plans, progress and scratch output have fixed homes** (all at
-  the repo root, never inside a pack folder; `<id>` below is the pack id, `packwiz`
-  or the `packs/` folder name):
+  the repo root, never inside a pack folder; `<id>` below is the pack id (the
+  `packs/` folder name):
 
   | What | Path | Git |
   |------|------|-----|

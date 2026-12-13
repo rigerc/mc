@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # mcdev: launch a pack from this repo locally, in a dedicated Prism instance.
 #
-#   mcdev [-p|--pack <id>] <command>      (default pack: packwiz; or set MCDEV_PACK)
+#   mcdev [-p|--pack <id>] <command>   (pack = a folder in packs/; optional when there is only one)
 #
-#   mcdev packs        list the packs in this repo (packwiz/ and packs/<id>/)
-#   mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]   create packs/<id>/ (defaults: primary pack)
+#   mcdev packs        list the packs in this repo (packs/<id>/)
+#   mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]   create packs/<id>/
 #   mcdev up           refresh index, serve the pack on localhost, sync, launch the game
 #   mcdev sync         refresh index, serve the pack, run the installer only (no launch)
 #   mcdev status       show pack, instance and server info
@@ -13,8 +13,7 @@
 #   mcdev update-test  add/remove/config/version-bump on a scratch copy; confirm the diff applies
 #   mcdev logs [dir]   summarise latest.log and any recent crash report
 #
-# A pack <id> lives in packwiz/ (id "packwiz", the primary pack) or packs/<id>/, and gets the
-# Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
+# Every pack lives in packs/<id>/ and gets the Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
 # Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
 # MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, PRISM_BIN, PRISM_DATA.
 set -euo pipefail
@@ -23,10 +22,9 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 TOOL_DIR="$ROOT/tools/local"
 SHARED_CACHE="$TOOL_DIR/.cache"      # downloads shared by every pack (installer, mc-mcp, spark)
 MANUAL_DIR="$TOOL_DIR/manual"        # hand-downloaded jars for any pack
-PRIMARY_PACK="packwiz"
 
 # -p/--pack may appear anywhere before or after the command.
-PACK="${MCDEV_PACK:-$PRIMARY_PACK}"
+PACK="${MCDEV_PACK:-}"
 _args=()
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -36,15 +34,20 @@ while [ $# -gt 0 ]; do
   esac
 done
 set -- "${_args[@]+"${_args[@]}"}"
-[[ "$PACK" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "mcdev: invalid pack id '$PACK' (use lowercase letters, digits, - and _)" >&2; exit 2; }
+[ -z "$PACK" ] || [[ "$PACK" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "mcdev: invalid pack id '$PACK' (use lowercase letters, digits, - and _)" >&2; exit 2; }
 
-pack_dir_of() { if [ "$1" = "$PRIMARY_PACK" ]; then echo "$ROOT/$PRIMARY_PACK"; else echo "$ROOT/packs/$1"; fi; }
-PACK_DIR="$(pack_dir_of "$PACK")"
-CACHE_DIR="$SHARED_CACHE/packs/$PACK"   # per-pack logs, check and update-test scratch dirs
+# No --pack: use the only pack in packs/, if there is exactly one. Otherwise PACK stays empty
+# and every command that needs a pack stops in require_pack with the list of packs.
+if [ -z "$PACK" ]; then
+  _found=("$ROOT"/packs/*/pack.toml)
+  if [ "${#_found[@]}" = 1 ] && [ -f "${_found[0]}" ]; then PACK="$(basename "$(dirname "${_found[0]}")")"; fi
+fi
+PACK_DIR="$ROOT/packs/${PACK:-_none_}"
+CACHE_DIR="$SHARED_CACHE/packs/${PACK:-_none_}"   # per-pack logs, check and update-test scratch dirs
 
 PRISM_BIN="${PRISM_BIN:-$HOME/Applications/PrismLauncher-Linux-x86_64.AppImage}"
 PRISM_DATA="${PRISM_DATA:-$HOME/.local/share/PrismLauncher}"
-INSTANCE_ID="${MCDEV_INSTANCE:-$PACK-dev}"
+INSTANCE_ID="${MCDEV_INSTANCE:-${PACK:-_none_}-dev}"
 ACCOUNT="${MCDEV_ACCOUNT:-bsgb}"      # Prism profile name
 OFFLINE="${MCDEV_OFFLINE:-}"          # set to a player name to launch offline instead
 PORT="${MCDEV_PORT:-8123}"
@@ -456,8 +459,12 @@ cmd_reset() {
 }
 
 require_pack() {
-  [ -f "$PACK_DIR/pack.toml" ] && return 0
-  printf '\033[1;31m[mcdev] no pack "%s": %s/pack.toml does not exist.\033[0m\n' "$PACK" "$PACK_DIR" >&2
+  [ -n "$PACK" ] && [ -f "$PACK_DIR/pack.toml" ] && return 0
+  if [ -z "$PACK" ]; then
+    printf '\033[1;31m[mcdev] more than one pack (or none) in packs/: choose one with --pack <id> or MCDEV_PACK.\033[0m\n' >&2
+  else
+    printf '\033[1;31m[mcdev] no pack "%s": %s/pack.toml does not exist.\033[0m\n' "$PACK" "$PACK_DIR" >&2
+  fi
   cmd_packs >&2 || true
   exit 1
 }
@@ -472,7 +479,7 @@ bridge_busy_check() {
 cmd_packs() {
   local d id
   printf '%-14s %-22s %-8s %-8s %-10s %5s  %s\n' PACK NAME VERSION MC NEOFORGE MODS INSTANCE
-  for d in "$ROOT/$PRIMARY_PACK" "$ROOT"/packs/*/; do
+  for d in "$ROOT"/packs/*/; do
     [ -f "$d/pack.toml" ] || continue
     d="${d%/}"; id="$(basename "$d")"
     python3 -I -c '
@@ -481,32 +488,33 @@ d = tomllib.load(open(sys.argv[1] + "/pack.toml", "rb")); v = d.get("versions", 
 mods = len(list(pathlib.Path(sys.argv[1], "mods").glob("*.pw.toml")))
 print("%-14s %-22s %-8s %-8s %-10s %5d  %s" % (sys.argv[2] + ("*" if sys.argv[2] == sys.argv[3] else ""), d.get("name", "?")[:22],
       d.get("version", "?"), v.get("minecraft", "?"), v.get("neoforge", v.get("fabric", v.get("quilt", "?"))), mods, sys.argv[2] + "-dev"))
-' "$d" "$id" "$PRIMARY_PACK"
+' "$d" "$id" "$PACK"
   done
-  echo "(* = primary pack; select another with: mcdev --pack <id> <command>)"
+  echo "(* = selected pack; choose another with: mcdev --pack <id> <command>)"
 }
 
-# Create packs/<id>/ with packwiz init. Minecraft and NeoForge default to the primary pack's.
+# Create packs/<id>/ with packwiz init. Minecraft and NeoForge default to those of --from <id>,
+# or of the selected/only pack.
 cmd_new_pack() {
-  local id="${1:-}" name="" mc="" nf=""
-  [ -n "$id" ] || die "usage: mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]"
+  local id="${1:-}" name="" mc="" nf="" from="$PACK"
+  [ -n "$id" ] || die "usage: mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]"
   [[ "$id" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "invalid pack id '$id' (lowercase letters, digits, - and _)"
-  [ "$id" != "$PRIMARY_PACK" ] || die "'$PRIMARY_PACK' is the primary pack and already exists"
   shift
   while [ $# -gt 0 ]; do
     case "$1" in
       --name) name="${2:?--name needs a value}"; shift 2 ;;
       --mc) mc="${2:?--mc needs a value}"; shift 2 ;;
       --neoforge) nf="${2:?--neoforge needs a value}"; shift 2 ;;
+      --from) from="${2:?--from needs a pack id}"; shift 2 ;;
       *) die "unknown option: $1" ;;
     esac
   done
   local dest="$ROOT/packs/$id"
   [ ! -e "$dest" ] || die "$dest already exists"
-  local base="$ROOT/$PRIMARY_PACK/pack.toml"
+  local base="$ROOT/packs/$from/pack.toml"; [ -n "$from" ] || base=/nonexistent
   if [ -z "$mc" ] && [ -f "$base" ]; then mc="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"]["minecraft"])' "$base")"; fi
   if [ -z "$nf" ] && [ -f "$base" ]; then nf="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"].get("neoforge",""))' "$base")"; fi
-  [ -n "$mc" ] && [ -n "$nf" ] || die "give --mc and --neoforge (no primary pack to copy them from)"
+  [ -n "$mc" ] && [ -n "$nf" ] || die "give --mc and --neoforge (or --from <id> to copy them from a pack)"
   mkdir -p "$dest"
   (cd "$dest" && "$(find_packwiz)" init --name "${name:-$id}" --version 1.0.0 \
       --mc-version "$mc" --modloader neoforge --neoforge-version "$nf" -y >/dev/null) \

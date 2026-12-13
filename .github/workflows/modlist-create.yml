@@ -4,7 +4,7 @@ on:
   push:
     branches: [ 1.21.1-NeoForge ]
     paths:
-      - 'packwiz/**'
+      - 'packs/**'
       - '.github/workflows/modlist-create.yml'
 
 concurrency:
@@ -24,10 +24,13 @@ jobs:
       - name: Pull changes from other workflows
         run: git pull --rebase
 
+      - name: Pick the pack for the docs page
+        run: echo "PACK_DIR=$(.github/scripts/list-packs.sh | jq -r '.[0]')" >> "$GITHUB_ENV"
+
       - name: Gather mod data
         id: gather-mod-data
         run: |
-          for file in $(find packwiz/mods -name "*.pw.toml"); do
+          for file in $(find "$PACK_DIR/mods" -name "*.pw.toml"); do
             name=$(grep -m 1 '^name =' "$file" | cut -d '"' -f 2)
             side=$(grep -m 1 '^side =' "$file" | cut -d '"' -f 2)
             project_id=$(grep -m 1 '^project-id =' "$file" | sed 's/.*= *//')
@@ -52,7 +55,7 @@ jobs:
       - name: Gather resourcepack data
         id: gather-resourcepack-data
         run: |
-          for file in $(find packwiz/resourcepacks -name "*.pw.toml"); do
+          for file in $(find "$PACK_DIR/resourcepacks" -name "*.pw.toml"); do
             name=$(grep -m 1 '^name =' "$file" | cut -d '"' -f 2)
             side=$(grep -m 1 '^side =' "$file" | cut -d '"' -f 2)
             project_id=$(grep -m 1 '^project-id =' "$file" | sed 's/.*= *//')
@@ -77,7 +80,7 @@ jobs:
       - name: Gather shaderpack data
         id: gather-shaderpack-data
         run: |
-          for file in $(find packwiz/shaderpacks -name "*.pw.toml"); do
+          for file in $(find "$PACK_DIR/shaderpacks" -name "*.pw.toml"); do
             name=$(grep -m 1 '^name =' "$file" | cut -d '"' -f 2)
             side=$(grep -m 1 '^side =' "$file" | cut -d '"' -f 2)
             project_id=$(grep -m 1 '^project-id =' "$file" | sed 's/.*= *//')

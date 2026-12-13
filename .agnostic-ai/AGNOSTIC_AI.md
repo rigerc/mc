@@ -6,8 +6,7 @@ This file provides instructions and context for AI coding agents working on this
 
 This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packwiz](https://packwiz.infra.link/). It is based on the `1.21.1-NeoForge` branch of [Furglitch/mc-modpack-template](https://github.com/Furglitch/mc-modpack-template).
 
-- `packwiz/` — the **primary pack** (id `packwiz`): `pack.toml`, `index.toml`, `.pw.toml` mod metadata, configs. Run packwiz commands from inside the pack folder.
-- `packs/<id>/` — additional packs, each its own packwiz root (create with `tools/local/mcdev.sh new-pack <id>`, list with `mcdev packs`). Work on one pack at a time; "the pack" below means the one you are working on. CI builds, refreshes and updates every pack (`.github/scripts/list-packs.sh` finds them).
+- `packs/<id>/` — every modpack, each its own packwiz root: `pack.toml`, `index.toml`, `.pw.toml` mod metadata, configs. Run packwiz commands from inside the pack folder. Today there is `packs/pack-b/`. Create one with `tools/local/mcdev.sh new-pack <id>`, list with `mcdev packs`. Work on one pack at a time ("the pack" below); with several packs, pass `--pack <id>` to `mcdev`. CI builds, refreshes and updates every pack (`.github/scripts/list-packs.sh` finds them).
 - `server/` — dedicated server startup scripts and Java args, bundled into the server zip by CI. Never add `libraries/`, `world/`, `logs/`, `eula.txt` or ops/whitelist/ban files.
 - `docs/` — template documentation site; removed from real packs by the `Create New Modpack` workflow.
 - `.github/` — workflows that build the pack (CurseForge/Modrinth) and refresh packwiz.
@@ -22,11 +21,11 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 
 ### Questlog quests
 
-- Save all Questlog files under `<pack>/config/questlog/` (`<pack>` = `packwiz` or `packs/<id>`; the pack root is a game directory, so this is the game's `config/questlog/`):
+- Save all Questlog files under `<pack>/config/questlog/` (`<pack>` = `packs/<id>`; the pack root is a game directory, so this is the game's `config/questlog/`):
   - chapters → `<pack>/config/questlog/chapters/<id>.json`
   - quests → `<pack>/config/questlog/quests/<chapter>/<id>.json` (one subfolder per chapter, e.g. `main/`, `create_basics/`)
 - File paths are the IDs (`questlog:<relative path without .json>`). Do not rename or move existing quest/chapter files.
-- Questgen plans, progress and scratch output never go inside a pack folder. Use this layout at the repo root, with `<pack>` the pack id (`packwiz`, or the `packs/` folder name):
+- Questgen plans, progress and scratch output never go inside a pack folder. Use this layout at the repo root, with `<pack>` the pack id (the `packs/` folder name, e.g. `pack-b`):
   - `quests/plans/<pack>/<chapter>.json` — **committed**. The approved plan for one chapter (questgen plan JSON schema) and its progress: set `"status"` on each quest (`planned` → `written` → `validated` → `tested`) and on the chapter. This is the source of truth for bulk writes and for resuming work in a later session. Update it as you go.
   - `quests/.work/<pack>/` — **gitignored**, regenerable. Quest graph and mod-context sidecar (`quest_graph.json`, `.mods.md`), HTML previews, validator reports, and the staged instance (`stage/`). Pass these paths explicitly (`pack_graph.py <pack dir> -o quests/.work/<pack>/quest_graph.json --stage quests/.work/<pack>/stage`); never rely on the script defaults.
   - Do not use `/tmp` or the home cache for questgen output.
@@ -43,7 +42,7 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 ### Syncing
 
 - `.agnostic-ai/` is the source of truth for agent config (skills, rules, hooks). After changing anything there, run `agnostic-ai sync`. Do not edit generated files (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.opencode/`, `.pi/`, `.codex/`) directly.
-- Keep the pack index in sync: `packwiz refresh` after manual edits (CI also does this on push to `packwiz/` or `packs/`).
+- Keep the pack index in sync: `packwiz refresh` after manual edits (CI also does this on push to `packs/`).
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker

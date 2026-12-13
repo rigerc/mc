@@ -64,20 +64,20 @@ If you only want to distribute your modpack on one platform, you can disable the
 This template is set up to use [packwiz](https://packwiz.infra.link/) for managing mods and other resources.<br>
 To get started with packwiz:
 1. Install packwiz on your machine by following the instructions [here](https://packwiz.infra.link/installation/).
-2. Open a terminal in your project directory and navigate to the `/packwiz/` folder.</br>
+2. Open a terminal in your project directory and navigate to your pack folder, `/packs/<id>/` (every modpack lives in its own folder under `/packs/`).</br>
    ```bash 
-   cd packwiz
+   cd packs/<id>
    ```
 3. Use packwiz commands to add, remove, and manage mods for your modpack, as described in the [packwiz documentation](https://packwiz.infra.link/tutorials/creating/adding-mods).
    ```bash
    packwiz curseforge add <mod-id>
    ```
-4. Whenever you make a change inside the `/packwiz/` folder without the `packwiz` command, make sure to run:
+4. Whenever you make a change inside a `/packs/<id>/` folder without the `packwiz` command, make sure to run:
    ```bash
    packwiz refresh
    ```
    This ensured the `pack.toml` and `index.json` files are updated with the correct hashes and metadata.
-   This is also handled automatically by the `packwiz-refresh.yml` GitHub Actions workflow on every push to the repository when you make changes to the `/packwiz/` folder.
+   This is also handled automatically by the `packwiz-refresh.yml` GitHub Actions workflow on every push to the repository when you make changes to a `/packs/<id>/` folder.
 
 ### Packwiz GUI
 If you prefer a graphical interface for managing packwiz, you can use [AmberIsFrozen/PW-GUI](https://github.com/AmberIsFrozen/PW-GUI), a community-developed GUI wrapper for packwiz.

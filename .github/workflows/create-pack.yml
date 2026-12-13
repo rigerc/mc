@@ -56,7 +56,9 @@ jobs:
           AUTHOR: ${{ inputs.modpack_author }}
         run: |
           set -euo pipefail
-          file="packwiz/pack.toml"
+          pack_dir="$(.github/scripts/list-packs.sh | jq -r '.[0]')"
+          file="$pack_dir/pack.toml"
+          echo "PACK_DIR=$pack_dir" >> "$GITHUB_ENV"
           if [ ! -f "$file" ]; then
             echo "$file not found"
             exit 1
@@ -68,7 +70,7 @@ jobs:
           git add "$file"
 
       - name: Refresh pack index
-        working-directory: ./packwiz
+        working-directory: ./${{ env.PACK_DIR }}
         run: packwiz refresh || true
 
       - name: Move template README into .github/docs/
