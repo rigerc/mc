@@ -1,0 +1,13 @@
+name = "Create Aeronautics: PhysicsKnife"
+filename = "sinfyukesmod-1.2.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "36c2f9428cdb8977324a888862ff46e1c0f94e76"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9625363
+project-id = 1597942

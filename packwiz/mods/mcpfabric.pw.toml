@@ -1,0 +1,13 @@
+name = "MCPFabric"
+filename = "mcpfabric-neoforge-1.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eA63YgUh/versions/qP7VHwgW/mcpfabric-neoforge-1.1.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c04a72ae07f0a2279e83a9dd717e7fbda2cd681dc4ae00d73e46d1cb670d851aeb77eaf348f2ea37b93a727eaf17e922666f49551fa4c0040e9cac0c870dd5a6"
+
+[update]
+[update.modrinth]
+mod-id = "eA63YgUh"
+version = "qP7VHwgW"

@@ -1,0 +1,13 @@
+name = "Nearby Crafting"
+filename = "nearbycrafting-neoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DsjH66Cm/versions/Y3Y0igSe/nearbycrafting-neoforge-1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "189655c2486dfb3f567511f3e451f710f7d276481cf0108fb256c1cfc81b1dc227bde29aba18b0e29c3fd66a726865e72c8bb9331d349a83b3a5a03e55253c78"
+
+[update]
+[update.modrinth]
+mod-id = "DsjH66Cm"
+version = "Y3Y0igSe"

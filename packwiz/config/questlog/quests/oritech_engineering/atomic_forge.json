@@ -1,0 +1,44 @@
+{
+  "title": "Atomic Ambitions",
+  "description": "The Atomic Forge sits at the high end of Oritech's crafting chain, producing the exotic materials needed for the mod's most powerful gear and machines.\n\nBuilding one means you've mastered the core loop \u2014 power, processing, alloys, assembly, and lasers. From here, push into particle acceleration, reactors, and the rest of Oritech's endgame at your own pace.",
+  "icon": "oritech:atomic_forge_block",
+  "chapter": "oritech_engineering",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech_engineering/laser_age",
+      "name": "Complete Laser Age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:atomic_forge_block",
+      "required_amount": 1,
+      "name": "Craft an Atomic Forge"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:advanced_battery",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:machine_speed_addon",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:machine_yield_addon",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "include_in_main": false
+}

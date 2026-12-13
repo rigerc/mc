@@ -1,0 +1,45 @@
+{
+  "title": "Distillation Tower",
+  "description": "The Distillation Controller cracks crude oil into its fractions - diesel, gasoline, bitumen - while the Bulk Fermenter ferments biomass into biodiesel, a fully renewable fuel.\n\nBuild both. When your oil field runs dry, the fermenter keeps the factory breathing.",
+  "icon": "createdieselgenerators:distillation_controller",
+  "chapter": "create_industry",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_industry/diesel_power",
+      "name": "Complete Diesel Power"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "createdieselgenerators:distillation_controller",
+      "required_amount": 1,
+      "name": "Craft a Distillation Controller"
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "createdieselgenerators:bulk_fermenter",
+      "required_amount": 1,
+      "name": "Craft a Bulk Fermenter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:basin_lid",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:engine_piston",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "include_in_main": false
+}

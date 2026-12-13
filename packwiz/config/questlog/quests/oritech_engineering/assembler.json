@@ -1,0 +1,44 @@
+{
+  "title": "Precision Assembly",
+  "description": "Some components are too intricate for a crafting table. The Assembler handles complex recipes automatically, including the parts you'll need for higher-tier machines.\n\nOnce it's powered, feed it the ingredients and let it do the precise work for you.",
+  "icon": "oritech:assembler_block",
+  "chapter": "oritech_engineering",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech_engineering/foundry",
+      "name": "Complete Molten Alloys"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:assembler_block",
+      "required_amount": 1,
+      "name": "Craft an Assembler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:processing_unit",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:steel_ingot",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:fluid_pipe",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "include_in_main": false
+}

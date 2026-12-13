@@ -1,0 +1,40 @@
+{
+  "title": "Mill It",
+  "description": "Your first processing machine. The Millstone grinds wheat into flour, and flour into the base of Create's food chain - worth it for the bakery recipes alone.\n\nFeed items in with a hopper or chute and collect from the output side. Same power rules as everything else: keep it spinning.",
+  "icon": "create:millstone",
+  "chapter": "create_basics",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/water_wheel",
+      "name": "Complete Water Wheel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:millstone",
+      "required_amount": 1,
+      "name": "Craft a Millstone"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:wheat_flour",
+      "required_amount": 8,
+      "name": "Mill 8 Wheat Flour"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_drill",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "include_in_main": false
+}

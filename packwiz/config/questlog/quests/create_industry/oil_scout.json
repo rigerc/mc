@@ -1,0 +1,45 @@
+{
+  "title": "Oil Scout",
+  "description": "Crude oil pools underground in pockets that want finding. Craft the Oil Scanner and sweep the terrain until it lights up - then bucket your first barrel of crude.\n\nCrude oil is the feedstock for diesel, asphalt and the plastic-adjacent side of this chapter. Mark the spot; pumpjacks come next.",
+  "icon": "createdieselgenerators:oil_scanner",
+  "chapter": "create_industry",
+  "sort_order": 10,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/brass_age",
+      "name": "Complete Brass Age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "createdieselgenerators:oil_scanner",
+      "required_amount": 1,
+      "name": "Craft an Oil Scanner"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:crude_oil_bucket",
+      "required_amount": 1,
+      "name": "Collect Crude Oil"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:pumpjack_head",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:pumpjack_hole",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "include_in_main": false
+}

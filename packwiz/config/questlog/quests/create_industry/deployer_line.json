@@ -1,0 +1,45 @@
+{
+  "title": "The Deployer Line",
+  "description": "The Deployer is a mechanical hand: it uses whatever you give it exactly like a player would - planting, harvesting, fire-fighting, even fighting. Pair it with Mechanical Harvesters on farmland and your food line starts running itself.\n\nThis branch and [Oil Scout](quest:create_industry/oil_scout) are independent - do both, in any order.",
+  "icon": "create:deployer",
+  "chapter": "create_industry",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/brass_age",
+      "name": "Complete Brass Age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:deployer",
+      "required_amount": 1,
+      "name": "Craft a Deployer"
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "create:mechanical_harvester",
+      "required_amount": 1,
+      "name": "Craft a Mechanical Harvester"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:depot",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:brass_sheet",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

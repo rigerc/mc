@@ -1,0 +1,45 @@
+{
+  "title": "Nickel & Sparks",
+  "description": "Oritech is an industrial tech mod built around power, processing, and automation. Its ores start with nickel \u2014 you'll find it underground alongside the usual suspects.\n\nSmelt or process your nickel, then build a Basic Generator. Feed it fuel and it produces RF power, the lifeblood of every Oritech machine. This is the spark that starts the whole line.",
+  "icon": "oritech:basic_generator_block",
+  "chapter": "oritech_engineering",
+  "sort_order": 10,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:main/iron_age",
+      "name": "Complete Iron Age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:raw_nickel",
+      "required_amount": 8,
+      "name": "Mine 8 Raw Nickel"
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:basic_generator_block",
+      "required_amount": 1,
+      "name": "Craft a Basic Generator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:magnetic_coil",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:energy_pipe",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "include_in_main": false
+}

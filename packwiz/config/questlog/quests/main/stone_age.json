@@ -1,0 +1,28 @@
+{
+  "title": "The Stone Age",
+  "description": "Better tools open better ores. Craft a pickaxe, an axe and a shovel from your new cobblestone supply and mine some real stone for building.\n\nKeep every cobblestone you do not need - andesite from the same caves is the backbone of Create, coming up next.",
+  "icon": "minecraft:stone_pickaxe",
+  "chapter": "main",
+  "sort_order": 30,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:block_mine",
+      "block": "minecraft:stone",
+      "required_amount": 48,
+      "name": "Mine 48 Stone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "include_in_main": false
+}

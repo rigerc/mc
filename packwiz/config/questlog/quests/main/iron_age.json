@@ -1,0 +1,34 @@
+{
+  "title": "Iron Age",
+  "description": "Smelt iron and mine copper. Iron builds your first serious tools, buckets and minecarts; copper becomes sheets, and later, when you reach Create, it alloys with zinc into brass.\n\nCopper shows up in most stone-heavy caves, often above iron. Drop a crafting note: you will want far more of both than this quest asks for.",
+  "icon": "minecraft:raw_iron",
+  "chapter": "main",
+  "sort_order": 40,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:iron_ingot",
+      "required_amount": 16,
+      "name": "Obtain 16 Iron Ingots"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:copper_ingot",
+      "required_amount": 8,
+      "name": "Obtain 8 Copper Ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_pickaxe",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

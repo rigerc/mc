@@ -1,0 +1,45 @@
+{
+  "title": "Diesel Power",
+  "description": "Distill your crude oil into diesel, then burn it in the Diesel Engine for rotational force that makes water wheels look quaint.\n\nEngines run on fluid fuel from a tank or canister. One honest engine is enough to retire half your water wheels.",
+  "icon": "createdieselgenerators:diesel_engine",
+  "chapter": "create_industry",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_industry/oil_scout",
+      "name": "Complete Oil Scout"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "createdieselgenerators:diesel_engine",
+      "required_amount": 1,
+      "name": "Craft a Diesel Engine"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:diesel_bucket",
+      "required_amount": 1,
+      "name": "Obtain a Bucket of Diesel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:engine_turbocharger",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:canister",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

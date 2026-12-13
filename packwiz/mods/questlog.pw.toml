@@ -1,0 +1,13 @@
+name = "Questlog"
+filename = "questlog-neoforge-1.21.1-3.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufQYCY6N/versions/hL0zIzdh/questlog-neoforge-1.21.1-3.6.0.jar"
+hash-format = "sha512"
+hash = "9c2189fa8b31289c502a7ce6dbe90d1e8ab879b51cd7900db6cf148b9ffcb4ad68da883aeeba2f93661a7f087f4dc9bc28709b97529baf6734ef3d3f2ede20f9"
+
+[update]
+[update.modrinth]
+mod-id = "ufQYCY6N"
+version = "hL0zIzdh"

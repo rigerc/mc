@@ -1,0 +1,28 @@
+{
+  "title": "Get Wood",
+  "description": "It always starts with trees. Wood is fuel, tools, and the frame of your first base.\n\nAny wood counts - the objective tracks every log type at once, so grab whatever the nearest forest offers.",
+  "icon": "minecraft:oak_log",
+  "chapter": "main",
+  "sort_order": 20,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#minecraft:logs",
+      "required_amount": 16,
+      "name": "Obtain 16 Logs (any wood)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bread",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "include_in_main": false
+}

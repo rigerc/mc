@@ -1,0 +1,7 @@
+{
+  "name": "Create: Industry",
+  "icon": {
+    "item": "create:deployer"
+  },
+  "order": 20
+}

@@ -1,0 +1,13 @@
+name = "Recipe Book Access API"
+filename = "recipebookaccess-neoforge-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aWgs4SgO/versions/hX2XWUF9/recipebookaccess-neoforge-1.21.1-1.5.0.jar"
+hash-format = "sha512"
+hash = "60c09d9f8399b0eb17a03590031cdc3b14afb2cbd7b2dbd4ab3129e7ec8cf8cf702f66b9576dd0a9067c3b7591166b4d0d62b14cb317ef1593857cdb34eb2fff"
+
+[update]
+[update.modrinth]
+mod-id = "aWgs4SgO"
+version = "hX2XWUF9"

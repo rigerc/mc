@@ -1,0 +1,40 @@
+{
+  "title": "Vault Everything",
+  "description": "Item Vaults store enormous quantities in one block, and Shipping Containers wrap a whole vault's contents into a single portable item - load one onto a train or an airship and move your factory's inventory wholesale.\n\nA factory is only as strong as its logistics. Build more vaults than you think you need.",
+  "icon": "create_vibrant_vaults:shipping_container",
+  "chapter": "create_industry",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_industry/deployer_line",
+      "name": "Complete The Deployer Line"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:item_vault",
+      "required_amount": 4,
+      "name": "Craft 4 Item Vaults"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_vibrant_vaults:shipping_container",
+      "required_amount": 2,
+      "name": "Obtain 2 Shipping Containers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_vibrant_vaults:shipping_container",
+      "count": 6
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

@@ -1,0 +1,13 @@
+name = "Disenchant Anvil"
+filename = "disenchantanvil-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0ed130fbcb92ec9c3d2d2fb000b5418aea585784"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9808607
+project-id = 1323360

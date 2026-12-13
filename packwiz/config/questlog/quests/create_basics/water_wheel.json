@@ -1,0 +1,40 @@
+{
+  "title": "Water Wheel",
+  "description": "Create runs on rotational force (SU, stress units). Place a Water Wheel against flowing water, then link it to machines with shafts and cogwheels.\n\nWatch the wheel's speed indicator: machines need enough SU, not just a spin. If something stalls, add another wheel or gear down with large cogwheels.",
+  "icon": "create:water_wheel",
+  "chapter": "create_basics",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/andesite_alloy",
+      "name": "Complete Andesite Alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:water_wheel",
+      "required_amount": 1,
+      "name": "Craft a Water Wheel"
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "create:water_wheel",
+      "required_amount": 1,
+      "name": "Place it in water"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:belt_connector",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "include_in_main": false
+}

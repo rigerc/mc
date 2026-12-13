@@ -1,0 +1,10 @@
+#Show the equipment XP tracker and its gain notifications.
+showXpHud = true
+#Show worn armor and shields in the compact equipment tracker.
+showDefenseHud = true
+#Equipment HUD scale in percent. 100 follows the Minecraft GUI scale.
+# Default: 100
+# Range: 50 ~ 200
+hudScalePercent = 100
+#Show level and reward messages in chat, even with the equipment HUD disabled.
+levelChat = true

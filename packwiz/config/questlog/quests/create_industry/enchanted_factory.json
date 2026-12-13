@@ -1,0 +1,45 @@
+{
+  "title": "Enchanted Factory",
+  "description": "The Enchantment Industry industrializes magic. Liquid Experience flows through pipes into the Infuser; the Mechanical Grindstone strips enchantments off tools and bottles them.\n\nYour mob farm's XP now has somewhere to go - and enchanted books become a factory product instead of a gambling habit.",
+  "icon": "create_enchantment_industry:mechanical_grindstone",
+  "chapter": "create_industry",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_industry/deployer_line",
+      "name": "Complete The Deployer Line"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create_enchantment_industry:mechanical_grindstone",
+      "required_amount": 1,
+      "name": "Craft a Mechanical Grindstone"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:experience",
+      "required_amount": 1,
+      "name": "Collect Liquid Experience"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_enchantment_industry:gem_cutter",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_enchantment_industry:enchanting_template",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Andesite Alloy",
+  "description": "Create's fundamental material. Andesite is everywhere underground; alloy it up and you have the basis for every shaft, cogwheel and machine in this book.\n\nCheck JEI (or the recipe book) for the exact mix. Make a stockpile - the recipes that follow consume it by the dozen.",
+  "icon": "create:andesite_alloy",
+  "chapter": "create_basics",
+  "sort_order": 10,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:main/iron_age",
+      "name": "Complete Iron Age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:andesite_alloy",
+      "required_amount": 12,
+      "name": "Craft 12 Andesite Alloy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 12
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:cogwheel",
+      "count": 6
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "include_in_main": false
+}

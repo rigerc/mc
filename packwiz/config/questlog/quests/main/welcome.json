@@ -1,0 +1,22 @@
+{
+  "title": "Welcome to Pack-B",
+  "description": "Pack-B is a factory-builder at heart. Everything here orbits Create and its many addons: you will go from a hand-cranked water wheel to diesel engines, cannons, trains, and airships that actually fly.\n\nThis book is your guide. Quests unlock as you progress, each tab is a stage of the journey, and rewards scale with what you just learned to build. Nothing here is lore-gated busywork: if a quest asks for something, it teaches a mechanic you will keep using.\n\nChapters run in parallel, so follow your curiosity. A good first loop: gather, smelt, then push into [Create: Basics](quest:create_basics/andesite_alloy).\n\nOpen this book any time with the quest-book keybind.",
+  "icon": "minecraft:compass",
+  "chapter": "main",
+  "sort_order": 10,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Open this quest page"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bread",
+      "count": 8
+    }
+  ],
+  "include_in_main": false
+}

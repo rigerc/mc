@@ -1,0 +1,58 @@
+{
+  "title": "Crushing Wheels",
+  "description": "Two giant wheels face each other and grind whatever falls between them. Crushing raw ore gives bonus output over smelting straight away - this is the start of proper ore processing.\n\nCrush any raw ore you have been hoarding. Crushed ore washes into sheets and nuggets later; for now, quantity is the win.",
+  "icon": "create:crushing_wheel",
+  "chapter": "create_basics",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/mill_it",
+      "name": "Complete Mill It"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:crushing_wheel",
+      "required_amount": 2,
+      "name": "Craft 2 Crushing Wheels"
+    },
+    {
+      "type": "questlog:or",
+      "name": "Crush any raw ore",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create:crushed_raw_iron",
+          "required_amount": 8,
+          "name": "8 Crushed Iron"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create:crushed_raw_copper",
+          "required_amount": 8,
+          "name": "8 Crushed Copper"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create:crushed_raw_zinc",
+          "required_amount": 8,
+          "name": "8 Crushed Zinc"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_press",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "include_in_main": false
+}

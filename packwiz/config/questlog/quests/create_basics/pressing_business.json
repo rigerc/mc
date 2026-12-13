@@ -1,0 +1,40 @@
+{
+  "title": "Pressing Business",
+  "description": "The Mechanical Press flattens ingots into sheets beneath it, and a Basin holds items in place for processing. Copper sheets unlock dozens of Create recipes - casing, scaffolding, diving gear.\n\nSet the press over a depot or basin, feed it ingots, and never hand-hammer a sheet again.",
+  "icon": "create:mechanical_press",
+  "chapter": "create_basics",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/crushing_wheel",
+      "name": "Complete Crushing Wheels"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "create:basin",
+      "required_amount": 1,
+      "name": "Craft a Basin"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:copper_sheet",
+      "required_amount": 8,
+      "name": "Press 8 Copper Sheets"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "include_in_main": false
+}

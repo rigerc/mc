@@ -1,0 +1,153 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "smart_villagers"
+	group: "7B49D2E8C5A60193"
+	id: "6E04B3A2C7D91F48"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "43343CA8185EB921"
+			rewards: [{
+				id: "12DA3C7C342F47AD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.55d
+			tasks: [{
+				id: "77C471D12CEFC84C"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43343CA8185EB921"]
+			icon: {
+				id: "smartvillagers:notice_board"
+			}
+			id: "712DD5D51FD3EAAF"
+			rewards: [{
+				id: "0AC07C35E6A1A5E3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7372465D40FD2EEF"
+				item: { count: 1, id: "smartvillagers:notice_board" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["712DD5D51FD3EAAF"]
+			icon: {
+				id: "smartvillagers:reputation_journal"
+			}
+			id: "73BA883E9FFBF5CB"
+			rewards: [{
+				id: "08E2F6035940DD67"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2F94C3CEFE5BD6C0"
+				item: { count: 1, id: "smartvillagers:reputation_journal" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73BA883E9FFBF5CB"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "1243608630ACC184"
+			rewards: [{
+				id: "7CFC57B6CD7AFDBB"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "315BF0B8EBD1AABF"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1243608630ACC184"]
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "710770DA610446C2"
+			rewards: [{
+				id: "594352374386C70D"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "243DE4E70F7DC3A0"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["710770DA610446C2"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "5B168D5649E2CBD4"
+			rewards: [{
+				id: "78B25574CE38ABC1"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "02BEF4447484458F"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B168D5649E2CBD4"]
+			icon: {
+				id: "smartvillagers:town_hall_desk"
+			}
+			id: "5DA6B8D5DE665A4E"
+			rewards: [{
+				id: "0996891A1961E86E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "heptagon"
+			size: 2.2d
+			tasks: [{
+				id: "596A9EC321B64211"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

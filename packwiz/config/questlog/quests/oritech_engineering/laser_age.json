@@ -1,0 +1,44 @@
+{
+  "title": "Laser Age",
+  "description": "The Enderic Laser is Oritech's power tool for the mid game: it transfers energy, mines blocks from a distance, and is key to producing fluxite and other high-end materials.\n\nAim it carefully, give it plenty of power, and you'll unlock the resources that the most advanced machines demand.",
+  "icon": "oritech:laser_arm_block",
+  "chapter": "oritech_engineering",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech_engineering/centrifuge",
+      "name": "Complete Spin Cycle"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:laser_arm_block",
+      "required_amount": 1,
+      "name": "Craft an Enderic Laser"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:fluxite",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:enderic_compound",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:duratium_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "include_in_main": false
+}

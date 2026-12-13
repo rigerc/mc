@@ -1,0 +1,34 @@
+{
+  "title": "Dinner Time",
+  "description": "Farmer's Delight turns farming into actual cooking. The Cooking Pot simmers ingredients into hearty meals that stack higher and fill harder than plain bread.\n\nCraft the pot, throw in meat and vegetables with a bowl or plate, and taste the difference. The [Farming & Food](quest:food/knife_work) chapter goes much deeper when you are ready.",
+  "icon": "farmersdelight:cooking_pot",
+  "chapter": "main",
+  "sort_order": 60,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "farmersdelight:cooking_pot",
+      "required_amount": 1,
+      "name": "Craft a Cooking Pot"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:beef_stew",
+      "required_amount": 1,
+      "name": "Cook Beef Stew"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:apple_pie",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "include_in_main": false
+}

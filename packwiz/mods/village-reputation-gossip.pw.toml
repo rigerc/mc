@@ -1,0 +1,13 @@
+name = "Village Reputation & Gossip"
+filename = "smartvillagers-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "054fd92a18ab2385673081a27ab5451322d22172"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10087774
+project-id = 1825231

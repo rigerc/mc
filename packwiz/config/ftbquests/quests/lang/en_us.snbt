@@ -1,0 +1,1339 @@
+{
+	chapter.0B412E60DD1B129A.title: "Deep Seas"
+	chapter.0F6CCDB4ABBAE4C6.title: "Connected"
+	chapter.1A29E39877A391C3.title: "Crafts and Additions"
+	chapter.1BA6B971BC80841B.title: "Gadgets n' Gizmos"
+	chapter.1FED0B2DC9E5C6AC.title: "Farmers Delight"
+	chapter.200BE8986FBE0BC3.title: "Synaxis"
+	chapter.2D21368E8C7799C0.chapter_subtitle: ["&7Refined Storage is a mass storage mod for Minecraft that offers the player a network-based storage system, allowing them to store items and fluids on a massively expandable device network."]
+	chapter.2D21368E8C7799C0.title: "Refined Storage"
+	chapter.2EDCB11C700F8BAE.title: "Enchantment Industry"
+	chapter.2FD57D401E889358.chapter_subtitle: ["&7A little of this, a little of that, a lot of tinkering, and a lot of tools."]
+	chapter.2FD57D401E889358.title: "Neo Tinkers'"
+	chapter.307B9EBAFB088450.title: "Flight Control"
+	chapter.31DE2AF4A3147EDF.title: "Handy Stuff!"
+	chapter.3A91C2D84E06B7F5.title: "Icy's Horses"
+	chapter.3E72C52E7F86053A.title: "Confectionary"
+	chapter.41D954C3F57B4BF1.title: "Sophisticated"
+	chapter.45EAD17E4F77A62B.title: "Propulsion"
+	chapter.4ADD1419A62943A4.title: "Diesel Generators"
+	chapter.563CFCB2EA16C2A8.title: "Aeronautics"
+	chapter.5643BBCABC0964A5.title: "WELCOME"
+	chapter.58FD0DDD46EF0A83.title: "Create"
+	chapter.63FBDE11A8970B12.title: "Stuff and Additions"
+	chapter.650A1D3708AA6E61.title: "Aeroworks"
+	chapter.6B4D03A2865E8784.title: "CC:Tweaked"
+	chapter.6E04B3A2C7D91F48.title: "Smart Villagers"
+	chapter.77B2D3017F9DB340.title: "BIG CANNONS"
+	chapter.78AA124AC9E370B1.title: "Mob Spawners"
+	chapter.7D11A744B52DA72B.title: "Oritech"
+	chapter_group.49C0E0B1E454F4DC.title: "NEO TINKERS"
+	chapter_group.49DD61BB63285085.title: "ORITECH"
+	chapter_group.51F71B4D9DE33E6B.title: "AERONAUTICS"
+	chapter_group.57D436B9F51874E7.title: "REFINED STORAGE"
+	chapter_group.5C2FA8B91D4E6317.title: "ICY'S HORSES"
+	chapter_group.6398AB49C115030C.title: "CREATE"
+	chapter_group.7B49D2E8C5A60193.title: "SMART VILLAGERS"
+	image.431ACB304FDC550F.title: "Simulated"
+	quest.0000000080010000.quest_desc: ["Craft an **Acacia Cabinet** (or any wood type) for a dedicated food storage block on your farm or in your kitchen."]
+	quest.0000000080010000.title: "Food Storage"
+	quest.0000000080010003.quest_desc: ["Make a bowl meal like **Cabbage Rolls** or a **Beef Stew**. These full meals offer high saturation and are great for exploration."]
+	quest.0000000080010003.title: "Basic Sustenance"
+	quest.0000000080010007.quest_desc: ["Use your new **Skillet** to prepare a **Fried Egg** or cook some **Bacon**. Skillet recipes are quick ways to cook small meals."]
+	quest.0000000080010007.title: "A Quick Fry"
+	quest.000000008001000B.quest_desc: ["Prepare a decorative block meal like **Stuffed Pumpkin** or a **Roast Chicken Block**. These grant substantial bonuses and can feed multiple people."]
+	quest.000000008001000B.title: "The Feast Block"
+	quest.0000000080010023.quest_desc: ["The Slicer provides a means for mechanical cutting, speeding up the preparation of large batches of ingredients"]
+	quest.0000000080010023.title: "Mechanical Slicing (Slice and Dice)"
+	quest.0000000080010026.quest_desc: ["The Sprinkler automates crop watering"]
+	quest.0000000080010026.title: "Efficient Farming (Slice and Dice)"
+	quest.000000008001002A.quest_desc: ["Begin cultivating **Bell Peppers**, **Cotton**, and **Coffee Beans** to unlock the unique recipes offered by **Rustic Delight**."]
+	quest.000000008001002A.title: "New Exotic Crops (Rustic Delight)"
+	quest.000000008001002F.quest_desc: ["Craft **Syrup** to use as a primary sweetener in coffee, pancakes, and cookies. It is the liquid gold of the rustic kitchen."]
+	quest.000000008001002F.title: "Liquid Gold (Syrup)"
+	quest.0000000080010032.quest_desc: ["Bake a stack of **Pancakes**! Use **Syrup** or fruit for toppings to create a high-saturation breakfast."]
+	quest.0000000080010032.title: "The Perfect Stack (Pancakes)"
+	quest.0000000080010035.quest_desc: ["Roast your **Coffee Beans** and craft a simple **Coffee**. This provides a temporary boost to speed and focus."]
+	quest.0000000080010035.title: "A Morning Brew (Coffee)"
+	quest.0000000080010038.quest_desc: ["Combine coffee with milk, syrup, or chocolate to create advanced drinks like **Syrup Coffee** or **Chocolate Coffee**."]
+	quest.0000000080010038.title: "Barista's Best"
+	quest.000000008001003C.quest_desc: ["The **Squid Ink Pasta** is a high-tier specialty dish that uses squid to create a unique and flavorful meal."]
+	quest.000000008001003C.title: "Ocean Harvest"
+	quest.00509ECAA5212D21.title: "Pulse Timer"
+	quest.00C8C2FAC2459375.quest_desc: ["The **Everlasting Upgrade** ensures that even if you die, the backpack and its contents remain in your inventory."]
+	quest.00C8C2FAC2459375.quest_subtitle: "Keep inventory, permanently."
+	quest.00C8C2FAC2459375.title: "Everlasting Upgrade"
+	quest.012801DAD1E80663.title: "Display Board"
+	quest.0135DF76611A4A25.title: "Smart Chute"
+	quest.019585C27335C926.quest_desc: ["&7You craft this with Basic Generator, Biosteel Ingot, Flux Gate and Magnetic Coil."]
+	quest.019585C27335C926.title: "Bio Generator Block"
+	quest.01B852D1F40D9E4B.title: "Mortar Stone"
+	quest.0213C3F63A653227.quest_desc: ["A sturdy spot for connecting a rope"]
+	quest.0213C3F63A653227.title: "Rope Connector"
+	quest.022D302C0FF5E4CF.quest_desc: ["&7Export and import items at the same time with an Interface."]
+	quest.022D302C0FF5E4CF.title: "Interface to the world"
+	quest.0282FF13F00FC6A3.title: "Throttle Quadrant Module"
+	quest.030E3962451BB4BD.quest_desc: ["The **Storage Controller** links all *physically connected* Sophisticated storage blocks into a single network for automation. The **Storage Tool** allows you to view, configure, and link **Storage Links** wirelessly to the network."]
+	quest.030E3962451BB4BD.quest_subtitle: "The key to your storage network."
+	quest.030E3962451BB4BD.title: "Storage Controller and Network Tools"
+	quest.0349901B34ED7A71.title: "Diving Chestplate"
+	quest.03A6C339A6F203C6.quest_desc: ["Increase your luck!"]
+	quest.03A6C339A6F203C6.title: "Electrum Amulet"
+	quest.03D3695417CE2B82.quest_desc: ["A large cog wheel with a crank"]
+	quest.03D3695417CE2B82.title: "Large Crank Wheel"
+	quest.03DB76C4A4A1386B.quest_desc: ["The **Hopper Upgrade** acts as a powerful integrated hopper for automated insertion or extraction. The **Advanced** version allows filtering and other complex routing logic."]
+	quest.03DB76C4A4A1386B.title: "Hopper Upgrades"
+	quest.03F9939977753992.title: "Iron Backpack"
+	quest.043D87F52A55D8F9.quest_desc: ["Works perfectly with the rock cutting wheel"]
+	quest.043D87F52A55D8F9.title: "Borehead Bearing"
+	quest.0441D083400CD2DE.title: "Stock Link"
+	quest.04AC241FE350DD86.quest_desc: ["Good for handling a shipwreck "]
+	quest.04AC241FE350DD86.title: "Plunger Launcher"
+	quest.051E5008AF90F86B.quest_desc: ["A gearbox with more sides"]
+	quest.051E5008AF90F86B.title: "SIX WAY Gearbox"
+	quest.05CE736A953DCE72.title: "Apdsfs Item"
+	quest.05E72D0E7AC4B29A.quest_desc: ["The **Skillet** is used for recipes requiring frying or sautéing ingredients, often yielding delicious cooked patties and vegetable medleys."]
+	quest.05E72D0E7AC4B29A.title: "Frying up Dinner"
+	quest.0602CB99A77F9CB8.quest_desc: ["The ultimate in portable storage. The Netherite Backpack is fire-resistant and offers the most upgrade slots and storage space."]
+	quest.0602CB99A77F9CB8.title: "Netherite Backpack"
+	quest.062F228BCAE231E6.title: "Package Filter"
+	quest.066D922BF446DAC2.title: "Coral Generator"
+	quest.06AFC3385C85BBD6.quest_desc: ["How many blocks long is that?"]
+	quest.06AFC3385C85BBD6.title: "Tape Measure"
+	quest.070A21B75787E6B9.title: "Rocket Fuel III"
+	quest.071A56C0192BB89D.title: "Chocolate Glazed Marshmallow"
+	quest.071B6B4B6F072EC0.title: "Alchemy Bench"
+	quest.074AE1E3FB1810AC.title: "Hand Crank"
+	quest.076C39593E801A5E.quest_desc: ["A propeller for generating thrust"]
+	quest.076C39593E801A5E.title: "Wooden Propeller"
+	quest.0780956CADABC7C6.title: "Chipped Tinkering Table Upgrade"
+	quest.079E492B5D991F98.title: "Extendo Grip"
+	quest.07E575A029AFD871.title: "Black Chocolate Candy"
+	quest.07EC98B85252AB20.title: "Water Wheel"
+	quest.0855DA511A4D6D5F.quest_desc: ["&7Create fantastic foundry, the nether smelting guidebook."]
+	quest.0855DA511A4D6D5F.quest_subtitle: "Fantastic Foundry"
+	quest.0855DA511A4D6D5F.title: "Nether Smelting"
+	quest.08705AEF9DCC230A.title: "HE Item"
+	quest.0899F1A317DE5D5C.title: "Ballast Tank"
+	quest.08ACA2EAE7CB44AA.title: "Blasting Upgrades"
+	quest.08CEE78252594F5F.quest_desc: ["Sophisticated Storage blocks can be instantly upgraded to higher tiers in the world using Tier Upgrades. Start with the **Basic to Copper** to unlock mid-game capacity."]
+	quest.08CEE78252594F5F.quest_subtitle: "Right-click on your storage block to upgrade it."
+	quest.08CEE78252594F5F.title: "Storage Tier Upgrades"
+	quest.08D9146446B5DC70.quest_desc: [
+		"&7Craft and smelt Raw Basic Processors. These support storage and network hardware; batch them alongside silicon instead of repeatedly rebuilding the recipe."
+		""
+		"&7You'll want a few - it's used in both the Destruction Core and the Construction Core."
+	]
+	quest.08D9146446B5DC70.title: "Make the basic processors"
+	quest.0951CE285C9569E3.title: "Underwater Mine"
+	quest.099F60BCA0CF6846.title: "Elevator Pulley"
+	quest.09F230CD05756B4D.title: "Zinc Helmet"
+	quest.09FCD1E3012A990F.title: "Redstone Link"
+	quest.0ABA0995CC4AB6CB.quest_desc: ["Use the **Filter Upgrade** to define exactly what items can go in (or out) of the backpack. The **Advanced** version increases the filter slots."]
+	quest.0ABA0995CC4AB6CB.quest_subtitle: "Input/Output Item Control"
+	quest.0ABA0995CC4AB6CB.title: "Filter Upgrades"
+	quest.0ADF2F355F1427C2.title: "White Chocolate Glazed Marshmallow"
+	quest.0B12EBD18763F023.quest_desc: ["PONDER!"]
+	quest.0B12EBD18763F023.title: "Pumpjack Bearing"
+	quest.0B3BEE4AFD2411DA.title: "Millstone"
+	quest.0BB176624FB255D5.title: "Copper Diving Helmet"
+	quest.0BD46A45274B89B2.quest_desc: ["&7Four bricks to a block, forming the structural wall of every smeltery."]
+	quest.0BD46A45274B89B2.quest_subtitle: "Seared Bricks"
+	quest.0BD46A45274B89B2.title: "Walls That Hold Lava"
+	quest.0BE6236A78C6894D.quest_desc: ["The **Compacting Upgrade** automatically converts items into their block form (e.g., nine iron ingots into an iron block) saving huge amounts of space."]
+	quest.0BE6236A78C6894D.quest_subtitle: "Maximize block storage density."
+	quest.0BE6236A78C6894D.title: "Compacting Upgrades"
+	quest.0C89A5F227C52FA5.title: "Twin Auto Cannon"
+	quest.0D1289DF86B1D1D2.title: "Blaze Burner"
+	quest.0D341998C7F7F97E.title: "Lighter"
+	quest.0D40C44FA617CB17.title: "HA Smoke Item"
+	quest.0D5A0DDE86041DC9.quest_desc: ["&7Get an atomic forge and start crafting like a pro. It's atomic!"]
+	quest.0D5A0DDE86041DC9.title: "Atomic Forge Block"
+	quest.0D863A3681082C0E.title: "Forward Indicator"
+	quest.0D98FA4A657FABE3.title: "Hammer"
+	quest.0DAD9AEBC7539334.title: "Andesite Funnel"
+	quest.0DB0801CB423315D.title: "Steam Engine"
+	quest.0DB61C6FE687143C.quest_desc: ["&7The Biosteel Ingot and the Weed Killer both take one, so you'll want spares."]
+	quest.0DB61C6FE687143C.title: "Raw Biopolymer"
+	quest.0DCC41C7AEE63B32.quest_desc: ["A redstone powered burner for generating hot air"]
+	quest.0DCC41C7AEE63B32.title: "Adjustable Burner"
+	quest.0DD3F89BA2164D84.quest_desc: ["&7You craft this with Dubious Container and Duratium Ingot."]
+	quest.0DD3F89BA2164D84.quest_subtitle: "Ultra Machine Core"
+	quest.0DD3F89BA2164D84.title: "Machine Core 6"
+	quest.0DE6BF03E14CC2B0.title: "Water Thruster"
+	quest.0E000B8A071C1F4B.quest_desc: ["absorbs exp orbs!"]
+	quest.0E000B8A071C1F4B.title: "Experience Lantern"
+	quest.0E39FFF5132E3F77.title: "Power"
+	quest.0EA30D7284020F0B.title: "Mason Table"
+	quest.0ED823E6406CCC36.quest_desc: ["Its not magic its SCIENCE"]
+	quest.0ED823E6406CCC36.title: "Redstone Magnet"
+	quest.0EE9FE3B39DF6DE2.title: "Command SUB"
+	quest.0F38087EC1AEA176.title: "Rocket Fuel IX"
+	quest.0F709887F94F404A.quest_desc: ["&7Craft the guidebook puny smelting."]
+	quest.0F709887F94F404A.quest_subtitle: "Puny Smelting"
+	quest.0F709887F94F404A.title: "Smeltery Recruit"
+	quest.0F9CC22264DF80E8.title: "Pulse Extender"
+	quest.0FBB5A02F560CAB9.title: "Analog Lever"
+	quest.0FDCDE221E6A1953.quest_desc: ["[ { \"text\": \"Subscribe to KindleBubbleDump\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@kindlebubbledump?sub_confirmation=1\" } } ]"]
+	quest.0FDCDE221E6A1953.title: "MadenPlay"
+	quest.10181D9FCA987907.title: "Rocket Fuel X"
+	quest.10622C9E74C50A95.title: "White Seat"
+	quest.10BC36D23A81AF11.quest_desc: ["The **Limited Barrel** series sacrifices inventory slots for enormous stack capacity, ideal for bulk storage of single item types like stone, wood, or dirt."]
+	quest.10BC36D23A81AF11.quest_subtitle: "High density bulk storage."
+	quest.10BC36D23A81AF11.title: "Limited Barrels"
+	quest.10DF9D287EF8389C.title: "Universal Display Adapter"
+	quest.10F1FE4B7907DF37.title: "Content Observer"
+	quest.111C3069CE77EFF2.title: "Attribute Filter"
+	quest.1157A9548EB3044A.quest_desc: ["Highly Conductive Metal"]
+	quest.1157A9548EB3044A.title: "Electrum Ingot"
+	quest.11D9164052D36AB6.title: "Printer"
+	quest.120CEC6AAE6D027E.quest_desc: ["&4Disabling shaders&r (default key: K) and &4Voxy&r (in the video options menu) will help alot if youre struggling with framerate"]
+	quest.120CEC6AAE6D027E.title: "Performance issues?"
+	quest.121C7228A4938D5B.title: "Chocolate Candy"
+	quest.1238AA86F30274A8.quest_desc: ["&7The casting basin handles full blocks and large plates the table cannot."]
+	quest.1238AA86F30274A8.quest_subtitle: "Seared Casting Basin"
+	quest.1238AA86F30274A8.title: "Casting Large"
+	quest.1243608630ACC184.title: "Smart Villagers II"
+	quest.125732B45E19EB2D.title: "Filled Autocannon Cartridge"
+	quest.125C1B72258B20FE.quest_subtitle: "The Electric motor generates kinetic energy from &cFE&r. The Alternator generates electricity from &9Rotational Force.&r"
+	quest.125C1B72258B20FE.title: "Craft &cElectric Motor and Alternator"
+	quest.1272147FABA10636.quest_desc: ["&7One is placed roughly every 35 chunks."]
+	quest.1272147FABA10636.title: "Clay Island"
+	quest.128AA441B49ADCA8.title: "Vector Thruster"
+	quest.12962FC09F1ACBCF.title: "Chain Conveyor"
+	quest.12A3286D42F3709F.title: "Flight Control Tool GUN"
+	quest.12BF4CFDA0975809.title: "BAG OF Grapeshot"
+	quest.12C585C5D5F8B7AC.title: "CC:Tweaked"
+	quest.12DB29A84AC87B3C.quest_desc: ["[ { \"text\": \"Subscribe to General Ross\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@generalross?sub_confirmation=1\" } } ]"]
+	quest.12DB29A84AC87B3C.title: "General Ross"
+	quest.12FBD05567F3E16B.title: "Power IV"
+	quest.130405A2023F96D9.quest_desc: ["&7Replaces the tinker station for large tools and the deeper modifier slots."]
+	quest.130405A2023F96D9.quest_subtitle: "Tinker's Anvil"
+	quest.130405A2023F96D9.title: "Heavier Work"
+	quest.1345BAD71D0CBBEA.title: "Electrolyzer"
+	quest.138C764D48EB4127.title: "Welcome to the Farm"
+	quest.13D6B112D6534D9D.title: "Rotation Speed Controller"
+	quest.1417BE655D3EEBCA.title: "Horse Cart Gear"
+	quest.142A02A9DA930FB4.title: "Chisel"
+	quest.14743B2DDB0BF2A2.title: "Wireless Modem Advanced"
+	quest.1484C2FF84E3C4A5.title: "Dynamic Joint Motor"
+	quest.14921212A5554B3D.title: "Advanced Tilt Adapter"
+	quest.14A078132DF017D5.title: "Worm Head"
+	quest.14B2F4D586C74967.title: "Physics Staff"
+	quest.14D2B7C8B11F1231.quest_desc: ["&7A single-block melter for liquefying a trickle of metal before a smeltery exists."]
+	quest.14D2B7C8B11F1231.quest_subtitle: "Seared Melter"
+	quest.14D2B7C8B11F1231.title: "A Small Crucible"
+	quest.1501C5011A3702F2.quest_desc: ["Ponder me!"]
+	quest.1501C5011A3702F2.title: "Burner"
+	quest.15793F68CDA390B2.title: "Large Fueling Tank"
+	quest.158E354BB1F5DAB2.title: "Thruster Lense"
+	quest.15E153767508BF70.quest_desc: ["[ { \"text\": \"Subbscribe to Goshva\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@goshvayt?sub_confirmation=1\" } } ]"]
+	quest.15E153767508BF70.title: "Goshva"
+	quest.1625F0D78404933C.title: "Ship Control Module"
+	quest.163C17249215FE25.quest_desc: ["[ { \"text\": \"Subscribe to FyeMir\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@FyeMir?sub_confirmation=1\" } } ]"]
+	quest.163C17249215FE25.title: "FyeMir"
+	quest.165106250F46ECA1.quest_desc: ["&7Binds seared blocks into a multiblock smeltery with real capacity and alloying."]
+	quest.165106250F46ECA1.quest_subtitle: "Smeltery Controller"
+	quest.165106250F46ECA1.title: "The Furnace Grows"
+	quest.166211C852EEB4A1.quest_desc: ["&7Craft Tinker's Gadgetry to begin exploring the world."]
+	quest.166211C852EEB4A1.title: "Tinker's Gadgetry"
+	quest.167C5A3841D3B89F.quest_desc: [
+		"The **Soul Catcher** is used to capture a mob's soul."
+		"To work, the target mob must have an active **Weakness effect**, often applied with a throwable potion."
+		"The time it takes to capture a mob depends on its hitbox volume, with smaller mobs being quicker."
+		"Bosses cannot be captured."
+	]
+	quest.167C5A3841D3B89F.quest_subtitle: "Capture a mob's soul for spawning"
+	quest.167C5A3841D3B89F.title: "Catching Souls"
+	quest.169FC82247344A4D.quest_desc: ["&7A scorched multiblock foundry that melts what the seared smeltery cannot."]
+	quest.169FC82247344A4D.quest_subtitle: "Foundry Controller"
+	quest.169FC82247344A4D.title: "The Nether Smeltery"
+	quest.16A542FAD07AD471.title: "Horse Medkit Gear"
+	quest.170E70764F6E96BE.title: "Chipped Glassblower Upgrade"
+	quest.172938CA9D2EF823.quest_desc: ["Vertical item vaults"]
+	quest.172938CA9D2EF823.title: "Item Silo"
+	quest.1762E8D84A5D523D.quest_desc: ["The **Pickup** upgrade absorbs nearby drops into the barrel's inventory. The **Magnet** upgrade attracts items from a wider radius. Use the **Advanced** variants for filtering and greater range."]
+	quest.1762E8D84A5D523D.title: "Pickup Upgrades"
+	quest.1787C8795709E405.title: "Monitor Normal"
+	quest.17A5523364E29B77.title: "Thruster"
+	quest.17C3F608CABDF775.quest_subtitle: "Portable Energy Storage"
+	quest.17C3F608CABDF775.title: "Small Storage Block"
+	quest.17CE330D0F32260C.quest_desc: [
+		"&7Grout smelted into a brick that can hold molten metal without failing."
+		""
+		"&7You'll want a few - it's used in both the Seared Fuel Tank and the Seared Casting Table."
+	]
+	quest.17CE330D0F32260C.title: "Fired Clay, Heat-Proof"
+	quest.17DBEEB399DD8795.title: "Ship Coupler"
+	quest.18160A3FFCD85FD5.title: "Rocket Pod"
+	quest.183A119EB66A930D.quest_desc: ["&7A gold cast that survives every pour, making ingots indefinitely."]
+	quest.183A119EB66A930D.title: "The Mould That Lasts"
+	quest.18922D8834A0CF95.quest_desc: ["Outputs a redstone signal baed on altitude. Also shows info about air pressure and altitude when wearing goggles"]
+	quest.18922D8834A0CF95.title: "Altitude Sensor"
+	quest.18BC418C8CFD35CC.title: "Cardboard Helmet"
+	quest.18D72EDFA066A46E.title: "Chemical Turret"
+	quest.1934823A79C33B1E.title: "Gadgets n' Gizmos III"
+	quest.19796CDA9D84CCAE.title: "Modular Accumulator"
+	quest.19C6960EEE60376C.title: "Water Bucket"
+	quest.1A17EFA6931E49CC.quest_desc: ["it only connects if the input is spinning in the right direction"]
+	quest.1A17EFA6931E49CC.title: "Freewheel Clutch"
+	quest.1A4DEEA50BA601B0.title: "Mechanical Servo"
+	quest.1A58D7DCAC7FA956.title: "Kinetic Resistor"
+	quest.1AC6EABFAC904781.quest_desc: ["Paxels provide an eas way to break almost ANY block with one tool!"]
+	quest.1AC6EABFAC904781.title: "Wooden Paxel"
+	quest.1AD97D3C9AA38D3D.title: "Accelerator Sensor"
+	quest.1B48D15EF425C8C9.quest_desc: ["a small tire"]
+	quest.1B48D15EF425C8C9.title: "Small Tire"
+	quest.1B7CA178EB5E1EA1.title: "Icy's Horses"
+	quest.1B9060465FA503ED.title: "Brass Chute"
+	quest.1BDC81990A196402.title: "HA Apdsfs Item"
+	quest.1BEB3BA82B493610.title: "White Postbox"
+	quest.1BEEE9421247DAED.title: "Button Keypad Module"
+	quest.1C29150EA7A53EFC.quest_desc: ["No more water everywhere!"]
+	quest.1C29150EA7A53EFC.title: "FAN Splashing Catalyst"
+	quest.1C7C5B31498DEC96.title: "Copper Jetpack Chestplate"
+	quest.1C8270ED93BBC803.title: "Item Hatch"
+	quest.1C8376900AE4279D.title: "BIG Cartridge"
+	quest.1CA1F6BC2F508536.quest_desc: ["A gearshift but backwards"]
+	quest.1CA1F6BC2F508536.title: "Inverted Gearshift"
+	quest.1D07E682757EE3EF.title: "RAM Head"
+	quest.1D1EE4FBA11D1EFD.title: "Flight Control Computer"
+	quest.1D267ADE18DD9817.quest_desc: [
+		"The &6printer&r will take any enchanted book by right clicking on it to save the enchantments you want to print onto new books."
+		""
+		"As long as the printer is given enough liquid xp it will make a duplicate of the book you have given it"
+		""
+		"You can also duplicate books you have written in by giving it the written book, then giving the &6printer&r liquid ink &a(made in the mixer)&r"
+	]
+	quest.1D267ADE18DD9817.quest_subtitle: "Enchanted Book Duplication kind of"
+	quest.1D267ADE18DD9817.title: "Printer II"
+	quest.1D38AB9A6352FEF7.title: "Smart Tank"
+	quest.1DA9E82152B48B8F.quest_desc: ["&7Make Machine Casings for the controller, grid, and storage hardware. They are shared components, so choose the first devices around a small usable network."]
+	quest.1DA9E82152B48B8F.quest_subtitle: "Machine Casing"
+	quest.1DA9E82152B48B8F.title: "Frame the network devices"
+	quest.1DCF4C7A751A58FE.title: "Industrial Motor"
+	quest.1DEA3143D4609AF8.title: "Tinkering Table"
+	quest.1E3B2C2A5B3F8891.quest_desc: ["The **Compacting Upgrade** automatically converts items into blocks and vice versa. Essential for maximizing storage density of metal and stone resources."]
+	quest.1E3B2C2A5B3F8891.title: "Compacting Upgrades"
+	quest.1E4200A0817D30D3.title: "Cogwheel"
+	quest.1E8894AC71DA5227.title: "Aerodynamic Trail Creator"
+	quest.1E9890769102E276.quest_desc: ["Generates rotational force when fed with &8coal&r or &4blaze cakes&r"]
+	quest.1E9890769102E276.title: "RED Portable Engine"
+	quest.1E99ACD96AD8A826.quest_desc: ["connect two blocks together with a spring! use a wrench to change its strength"]
+	quest.1E99ACD96AD8A826.title: "Spring"
+	quest.1ECA2880CAED1B77.title: "Button Panel Module"
+	quest.1EE9B774A66A0725.title: "Synaxis"
+	quest.1EEED0E88E2869EB.quest_desc: ["A precise source of redstone power"]
+	quest.1EEED0E88E2869EB.title: "Throttle Lever"
+	quest.1EF4B63BBBD95504.title: "Precision Mechanism"
+	quest.1F24C2771922FF55.title: "Cocoa Beans"
+	quest.1F529352FAC8FA15.title: "Mechanical ARM"
+	quest.1F6879A74DD18F0B.quest_desc: ["a REALLY big tire"]
+	quest.1F6879A74DD18F0B.title: "Monstrous Tire"
+	quest.1F7F452D7E37E245.title: "Joystick"
+	quest.1F879560512B92E5.quest_desc: ["The **Filter Upgrade** provides fine-grained control over which items can be inserted or extracted from the storage block."]
+	quest.1F879560512B92E5.title: "Filter Upgrades"
+	quest.1F8C7E4FF3FCF23B.quest_desc: ["Ya cant catch ME!!"]
+	quest.1F8C7E4FF3FCF23B.title: "WHO IS THE MUFFIN MAN!?"
+	quest.1FC3C1EC91AD1443.quest_desc: ["The **Jukebox Upgrade** allows you to play records placed in the storage block. The **Advanced** version adds multiple slots and playback controls."]
+	quest.1FC3C1EC91AD1443.title: "Jukebox Upgrades"
+	quest.1FDCD4CBC59EA550.title: "Rocket Fuel VI"
+	quest.20112BFDA2553840.title: "Super Glue"
+	quest.203A0C651EA25098.quest_desc: ["The **Magnet Upgrade** constantly attracts items, similar to the backpack version. It can be paired with a filter for targeted collection."]
+	quest.203A0C651EA25098.title: "Magnet Upgrades"
+	quest.208ADE3D28CEB3E6.title: "Package Frogport"
+	quest.20B5F8989EE72B44.title: "Speaker II"
+	quest.20D05EB3BBB0FAAB.quest_desc: ["a big tire"]
+	quest.20D05EB3BBB0FAAB.title: "Large Tire"
+	quest.20F82B8C691A351D.title: "Copper Backtank"
+	quest.21727250174A4488.title: "Blackstone Alloy"
+	quest.21B2D54BEC60EEBA.quest_desc: ["The &6item drain&r has the ability to take liquid out of a container and then it stores it until it it is piped out into a container"]
+	quest.21B2D54BEC60EEBA.quest_subtitle: "Fluid extraction"
+	quest.21B2D54BEC60EEBA.title: "Item Drain"
+	quest.21C1B82822A265E6.title: "Oxygene Diffuser"
+	quest.21D00F543014D0BC.title: "Mechanical SAW"
+	quest.21F20E65F0CF4FB7.quest_desc: ["Sophisticated Storage blocks offer immense, modular capacity. Craft a basic Chest or Barrel. Right-click with a **Packing Tape** to pick it up fully loaded."]
+	quest.21F20E65F0CF4FB7.title: "Sophisticated Chests and Barrels"
+	quest.224CD84848D5003D.quest_desc: ["&7Cuts tool parts from planks, stone and metal using a pattern."]
+	quest.224CD84848D5003D.title: "Carving to Shape"
+	quest.22CD6822B934FF31.title: "Angular Velocity Coupler"
+	quest.22D651004D1CED35.quest_desc: [
+		"&7Get a Super AI Chip. Skynet who? It's not just smart, it's super smart!"
+		""
+		"&7You'll want a couple back - it's needed for the Auxiliary Processing Chamber Addon and the Arcane Catalyst."
+	]
+	quest.22D651004D1CED35.title: "Super Ai Chip"
+	quest.2316FFE66B36924B.title: "Chipped Workbenches II"
+	quest.2342ED0D00362854.quest_desc: ["Zipline by right clicking with a wrench! Use shears to cut it."]
+	quest.2342ED0D00362854.title: "Rope Coupling"
+	quest.23981E23C77379F9.title: "Upgraded Saddle"
+	quest.23E494D48D76CE85.title: "Track Observer"
+	quest.2407137107780255.title: "Advanced Contraption Controller"
+	quest.2421FAEB8BE21B1D.quest_desc: ["P O N D E R"]
+	quest.2421FAEB8BE21B1D.title: "Distillation Controller"
+	quest.2426904374379F70.quest_desc: ["&7You craft this with Electrum ingots. You'll use it in the Reactor Energy Port and the Energy Pipe Duct."]
+	quest.2426904374379F70.title: "Energy Pipe"
+	quest.245B54F5EE87C055.title: "Control Stand"
+	quest.24B754E8A6495C65.title: "Horse Stabilizer Gear"
+	quest.24E88C05F00647B1.title: "Controls"
+	quest.24EBAFA101278C62.quest_desc: [
+		"&7Manyullyn, the endgame alloy of cobalt and netherite debris."
+		""
+		"&7You'll want a couple back - it's needed for the Manyullyn Nugget and the Block of Manyullyn."
+	]
+	quest.24EBAFA101278C62.quest_subtitle: "Manyullyn Ingot"
+	quest.24EBAFA101278C62.title: "Cobalt's Final Form"
+	quest.24FFEE0A7A189043.title: "THE Bright Side"
+	quest.25435B08F0B7A64A.title: "Arresting Hook"
+	quest.2545476F450C03AD.title: "Rope Pulley"
+	quest.25606F0A9C843721.quest_desc: ["Atempts to face upwards along only one axis"]
+	quest.25606F0A9C843721.title: "Smart Propeller"
+	quest.258B204A6F02824F.title: "Wireless Modem Normal"
+	quest.25AFA8426F16F7DE.quest_desc: ["its a grappling hook!"]
+	quest.25AFA8426F16F7DE.title: "Grapplin Whisk"
+	quest.25F2FB86894AE49E.title: "Brass Jetpack Chestplate"
+	quest.2610D6EF553F3C9B.title: "Chipped Alchemy Bench Upgrade"
+	quest.267989B90FEE0F2B.quest_desc: ["&7Generates in End Barrens, End Highlands, End Midlands and Small End Islands. One is placed roughly every 25 chunks."]
+	quest.267989B90FEE0F2B.title: "End Slime Island"
+	quest.2694808D51042470.title: "Gold Backpack"
+	quest.26D2235E1F464F42.quest_desc: ["The **Inception Upgrade** is a unique, high-tier upgrade that allows you to put a backpack *inside* another backpack."]
+	quest.26D2235E1F464F42.quest_subtitle: "Backpacks within Backpacks."
+	quest.26D2235E1F464F42.title: "Inception Upgrade"
+	quest.2721013051EA0F4E.quest_desc: ["Outputs a redstone signal based on its orientation"]
+	quest.2721013051EA0F4E.title: "Gimbal Sensor"
+	quest.276A40461F53EB8C.title: "Monitor Advanced"
+	quest.2790151ABA9F17D8.title: "Icy's Horses II"
+	quest.27944FD494CB074F.title: "Chemical Sprayer Lighter"
+	quest.279A5372CC964FC4.title: "Alternator"
+	quest.27BCC7C61D5BD336.quest_subtitle: "Multiblock Battery Can hold 9M FE"
+	quest.27BCC7C61D5BD336.title: "Modular Accumulator"
+	quest.27C37C8E3AB82D99.quest_desc: ["For cutting through rock in a simulated contraption"]
+	quest.27C37C8E3AB82D99.title: "Rockcutting Wheel"
+	quest.27DD8F68ED3CD1E9.title: "ACC Display"
+	quest.2820B7EEEA7CEAED.title: "Flak Autocannon Round"
+	quest.2826AEE7386D01B6.quest_desc: ["&7Charge a Wireless Grid and link it to the controller. Test it nearby first, then expand range after the basic connection works."]
+	quest.2826AEE7386D01B6.title: "Storage in your hand"
+	quest.2859F1B560AC334B.quest_desc: ["Moveable campfire"]
+	quest.2859F1B560AC334B.title: "FAN Smoking Catalyst"
+	quest.28E05449FB2DAAD8.title: "HUD Projector"
+	quest.28EE13DE7CBE9518.quest_desc: ["The basic **Storage Upgrade Base** (Wood texture) is used to craft upgrades for Barrels, Chests, and Shulker Boxes."]
+	quest.28EE13DE7CBE9518.quest_subtitle: "For Barrels, Chests, and Shulkers"
+	quest.28EE13DE7CBE9518.title: "Storage Upgrade Base"
+	quest.28F387AB474B6AF8.quest_desc: ["&7You craft this with Advanced Battery, Amethyst Block and Superconductor. You'll use it in the Bedrock Extractor and the Prometheum."]
+	quest.28F387AB474B6AF8.title: "Stockpile Overcharged Crystals"
+	quest.292A38FF5BC51A9B.title: "Pocket Computer Advanced"
+	quest.297B5B1E519CFE9F.title: "Candy Cane AXE"
+	quest.2984056F39C2D9E8.quest_desc: ["&7Automate crafting with an Autocrafter by using patterns created in a Pattern Grid."]
+	quest.2984056F39C2D9E8.quest_subtitle: "Autocrafter"
+	quest.2984056F39C2D9E8.title: "Autocrafting"
+	quest.298B1994C646424F.quest_desc: ["The **Compression Upgrade** is a sophisticated version of the Compacting Upgrade, offering flexible block-to-item and item-to-block conversion logic."]
+	quest.298B1994C646424F.title: "Compression Upgrade"
+	quest.29B2CF1BDB5AA5DB.title: "Smart Vector Thruster"
+	quest.29BE2F3C38874313.title: "Pedal Module"
+	quest.29D06B640C276146.quest_desc: ["Throw away energy"]
+	quest.29D06B640C276146.title: "Energy Trash CAN"
+	quest.29D1EEFD160B4FB7.title: "Iron Pressurizer"
+	quest.2A1A0E1881772371.title: "Sticker"
+	quest.2A4D23849D9E75C0.quest_desc: ["Also holds liquids"]
+	quest.2A4D23849D9E75C0.title: "Canister"
+	quest.2AB09D3D9432B8F3.title: "Factory Gauge"
+	quest.2AD9034078611093.title: "Physics Gantry Carriage"
+	quest.2AFA69E8C6BCF178.title: "Shaft"
+	quest.2B064304B2B87C82.title: "Clutch"
+	quest.2B134F2CA0768C11.title: "Cannon Builder"
+	quest.2B5C90E859E32093.quest_desc: [
+		"&7Build a Storage Housing for your first item disk. The housing is only the container; a storage part supplies the usable capacity."
+		""
+		"&7Don't spend it all: you'll see it used for the 1k Storage Disk and the 4k Storage Disk later."
+	]
+	quest.2B5C90E859E32093.quest_subtitle: "Storage Housing"
+	quest.2B5C90E859E32093.title: "A shell for the disk"
+	quest.2BB7959899A51847.title: "Engine Turbocharger"
+	quest.2BF4ACDD447D38EB.title: "Fluid Shell"
+	quest.2C00F0070ACC0D49.title: "Platinum Fluid Tank"
+	quest.2D43DDEE8D229F42.quest_desc: ["Add the full range of **Chipped** decoration workbenches directly to your static storage blocks for easy access while crafting."]
+	quest.2D43DDEE8D229F42.title: "Chipped Workbenches"
+	quest.2D821681720A5409.quest_desc: ["A bearing for creating propellers that produce thrust"]
+	quest.2D821681720A5409.title: "Propeller Bearing"
+	quest.2E17BF74F0DD6A58.quest_desc: ["a stable propeller bearing for helicopters. the bearing tries to keep the propeller upright"]
+	quest.2E17BF74F0DD6A58.title: "Gyroscopic Propeller Bearing"
+	quest.2E40755A354B1ACC.quest_desc: ["Outputs an analog signal that changes over time to match its input. "]
+	quest.2E40755A354B1ACC.title: "Redstone Inductor"
+	quest.2E9699D5C3B2B34C.title: "Analogue Joystick"
+	quest.2EB2DFABB2B48B1D.quest_desc: ["The drone controller"]
+	quest.2EB2DFABB2B48B1D.title: "Drone Controller"
+	quest.2EC8420FC47F06F9.quest_desc: ["The **Tank** stores liquids. The **Pump** allows automated fluid transfer, and the **XP Pump** handles experience fluid. The **Battery** is for charging tools (if applicable)."]
+	quest.2EC8420FC47F06F9.title: "Tank, Pump, Battery Upgrades"
+	quest.2EED936534A7C0FB.title: "Pressurized AIR Upgrade"
+	quest.2F17C0820C336EB5.quest_desc: ["The **Stack Upgrades** multiply the max stack size of items in the container, up to the **Omega Tier** which provides near-infinite storage for single item types."]
+	quest.2F17C0820C336EB5.title: "Stack Upgrades (T1 to Omega)"
+	quest.2F3D6B5C4F3F5A7C.title: "Track Station"
+	quest.2F41C6CFFB43E38F.quest_desc: ["RIGHT CLICK to move you SHIFT HOLD RIGHT CLICK to move IT"]
+	quest.2F41C6CFFB43E38F.title: "Iron Handle"
+	quest.2F5AD51B6A6C01A3.quest_desc: ["it breaks when overstressed "]
+	quest.2F5AD51B6A6C01A3.title: "Shear PIN"
+	quest.2F6DE76A988D87C2.title: "Mechanical Harvester"
+	quest.2F8E7AFDFAC8553A.title: "Track Layers BAG"
+	quest.2FA155EEDB5F5285.title: "Gyroscope Link"
+	quest.2FD8372A57468EDE.title: "Advanced Navigation Table"
+	quest.2FF4D814115282EE.quest_desc: ["[ { \"text\": \"Subscribe to Weido\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/channel/UCy857Vj-nIxIHmeoGL6DAHQ?sub_confirmation=1\" } } ]"]
+	quest.2FF4D814115282EE.title: "Weido"
+	quest.30151FE4EE927AA4.quest_desc: ["OVERSTRESS your machine when powered by redstone"]
+	quest.30151FE4EE927AA4.title: "Brake"
+	quest.3081F7035F773BD0.quest_desc: ["&7You craft this with Magnetic Coil, Nickel ingots and Steel ingots. You'll use it in the Hand Drill and the Exo Leggings."]
+	quest.3081F7035F773BD0.title: "Motor"
+	quest.308E1F5B53BFE9AB.quest_desc: ["Provides precise and adjustable rotational output"]
+	quest.308E1F5B53BFE9AB.title: "Steering Wheel"
+	quest.30BFB48A05925FCC.title: "Floater"
+	quest.3112C152D85B81B9.title: "Goggles"
+	quest.31848D7F157AED39.quest_desc: ["&7Acquire a centrifuge and separate the good from the bad. Spin to win!"]
+	quest.31848D7F157AED39.title: "Centrifuge Block"
+	quest.31931F0456B30D23.title: "White Table Cloth"
+	quest.31A1CDC3BF093F32.title: "Solid Shot"
+	quest.31A3C643745E1953.quest_desc: ["The **Storage I/O** is a high-performance input/output block for pumping items into or out of the connected network. The **Decoration Table** is for coloring and cosmetic customization."]
+	quest.31A3C643745E1953.title: "I/O Ports and Decoration"
+	quest.31D27BC289311172.title: "Schematicannon"
+	quest.322B3211C261CDB5.title: "Desk Bell"
+	quest.323398F25937EDBD.quest_desc: ["Provides redstone signal for navigation. Use a compas to link it to a lodestone"]
+	quest.323398F25937EDBD.title: "Navigation Table"
+	quest.32897E19F42CEF5C.title: "Distance Coupler"
+	quest.32C545450F2DBD65.quest_desc: ["Throw away EVERYTHING"]
+	quest.32C545450F2DBD65.title: "Ultimate Trash CAN"
+	quest.3328EA66381C4EFB.title: "RCS Thruster"
+	quest.3395388771D6B0A9.title: "Filter"
+	quest.33A0198E1D098A1D.quest_desc: [""]
+	quest.33A0198E1D098A1D.title: "Sugar"
+	quest.33FC8F6543886276.quest_desc: ["The &9Physics Asembler&r infuses physics to anything its attached to. (you might want some honey glue for this)"]
+	quest.33FC8F6543886276.title: "Physics Assembler"
+	quest.340E8841095673AD.title: "ION Thruster"
+	quest.340F5320DB6749AC.quest_desc: ["a medium tire"]
+	quest.340F5320DB6749AC.title: "Tire"
+	quest.3417DB2F1A1C458B.quest_desc: ["&7Craft Quartz Enriched Iron using this pack's recipe. Keep a supply for machine casings, cables, and storage components."]
+	quest.3417DB2F1A1C458B.quest_subtitle: "Quartz Enriched Iron"
+	quest.3417DB2F1A1C458B.title: "A material for the storage room"
+	quest.345583F6A7E2AC6B.quest_desc: [
+		"&7Connect a Grid and test both depositing and withdrawing items. A blank grid can mean an empty disk, missing storage, or an unpowered network."
+		""
+		"&7The Crafting Grid calls for it later, so you'll want one put aside."
+	]
+	quest.345583F6A7E2AC6B.quest_subtitle: "Grid"
+	quest.345583F6A7E2AC6B.title: "Search, store, retrieve"
+	quest.346C8C872A018447.quest_desc: ["[ { \"text\": \"Subscribe to Fading Arrow\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@fadingarrow?sub_confirmation=1\" } } ]"]
+	quest.346C8C872A018447.title: "Fading Arrow"
+	quest.34709BA585795B3A.title: "Caramelized Marshmellow ON A Stick"
+	quest.34A86A664184DD76.quest_desc: ["&7You craft this with Steel blocks."]
+	quest.34A86A664184DD76.title: "Collect Steel Ingots"
+	quest.34BAF4E6B4D5E930.title: "White Chocolate Candy"
+	quest.34E39DE9EF4F080A.quest_desc: ["Engeneer's goggles for MAVRICS"]
+	quest.34E39DE9EF4F080A.title: "Aviators Goggles"
+	quest.34E6DA713B6DF25F.quest_desc: ["Mega torches make a \"Hostile Mob free\" zone in a large area"]
+	quest.34E6DA713B6DF25F.title: "Megatorch"
+	quest.34F3C116A5DDEA9D.quest_desc: ["Encased fans can produce thrust"]
+	quest.34F3C116A5DDEA9D.title: "Encased FAN"
+	quest.34F7B214DF8744C4.title: "Pilot CAP"
+	quest.35AE07F6A0F11A4D.quest_desc: [
+		"The **Mechanical Spawner** is a kinetic block that spawns the mob type in the Soul Catcher placed inside."
+		"It requires **Rotational Force (Kinetic Energy)** and a supply of **liquid**, such as liquid potions, via pipes."
+		"It needs a minimum of **128 RPM**."
+		"Its stress impact depends on the contained mob's max health, but is capped at **80 SU / RPM** by default."
+		"Right-click with an empty hand or a wrench to configure the spawning area."
+	]
+	quest.35AE07F6A0F11A4D.quest_subtitle: "A kinetic block for spawning"
+	quest.35AE07F6A0F11A4D.title: "The Mechanical Spawner"
+	quest.35C5B0B327A00B2D.title: "Navigation Terminal"
+	quest.35E717BA2526C372.quest_desc: ["&7You craft this with Energite blocks. You'll use it in the Single Reactor Rod and the Energite Dust."]
+	quest.35E717BA2526C372.title: "Energite Ingot"
+	quest.35F368749ADA0A9A.quest_desc: ["glue two simulated contraptions together"]
+	quest.35F368749ADA0A9A.title: "Slime Ball"
+	quest.360B7B572FF83696.title: "Black Chocolate Glazed Marshmallow"
+	quest.365BD592906C5067.title: "Printed Page"
+	quest.36777FCDAA9ABDF7.quest_desc: ["The **Tool Swapper** automatically switches your current tool to the best one for the job when you break a block. Extremely useful for quick mining and tree felling."]
+	quest.36777FCDAA9ABDF7.quest_subtitle: "Always use the right tool."
+	quest.36777FCDAA9ABDF7.title: "Tool Swapper Upgrades"
+	quest.367D1A20BE7A93B6.title: "Packager"
+	quest.369CB78ACDDB0A88.quest_desc: ["Obtain a **Ham**! Ham is a valuable meat that can be cooked over a campfire or used in high-tier recipes. Try cooking the **Honey Glazed Ham Block**!"]
+	quest.369CB78ACDDB0A88.title: "A Tasty Cut"
+	quest.36A67A5CE84DBC0F.title: "Apds Item"
+	quest.36D427D1A0063C63.quest_desc: ["&7Get blocks from the storage network into the world with a Constructor."]
+	quest.36D427D1A0063C63.quest_subtitle: "Constructor"
+	quest.36D427D1A0063C63.title: "Construction"
+	quest.36D4F07B409EBBBB.title: "Disk Drive"
+	quest.37374D93D4B66E99.quest_desc: ["&7Supply the Controller with Forge Energy and connect the first devices. Watch network power use as you add machines; extra grids and drives also consume energy."]
+	quest.37374D93D4B66E99.quest_subtitle: "Controller"
+	quest.37374D93D4B66E99.title: "Power the storage network"
+	quest.3742A8E0846B3D80.title: "Sequenced Gearshift"
+	quest.374E232563667426.quest_desc: ["[ { \"text\": \"Subscribe to Big Jim\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@BigJim713?sub_confirmation=1\" } } ]"]
+	quest.374E232563667426.title: "Big Jim"
+	quest.37571E892EDA5C8F.title: "Camera"
+	quest.37AF6E4BA5B41118.title: "Wheat"
+	quest.37C89836B9A7580C.title: "Fuel Generator Block"
+	quest.37F2213B50CA5112.title: "Sticky Mechanical Piston"
+	quest.3806D43A958A0751.quest_desc: ["Detects blocks that obstruct its laser pointer, can be filtered for specific blocks"]
+	quest.3806D43A958A0751.title: "Optical Sensor"
+	quest.3847E8D9664428ED.title: "Gadgets n' Gizmos II"
+	quest.384CD5BDE179AE31.title: "Create II"
+	quest.3865F6907749DE6E.title: "Pump Controller"
+	quest.386D0BB8B3CB4307.title: "Copycat Integrated Sail I"
+	quest.3895AD704107325F.title: "Heavy Auto Cannon"
+	quest.38CDB79E06CBFFBD.quest_desc: ["&7Create a Pattern Grid and encode a simple recipe. For machine processing, describe exact inputs and outputs and ensure the finished products return to storage."]
+	quest.38CDB79E06CBFFBD.quest_subtitle: "Pattern Grid"
+	quest.38CDB79E06CBFFBD.title: "Encode repeatable recipes"
+	quest.38DC141B0AFA9FC7.title: "Flak Shell"
+	quest.390F025F4B6316CA.quest_desc: ["Both Chipped and Rechiseled blocks can be automated with create or made in your backpack!"]
+	quest.390F025F4B6316CA.title: "Both Chipped and Rechiseled blocks can be automated with cre"
+	quest.3911B9CC7C1BCDFC.title: "Heat Shell"
+	quest.393BC75B8D3CAA97.title: "Gyroscope"
+	quest.397465465B1E8AA8.quest_desc: ["[ { \"text\": \"Subscribe To GrayPans\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://youtube.com/@graypans?si=WTZkCbMk9IT2x_WI?sub_confirmation=1\" } } ]"]
+	quest.397465465B1E8AA8.title: "GrayPans"
+	quest.397B1581C4694A3A.quest_desc: [
+		"&7Run cables from the powered controller to nearby devices. Keep the first network compact so power and connection problems are easy to find."
+		""
+		"&7You'll want a few - it's used in both the Exporter and the Importer."
+	]
+	quest.397B1581C4694A3A.quest_subtitle: "Cable"
+	quest.397B1581C4694A3A.title: "Reach the workstations"
+	quest.3A0E9F5D51C1997E.title: "Heavy Autocannon Empty Cartridge"
+	quest.3A526F4EAF77091F.title: "Cannon Loader"
+	quest.3AC6BFA228E73E2C.title: "Shipping Schedule"
+	quest.3B4F880DC32D4830.title: "Submarine Propeller"
+	quest.3B6D6D4A05CF6467.title: "Icy's Horses IV"
+	quest.3C1CAF0BD309141B.title: "Clockwork Bearing"
+	quest.3CAA43E1289FB051.title: "Stepper Servo"
+	quest.3D2E396DEDD5A978.title: "Navigation Profile"
+	quest.3D410A0C549DF290.title: "Casting Sand"
+	quest.3D4198680058604A.title: "Blackstone Casing"
+	quest.3D9C71F75AE18D7C.quest_desc: [
+		"&7The smeltery's first true alloy, folding skyslime into molten iron."
+		""
+		"&7&eSlimesteel Ingot&7 - You'll use it in the Slimesteel Nugget and the Block of Slimesteel."
+	]
+	quest.3D9C71F75AE18D7C.quest_subtitle: "Slimesteel Ingot"
+	quest.3D9C71F75AE18D7C.title: "Iron, With Slime In It"
+	quest.3DA659956B952FCD.title: "Stockpile Switch"
+	quest.3DD65447EA2C0EEF.quest_desc: ["A steam powered burner for generating LOTS of hot air"]
+	quest.3DD65447EA2C0EEF.title: "Steam Vent"
+	quest.3DE1FCB205F0C224.quest_desc: ["[ { \"text\": \"Subscribe to KindleBubbleDump\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@kindlebubbledump?sub_confirmation=1\" } } ]"]
+	quest.3DE1FCB205F0C224.title: "KindleBubbleDump"
+	quest.3DE72F84DCADC792.title: "Cocoa Butter"
+	quest.3E26F5BAB35268BD.quest_desc: ["[ { \"text\": \"Subscribe to Wood Chuck\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@WoodChuckYT?sub_confirmation=1\" } } ]"]
+	quest.3E26F5BAB35268BD.title: "Wood Chuck"
+	quest.3E294C8ECBEF00E6.quest_desc: ["&7Holds the lava that heats a full-size smeltery."]
+	quest.3E294C8ECBEF00E6.quest_subtitle: "Seared Fuel Tank"
+	quest.3E294C8ECBEF00E6.title: "Lava as Fuel"
+	quest.3E5628C7DA4DC2A0.title: "HA Heat Item"
+	quest.3E6032E2197B8FFB.quest_desc: ["requires HONEY! (Its worth it trust me)"]
+	quest.3E6032E2197B8FFB.title: "Gingerdough"
+	quest.3F0DC921ACBDC6BD.quest_desc: ["&7Use an Exporter to stock selected items in a machine or inventory. Set filters deliberately to avoid filling a machine with the wrong ingredient."]
+	quest.3F0DC921ACBDC6BD.quest_subtitle: "Exporter"
+	quest.3F0DC921ACBDC6BD.title: "Keep a machine supplied"
+	quest.3F1469243ECCE270.title: "Powered Toggle Latch"
+	quest.3F1B37DD6228026C.title: "Chipped Carpenters Table Upgrade"
+	quest.3FD5AC591D225E2A.quest_desc: ["toss your exp into storage! easy peasy!"]
+	quest.3FD5AC591D225E2A.title: "Experience Hatch"
+	quest.400D0BEB486C1D54.quest_desc: ["&7Attach an Importer to a chest or machine output. Configure filters and test a small batch before continuously feeding resources into the network."]
+	quest.400D0BEB486C1D54.quest_subtitle: "Importer"
+	quest.400D0BEB486C1D54.title: "Bring machine outputs home"
+	quest.401990422501F5A3.quest_desc: [
+		"Place your **Soul Catcher** into the **Mechanical Spawner**, supply the required liquid (check JEI for recipes, e.g., liquid Regeneration Potion), and give it a minimum of **128 RPM**."
+		"The spawner will stall if **6 or more mobs** of that type are already nearby."
+	]
+	quest.401990422501F5A3.title: "First Spawn"
+	quest.40727A633E80B537.quest_desc: ["Sleep anywhere without changing your spawnpoint!"]
+	quest.40727A633E80B537.title: "Sleeping BAG White"
+	quest.40B057390DF9F54D.quest_desc: ["Holds hot air for gaining altitude. can encase shafts."]
+	quest.40B057390DF9F54D.title: "White Envelope"
+	quest.40CA6CEE85C276C9.quest_desc: ["TURN by powering the side BRAKE by powering the top"]
+	quest.40CA6CEE85C276C9.title: "Wheel Mount"
+	quest.412EBE6E314C1353.title: "Marshmallow"
+	quest.41611FC5126A59AB.title: "Copper Diving Boots"
+	quest.41C06E8BE899C6B0.quest_desc: ["A redstone link with a limited and configurable range"]
+	quest.41C06E8BE899C6B0.title: "Modulating Linked Receiver"
+	quest.41E350FDE4D674C8.title: "Chute"
+	quest.41E4A4211D6B085A.title: "HA HE Item"
+	quest.4234EABAC1AA2AE0.title: "Depot"
+	quest.4288FC28D7903B8F.title: "Horse Hooves Gear"
+	quest.42ABFA348B764E04.quest_desc: ["The **Magnet** upgrade constantly pulls nearby items to the backpack. The **Advanced Magnet** adds an item filter so you only pull desired items, saving space!"]
+	quest.42ABFA348B764E04.quest_subtitle: "Attract items to your bag."
+	quest.42ABFA348B764E04.title: "Magnet Upgrades"
+	quest.42CF47891CBC4CB4.title: "Hypertube"
+	quest.42FC687630995027.quest_desc: ["&7Craft a Fluid Storage Disk and put it in your Disk Drive."]
+	quest.42FC687630995027.quest_subtitle: "64B Fluid Storage Disk"
+	quest.42FC687630995027.title: "Storing fluids"
+	quest.43343CA8185EB921.title: "Smart Villagers"
+	quest.43DEB4FB38B6AB5E.title: "Copper Magnet"
+	quest.43EA75015FEC1CEF.title: "Lever Module"
+	quest.443CABC63A6E981A.title: "Pump Block"
+	quest.4448A110DD79D5A4.title: "Contraption Network Linker"
+	quest.44512A96D4C9F820.title: "Polymer Resin"
+	quest.445EC4706FBE3A4A.title: "Redstone Converter"
+	quest.44CA9AD9FFFFC90B.quest_desc: ["Finding bimes can be handy even in the sky!"]
+	quest.44CA9AD9FFFFC90B.title: "Naturescompass"
+	quest.44D127D6C4FA6368.title: "Barometer"
+	quest.44DBEF7E43052868.quest_desc: ["A propeller for generating thrust"]
+	quest.44DBEF7E43052868.title: "Andesite Propeller"
+	quest.452652A47626C707.quest_desc: ["Moveable soul campfire"]
+	quest.452652A47626C707.title: "FAN Haunting Catalyst"
+	quest.452BC2805C38CC42.quest_desc: ["Want to use Flashback? Disable the Starter Structures mod in the mods menu of your launcher."]
+	quest.452BC2805C38CC42.title: "Want to use Flashback? Disable the Starter Structures mod in"
+	quest.45438DED8CF7DFEF.title: "Mechanical Press"
+	quest.45B6336EEA8D2865.title: "Pressure Goggles"
+	quest.45E35934527911E3.quest_desc: ["&7Craft and smelt the diamond-based Advanced Processor. Reserve the first one for the controller, then expand toward crafting and wireless devices."]
+	quest.45E35934527911E3.quest_subtitle: "Advanced Processor"
+	quest.45E35934527911E3.title: "Advanced control"
+	quest.467F594CDFBE6ECB.quest_desc: ["&7You'll use it in the Biosteel Ingot."]
+	quest.467F594CDFBE6ECB.title: "Biosteel Dust"
+	quest.468974B645B918E6.title: "Candy Cane Sword"
+	quest.468F6E0151E77E71.title: "A New Tool: The Empty Soul Catcher"
+	quest.469D2AC3C48360B3.title: "Cart Assembler"
+	quest.46A3B64568429777.title: "Black Chocolate Bricks"
+	quest.46ABE925335C066C.quest_desc: ["**Chipped** upgrades add the full functionality of Chipped's decoration workbenches to your backpack. Essential for creative building on the go."]
+	quest.46ABE925335C066C.title: "Chipped Workbenches I"
+	quest.46E74B09FBE0D4A8.quest_desc: ["A mini display with 4 lines, sitiing in front of it adds the text to your HUD!"]
+	quest.46E74B09FBE0D4A8.title: "Dashboard"
+	quest.475E9AEFA28B8DFA.title: "Calculator"
+	quest.47BA74691C21D851.title: "Smoke Shell"
+	quest.47E81662104F2510.title: "Brass Casing"
+	quest.488574695C845D32.title: "Liquid Burner"
+	quest.48B77978CCBADAA3.title: "Decompression Chamber"
+	quest.48BBF5463164B20A.title: "Attitude Hold"
+	quest.48BF028309BD0A36.quest_desc: ["Looking for a specific structure?"]
+	quest.48BF028309BD0A36.title: "Explorerscompass"
+	quest.48D6A12A1FBD6D16.title: "Basin Foundry LID"
+	quest.48DCBF07727480AE.title: "Ship Dock"
+	quest.48E7CBB4DD7126CE.title: "FAN Component"
+	quest.490B52D011E6A0DE.title: "Kinetic Battery Charge"
+	quest.4915F4A12AE6DC70.title: "Brass Drill Head"
+	quest.492428C8245EA262.title: "Processing Upgrade Smelting T1"
+	quest.4976A618E0C72517.quest_desc: ["Craft the **Cutting Board**. Place it and right-click with a **Knife** to rapidly slice and chop large amounts of ingredients."]
+	quest.4976A618E0C72517.title: "The Cutting Edge"
+	quest.4A1E670D1EAF3A12.title: "Block Picker"
+	quest.4A341BE664357851.title: "Power VI"
+	quest.4A718F7CD8A8C919.title: "Loom Table"
+	quest.4A76971D7B104816.title: "Chipped Botanist Workbench Upgrade"
+	quest.4A76EAE95F709B45.quest_desc: ["&7Craft Materials and You, the introduction book into Neo Tinkers'"]
+	quest.4A76EAE95F709B45.title: "Tinker In Training"
+	quest.4A99C69EAE0F209E.title: "Icy's Horses III"
+	quest.4A9E672C4D90A8CA.title: "Wrench"
+	quest.4AD661C0A10ABD3B.quest_desc: ["With a spout attached to the tank of liquid xp via pipes, you will be able to put the liquid back into bottles either by right clicking bottles onto a depot or having bottles put on a belt line underneath the spout"]
+	quest.4AD661C0A10ABD3B.quest_subtitle: "Making Bottles o' Enchanting"
+	quest.4AD661C0A10ABD3B.title: "With a spout attached to the tank of liquid xp via pipes, yo"
+	quest.4AEA30171CF1BFD7.quest_desc: [""]
+	quest.4AEA30171CF1BFD7.title: "Pumpjack Hole"
+	quest.4AEAEBF9EC825F7B.title: "Redstone Transmission"
+	quest.4B26338875672E05.title: "Mechanical Plough"
+	quest.4B2B22401FF12C27.quest_desc: ["The **Smoking** and **Blasting** upgrades add a portable Smoker (for food) and Blast Furnace (for ores) to your backpack, with Auto versions available."]
+	quest.4B2B22401FF12C27.quest_subtitle: "Fast food and fast ores."
+	quest.4B2B22401FF12C27.title: "Smoking and Blasting Upgrades"
+	quest.4B7BFA2C7BD38A84.title: "Physics Gantry Belt Wheel"
+	quest.4BB3D5EA349A8B3E.quest_desc: ["&7Attach a Wireless Transmitter to the network. Range upgrades and dimension access depend on the installed version and addons, so check the local upgrade recipes."]
+	quest.4BB3D5EA349A8B3E.quest_subtitle: "Wireless Transmitter"
+	quest.4BB3D5EA349A8B3E.title: "Extend access beyond the room"
+	quest.4BDC7D2311DE3529.title: "Glassblower"
+	quest.4BDE98D8C72D7952.title: "AP Autocannon Round"
+	quest.4C289819587E8F7E.title: "Wired Modem"
+	quest.4C476592AA64996B.quest_subtitle: "Charges electric items, and can also be used to inflict damage to &cPlayers&r and &cMobs&r.&r"
+	quest.4C476592AA64996B.title: "Craft &cTesla Coil"
+	quest.4C4D67E9EF57B1E3.quest_desc: ["&7Refined Storage is a mass storage mod for Minecraft that offers the player a network-based storage system, allowing them to store items and fluids on a massively expandable device network. Follow the dependency branches for the main progression; separate branches are projects you can work on in parallel. 30 quests follow."]
+	quest.4C4D67E9EF57B1E3.title: "What Refined Storage Adds"
+	quest.4C6346743A45D50A.title: "Auto Cannon"
+	quest.4C900E5C7D80C67F.title: "Stirling Engine"
+	quest.4D34030504790509.quest_desc: ["a gearbox but parallel"]
+	quest.4D34030504790509.title: "Parallel Gearbox"
+	quest.4D347366B432646C.quest_desc: ["&7The casting table pours metal into casts to produce parts and ingots."]
+	quest.4D347366B432646C.quest_subtitle: "Seared Casting Table"
+	quest.4D347366B432646C.title: "Casting Small"
+	quest.4D68C830E782A337.quest_desc: ["colorful tires! "]
+	quest.4D68C830E782A337.title: "White Tire"
+	quest.4D68E9ACA5E213AA.quest_desc: ["convert diesel into rotational energy!"]
+	quest.4D68E9ACA5E213AA.title: "Diesel Engine"
+	quest.4DAAD1C1E90F4AFB.title: "Control Chair"
+	quest.4DF26110E63EDD02.title: "Brass Funnel"
+	quest.4DFE9760C24227B4.quest_desc: ["[ { \"text\": \"Subscribe to Charlie Delta\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.youtube.com/@imcharliedelta?sub_confirmation=1\" } } ]"]
+	quest.4DFE9760C24227B4.title: "[ { \\\"text\\\": \\\"Subscribe to Charlie Delta\\\", \\\"underlined\\\""
+	quest.4DFFD56294AF6E0F.quest_desc: ["Name your simulated contraption in any color!"]
+	quest.4DFFD56294AF6E0F.title: "White Nameplate"
+	quest.4E40AD603F936D35.title: "Andesite Exoskeleton Chestplate"
+	quest.4E51ADEC551E7A95.title: "Gearshift"
+	quest.4E523662A66273B4.title: "Shipping Manifest"
+	quest.4E5A011F861FCE5A.quest_desc: ["Outputs a redstone signal based on its speed. Shows precise information when wearing goggles"]
+	quest.4E5A011F861FCE5A.title: "Velocity Sensor"
+	quest.4E5FBE39CB018066.title: "Vector Bearing"
+	quest.4E88AC83D658E2E6.title: "Propulsion Upgrade T4"
+	quest.4EAF4F9F7317CAE1.quest_desc: ["The **Pickup** upgrade absorbs nearby drops into the backpack. The **Magnet** draws items from a larger radius. Get the **Advanced** versions for increased range and filtered magnetizing!"]
+	quest.4EAF4F9F7317CAE1.quest_subtitle: "Automate item collection."
+	quest.4EAF4F9F7317CAE1.title: "Pickup Upgrades"
+	quest.4EB1B3C5D84622BA.quest_desc: ["&7Attach External Storage to an existing inventory and set its priority. Bulk drawers or barrels can stay in place while the Grid presents their contents alongside disk storage."]
+	quest.4EB1B3C5D84622BA.quest_subtitle: "External Storage"
+	quest.4EB1B3C5D84622BA.title: "Keep bulk storage where it is"
+	quest.4EC0DA8B114FDD49.title: "Industrial Alarm"
+	quest.4EE36F25A452F1FC.quest_desc: ["aTurn your solid experience into liquid form!"]
+	quest.4EE36F25A452F1FC.title: "Mechanical Grindstone"
+	quest.4EE7DC998B846A50.quest_desc: ["Its mostly for crafting, but you can also feed these to the &6Blaze Forger&r"]
+	quest.4EE7DC998B846A50.title: "Experience Block"
+	quest.4EF1FB4A06BF97C0.title: "Smart Vault"
+	quest.4F04C7F0E8E2EBB0.title: "Synaxis II"
+	quest.4F0DD18D7647A103.quest_desc: ["The **Sophisticated** mods bring tiered, modular storage to your world. Unlock the core concepts before diving into the Portable (Backpacks) or Static (Barrels/Chests) solutions."]
+	quest.4F0DD18D7647A103.title: "Sophisticated Systems Introduction"
+	quest.4F15D1EB5397C942.quest_desc: ["A gearbox with adjustable sides"]
+	quest.4F15D1EB5397C942.title: "Brass Gearbox"
+	quest.4F19053A36114341.title: "Tilt Adapter"
+	quest.4F1BAD0FF159CDF0.quest_desc: ["Find or plant your first **Farmer's Delight** crop, such as **Cabbage** or **Tomato**, to begin diversifying your food supply."]
+	quest.4F1BAD0FF159CDF0.title: "New Harvests"
+	quest.4F1D2859F6BE40EF.title: "Track"
+	quest.4F3DEC20F0F30316.quest_desc: [
+		"&7Assembles loose parts into a finished tool and applies modifiers to it."
+		""
+		"&7&eTinker Station&7 - You'll use it in the Tinker's Anvil and the Tinker's Anvil."
+	]
+	quest.4F3DEC20F0F30316.quest_subtitle: "Tinker Station"
+	quest.4F3DEC20F0F30316.title: "Where Parts Become Tools"
+	quest.4F546AAC6F3D4963.quest_desc: ["The Campfire is your basic and most reliable heat source for cooking small ingredients and raw meats."]
+	quest.4F546AAC6F3D4963.title: "Heat Source"
+	quest.4FB40667DDC11F33.quest_desc: [
+		"&7Craft and smelt the gold-based Improved Processor. Use it for more capable network devices as your storage needs grow."
+		""
+		"&7The Exporter and the Importer both take one, so you'll want spares."
+	]
+	quest.4FB40667DDC11F33.title: "An improved processor"
+	quest.5000936ADB685DC2.title: "AP Shell"
+	quest.50701B77ECEA6A75.title: "Solid Biofuel"
+	quest.507955273DA493C7.title: "Large Filling Tank"
+	quest.509255503A5F8B96.title: "Netherite Jetpack Chestplate"
+	quest.509CFA0EF0A1716A.quest_desc: ["&7A little of this, a little of that, a lot of tinkering, and a lot of tools. It also brings 6 structures that generate in the world. Follow the dependency branches for the main progression; separate branches are projects you can work on in parallel. 30 quests follow."]
+	quest.509CFA0EF0A1716A.title: "What Neo Tinkers' Adds"
+	quest.50EB3988EF6E9710.quest_desc: ["Chipped blocks can be automated with a mechanical saw!"]
+	quest.50EB3988EF6E9710.title: "Mechanical SAW II"
+	quest.50FFC7D78C99DB36.title: "Fixed Cannon Mount"
+	quest.5127B6C5B44C1ADB.title: "Pulse Repeater"
+	quest.516F07774FF00DDA.quest_desc: ["&7Create a Destruction Core for the extraction side of the network. It complements construction components in grids and item-routing devices."]
+	quest.516F07774FF00DDA.title: "Extract and recover"
+	quest.51890FBC32E455BC.quest_desc: ["&7Use redstone to check resources stored in the storage network."]
+	quest.51890FBC32E455BC.quest_subtitle: "Detector"
+	quest.51890FBC32E455BC.title: "Detecting"
+	quest.51CDD91DB2E3F179.title: "Camera II"
+	quest.51D7B0737ED62747.title: "Weighted Ejector"
+	quest.51DF3409DC076AB6.title: "Engine Silencer"
+	quest.523918A1D5E07E9E.title: "Redstone Contact"
+	quest.524A29C611D981A4.title: "Attitude Display"
+	quest.524E409681852B2A.title: "Sequenced Gearshift II"
+	quest.52751DEFE9859AA7.quest_desc: ["&7One is placed roughly every 15 chunks."]
+	quest.52751DEFE9859AA7.title: "Blood Island"
+	quest.52903AF451E0BAC6.title: "Rocket Fuel"
+	quest.52A29EA2DDF3B044.title: "Brass Helmet"
+	quest.52B3B09AB5BA8C90.quest_desc: ["**Stack Downgrades** reduce the stack size limit in a slot. This is useful for regulating automation inputs or ensuring certain item types don't fill up a large storage slot."]
+	quest.52B3B09AB5BA8C90.title: "Stack Downgrades"
+	quest.52C90F5470BA64EB.quest_desc: [
+		"&7Acquire an Arcane Stabilizer (Warning: May contain souls!)"
+		""
+		"&7Don't spend it all: you'll see it used for the Spawner Controller and the Stabilized Enchanter later."
+	]
+	quest.52C90F5470BA64EB.quest_subtitle: "Arcane Catalyst"
+	quest.52C90F5470BA64EB.title: "Enchantment Catalyst Block"
+	quest.52E729582816CA66.title: "Hydraulic Linear Actuator"
+	quest.52FFA3E691992828.title: "Copper Backpack"
+	quest.5361C0C6569939F9.title: "Copper Exoskeleton Chestplate"
+	quest.53795E0502DAA36D.quest_desc: ["a cog wheel with a crank"]
+	quest.53795E0502DAA36D.title: "Crank Wheel"
+	quest.53BC23A56A1080A0.quest_desc: [
+		"- &6Small Connectors&r connect &bForge Energy Compatible&r blocks with &dwires&r to transfer &9FE&r."
+		""
+		"- &6Copper Spool&r can be connected to &alow current connectors&r."
+	]
+	quest.53BC23A56A1080A0.quest_subtitle: "Click"
+	quest.53BC23A56A1080A0.title: "Craft &cConnectors"
+	quest.53D168C1699DCC9A.title: "Mouse Flight Controller"
+	quest.53D7A2CBC24F58F7.quest_desc: [
+		"&7Create a Construction Core. This component supports devices that place or move stored resources outward from your system."
+		""
+		"&7You'll want a couple back - it's needed for the Exporter and the External Storage."
+	]
+	quest.53D7A2CBC24F58F7.quest_subtitle: "Construction Core"
+	quest.53D7A2CBC24F58F7.title: "Insert and construct"
+	quest.5411D7D6AD053E66.quest_desc: ["The **Crafting** and **Stonecutter** upgrades add portable versions of these utility stations directly to the container's UI."]
+	quest.5411D7D6AD053E66.title: "Crafting Upgrade"
+	quest.5456BC3A71638459.quest_desc: ["&7You'll use it in the Adamant Ingot and the Adamant Machine Paint."]
+	quest.5456BC3A71638459.title: "Adamant Dust"
+	quest.546AEF570ECB82FE.title: "Power V"
+	quest.54A7C357AE0ADF65.title: "Diamond Backpack"
+	quest.54AF1F39C0C99DED.title: "Entity Launcher"
+	quest.54C81018CE13F6F1.quest_desc: ["Emits a laser when powered by redstone. dyeable, black is invisible"]
+	quest.54C81018CE13F6F1.title: "Laser Pointer"
+	quest.54F19B1B03509CEE.title: "Cannon"
+	quest.55239B8751A3080F.title: "Platinum Casing"
+	quest.553C28959FC9DA28.title: "Belt Connector"
+	quest.5573E400B5912AE4.title: "Track Signal"
+	quest.557D78BBC799061F.title: "Schedule"
+	quest.55A72A6A8BE046B0.title: "Turtle Advanced"
+	quest.55AC6BFFB13267D9.quest_desc: ["Apply redstone power to turn. one side turns left while the other goes right "]
+	quest.55AC6BFFB13267D9.title: "Directional Gearshift"
+	quest.55F689D673280691.title: "HA Apds Item"
+	quest.55F7CB2455453231.quest_desc: ["Outputs a redstone signal when observing a laser pointers light"]
+	quest.55F7CB2455453231.title: "Laser Sensor"
+	quest.563C76D529A4694B.title: "Mechanical Mixer"
+	quest.5640650E72BDAAEA.quest_desc: ["The basic **Backpack** offers portable storage with upgrade slots. Crafting higher tiers later will preserve all contents and upgrades."]
+	quest.5640650E72BDAAEA.title: "The Basic Backpack"
+	quest.566BA382DFAB41A9.title: "Navigation Profile Builder"
+	quest.5671A401F786D198.title: "White Sail"
+	quest.56964EE9BF575F80.title: "Ballast Vent"
+	quest.56C88820DD8DFC9D.title: "Contraption Controls"
+	quest.570F0747F182B7C5.quest_desc: [
+		""
+		"&7Don't spend it all: you'll see it used for the Ultimate Machine Core and the Prometheum Battleaxe later."
+	]
+	quest.570F0747F182B7C5.quest_subtitle: "Obtain a promethium ingot. You've stolen fire from the gods!"
+	quest.570F0747F182B7C5.title: "Prometheum Ingot"
+	quest.5748406984A15B8C.title: "Candy Cane HOE"
+	quest.577B2EF705724B01.title: "Power II"
+	quest.57856383D9810957.quest_desc: ["Like a rope pulley but with physics"]
+	quest.57856383D9810957.title: "Rope Winch"
+	quest.579E8F586B14EE85.title: "Rocket Fuel XII"
+	quest.57ACE6009859D77E.title: "Copycat Panel"
+	quest.57ADFF6921FF43DF.title: "Drop Mortar Shell"
+	quest.57BDFFD832836310.quest_desc: [
+	quest.57BDFFD832836310.title: "OIL Scanner"
+	quest.57D7693005A610F0.title: "Solid Burner"
+		"Use this tool to locate oil diposits "
+		""
+		"it works on chunks! try F3+G"
+	]
+	quest.580771BE5663174D.quest_desc: ["BURN IT ALL DOWN"]
+	quest.580771BE5663174D.title: "Flamethrower"
+	quest.58139D733463B4AF.title: "Rocket Fuel IV"
+	quest.5890502EE26E95FB.quest_desc: ["The **Crafting** and **Stonecutter** upgrades add their respective crafting stations to the backpack UI, making them fully portable."]
+	quest.5890502EE26E95FB.quest_subtitle: "Portable crafting stations."
+	quest.5890502EE26E95FB.title: "Crafting and Stonecutter"
+	quest.58F80E1BD05B026F.quest_desc: [
+		"You can go prone with (Default key: C) "
+		""
+		"To get in those tight spaces around your machines!"
+	]
+	quest.58F80E1BD05B026F.title: "GO PRONE!!"
+	quest.593FC0DC7C3B85CC.quest_desc: ["The **Feeding Upgrade** can feed and optionally heal players in a radius around the storage block."]
+	quest.593FC0DC7C3B85CC.title: "Feeding Upgrades"
+	quest.594381A7C45D51CE.title: "Blaze Enchanter"
+	quest.5960CEAD282364D2.quest_desc: ["The **Smithing Upgrade** adds a portable smithing table. The **Alchemy Upgrade** adds a brewing stand, perfect for making potions on the go."]
+	quest.5960CEAD282364D2.title: "Smithing and Alchemy Upgrades"
+	quest.59AA7879BD8A6AEB.quest_desc: ["Blaze burners can drink LAVA"]
+	quest.59AA7879BD8A6AEB.title: "Straw"
+	quest.59DBB1D2EAEF1F34.quest_desc: ["Sleep the day away!"]
+	quest.59DBB1D2EAEF1F34.title: "Hammock White"
+	quest.5A0CA26E0A2AA6FD.title: "Display Link"
+	quest.5A5068B2BA044F6D.quest_desc: ["The **Restock** upgrade automatically pulls items from your backpack to restock items in your hotbar when they are used up."]
+	quest.5A5068B2BA044F6D.quest_subtitle: "Always keep blocks in your hand."
+	quest.5A5068B2BA044F6D.title: "Restock Upgrades"
+	quest.5A9F2FCA5AAD59E3.title: "Gingerbread"
+	quest.5ABFD8CA91AA15C8.quest_desc: ["A visual diagram with detailed information about a simulated contraption"]
+	quest.5ABFD8CA91AA15C8.title: "Contraption Diagram"
+	quest.5AC2862AFF8D4231.title: "Andesite Tunnel"
+	quest.5ACAA00501229B20.title: "Diving Leggings"
+	quest.5AF2113A7DF09A0B.title: "Bidirectional Gearbox"
+	quest.5B05D32A01FABDC9.quest_desc: ["Stores an analog signal that can be modified over time."]
+	quest.5B05D32A01FABDC9.title: "Redstone Accumulator"
+	quest.5B168D5649E2CBD4.title: "Smart Villagers IV"
+	quest.5B7ABBB515772407.quest_desc: ["Auger shafts transport Items. An easy way to move items upwards."]
+	quest.5B7ABBB515772407.title: "Auger Shaft"
+	quest.5B8D28B78A8291E7.quest_desc: ["&7A sand cast that takes the shape of a part once, then crumbles."]
+	quest.5B8D28B78A8291E7.quest_subtitle: "Blank Sand Cast"
+	quest.5B8D28B78A8291E7.title: "One-Shot Mould"
+	quest.5BA7C12BF49E113B.title: "Physics Gantry Shaft"
+	quest.5BE0839CD1C90A7F.title: "Andesite Casing"
+	quest.5BE16E289B22D902.title: "Nixie Tube"
+	quest.5BFD146843E63614.title: "Item Vault"
+	quest.5C229CFEA7C5D2DD.quest_desc: ["The **Alchemy Upgrade** allows brewing potions directly from ingredients within the storage block, useful for automated potion production."]
+	quest.5C229CFEA7C5D2DD.title: "Alchemy Upgrades"
+	quest.5C6BCEE1C12D951A.quest_desc: ["Anitgravity blocks. Keeps ships afloat. Does not increase altitude"]
+	quest.5C6BCEE1C12D951A.title: "Levitite"
+	quest.5C9F3B0BE5150AE8.title: "Rocket Fuel V"
+	quest.5D09455F583C6C9E.title: "Railway Casing"
+	quest.5D237F330AC40EE5.title: "Rocket Fuel XI"
+	quest.5D3128D9042521BF.title: "Yoke Module"
+	quest.5D851AA005725F11.title: "Platinum Ingot"
+	quest.5DA6B8D5DE665A4E.title: "Smart Villagers V"
+	quest.5E1D5B6D719FE708.quest_desc: ["The **Pump Upgrade** adds fluid storage and transfer capabilities to the container. The **XP Pump** handles experience fluid."]
+	quest.5E1D5B6D719FE708.title: "Pump and XP Pump"
+	quest.5E40BBA08A995E06.title: "HA AP Item"
+	quest.5EAA48B77D99A51B.title: "Deployer"
+	quest.5EC18F69B2F7A645.title: "Chipped Loom Table Upgrade"
+	quest.5F1AD904545650BB.quest_desc: ["crush some wheat in a millstone or crushing wheel! "]
+	quest.5F1AD904545650BB.title: "Wheat Flour"
+	quest.5F1C2F3DBFBB9EBC.title: "Cannon Mount Extension"
+	quest.5F257FDA6319B396.quest_desc: [
+		"&7The raw mix that bakes into seared brick, the smeltery's building block."
+		""
+		"&7&eGrout&7 - You'll use it in the Puny Smelting."
+	]
+	quest.5F257FDA6319B396.quest_subtitle: "Grout"
+	quest.5F257FDA6319B396.title: "Clay, Sand, Gravel"
+	quest.5F63D37E41C07B2E.quest_desc: ["Like an anvil but no repair costs! "]
+	quest.5F63D37E41C07B2E.title: "Blaze Forger"
+	quest.5FE3E43DE8E5B3E9.title: "Blackstone Sheet"
+	quest.600458C9D3C242CF.title: "Brass Exoskeleton Chestplate"
+	quest.60777D98CE917817.quest_desc: ["The **Cooking Pot** is vital for making complex meals, like stews and soups, which offer high saturation and beneficial effects."]
+	quest.60777D98CE917817.title: "The Essential Pot"
+	quest.608CFD161BE1E007.title: "Diagnostic Tablet"
+	quest.609C51EBD6459E5B.title: "Power VII"
+	quest.60F4E9F7A174B7C2.title: "Compact Flap"
+	quest.61554907BDE72888.title: "Craft &cElectric Motor and Alternator"
+	quest.616719BEAC6B90B9.title: "Altitude Hold"
+	quest.61699FCD9CA39E78.quest_desc: [
+		"&7Craft a 1k Storage Part and combine it with a housing. Larger parts can come later; a working small network is enough to start organizing the base."
+		""
+		"&7You'll want a couple back - it's needed for the 1k Storage Disk and the 1k Storage Block."
+	]
+	quest.61699FCD9CA39E78.quest_subtitle: "1k Storage Part"
+	quest.61699FCD9CA39E78.title: "The first storage capacity"
+	quest.617E790AC48B9CDD.quest_desc: ["&7Get blocks from in the world into the storage network with a Destructor."]
+	quest.617E790AC48B9CDD.quest_subtitle: "Destructor"
+	quest.617E790AC48B9CDD.title: "Destruction"
+	quest.61F2A454627CAC36.title: "Stock Ticker"
+	quest.627AEB414599E31E.quest_desc: ["Ponder me!"]
+	quest.627AEB414599E31E.title: "Basin LID"
+	quest.627C5E84C6CAF04C.title: "Computer Advanced"
+	quest.6289C9F19ED553A1.quest_desc: ["A redstone link with a visual cone, it can only see links infont."]
+	quest.6289C9F19ED553A1.title: "Directional Linked Receiver"
+	quest.629658E9AB4D46F1.quest_desc: ["Symmetric sails have more drag, good for turning. use regular sails for lift"]
+	quest.629658E9AB4D46F1.title: "White Symmetric Sail"
+	quest.6318106F0FEE9FF2.quest_desc: [
+		"&7The Nether counterpart to seared brick, baked from scorched stone."
+		""
+		"&7You'll want a few - it's used in both the Scorched Alloyer and the Scorched Fuel Tank."
+	]
+	quest.6318106F0FEE9FF2.quest_subtitle: "Scorched Brick"
+	quest.6318106F0FEE9FF2.title: "Fired in the Nether"
+	quest.6328C3A32AAF7A4A.title: "Physics Goggles"
+	quest.635C45510CE8B406.title: "Fuel Oxidizer"
+	quest.636EB4FF6BE3A36C.quest_desc: ["&7The Bio Generator and the Particle Accelerator both take one, so you'll want spares."]
+	quest.636EB4FF6BE3A36C.title: "Flux Gate"
+	quest.638A4BE7F8DD30DC.title: "Entity Filter"
+	quest.638EB4E35F41405B.quest_desc: ["Upgrade bases are required to craft all functional upgrades. This is the **Backpack-specific** version (distinguished by its **Leather** texture)."]
+	quest.638EB4E35F41405B.quest_subtitle: "For Backpacks"
+	quest.638EB4E35F41405B.title: "Backpack Upgrade Base"
+	quest.63C9627CC20911AC.quest_desc: ["&7Lets molten metal leave the smeltery wall into faucets and tanks."]
+	quest.63C9627CC20911AC.quest_subtitle: "Seared Drain"
+	quest.63C9627CC20911AC.title: "A Way Out"
+	quest.63FE80143DB276C3.quest_desc: ["Throw away fluids"]
+	quest.63FE80143DB276C3.title: "Liquid Trash CAN"
+	quest.64407A1BC7A1761B.quest_desc: ["Get some nuggers of experiance by crushing stuff! like ores or mobs."]
+	quest.64407A1BC7A1761B.quest_subtitle: "Start of the exp journey"
+	quest.64407A1BC7A1761B.title: "Experience Nugget"
+	quest.6476B96EC7EEC502.title: "Advanced Contraption Controller"
+	quest.6494FA13B4DE52FB.title: "Cardboard Block"
+	quest.64B6592D5E6A24AF.quest_desc: ["&7A crafting table that keeps its inventory and pulls from chests placed beside it."]
+	quest.64B6592D5E6A24AF.quest_subtitle: "Crafting Station"
+	quest.64B6592D5E6A24AF.title: "A Bench That Remembers"
+	quest.64CC214BD1AA5791.title: "Copper Helmet"
+	quest.652442BDE0602E91.title: "Cannon Drill"
+	quest.654E0628C79163BA.title: "BAR OF Black Chocolate"
+	quest.65718103B3198F72.title: "Candy Cane"
+	quest.65B103852485598E.title: "Thruster Bearing"
+	quest.65B9DCEEBCB21800.title: "Soul Campfire"
+	quest.65BE8DB8C5C357D5.quest_desc: ["works on wood!"]
+	quest.65BE8DB8C5C357D5.title: "Portable Drill"
+	quest.6615CE64DC0565EC.quest_desc: ["**Straw** is obtained by harvesting tall grass with a knife, and is used for crafting **Rope** and decorating your farm."]
+	quest.6615CE64DC0565EC.title: "A Simple Byproduct"
+	quest.667A91871415DF44.quest_desc: ["Horizontal fluid tank"]
+	quest.667A91871415DF44.title: "Fluid Vessel"
+	quest.66AA2CD3631A284B.title: "Control Desk"
+	quest.6721D1C1677329A1.title: "Rocket Fuel VIII"
+	quest.673BE51E6295C77C.title: "Pocket Computer Normal"
+	quest.6776BB1D1EB11A55.title: "AP Shot"
+	quest.67797E37C1C02D14.quest_desc: [
+		"&7Craft Processor Binding and gather the metals required for each processor tier. Raw processors must be smelted before they become usable components."
+		""
+		"&7Don't spend it all: you'll see it used for the Raw Basic Processor and the Raw Advanced Processor later."
+	]
+	quest.67797E37C1C02D14.quest_subtitle: "Processor Binding"
+	quest.67797E37C1C02D14.title: "Bind the processors"
+	quest.677DFEE3535D5FB5.title: "Cable"
+	quest.67A5C68E9DE517D9.title: "Flight Control Redstone Proxy"
+	quest.67C38D4D444BF3E1.title: "Rocket Fuel VII"
+	quest.67D37AD7E1AF6401.title: "Candy Cane Block"
+	quest.67DD7C901D4E6C4B.title: "Large Ratchet Cogwheel"
+	quest.67E2CEF48C7C6E4C.quest_desc: ["&7The reusable pattern; every tool part starts as one of these on the part builder."]
+	quest.67E2CEF48C7C6E4C.quest_subtitle: "Pattern"
+	quest.67E2CEF48C7C6E4C.title: "A Blank to Begin With"
+	quest.684C694DD8EAF8AC.title: "Autocannon Ammo Container"
+	quest.685BF0D2010A2D85.title: "Ratchet Cogwheel"
+	quest.68D3622D2174A5D6.title: "Candy Cane Pickaxe"
+	quest.692735DBDDC889E2.quest_desc: ["&7Get your hands on a plastic sheet. It's not just fantastic, it's plastic!"]
+	quest.692735DBDDC889E2.title: "Plastic Sheet"
+	quest.692EFEA96AFE5EDD.title: "Computer Normal"
+	quest.6943D3E73AD3E8B0.title: "Kinetic Bridge"
+	quest.697FF865CB1CF106.quest_desc: ["&7Connect a Disk Drive to the controller and install a storage disk. Leave room for additional drives or use external storage for large bulk inventories."]
+	quest.697FF865CB1CF106.quest_subtitle: "Disk Drive"
+	quest.697FF865CB1CF106.title: "Install your disks"
+	quest.69914C7F77511BBE.title: "Cardboard Sword"
+	quest.69AA1F5FA1A4712C.title: "Redstone Requester"
+	quest.69BD7580E3D69361.title: "Dyed Color"
+	quest.69F9DB75244E6B3B.quest_desc: ["Wands for building! CTRL+SHIFT+RIGHT CLICK in the air to open the menu!"]
+	quest.69F9DB75244E6B3B.title: "Construction Wands!"
+	quest.6A43EFF40D4950E5.title: "Wheel Module"
+	quest.6A46C70D8A7DBC04.quest_desc: ["its useless without something in it"]
+	quest.6A46C70D8A7DBC04.title: "Empty FAN Catalyst"
+	quest.6A85255CCCDE764F.title: "Campfire"
+	quest.6A891A299CB4627F.title: "Thruster II"
+	quest.6AC2BAB9118B2BFA.quest_desc: [
+		"&7Releases molten metal from a melter or drain into whatever waits below."
+		""
+		"&eSeared Faucet&7"
+	]
+	quest.6AC2BAB9118B2BFA.title: "Pour on Command"
+	quest.6AD51F0EF068C421.title: "Carpenters Table"
+	quest.6B2D00B54B16464B.quest_desc: ["Storage can act as an automated processing station. The **Smelting, Smoking, and Blasting Upgrades** add portable versions of the furnace trio."]
+	quest.6B2D00B54B16464B.title: "Smelting and Smoking Upgrades"
+	quest.6B7759342D4AE496.quest_desc: ["The **Stack Upgrades** multiply the maximum stack size an item can reach in the backpack, allowing you to hold massive amounts of common resources. The **Starter** tier is a great entry point."]
+	quest.6B7759342D4AE496.quest_subtitle: "Multiply your stack size!"
+	quest.6B7759342D4AE496.title: "Stack Upgrades (Starter to T4)"
+	quest.6B7DDE666F685522.title: "Button Module"
+	quest.6B93247F7F328B8F.title: "Andesite Cable"
+	quest.6BC0191F588D2DC1.quest_desc: ["&7Upgrade to a Crafting Grid for manual recipes using stored items. This convenience does not depend on completing the autocrafting branch."]
+	quest.6BC0191F588D2DC1.quest_subtitle: "Crafting Grid"
+	quest.6BC0191F588D2DC1.title: "Craft without leaving storage"
+	quest.6C17ABE5D6428084.title: "Vault Component"
+	quest.6C22C28614256DA3.title: "Smart Vector Thruster Small"
+	quest.6C3479A2A2F80041.title: "BI Directional Gearshift"
+	quest.6CAD31E853C5AABD.quest_desc: ["The **Knife** is the most essential tool, used for harvesting, slicing, and preparing food ingredients."]
+	quest.6CAD31E853C5AABD.title: "Chef's Precision"
+	quest.6CE7AC11D89F7998.quest_desc: ["No more lava everywhere"]
+	quest.6CE7AC11D89F7998.title: "FAN Blasting Catalyst"
+	quest.6CF257FE26DD96B3.title: "Empty Machine GUN Round"
+	quest.6D1372C0C0C6D9AC.quest_desc: ["&7Oritech adds 289 items to this pack, and the 30 quests here are the ones worth going after. Follow the dependency branches for the main progression; separate branches are projects you can work on in parallel. 30 quests follow."]
+	quest.6D1372C0C0C6D9AC.title: "What Oritech Adds"
+	quest.6D1B3E8EB897CA3E.title: "Pulley"
+	quest.6D24DA65B6DE38D2.title: "Heavy HE Shell"
+	quest.6D2CF198E59DFED2.title: "Gingerbread MAN"
+	quest.6D45F6EC5CD84130.title: "Chipped Mason Table Upgrade"
+	quest.6D9ED0D7081CE280.title: "HEI Item"
+	quest.6DE2AA3A79F054DE.quest_desc: ["The **Void Upgrade** deletes unwanted items automatically based on a filter. The **Advanced** version can target specific slots or items for destruction."]
+	quest.6DE2AA3A79F054DE.quest_subtitle: "Eliminate junk loot."
+	quest.6DE2AA3A79F054DE.title: "Void Upgrades"
+	quest.6E47004B5BA60AAC.quest_desc: ["The **Void Upgrade** automatically discards items placed in the storage block, useful for overflow protection and junk removal."]
+	quest.6E47004B5BA60AAC.title: "Void Upgrades"
+	quest.6E5A68D0A0D20661.title: "Ruby Chocolate Glazed Marshmallow"
+	quest.6E969AD952F8B371.title: "HA HEF Item"
+	quest.6EA3AB173ED7C332.title: "Arrester Wire"
+	quest.6EA68A15ABAB2D7D.quest_desc: ["Turn your blaze into a SUPER BLAZE, just be careful of the explosion..."]
+	quest.6EA68A15ABAB2D7D.title: "Experience Cake"
+	quest.6EAF8E8C3EB2D1AF.title: "Gantry Carriage"
+	quest.6EEDD37CBB070FCE.quest_desc: ["Welcome to the offical Modpack for the AERO SMP 2 on this page you will find all the creators apart of our SMP!"]
+	quest.6EEDD37CBB070FCE.title: "Welcome to Your Adventure"
+	quest.6EF2FEEA043BF642.title: "Advanced Cannon Tech"
+	quest.6EFAA1F7827E5FD5.title: "Dynamic Revolute Motor"
+	quest.6F2B774AFF44F296.title: "Velocity Coupler"
+	quest.6F4069D2C20C472A.quest_desc: ["DRONE INNIT!"]
+	quest.6F4069D2C20C472A.title: "Brass Drone Item"
+	quest.6FAB01B97B33913A.title: "Redstone"
+	quest.6FD5A1B2FC94F47A.quest_desc: ["OP sandpaper"]
+	quest.6FD5A1B2FC94F47A.title: "Diamond Grit Sandpaper"
+	quest.70457BBE36DC7C91.quest_desc: ["Once you have the xp stored in a tank, all you need to get the xp orbs to fall back onto the player all you need is a pump and pipe with nothing on the end this will pull the liquid xp down and dispense the orbs for the player to pick up"]
+	quest.70457BBE36DC7C91.quest_subtitle: "Getting back the xp"
+	quest.70457BBE36DC7C91.title: "Dispensing XP onto the player"
+	quest.7068CA538D7F8D85.quest_desc: ["A clutch but backwards"]
+	quest.7068CA538D7F8D85.title: "Inverted Clutch"
+	quest.7078F6E8A179D88F.quest_desc: ["A redstone link that adds wireless redstone to buttons and levers without using extra space!"]
+	quest.7078F6E8A179D88F.title: "Linked Transmitter"
+	quest.70DC1CF6F284E511.quest_desc: ["runs a redstone sequence when powered"]
+	quest.70DC1CF6F284E511.title: "Sequenced Pulse Generator"
+	quest.71059D3FC1F79035.title: "Turtle Normal"
+	quest.710770DA610446C2.title: "Smart Villagers III"
+	quest.712DD5D51FD3EAAF.title: "Notice Board"
+	quest.7132132A40E330E6.title: "Power III"
+	quest.71A0C4FBE0A6EABF.title: "Wire Cutters"
+	quest.71BEC6A36D0AF99B.quest_desc: ["A sword thats also a WRENCH!?"]
+	quest.71BEC6A36D0AF99B.title: "Creator Sword"
+	quest.71CAD1D9089778BC.quest_desc: ["Crafting **Rope** is a versatile recipe, useful for decorating, building, or moving items vertically. Also craft a **Straw Bale** for storage/decoration."]
+	quest.71CAD1D9089778BC.title: "Farmstead Ropework"
+	quest.71D7D48518966ACD.quest_desc: [
+	quest.71D7D48518966ACD.title: "Pumpjack Crank"
+		"Use ponder to help you make the Pumpjack"
+		""
+		"(you can pump oil from stone)"
+	]
+	quest.7207BECD0E0823BD.quest_desc: ["Holds liquids"]
+	quest.7207BECD0E0823BD.title: "OIL Barrel"
+	quest.720EECEC400A565A.quest_desc: [
+		"&7Acquire some fluxite. Great Scott, we're going back to the future!"
+		""
+		"&7You'll want a few - it's used in both the Gold Dust and the Iron Dust."
+	]
+	quest.720EECEC400A565A.title: "Fluxite"
+	quest.721E56DA0C8D8E0B.quest_desc: ["A mechanical bearing for simulated contraptions, can be loosened with a redstone signal"]
+	quest.721E56DA0C8D8E0B.title: "Swivel Bearing"
+	quest.722303B25355FD93.title: "Analogue Contraption Controller"
+	quest.723903BF5CFA1755.quest_desc: [
+		"&7Craft an Upgrade to improve various devices."
+		""
+		"&7The Speed Upgrade and the Regulator Upgrade both take one, so you'll want spares."
+	]
+	quest.723903BF5CFA1755.title: "Upgrading"
+	quest.727815182560D345.title: "Brass Tunnel"
+	quest.72910EFCAA5E2C54.title: "Create"
+	quest.72B78E193A7D0D0E.quest_desc: ["Shafts Pass through eachother"]
+	quest.72B78E193A7D0D0E.title: "Cross Connector"
+	quest.72BE6D59C6B81CDE.title: "Chemical Sprayer"
+	quest.72C77A69992061EB.quest_desc: ["&7You craft this with Copper ingots and Lapis gems. You'll use it in the Machine Addon Extender."]
+	quest.72C77A69992061EB.quest_subtitle: "Basic Machine Core"
+	quest.72C77A69992061EB.title: "Machine Core 2"
+	quest.72F48FE4EE2532B2.title: "Gadgets n' Gizmos"
+	quest.73847BA3D73B8301.quest_desc: ["A BIG Diesel engine!"]
+	quest.73847BA3D73B8301.title: "Huge Diesel Engine"
+	quest.73B5FE87143963D3.quest_desc: ["Turn experiance into &6SUPER EXPERIANCE&r using &9LIGHTNING&r "]
+	quest.73B5FE87143963D3.title: "Super Experience Block"
+	quest.73BA883E9FFBF5CB.title: "Reputation Journal"
+	quest.73D0788554FA61DF.title: "Power IX"
+	quest.742C8CA158220BAC.title: "Speaker"
+	quest.74405BA63708D722.title: "Powered Zipline"
+	quest.7446E8E4AF152F87.title: "Computation Mechanism"
+	quest.74615FBE8C93952D.quest_desc: ["The **Smelting Upgrade** adds a portable Furnace to your backpack. The **Auto-Smelting** tier can pull fuel and run automatically."]
+	quest.74615FBE8C93952D.quest_subtitle: "A furnace on your back."
+	quest.74615FBE8C93952D.title: "Smelting and Auto-Smelting"
+	quest.748D650D84DE1F4A.title: "Gearbox"
+	quest.74AFB6A4763E4205.title: "Stressometer"
+	quest.74C52604CDA33587.title: "Mechanical Crafter"
+	quest.74FE0EF7A62B7CF4.quest_desc: ["a clutch that only connects if the input is faster than the threshhold"]
+	quest.74FE0EF7A62B7CF4.title: "Centrifugal Clutch"
+	quest.75165E16BE3CA30C.quest_desc: ["The **Feeding Upgrade** automatically feeds you food stored in the backpack. The **Advanced** tier can also heal you using consumables."]
+	quest.75165E16BE3CA30C.quest_subtitle: "Keep hunger satisfied."
+	quest.75165E16BE3CA30C.title: "Feeding Upgrades"
+	quest.75381FED11B19F94.title: "Botanist Workbench"
+	quest.75AD8C2F90F31169.title: "Ruby Chocolate Candy 3"
+	quest.75D14159F084AFBC.title: "Encased Chain Drive"
+	quest.7614FDF43E0AAD07.quest_desc: ["Throw away items"]
+	quest.7614FDF43E0AAD07.title: "Item Trash CAN"
+	quest.765605C142A9FBF2.title: "Shrapnel Shell"
+	quest.766261AFB8BCC811.title: "Wing"
+	quest.76C1B8BC5C9B7624.title: "Encased FAN II"
+	quest.76C8626BF50E7479.quest_desc: ["provides an interface to access two inventories at the same time!"]
+	quest.76C8626BF50E7479.title: "Inventory Access Port"
+	quest.76DFE72D1700FEC3.quest_desc: ["&7You craft this with Arcane Catalyst, Respawn Anchor and Spawner Cage."]
+	quest.76DFE72D1700FEC3.title: "Spawner Controller Block"
+	quest.76F624E1BBE0A598.title: "Andesite Jetpack Chestplate"
+	quest.7731B5EA5E1BA554.quest_desc: ["&7Smelt nether quartz into silicon using the installed recipe. It is one part of every processor, so set aside enough for the controller and your first storage devices."]
+	quest.7731B5EA5E1BA554.quest_subtitle: "Silicon"
+	quest.7731B5EA5E1BA554.title: "Processor raw material"
+	quest.775BB7E7E6C492A1.quest_desc: ["OIL "]
+	quest.775BB7E7E6C492A1.title: "Pumpjack Head"
+	quest.7760F8BD57ECA5E4.quest_desc: ["&7Combine the part and housing into a storage disk. Insert it into a Disk Drive before testing the grid."]
+	quest.7760F8BD57ECA5E4.quest_subtitle: "1k Storage Disk"
+	quest.7760F8BD57ECA5E4.title: "Assemble the first disk"
+	quest.77A2704F9551D0B5.quest_desc: ["The **Jukebox Upgrade** lets you play records right from your backpack. The **Anvil Upgrade** provides portable repair and naming functionality."]
+	quest.77A2704F9551D0B5.quest_subtitle: "Entertainment and maintenance."
+	quest.77A2704F9551D0B5.title: "Jukebox and Anvil Upgrades"
+	quest.77A555AF733484AE.title: "Heavy Autocannon Ammo BOX"
+	quest.77F495B7F9AD6839.quest_desc: ["&7Burns solid fuel beneath the melter to keep its contents molten."]
+	quest.77F495B7F9AD6839.quest_subtitle: "Seared Heater"
+	quest.77F495B7F9AD6839.title: "Feeding the Flame"
+	quest.780388A999087289.quest_desc: ["&7Obtain a pulverizer and turn your ores into dust. Rock 'n' roll!"]
+	quest.780388A999087289.title: "Pulverizer Block"
+	quest.784AFC8271E47A9A.title: "Radial Chassis"
+	quest.78757A195B10EB1A.title: "Arrester Hook"
+	quest.78A3A928F74E5A0A.quest_desc: ["Its a linked controller for your whole keyboard"]
+	quest.78A3A928F74E5A0A.title: "Linked Typewriter"
+	quest.78C835DEC91CB312.title: "Rocket Fuel II"
+	quest.78F716258C26AFC5.quest_desc: ["The **Deposit** upgrade (paired with the **Restock**) allows you to quickly dump items from your inventory into the backpack, speeding up drops after mining."]
+	quest.78F716258C26AFC5.quest_subtitle: "Quickly dump inventory items."
+	quest.78F716258C26AFC5.title: "Deposit Upgrades"
+	quest.793EB60CBA346A78.quest_desc: [
+		""
+		"&7The Steam Engine and the Bio Generator both take one, so you'll want spares."
+	]
+	quest.793EB60CBA346A78.quest_subtitle: "Generate some serious power with a basic generator. Electrifying, isn't it?"
+	quest.793EB60CBA346A78.title: "Basic Generator Block"
+	quest.794435EE2642BFBB.title: "Claw"
+	quest.794C16BB8D8FBCEA.title: "Aileron Bearing"
+	quest.799E18C17D0CACCF.title: "Stonecutter Upgrade"
+	quest.7A1D999959471F11.quest_desc: ["An encased cogwheen that can slow down the cog when powrered wth redstone when the cog is givin rotational power the shaft speeds up."]
+	quest.7A1D999959471F11.title: "Analog Transmission"
+	quest.7A336128FB2CD5FA.quest_desc: [
+		"&7Cobalt, mined below the Nether's surface and the gateway to the strongest alloys."
+		""
+		"&7The Cobalt Nugget and the Block of Cobalt both take one, so you'll want spares."
+	]
+	quest.7A336128FB2CD5FA.title: "Blue Metal, Deep Nether"
+	quest.7A39A5B9E3CAC840.quest_desc: ["To get the liquid xp from the &6bottle o' enchanting&r you need the item drain, it will give you back the bottle after it has drained the xp"]
+	quest.7A39A5B9E3CAC840.quest_subtitle: "Stealing the precious liquid xp"
+	quest.7A39A5B9E3CAC840.title: "Experience Bottle"
+	quest.7A71827C901ECAD4.title: "Hypertube Entrance"
+	quest.7AAE29512AE44096.quest_desc: ["&7Get an assembler and start putting things together. It's all coming together now!"]
+	quest.7AAE29512AE44096.title: "Assembler Block"
+	quest.7B2EF52654BC3C22.quest_desc: ["The **Refill** upgrade automatically pulls items from your backpack to refill the stack you are currently holding when it drops below a set amount."]
+	quest.7B2EF52654BC3C22.quest_subtitle: "Keep your current stack full."
+	quest.7B2EF52654BC3C22.title: "Refill Upgrades"
+	quest.7B4FA7F70BB393A6.title: "Mechanical Roller"
+	quest.7B6773DDD14D909B.quest_desc: ["Put physics objects in your pocket! "]
+	quest.7B6773DDD14D909B.title: "Portable Structure Container"
+	quest.7B766CA9D3F84CC6.title: "Joystick Module"
+	quest.7B7A7C225846EDB9.title: "HE Shell"
+	quest.7B9A383CD53248E0.title: "Propulsion Upgrade T1"
+	quest.7BE136ABD8DB4DAF.quest_desc: ["Limits the rotation to a configurable angle"]
+	quest.7BE136ABD8DB4DAF.title: "Torsion Spring"
+	quest.7BE3AAA9531B650B.title: "Crushing Wheel"
+	quest.7C015A2CA4645E7A.title: "Adjustable Chain Gearshift"
+	quest.7C022411B5C0BEC0.title: "Variable Transmission"
+	quest.7C90932AA2D90AFB.title: "Icy's Horses V"
+	quest.7CA49A542120F11E.title: "Marshmallow ON A Stick"
+	quest.7CA7205A6056F070.title: "Smart Battery"
+	quest.7CAF95DAF8B2ABEC.title: "Lava Bucket"
+	quest.7CE1C76E647907BC.title: "Large Water Wheel"
+	quest.7D0671C49C20667F.title: "Mechanical Drill"
+	quest.7D15748A5D2D1FAD.title: "Power VIII"
+	quest.7D2FE461FB52CD6D.quest_desc: ["&7You craft this with Industrial Glass, Redstone Torch, Steel ingots and Superconductor. You'll use it in the Particle Accelerator Sensor."]
+	quest.7D2FE461FB52CD6D.quest_subtitle: "Particle Accelerator Guide Ring"
+	quest.7D2FE461FB52CD6D.title: "Accelerator Ring"
+	quest.7DCB91AD0050DDA9.quest_desc: ["convert diesel into rotational energy! but with upgrades!"]
+	quest.7DCB91AD0050DDA9.title: "Large Diesel Engine"
+	quest.7DD11EA18B8159CC.title: "Sonar"
+	quest.7DF6FD2B69C8F93F.title: "Cannon Mount"
+	quest.7E33B2353751C098.title: "Speedometer"
+	quest.7E4AD25B262CED5D.title: "Scissor Piston"
+	quest.7E88F523959EB707.title: "Powered Latch"
+	quest.7E8FC6A9FE02D50B.title: "Mechanical Bearing"
+	quest.7EAE26D617139AA2.title: "Liquid Vector Thruster"
+	quest.7EDFBC8BAEC5E525.quest_desc: ["used to make cylinders of all types"]
+	quest.7EDFBC8BAEC5E525.title: "Rolling Mill"
+	quest.7F66A0579F5F4EAC.title: "Candy Cane Shovel"
+	quest.7F988DB2E0ACC655.title: "Computation Mechanism II"
+	task.000000008002000A.title: "Any #createoreexcavation:drills"
+	task.0126445F0AB215B0.title: "I SUBSCRIBED"
+	task.03E4A5D6B2F1473D.title: "I SUBSCRIBED"
+	task.076C0E7460402699.title: "CARRY ON"
+	task.07F8ED5B57C50B69.title: "SO MANY BLOCKS"
+	task.0D31FB2D2AF9C5F2.title: "Place the Town Hall Block"
+	task.0D5E6D68A5BD5D39.title: "I SUBSCRIBED"
+	task.0E7DB74C94F180D0.title: "Iron Hammer"
+	task.136FF1798ACD8180.title: "Begin the Armor Journey"
+	task.155B2179995A8090.title: "Charlie Delta"
+	task.1B7CC401CF79C3A3.title: "Modify a shield in tetra workbench"
+	task.1E7DC27EBA6D7E1E.title: "Master of All Armors"
+	task.1FA87064D782FD96.title: "Collect All Scrolls for Tool Efficiency"
+	task.2132552478EAA116.title: "I SUBSCRIBED"
+	task.21F0B07A70AF6AE7.title: "Welcome to Your Adventure"
+	task.289A89E4000A073D.title: "I SUBSCRIBED"
+	task.2B4DAB606F0EDCD8.title: "Collect All Scrolls for Material Expertise"
+	task.30D119CEC3132EA9.title: "Stone Hammer"
+	task.314FD37C28AAF053.title: "Auto Enchanting Line"
+	task.382E8129CA13F3A4.title: "Read up on the basics"
+	task.3ADDD08026CF484A.title: "text"
+	task.43D6DD5062535BC0.title: "FLASHBACK"
+	task.4F29C60DBEFC7C56.title: "I SUBSCRIBED"
+	task.4FE4B1390240DF79.title: "Modify a bow in tetra workbench"
+	task.505BE84D82585AE3.title: "Modify a pickaxe in tetra workbench"
+	task.50B639F40E40EF4F.title: "Blackstone Hammer"
+	task.597093D0F6A2E96B.title: "I SUBSCRIBED"
+	task.5A49554B3AFBC850.title: "Simulated"
+	task.63240FE48620A116.title: "Spouting XP back into bottles"
+	task.641289A433E29693.title: "Find any Tools of War scroll"
+	task.646B8285CB4F8FEA.title: "I SUBSCRIBED"
+	task.69C59B97E310195D.title: "Claim Colony Territory"
+	task.6BBA8DFD43D74A81.title: "Find any scroll"
+	task.6D6C7C593AD40A98.title: "Make WorkBench"
+	task.6E10F781A4861976.title: "HINT"
+	task.70D7C92461D36B5E.title: "Spawn a mob using the Mechanical Spawner"
+	task.71F5A6C3DE6C00C3.title: "Dispencing XP"
+	task.75DA541E52369015.title: "Modify a sword in tetra workbench"
+	task.76C77734D9E116EF.title: "I SUBSCRIBED"
+	task.7732B5DC114EB3F3.title: "Hyper Enchanting"
+	task.7A1A73A2E5E16356.title: "I SUBSCRIBED"
+	task.7BE92C777F0CDFCE.title: "Read the Introduction"
+	task.7DDB28759891E116.title: "Preformance issues?"
+}

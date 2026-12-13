@@ -1,0 +1,7 @@
+{
+  "name": "Oritech: Engineering",
+  "icon": {
+    "item": "oritech:basic_generator_block"
+  },
+  "order": 30
+}

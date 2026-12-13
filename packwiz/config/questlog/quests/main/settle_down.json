@@ -1,0 +1,39 @@
+{
+  "title": "Settle Down",
+  "description": "Pick a place worth building around. A bed sets your respawn, and light keeps the night from walking in on you.\n\nLook for flat ground near water: factories drink it for water wheels and steam, and trains eventually need long, straight runs. A little planning now saves a lot of terraforming later.",
+  "icon": "minecraft:white_bed",
+  "chapter": "main",
+  "sort_order": 50,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "#minecraft:beds",
+      "required_amount": 1,
+      "name": "Place a Bed"
+    },
+    {
+      "type": "questlog:block_place",
+      "block": "minecraft:torch",
+      "required_amount": 24,
+      "name": "Place 24 Torches"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:campfire",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:hay_block",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "include_in_main": false
+}

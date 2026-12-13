@@ -1,0 +1,55 @@
+{
+  "title": "Nuclear Age",
+  "description": "Uranium, lead shielding, and a very healthy respect for radiation. Mine raw uranium in the deep dark of the ore line, refine lead, and you are on the road to reactors and RTGs.\n\nBefore you go digging: the reward here is a full anti-radiation suit. Take it, wear it, then touch the shiny rocks.",
+  "icon": "createnuclear:raw_uranium",
+  "chapter": "create_industry",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_industry/diesel_power",
+      "name": "Complete Diesel Power"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:raw_uranium",
+      "required_amount": 16,
+      "name": "Obtain 16 Raw Uranium"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:lead_ingot",
+      "required_amount": 16,
+      "name": "Obtain 16 Lead Ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:default_anti_radiation_helmet",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:default_anti_radiation_chestplate",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:default_anti_radiation_leggings",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:default_anti_radiation_boots",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "include_in_main": false
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Molten Alloys",
+  "description": "The Foundry alloys metals into the advanced materials Oritech is built on \u2014 steel, electrum, adamant, and more. Many mid-game machines won't craft without them.\n\nGet a Foundry running and produce steel first; it's a gate ingredient for the next tier of equipment.",
+  "icon": "oritech:foundry_block",
+  "chapter": "oritech_engineering",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech_engineering/pulverizer",
+      "name": "Complete Pulverize Everything"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:foundry_block",
+      "required_amount": 1,
+      "name": "Craft a Foundry"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:steel_ingot",
+      "required_amount": 4,
+      "name": "Obtain 4 Steel Ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:adamant_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:electrum_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "include_in_main": false
+}

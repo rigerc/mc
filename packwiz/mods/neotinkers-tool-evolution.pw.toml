@@ -1,0 +1,13 @@
+name = "NeoTinkers' Tool Evolution"
+filename = "neotinkers-tool-evolution-0.9.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cca96464286bacc6c272d832dc1b1a1bbf1b90e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10129770
+project-id = 1849112

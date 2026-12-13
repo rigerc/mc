@@ -1,0 +1,13 @@
+name = "Cooking for Blockheads"
+filename = "cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vJnhuDde/versions/kwme0Brg/cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
+hash-format = "sha512"
+hash = "3ed1c9dc3da0a00b2cbed671f8935f18fe8ecee53fa0d7f1e47665ca65d991d4f6dda1a6bffed375d2d7ebdc7f0982e3f6bac5d56c243a62428964086ffc6548"
+
+[update]
+[update.modrinth]
+mod-id = "vJnhuDde"
+version = "kwme0Brg"

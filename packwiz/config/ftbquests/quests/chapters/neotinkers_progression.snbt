@@ -1,0 +1,668 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "pentagon"
+	filename: "neotinkers_progression"
+	group: "49C0E0B1E454F4DC"
+	id: "2FD57D401E889358"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "509CFA0EF0A1716A"
+			rewards: [{
+				id: "10510A64F5356D1C"
+				type: "xp"
+				xp: 31
+			}]
+			shape: "square"
+			size: 1.55d
+			tasks: [{
+				id: "52501ABAB0347A26"
+				type: "checkmark"
+			}]
+			x: -16.016d
+			y: -1.199d
+		}
+		{
+			dependencies: ["509CFA0EF0A1716A"]
+			id: "67E2CEF48C7C6E4C"
+			rewards: [{
+				count: 4
+				id: "2CB4FD0A46102BA0"
+				item: {
+					count: 1
+					id: "tconstruct:slimesteel_ingot"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.55d
+			tasks: [{
+				id: "5A1B2A674FF8B439"
+				item: { count: 1, id: "tconstruct:pattern" }
+				type: "item"
+			}]
+			x: -11.997d
+			y: -0.079d
+		}
+		{
+			dependencies: ["509CFA0EF0A1716A"]
+			id: "1272147FABA10636"
+			optional: true
+			rewards: [{
+				id: "2F3D935C8AE14F51"
+				type: "xp"
+				xp: 43
+			}]
+			shape: "circle"
+			size: 1.55d
+			tasks: [{
+				id: "3264706CE857A8D0"
+				structure: "tconstruct:clay_island"
+				type: "structure"
+			}]
+			x: -14.616d
+			y: 1.364d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "64B6592D5E6A24AF"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "26E045CBA5B2FC20"
+				item: {
+					count: 1
+					id: "tconstruct:modifier_crystal"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 0.85d
+			tasks: [{
+				id: "534F1255DB94461B"
+				item: { count: 1, id: "tconstruct:crafting_station" }
+				type: "item"
+			}]
+			x: -10.139d
+			y: 3.674d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "224CD84848D5003D"
+			rewards: [{
+				count: 2
+				id: "35D0701B51A5C382"
+				item: {
+					count: 1
+					id: "tconstruct:bow_grip_sand_cast"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "6F06B744727D9DBE"
+				item: { count: 1, id: "tconstruct:part_builder" }
+				type: "item"
+			}]
+			x: -10.584d
+			y: -2.618d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "4F3DEC20F0F30316"
+			rewards: [{
+				count: 4
+				id: "07BAC3B9A3FD5AF7"
+				item: {
+					count: 1
+					id: "tconstruct:bow_grip"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "176B161F87879AD8"
+				item: { count: 1, id: "tconstruct:tinker_station" }
+				type: "item"
+			}]
+			x: -9.25d
+			y: 0.998d
+		}
+		{
+			dependencies: ["4F3DEC20F0F30316"]
+			id: "5F257FDA6319B396"
+			rewards: [{
+				id: "02C4F4ECF1844BAF"
+				type: "xp"
+				xp: 67
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "3B4500687248FF7F"
+				item: { count: 1, id: "tconstruct:grout" }
+				type: "item"
+			}]
+			x: -6.386d
+			y: 1.825d
+		}
+		{
+			dependencies: ["509CFA0EF0A1716A"]
+			id: "52751DEFE9859AA7"
+			optional: true
+			rewards: [{
+				id: "0949D7635AEC6D56"
+				type: "xp"
+				xp: 73
+			}]
+			shape: "circle"
+			size: 1.55d
+			tasks: [{
+				id: "390FDEE7981D4375"
+				structure: "tconstruct:blood_island"
+				type: "structure"
+			}]
+			x: -13.523d
+			y: -2.536d
+		}
+		{
+			dependencies: ["5F257FDA6319B396"]
+			id: "17CE330D0F32260C"
+			rewards: [{
+				id: "5EB49B7B8853C3C3"
+				item: {
+					count: 1
+					id: "tconstruct:queens_slime_ingot"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.55d
+			tasks: [{
+				id: "23B7B09730F06625"
+				item: { count: 1, id: "tconstruct:seared_brick" }
+				type: "item"
+			}]
+			x: -2.641d
+			y: 0.598d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "0BD46A45274B89B2"
+			rewards: [{
+				count: 2
+				id: "7EC439E01815ECEA"
+				item: {
+					count: 1
+					id: "tconstruct:bow_limb_cast"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "6D09B3997C65A978"
+				item: { count: 1, id: "tconstruct:seared_bricks" }
+				type: "item"
+			}]
+			x: -1.036d
+			y: -4.367d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "14D2B7C8B11F1231"
+			rewards: [{
+				id: "7B501686305BE9A3"
+				type: "xp"
+				xp: 182
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "5318DC1D1F8C136B"
+				item: { count: 1, id: "tconstruct:seared_melter" }
+				type: "item"
+			}]
+			x: -3.612d
+			y: -3.128d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "77F495B7F9AD6839"
+			rewards: [{
+				count: 2
+				id: "1FEB4E04F0322BA6"
+				item: {
+					count: 1
+					id: "tconstruct:tinkers_chest"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "06C838AAE3CEDD47"
+				item: { count: 1, id: "tconstruct:seared_heater" }
+				type: "item"
+			}]
+			x: -1.603d
+			y: 4.973d
+		}
+		{
+			dependencies: ["509CFA0EF0A1716A"]
+			id: "267989B90FEE0F2B"
+			optional: true
+			rewards: [{
+				id: "61BA4292F2CF7C99"
+				type: "xp"
+				xp: 103
+			}]
+			shape: "circle"
+			size: 1.55d
+			tasks: [{
+				id: "014BB0A0C2F6594F"
+				structure: "tconstruct:end_slime_island"
+				type: "structure"
+			}]
+			x: -15.537d
+			y: -4.678d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "6AC2BAB9118B2BFA"
+			rewards: [{
+				count: 2
+				id: "006EB85511338638"
+				item: {
+					count: 1
+					id: "tconstruct:bow_grip_cast"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "4CA3A2C4945A7383"
+				item: { count: 1, id: "tconstruct:seared_faucet" }
+				type: "item"
+			}]
+			x: -4.148d
+			y: 3.676d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "4D347366B432646C"
+			rewards: [{
+				count: 4
+				id: "186DF3312F1C65E6"
+				item: {
+					count: 1
+					id: "tconstruct:amethyst_bronze_nugget"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "06935902C8576D2D"
+				item: { count: 1, id: "tconstruct:seared_table" }
+				type: "item"
+			}]
+			x: 1.231d
+			y: 0.02d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "1238AA86F30274A8"
+			rewards: [{
+				id: "14D74034DB5591AC"
+				type: "xp"
+				xp: 121
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "227FA86276EC6AB4"
+				item: { count: 1, id: "tconstruct:seared_basin" }
+				type: "item"
+			}]
+			x: -0.322d
+			y: 2.436d
+		}
+		{
+			dependencies: ["1238AA86F30274A8"]
+			id: "5B8D28B78A8291E7"
+			rewards: [{
+				count: 2
+				id: "1152BE1CB0B5CFA4"
+				item: {
+					count: 1
+					id: "tconstruct:knightmetal_ingot"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "4D2866AE7023B908"
+				item: { count: 1, id: "tconstruct:blank_sand_cast" }
+				type: "item"
+			}]
+			x: 2.663d
+			y: 2.622d
+		}
+		{
+			dependencies: ["5B8D28B78A8291E7"]
+			id: "183A119EB66A930D"
+			rewards: [{
+				id: "1FEBDCBE0A977422"
+				type: "xp"
+				xp: 133
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				count: 8L
+				id: "29B10EDFBF83FD51"
+				item: { count: 1, id: "tconstruct:ingot_cast" }
+				type: "item"
+			}]
+			x: 4.213d
+			y: 0.055d
+		}
+		{
+			dependencies: ["183A119EB66A930D"]
+			id: "165106250F46ECA1"
+			rewards: [{
+				id: "6A8870E1BC4D4F4E"
+				type: "xp"
+				xp: 139
+			}]
+			shape: "pentagon"
+			size: 1.55d
+			tasks: [{
+				id: "60ACB46CF75EF636"
+				item: { count: 1, id: "tconstruct:smeltery_controller" }
+				type: "item"
+			}]
+			x: 7.156d
+			y: 0.561d
+		}
+		{
+			dependencies: ["165106250F46ECA1"]
+			id: "63C9627CC20911AC"
+			rewards: [{
+				id: "40F0B7A98045F101"
+				item: {
+					count: 1
+					id: "tconstruct:slimesteel_ingot"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "76CF66BF5495119C"
+				item: { count: 1, id: "tconstruct:seared_drain" }
+				type: "item"
+			}]
+			x: 10.142d
+			y: 0.39d
+		}
+		{
+			dependencies: ["17CE330D0F32260C"]
+			id: "3E294C8ECBEF00E6"
+			rewards: [{
+				id: "6C709C8927CECC19"
+				type: "xp"
+				xp: 302
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "075287AEFEBE9643"
+				item: { count: 1, id: "tconstruct:seared_fuel_tank" }
+				type: "item"
+			}]
+			x: -1.041d
+			y: -1.652d
+		}
+		{
+			dependencies: ["3E294C8ECBEF00E6"]
+			id: "130405A2023F96D9"
+			rewards: [{
+				count: 2
+				id: "6366B0E5DE66A134"
+				item: {
+					count: 1
+					id: "tconstruct:manyullyn_ingot"
+				}
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "071F886CAD479E4F"
+				item: { count: 1, id: "tconstruct:tinkers_anvil" }
+				type: "item"
+			}]
+			x: 1.629d
+			y: -2.973d
+		}
+		{
+			dependencies: ["130405A2023F96D9"]
+			id: "3D9C71F75AE18D7C"
+			rewards: [{
+				id: "041EDF5AB5FACAEC"
+				type: "xp"
+				xp: 163
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "1AB8DDA632257C9A"
+				item: { count: 1, id: "tconstruct:slimesteel_ingot" }
+				type: "item"
+			}]
+			x: 4.466d
+			y: -3.894d
+		}
+		{
+			dependencies: ["3D9C71F75AE18D7C"]
+			id: "7A336128FB2CD5FA"
+			rewards: [{
+				id: "3953AA6803833DCB"
+				type: "xp"
+				xp: 169
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "60A209C598D50276"
+				item: { count: 1, id: "tconstruct:cobalt_ingot" }
+				type: "item"
+			}]
+			x: 7.21d
+			y: -2.704d
+		}
+		{
+			dependencies: ["7A336128FB2CD5FA"]
+			id: "6318106F0FEE9FF2"
+			rewards: [
+				{
+					count: 4
+					id: "3F07F3A23A60E062"
+					item: {
+						count: 1
+						id: "tconstruct:leggings_plating_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "21AC35852BE9B779"
+					type: "xp"
+					xp: 175
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "34A90FEF092D1229"
+				item: { count: 1, id: "tconstruct:scorched_brick" }
+				type: "item"
+			}]
+			x: 10.169d
+			y: -3.154d
+		}
+		{
+			dependencies: ["6318106F0FEE9FF2"]
+			id: "169FC82247344A4D"
+			rewards: [
+				{
+					id: "77A1F6FF95C37149"
+					type: "xp"
+					xp: 181
+				}
+				{
+					auto: "disabled"
+					count: 2
+					id: "19ECA2AD651CC914"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.55d
+			tasks: [{
+				id: "18FB0D10ED922B42"
+				item: { count: 1, id: "tconstruct:foundry_controller" }
+				type: "item"
+			}]
+			x: 13.158d
+			y: -2.966d
+		}
+		{
+			dependencies: ["169FC82247344A4D"]
+			id: "24EBAFA101278C62"
+			rewards: [
+				{
+					id: "0D24C15DA116AFD5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "133041F90D186266"
+					type: "xp"
+					xp: 374
+				}
+			]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "404364FD9487A646"
+				item: { count: 1, id: "tconstruct:manyullyn_ingot" }
+				type: "item"
+			}]
+			x: 16.016d
+			y: -3.852d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "4A76EAE95F709B45"
+			rewards: [{
+				id: "2A3418E550072E48"
+				type: "xp"
+				xp: 193
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "4AAAAD4913C1E306"
+				item: { count: 1, id: "tconstruct:materials_and_you" }
+				type: "item"
+			}]
+			x: -12.051d
+			y: -4.973d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "0855DA511A4D6D5F"
+			rewards: [
+				{
+					count: 2
+					id: "6CE351B9B5D34D94"
+					item: {
+						count: 1
+						id: "tconstruct:debris_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "4EE5EB83819FC638"
+					type: "xp"
+					xp: 199
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "160B98F7249C42CB"
+				item: { count: 1, id: "tconstruct:fantastic_foundry" }
+				type: "item"
+			}]
+			x: -8.04d
+			y: -1.567d
+		}
+		{
+			dependencies: ["5F257FDA6319B396"]
+			id: "0F709887F94F404A"
+			rewards: [{
+				id: "27E8AF183A1D5132"
+				type: "xp"
+				xp: 205
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "07E5958812863B91"
+				item: { count: 1, id: "tconstruct:puny_smelting" }
+				type: "item"
+			}]
+			x: -5.228d
+			y: -0.8d
+		}
+		{
+			dependencies: ["67E2CEF48C7C6E4C"]
+			id: "166211C852EEB4A1"
+			rewards: [
+				{
+					id: "4ED31D8C30995630"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "33BA3AE9486C26D4"
+					type: "xp"
+					xp: 422
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "3139B26780E1EBF7"
+				item: { count: 1, id: "tconstruct:tinkers_gadgetry" }
+				type: "item"
+			}]
+			x: -12.997d
+			y: 3.76d
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+  "selector": "#minecraft:leaves",
+  "priority": 1100,
+  "properties": {
+    "sable:fragile": false
+  }
+}

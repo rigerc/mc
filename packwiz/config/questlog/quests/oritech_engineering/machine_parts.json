@@ -1,0 +1,56 @@
+{
+  "title": "Parts & Pipes",
+  "description": "Oritech machines are built from a small set of components you'll use again and again. Magnetic Coils and Motors show up in almost every recipe, and Energy Pipes move power between your generator and your machines.\n\nCraft a batch now so you're not hand-crafting parts mid-build later.",
+  "icon": "oritech:motor",
+  "chapter": "oritech_engineering",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech_engineering/nickel_power",
+      "name": "Complete Nickel & Sparks"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:magnetic_coil",
+      "required_amount": 2,
+      "name": "Craft 2 Magnetic Coils"
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:motor",
+      "required_amount": 2,
+      "name": "Craft 2 Motors"
+    },
+    {
+      "type": "questlog:item_craft",
+      "item": "oritech:energy_pipe",
+      "required_amount": 16,
+      "name": "Craft 16 Energy Pipes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:machine_frame_block",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:motor",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:basic_battery",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 75
+    }
+  ],
+  "include_in_main": false
+}

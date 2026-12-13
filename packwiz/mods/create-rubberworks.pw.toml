@@ -1,0 +1,13 @@
+name = "Create: Rubberworks"
+filename = "rubberworks-neoforge-1.21.1-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "faa8b20b86a65b5ca62d7719a9d92f2b38838dd4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9880356
+project-id = 1425758

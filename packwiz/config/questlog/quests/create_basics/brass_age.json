@@ -1,0 +1,39 @@
+{
+  "title": "The Brass Age",
+  "description": "Alloy time: copper and zinc, blended in a Basin with the Mechanical Mixer (heat helps). Brass is Create's 'smart' metal - it builds every automation and control part from here on.\n\nThis is where the pack opens up. Brass unlocks the [Industry](quest:create_industry/oil_scout), [Trains](quest:trains/laid_track) and [Storage](quest:storage/bigger_chests) chapters.",
+  "icon": "create:brass_ingot",
+  "chapter": "create_basics",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_basics/pressing_business",
+      "name": "Complete Pressing Business"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:brass_ingot",
+      "required_amount": 8,
+      "name": "Obtain 8 Brass Ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_funnel",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:brass_tunnel",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "include_in_main": false
+}

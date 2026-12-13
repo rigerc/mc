@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-1.21.1-8.90.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/t26GG34k/collective-1.21.1-8.90.jar"
+hash-format = "sha512"
+hash = "2f4da71f0c113a94e93078b7ea54f92a12c83fcbeb814b34a79e6c00cd89d944735ded21b6da88ee2f3efd85c915b3bd96f8e95edabae496fedc8eddd12a780b"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "t26GG34k"
