@@ -2,6 +2,28 @@
 
 This file provides instructions and context for AI coding agents working on this project.
 
+## Project Overview
+
+This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packwiz](https://packwiz.infra.link/). It is based on the `1.21.1-NeoForge` branch of [Furglitch/mc-modpack-template](https://github.com/Furglitch/mc-modpack-template).
+
+- `packwiz/` — the pack itself (`pack.toml`, `index.toml`, `.pw.toml` mod metadata, configs). Run packwiz commands from inside this folder.
+- `server/` — dedicated server startup scripts and Java args, bundled into the server zip by CI. Never add `libraries/`, `world/`, `logs/`, `eula.txt` or ops/whitelist/ban files.
+- `docs/` — template documentation site; removed from real packs by the `Create New Modpack` workflow.
+- `.github/` — workflows that build the pack (CurseForge/Modrinth) and refresh packwiz.
+
+### Packwiz rules
+
+- Target versions: Minecraft `1.21.1`, NeoForge (version pinned in `packwiz/pack.toml`).
+- Prefer packwiz commands (`packwiz modrinth add`, `packwiz curseforge add`, `packwiz update`, `packwiz remove`) over hand-editing `.pw.toml` or `index.toml`. Never invent mod IDs, file IDs, URLs or hashes.
+- After any manual change inside `packwiz/`, run `packwiz refresh`.
+- Only add mods that support NeoForge 1.21.1. Set correct `side` (client/server/both) and mark optional mods deliberately.
+- Use the `packwiz` skill for pack work.
+
+### Syncing
+
+- `.agnostic-ai/` is the source of truth for agent config (skills, rules, hooks). After changing anything there, run `agnostic-ai sync`. Do not edit generated files (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.opencode/`, `.pi/`, `.codex/`) directly.
+- Keep the pack index in sync: `packwiz refresh` after manual edits (CI also does this on push to `packwiz/`).
+
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
 
