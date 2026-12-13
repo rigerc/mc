@@ -1,0 +1,13 @@
+# Dev-instance defaults for every pack, applied by `mcdev up` / `mcdev sync` to the
+# instance's options.txt (only the keys listed here). Later layers win:
+#   defaults/options.txt  <  defaults/<pack-id>/options.txt  <  defaults/local.txt (gitignored)
+# Format is Minecraft's own key:value. These never go into a pack, so players are unaffected.
+guiScale:2
+maxFps:70
+enableVsync:false
+fullscreen:false
+pauseOnLostFocus:false
+onboardAccessibility:false
+skipMultiplayerWarning:true
+tutorialStep:none
+narrator:0

@@ -13,11 +13,6 @@
 				x: 0
 				y: 1
 			}
-			"ftbquests:quests": {
-				enabled: true
-				x: 2
-				y: 1
-			}
 			"ftbchunks:chunks": {
 				enabled: true
 				x: 3

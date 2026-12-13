@@ -27,7 +27,7 @@ support tags yet.
 - `slot`: `mainhand`, `offhand`, `head`, `chest`, `legs`, `feet`; omit for any.
 - `components`: data-component predicate the item must match, e.g.
   `"components": { "minecraft:custom_name": "'Magic Feather'" }`.
-  On 1.21+ these are data components; on 1.20.1 they map to NBT.
+  These are 1.21 data components (not NBT).
 - `item` may also be an object `{"id": "minecraft:feather", "components": {…}}`.
 
 ```json
@@ -95,20 +95,26 @@ support tags yet.
 `stat` semantics: with `retroactive: true` (default) progress equals the
 player's **total** stat value, including anything earned before the quest
 existed. With `retroactive: false` progress counts only the delta **since the
-quest started**. Use `false` for budgets/limits (time limits, kill limits),
+quest started**. Use `false` for budgets and limits (time limits, kill
+limits), usually inside `failures`. This is the mod's own time-limit example
+(`play_time` counts ticks, so 6000 = 5 minutes):
 
 ```json
-{ "type": "questlog:stat", "stat": "minecraft:play_time",
-  "required_amount": 6000, "retroactive": false,
-  "name": "Don't take longer than 5 minutes" }
+"failures": [
+  { "type": "questlog:stat", "stat": "minecraft:play_time",
+    "required_amount": 6000, "retroactive": false,
+    "name": "Don't take longer than 5 minutes" }
+]
 ```
 
-Common stats: `minecraft:play_time`, `minecraft:mob_kills`, `minecraft:deaths`,
+**Only custom (general) stats work.** The mod looks `stat` up in the
+`minecraft:custom_stat` registry, so per-block/item/entity stats (mined,
+crafted, used, killed …) are not available — use `block_mine`,
+`item_craft`, `item_use` or `entity_kill` for those. Valid examples:
+`minecraft:play_time`, `minecraft:mob_kills`, `minecraft:deaths`,
 `minecraft:jump`, `minecraft:damage_taken`, `minecraft:fish_caught`,
-`minecraft:animals_bred`, `minecraft:walk_one_cm`, `minecraft:mine_block/…`,
-`minecraft:craft_item/…` (typed stats use `stat_type/id` form, e.g.
-`minecraft:mined/minecraft:stone`). Full list: see the mod's objective docs or
-use the in-game editor's autocomplete.
+`minecraft:animals_bred`, `minecraft:walk_one_cm`, `minecraft:sleep_in_bed`.
+Mods can register their own custom stats under their namespace.
 
 ## Logic groups
 

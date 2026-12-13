@@ -93,6 +93,10 @@ file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
 [[files]]
+file = "config/almostunified/debug.json"
+hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
@@ -782,15 +786,15 @@ hash = "f131bf52f50719eb33ac84f8f972310ea67af8b925672d9f9ee245f31bd31e4f"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "5b560a5a9c5f1ecc1de28fda248cfc026a737f40ee6cfdb095e7c083b5cfa0e7"
+hash = "0adb14262bbe768d203048b5c4eb05178b51593d4f3f8c91259dd7c451963746"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "d1352c5c66a0611ce405293b6efb4a18c22778863d989cb40ffbf3e9b11c7d6c"
+hash = "a3965f2df862a255cd991d8a718154b4295ceb1d07241eec3176651e5bc5b8b1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "a51b3bf13456779685cdb38ab0e0bdf5406df3a42a545bea8e4799a1c37ff6d2"
+hash = "01cee7561f9d1f31be370bf71e8d198f886e1fd2a20877a432bdcb1577a2c0ac"
 
 [[files]]
 file = "config/defaultworldtype/biomes.txt"
@@ -1141,6 +1145,10 @@ file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 
 [[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "d6f723aad7cff009c647d7cf3defa6e9128f7bd8c519153fd6afd7632e796038"
+
+[[files]]
 file = "config/fancytabsections-client.toml"
 hash = "ea131dd5dfb9b2853dec9332f6bae7c3d5550cc89989996ac19a6c016b751423"
 
@@ -1202,7 +1210,7 @@ hash = "ec7dbb3f040fa7d7152e27029d6f0dafff07006f0ad74fc72a7129dbcb04ac35"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
-hash = "05e182e5ea2cb6a00691f7c7229302cc93951a5800b0e2894535822ec03082d4"
+hash = "455f08ed1e0cc3b78aa1edc43e767def972387e2949cf8cfe5af5ecc17e236fb"
 
 [[files]]
 file = "config/ftbobsidian-client.snbt"
@@ -1219,142 +1227,6 @@ hash = "1d6faa9e1a76d13f3ab8558a3640158b1f0a54f624a4e37ddc3ef41ed4191058"
 [[files]]
 file = "config/ftbobsidian-startup.snbt"
 hash = "5018353c6bc8a1f154f65d0344ae433a52d873366c6b112b5399dea4367837ac"
-
-[[files]]
-file = "config/ftbquests-bridge.json"
-hash = "731c22bb2fefb1093c278f6d71cf1c628b555911f720a8938e1c8b824dbb31e5"
-
-[[files]]
-file = "config/ftbquests-bridge/runtime.json"
-hash = "c792ac3f0fa2d984652bcb27a505ce9685fdf2d4638d815600be8333936d21c4"
-
-[[files]]
-file = "config/ftbquests-client.snbt"
-hash = "e00319bb1ca25152cb42aea682e0167eb0930d4fa9f7bc02b4218c51f3540d76"
-
-[[files]]
-file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "9f33f6f9edec10d86a7140ce33f4807f99cd6b0f346868c2fe7505caf279f215"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "fb7e9b99e15a9ae95c64e7892f5892e38a615fadaa10ace8fa3d198dbeb3b1a5"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/aeroworks.snbt"
-hash = "0746154b34d2625497121e145a1c51f2f7b3e2e92affd42fc21810b8b51d6e7a"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/cc_tweaked.snbt"
-hash = "b77193aa6eedde2275425c95e841275f8dd8087b79772fb6e72f932fbba302d8"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/confectionary.snbt"
-hash = "4c7293b25ff62e7c835405ceb09d35b0b86b6bf5e6b4a0b1b38d539c17100529"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/connected.snbt"
-hash = "94590113f2db8cbd497e36231f1908b68f61da8121c202512be42926a26e17aa"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/crafts_and_additions.snbt"
-hash = "6871804b3a7ebf5eeccdc1e41d0928b60d3df42f9a7be3d018a055d6c48156b2"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/create_58fd0ddd46ef0a83.snbt"
-hash = "ee283f6f359c94f3ad0c3b2c2ef494805b487a8df4d45c4a91fe82e4d89194de"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/create_big_cannons.snbt"
-hash = "207a87458ac4d1e4b24197faf718a9211062f48f784421792c106e8064437096"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/create_deep_seas.snbt"
-hash = "a729b7eed0d9341f46a149fe97e07057dbcfce2faa513ae294c71ee7789524d9"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
-hash = "9723c0d1ba3913efc1fe25a8d9dee06173e31e1a991b21f390a8fa71cc6b45ee"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/create_stuff_and_additions.snbt"
-hash = "3216844e405b0369e556ba457dc2c1eaac3d8e8519b45ca9d5bfd21f7743dbec"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/enchantment_industry.snbt"
-hash = "3b3bf3f55bda9aa4d0c657fa6f977f0cda6f81b1a0d4e6a174073d1a2310bc25"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
-hash = "619dfe8b9127a81a5c98168a8597dcdcb236996e5876c856033f8b2002dede43"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/flight_control.snbt"
-hash = "981f5a6e58be3099b21ec68ada032711b127839e196b11f8e199480f1bfdd166"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/gadgets_and_gizmos.snbt"
-hash = "fc911650439cfe1d8a40f14000b560e3a73c1d4bbe5e3ce99c570eab96429593"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/handy_stuff.snbt"
-hash = "fece78f3f5ce818c82ecdf016a3d8224749a9bab05918533ddad5025f858b375"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/icys_horses.snbt"
-hash = "19e5925fb4715eba65ade795d3cab30f9de1f556a659b081cfba6465242cd445"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/mob_spawners.snbt"
-hash = "49d3e198f518f5fffa23ae452401c3a016ac5a319c7e6bf25db068e6f6f4f7a8"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/neotinkers_progression.snbt"
-hash = "5371fa7b194969ad2e52d64a6bf70e3dc2ba14018bb83f21e6eca7709b0e4f10"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/oritech_progression.snbt"
-hash = "b09aba3fed3a4d8f3f16342661d18357f32784e90f25aa2f049c4bb773361528"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/propulsion.snbt"
-hash = "32cce156058c5976632d5266ce3636762419877a94f8b10dc7523653b528783b"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/refined_storage_progression.snbt"
-hash = "47fea29583c8252be3ef604ef904554a43e10f756e71f2a9c003e3c3dc2ca067"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/smart_villagers.snbt"
-hash = "08bbb26862228f09bb7ead60cee5fa53aea6b25bbca332bdff663e2aa083ca29"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/sophisticated_systems.snbt"
-hash = "9de6299bb07032a830f972a4e8bf8c33dfef34cbe624b9801b6ff0147ab744f7"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/synaxis.snbt"
-hash = "2d941be745d45dcbb41b7d463bf30db9f69bc46403612e90ebfce06c88a0ca8f"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/welcome_chapter.snbt"
-hash = "9f3ca2981400bf5557e3fcb5f3e89df70e4e9af3343f11930b8a58fd082a81b0"
-
-[[files]]
-file = "config/ftbquests/quests/data.snbt"
-hash = "9c6061cc910b74335fc190642beef1db067ba8f3cdf9ed1f3f6b6a286b2407e8"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "14d2df8ae572f2460a3af594a58e2197bc2acb311df87c799b7532d60e3a0fb6"
-
-[[files]]
-file = "config/ftbquests/quests/reward_tables/0094fb81ef8c9ec7.snbt"
-hash = "8f0a4a76a1aa2a24bfb9c965301c739e6778629d97eae7dd0981f18c477c6d2a"
-
-[[files]]
-file = "config/ftbquestsentityvis/client.toml"
-hash = "343375cb625027e3489a2e49a69bd3e8f24d435306d8ac75b1ce656406c5bd59"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2053,134 +1925,6 @@ file = "config/questlog-client.toml"
 hash = "41e602ec8bb78f7b2192d24d0af8d95ca7223d2598624b0fe8a5320b7542bec3"
 
 [[files]]
-file = "config/questlog/chapters/create_basics.json"
-hash = "4a4cd461c582dbc873b1ba54cc7fadf3f6b2ab449ce0b9bbd480f6eaa3cdbcb2"
-
-[[files]]
-file = "config/questlog/chapters/create_industry.json"
-hash = "32cacf85d2dc60ab4c555ee8927d381778ca6585483994583c62655066319466"
-
-[[files]]
-file = "config/questlog/chapters/main.json"
-hash = "1d788c8ffb0e7508b4b468a808f4c255f3c42c59e4ef847a89a138ddb89608ee"
-
-[[files]]
-file = "config/questlog/chapters/oritech_engineering.json"
-hash = "b3d985f3cfcc489dd09077994c581beb7627d52c7ae09ca8f53421ad183b1ac6"
-
-[[files]]
-file = "config/questlog/quests/create_basics/andesite_alloy.json"
-hash = "13c257c9a10d2cb24eb57383e71d7651727dfaaf17ae90361c4d682445bfc187"
-
-[[files]]
-file = "config/questlog/quests/create_basics/brass_age.json"
-hash = "bc0a36103be95c14fd03d7fb8f6fd69ac0030f0eff585eeaa31e295ab675cd7a"
-
-[[files]]
-file = "config/questlog/quests/create_basics/crushing_wheel.json"
-hash = "986fe616f7a32fd4c1c10eebd61dcff1aec963c3a6ca676c32f3cdf3e678cb14"
-
-[[files]]
-file = "config/questlog/quests/create_basics/mill_it.json"
-hash = "34a1f9048d9192446bb4aec60a5acd46704108aa579d4d15b017d01b10c677b0"
-
-[[files]]
-file = "config/questlog/quests/create_basics/pressing_business.json"
-hash = "eaa82e917bc86ae9a1d6964c29380d5a5e650e6197f56e19bef807d5f28b1203"
-
-[[files]]
-file = "config/questlog/quests/create_basics/water_wheel.json"
-hash = "60bd3c2cf8251a2fcdcd035e1690aa7ccdf9beade98002201341b0e4e1bbe776"
-
-[[files]]
-file = "config/questlog/quests/create_industry/deployer_line.json"
-hash = "b2a60610acdf0378ef814749c4ee62a5a45eabf8ae8caa40dfc3cc9e2c6471f4"
-
-[[files]]
-file = "config/questlog/quests/create_industry/diesel_power.json"
-hash = "aee8a5714617d39adcf886b6c38c4843f2c8298772d8b231cda10d892b55355c"
-
-[[files]]
-file = "config/questlog/quests/create_industry/distillation.json"
-hash = "cd914f520b2adda7d90167fd601b66b558e292af64ac2d5c1b729c4258a0f2bf"
-
-[[files]]
-file = "config/questlog/quests/create_industry/enchanted_factory.json"
-hash = "a465758b3887a89b48862f38ee727c8ab3d6cf4a1ba887dbc923b2111c2ca354"
-
-[[files]]
-file = "config/questlog/quests/create_industry/nuclear_age.json"
-hash = "cffd3ed2ae805af081ff9f3e25cd0dcb78177cf660ca4cdd49946911ab4fab92"
-
-[[files]]
-file = "config/questlog/quests/create_industry/oil_scout.json"
-hash = "c2af4b67c4e2b42e8fb0403e5675696d99b7dd9640116098d4f84a687fc4d76b"
-
-[[files]]
-file = "config/questlog/quests/create_industry/vault_everything.json"
-hash = "ee6e4b7bc5070a1910da427e72ed752591cfb1832e93718f0d2cd5840c5f3462"
-
-[[files]]
-file = "config/questlog/quests/main/dinner_time.json"
-hash = "175b57e38f300744dac5fa9af7ee23e7d1ae6d67ea846f2cae8e7b347b7332dd"
-
-[[files]]
-file = "config/questlog/quests/main/get_wood.json"
-hash = "6225b64e7c814df8960ecb21dd2084f884bdbd89443087a8b7f9768c16b842f4"
-
-[[files]]
-file = "config/questlog/quests/main/iron_age.json"
-hash = "d200ab2e707e0c299e7cb43d4b49e78d1e97c7759c608b21b00a87e66ff3950f"
-
-[[files]]
-file = "config/questlog/quests/main/settle_down.json"
-hash = "30f758f2c105c3254017caddd51f76a1ec331004c39368e02e8e3e298e3a10f8"
-
-[[files]]
-file = "config/questlog/quests/main/stone_age.json"
-hash = "9591dab78503498f98cc99c9db548e334d924a3542d496012e4ff194645aa939"
-
-[[files]]
-file = "config/questlog/quests/main/to_the_nether.json"
-hash = "7b4bfc314a3f9f5364eaeccdbc6ad18f5a7e6dc74ba6849c67d3074d446c05ea"
-
-[[files]]
-file = "config/questlog/quests/main/welcome.json"
-hash = "2d47767542cbb401c76d34c8f3c90c5580cb18aaf83ad686ee8e52ff1c8840fb"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/assembler.json"
-hash = "58e815329a340da7f3631f3f487b817057b6a242c4ca70e2c38b1fbc7ba23e7f"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/atomic_forge.json"
-hash = "1b779d2e2a65de620a254891c3df8b30c4e595301add204a7e2e870c76cb62bc"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/centrifuge.json"
-hash = "3edb84cb1d276fefc1a7d610bc5bc6e2068b6948d6b4821d5fc85b7a3601cb59"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/foundry.json"
-hash = "e89749118bfe6fc3d87c56f6e61fe8ece211d3a11607b550cec1e334c1336669"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/laser_age.json"
-hash = "54610db61bbbaff8126d2082cdc1bcdc97adedc4899b7b1981a3ee714d1ee790"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/machine_parts.json"
-hash = "5cc572ea5b56abb176e61b37f08ac1d9fc1bee9a42cdca54109ea2ccf21813ca"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/nickel_power.json"
-hash = "e540004b126143ad474c1b5302df07c7ecea16617d47f9f213d1e66b0318b529"
-
-[[files]]
-file = "config/questlog/quests/oritech_engineering/pulverizer.json"
-hash = "b1a95d626f223c289047efd600b413eb1458f19bb6fe6f367811f26d2cd5bf77"
-
-[[files]]
 file = "config/quickskin-client.json"
 hash = "1c8deec01590421dcdf3e4ab9c822da32073dcb57f170f66b662c8a05edd802d"
 
@@ -2793,6 +2537,10 @@ file = "config/zfastnoise.mixin.properties"
 hash = "323be97f22e0b02458a4df8cb3222528e61f064de9e7803c69a3dcf9aa6ef64c"
 
 [[files]]
+file = "datapacks/CreateRubberworks_Compat_v8.zip"
+hash = "27175a008709a006ec10ac0b2b8f9dbc5510d216b4ec24ee9e27bffa89e0f7d4"
+
+[[files]]
 file = "datapacks/craftablenametag-1.21.1-0.1.jar"
 hash = "5df432a3d8fa77f1f18d29c3507b70f5daf9860e041875907f0d78ff551b83fe"
 
@@ -2801,12 +2549,20 @@ file = "datapacks/saddle-crafting-backport-v1.0.1.jar"
 hash = "4b7e2ae7228e21f02d9ccb06f765c89d7da85db80726a3419d0820fd745cd86d"
 
 [[files]]
+file = "datapacks/shvairPressure.zip"
+hash = "6a548c932c0a061eb1a1744eb41a440ca55de27cf317ba763008d7570d1e9b0f"
+
+[[files]]
 file = "datapacks/shvairPressure/data/shvair_pressure/dimension_physics/overworld.json"
 hash = "aa48b27686ddd58d42f3a60fc9a23a4c5826c9a03226f0c04fd362aa225c6c2e"
 
 [[files]]
 file = "datapacks/shvairPressure/pack.mcmeta"
 hash = "4a4ce1e5f8332e98238b01f79a376b5c5c869fca113130085acf26441b6c4ef9"
+
+[[files]]
+file = "datapacks/sturdy_leaves.zip"
+hash = "de08db2e23d6b43823a4fe465f97a1e1e7ac1be16e99168a9cae993f40b13ea5"
 
 [[files]]
 file = "datapacks/sturdy_leaves/data/sturdy_leaves/physics_block_properties/leaves.json"
@@ -2963,6 +2719,11 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 [[files]]
 file = "mods/accessories.pw.toml"
 hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
+
+[[files]]
+file = "mods/advanced-weather.pw.toml"
+hash = "65b38c21c9a5ff7b42722eb7aa7c9887101d92ceecfeb1744026fc4b334ff47c"
 metafile = true
 
 [[files]]
@@ -3761,18 +3522,9 @@ hash = "6848da73c1b729527cafded0e21fef531a99b3c0b4a6a242965b4b612e507260"
 metafile = true
 
 [[files]]
-file = "mods/ftb-quests-forge.pw.toml"
-hash = "4a0de0b2eaf965daa91fb996f9719d15aea6b0b4df5d515a35b80e7215f653b7"
-metafile = true
-
-[[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
-
-[[files]]
-file = "mods/ftbquests-bridge-neoforge-1.21.1-1.2.1-visual.1.jar"
-hash = "f4d6b96f0fe60280cca1cf637b6c375299990118092985476d7710541ed4b7dc"
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
@@ -4498,3 +4250,27 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Create LootR Chest.zip"
+hash = "04bfc424629cbbeeb0d2cfa88cfee388da893b84f55906aba2e8f8136368941c"
+
+[[files]]
+file = "resourcepacks/Create Style Interface 1.21 - v0.3.zip"
+hash = "fa8404b91545f33b8b1e0ad9c91b19c5e42d4ecfc93769f2e2d4b3f6dd656eb9"
+
+[[files]]
+file = "resourcepacks/CreateSophBackpacks.zip"
+hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+
+[[files]]
+file = "resourcepacks/CreateSophiStorage.zip"
+hash = "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580"
+
+[[files]]
+file = "resourcepacks/JustExpressions_v1.2.1.zip"
+hash = "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5"
+
+[[files]]
+file = "resourcepacks/create-trash-cans-1.2.zip"
+hash = "532a8e930427821d506435a54e1a606c08d0ff8fdcc9ca016801cb2b0db7af59"

@@ -4,10 +4,11 @@ description: >-
   Author, edit, balance, and debug quest books for the Questlog Minecraft mod
   (Infernal Studios) — JSON quest and chapter definitions in config/questlog/,
   objectives, prerequisites, rewards, and quest-line structure. Use this skill
-  whenever the user mentions Questlog, quest books, quest packs, quests.json,
-  config/questlog, quest objectives, quest rewards, quest chapters, or asks to
-  create/fix/balance a Minecraft questline — even if they never say "Questlog"
-  by name and even if the mod source isn't present.
+  whenever the user mentions Questlog, quest books, quest packs,
+  config/questlog, quest objectives, quest rewards, quest chapters, asks to
+  create/fix/balance a Minecraft questline, or wants to convert or port an
+  FTB Quests book — even if they never say "Questlog" by name and even if the
+  mod source isn't present.
 ---
 
 # Questlog quest authoring
@@ -62,67 +63,40 @@ mods**; lore and challenge come second. Keep that framing in every decision.
 
 Read these as needed — don't load all of them at once:
 
-- [references/quest-json.md](references/quest-json.md) — full quest + chapter
-  JSON schema: title/description, icons, rich text links, UI/palette options,
-  hidden/toast flags. Read when writing or reviewing any quest JSON.
+- [references/quest-json.md](references/quest-json.md) — quest + chapter JSON
+  schema, rich text, UI options. Read when writing or reviewing quest JSON.
 - [references/objectives.md](references/objectives.md) — every objective type
-  and its fields (`item_obtain`, `entity_kill`, `visit_*`, logic `and`/`or`/`not`,
-  `advancement`, `stat`, `quest_complete`, …). Read before writing objectives.
+  and its fields. Read before writing objectives.
 - [references/rewards.md](references/rewards.md) — every reward type, choice vs
-  random pools with the weight math, `auto_claim`. Read before writing rewards.
-- [references/authoring-guide.md](references/authoring-guide.md) — deeper design
-  guidance: reward balancing, random pools, chapter structure, quality checklist.
-  Read when planning a book or reviewing balance.
-- [scripts/pack_graph.py](scripts/pack_graph.py) — bundled offline pack
-  scanner (vendored from mckg-build, MIT). Run it against the pack's `mods/`
-  folder during workflow step 4; it outputs the item inventory, display
-  names, tag-resolved recipe graph, tiers, per-mod reward palettes, loot
-  obtainability, and per-mod metadata (description/authors/links/deps,
-  recipe stats, questline complexity) as one JSON. By default it also writes
-  a compact agent-readable `<graph>.mods.md` mod-context sidecar next to the
-  graph (content-mod scope) — read that file for mod descriptions and recipe
-  profiles before planning chapters and writing quest copy. Use
-  `--context-scope questline` when you want to focus on mods with meaningful
-  progression/recipes; non-selected mods are collapsed with reasons. The
-  graph is written next to the pack (`<target>/quest_graph.json`, or the
-  mods folder's parent when the target is a `mods/` dir) — never into your
-  CWD. If the instance has KubeJS scripts but no `--dump`, it prints a loud
-  warning telling you how to produce one (details in the authoring guide).
-  The graph's `questlog_schema` section carries the Questlog mod's real
-  objective/reward schema read from its jar (registered type ids, field
-  vocabulary, mod version); when the Questlog mod isn't in the pack it says
-  so loudly — quest definitions won't load there.
-- [references/packwiz.md](references/packwiz.md) — read when the target is a
-  **packwiz pack** (has `pack.toml`, `mods/*.pw.toml`, no jars). `pack_graph.py`
-  stages it into an instance first (`scripts/packwiz_resolve.py`; needs Java,
-  the `packwiz` CLI and the installer jar), writes the graph into the stage dir
-  — never into the pack — and flags side/optional mods and any mod CurseForge
-  refused to serve (partial graph). After writing quests, hand the user
-  `packwiz refresh` (don't run it or hand-edit `index.toml`).
-- [scripts/palette.py](scripts/palette.py) — prints one mod's tier-sorted,
-  display-named, junk-filtered item list from the quest graph (`--list`
-  enumerates namespaces). Use it in workflow step 6 to plan rewards from a
-  compact palette instead of scanning the full inventory.
-- [scripts/validate.py](scripts/validate.py) — bundled validator + mechanical
-  reward audit. Run it during workflow step 7 with the pack and the graph
-  JSON; fix what it reports and re-run until clean. When the graph carries
-  `questlog_schema`, it cross-checks book objective/reward types and field
-  keys against the mod jar's actual schema, and errors if the Questlog mod
-  is missing from the pack. While *writing* quests, use
-  `--check-ids <file-or-dir>` for a fast draft-time check of item IDs
-  against the graph inventory (exit 1 on any unknown ID).
-- [scripts/ftbq_convert.py](scripts/ftbq_convert.py) — converts an FTB
-  Quests (SNBT) book into Questlog JSON. Use it instead of hand-porting when
-  a pack already ships FTB quests. `--fill-descriptions` generates text from
-  mod tooltips/Ponder/recipes. `--overrides` layers hand-written polish keyed
-  by FTB quest id. The conversion report lists everything dropped or
-  approximated, so check it before handing off. Then run `validate.py` as
-  usual.
+  random pools, weight math. Read before writing rewards.
+- [references/authoring-guide.md](references/authoring-guide.md) — design
+  rationale, reward selection, recipe-graph details, full checklist. Read when
+  planning a book or reviewing balance.
+- [references/packwiz.md](references/packwiz.md) — staging a packwiz pack
+  (`pack.toml`, no jars) for the scanner; side/optional mods; `packwiz refresh`
+  hand-off. Read when the target is a packwiz pack (always, in this repo).
+
+Scripts (run each with `--help` for flags):
+
+- [scripts/pack_graph.py](scripts/pack_graph.py) — offline pack scanner: item
+  inventory, display names, recipe graph, tiers, per-mod palettes, loot,
+  the Questlog mod's real schema (`questlog_schema`, read from its jar), plus
+  a `<graph>.mods.md` mod-context sidecar. Stages packwiz packs first.
+- [scripts/palette.py](scripts/palette.py) — one mod's tier-sorted reward
+  palette from the graph (`--list` for namespaces).
+- [scripts/validate.py](scripts/validate.py) — structure, references,
+  reachability, schema cross-check and the mechanical reward audit;
+  `--check-ids` for a fast draft-time item-ID check.
+- [scripts/render_book.py](scripts/render_book.py) — HTML preview of a plan
+  JSON or of a written book.
+- [scripts/ftbq_convert.py](scripts/ftbq_convert.py) — converts an FTB Quests
+  (SNBT) book to Questlog JSON; check its `--report` for what it dropped or
+  approximated, then validate as usual.
 
 ## Authoring workflow
 
 0. **Interview the user (optional).** Start step 0 by explicitly asking the
-   user — via your ask-user tool (the `question` tool) — whether they want to
+   user — via your ask-user tool — whether they want to
    be interviewed before you generate, e.g. "Want a quick interview first, or
    should I proceed with sensible defaults?" with a recommended default. Only
    skip this ask when the user has already declined ("don't ask", "just do
@@ -152,39 +126,34 @@ Read these as needed — don't load all of them at once:
 
    Whatever you didn't ask, proceed on the stated default and say what you
    assumed. Carry the answers into the steps below: scope → chapter list
-   (step 2), style → sort_order ranges and field conventions (step 3), depth →
-   how much step 5 writes, rewards → the lean/standard/generous multiplier,
+   (step 3), style → sort_order ranges and field conventions (step 4), depth →
+   how much step 6 writes, rewards → the lean/standard/generous multiplier,
    target → where files are written.
 
-1. **Plan before writing.** List the mods/features on the critical path, split
+1. **Inventory the pack and build the recipe graph first** — everything after
+   this reads from it. Run `scripts/pack_graph.py` (offline, no game launch;
+   in this repo with the explicit `-o`/`--stage` paths from "Where things
+   live"). It produces the item inventory, tag-resolved recipe graph,
+   earliest-obtainable tiers, per-mod palettes, loot obtainability and the
+   Questlog schema in one JSON, plus a `<graph>.mods.md` sidecar. Read the
+   sidecar to learn what each mod adds before planning chapters or writing
+   copy; `--context-scope questline` narrows it to mods with real recipe
+   chains. If the scanner warns about KubeJS scripts without `--dump`, or
+   about mods it could not download, the graph is partial — see the
+   authoring guide's "Building the recipe graph" and references/packwiz.md.
+   Every reward must come from this inventory; fall back to vanilla only if a
+   mod's content can't be found, and say so. Wrong IDs fail silently at claim
+   time.
+2. **Plan before writing.** List the mods/features on the critical path, split
    the game into stages (early: hand tools, starter food; mid: machines/magic,
    nether, automation; late: high-tier crafts, bosses), and note every place a
    player would need outside knowledge — each one gets a quest that explains it.
-2. **Create chapters** — one per mod or progression stage is the usual split.
+3. **Create chapters** — one per mod or progression stage is the usual split.
    Every chapter file needs a `name` and `icon`.
-3. **Build the skeleton first**: for each chapter, the entry quest and its
+4. **Build the skeleton**: for each chapter, the entry quest and its
    milestone chain. Link milestones with `questlog:quest_complete` in
    `prerequisites` (prerequisites is a list of *objective* objects, not quest
    ID strings). Leave `objectives`/`rewards` simple stubs at this stage.
-4. **Inventory the pack's content and build the recipe graph** before writing
-   rewards. Run the bundled `scripts/pack_graph.py` offline on the pack's
-   `mods/` folder — it produces the item inventory, tag-resolved dependency
-   graph, earliest-obtainable tiers, palettes, loot obtainability, and
-   per-mod metadata (including recipe stats / questline complexity) in one
-   JSON (no game launch; details and the optional KubeJS dump flow in the
-   authoring guide's "Building the recipe graph").
-   It also writes a `<graph>.mods.md` mod-context sidecar; read it to learn
-   what each mod adds (descriptions, authors, links, recipe profile) so
-   chapter intros and quest copy describe the mods accurately. Use
-   `--context-scope questline` when planning progression chapters to focus on
-   mods with meaningful recipe chains (default `content` still shows all
-   questable-item mods). If a running instance is available, a KubeJS export
-   (`/kubejs export` on 1.20.1, `/kubejs export debug` on 1.21+) adds the
-   post-script item catalog to `local/kubejs/export/` — the existence check
-   that catches script-added items. Every reward should come from this
-   inventory; fall back to vanilla only if a mod's content can't be found,
-   and say so. Verify every reward ID against the inventory — wrong IDs fail
-   silently at claim time.
 5. **Get sign-off before bulk writes.** When replacing an existing chapter or
    writing more than a handful of quests into a live book, show the plan
    first and get approval before touching files: one line per quest (title,
@@ -207,7 +176,7 @@ Read these as needed — don't load all of them at once:
    `quests/plans/<id>/<chapter>.json` and update each quest's `status` as it
    advances (see "Where things live").
 7. **Validate**: run the bundled `scripts/validate.py` on the pack (passing
-   the quest graph from step 4) — it checks structure, field types, reference
+   the quest graph from step 1) — it checks structure, field types, reference
    resolution, reachability, duplicate sort_orders, and runs the mechanical
    reward audit (namespace match, depth window, junk blacklist,
    inventory existence, interleave share). Fix everything it reports and
@@ -222,9 +191,12 @@ Read these as needed — don't load all of them at once:
 8. **Test in game**: `/ql reload`, then `/ql open`, `/ql trigger <quest>`,
    `/ql progress complete <quest>`, `/ql progress reset all` to walk the book.
    Optionally render a visual review with `scripts/render_book.py <config-dir>`
-   before handing off. Also playtest from a fresh world for pacing. This step
-   is for the user — hand over the exact commands rather than assuming the
-   agent can launch the game.
+   before handing off. Also playtest from a fresh world for pacing. In this
+   repo the game is launched only with `tools/local/mcdev.sh up --pack <id>`
+   (see the `mcdev` skill), and only when the user asks — it opens their real
+   game. The `/ql` commands need `run_command`, which the dev instance leaves
+   off by default, so hand the user the exact commands to type rather than
+   running them yourself.
 
 ## Design rules that matter most
 
@@ -256,7 +228,8 @@ is in the authoring guide.
 - **Run the mechanical reward pass.** After choosing rewards, check: each
   reward's namespace matches its quest's objectives; capability items
   (machines, tools, trinkets) are interleaved with materials (~1 in 3, not
-  every quest); the mod's palette is tier-sorted with the reachable window
+  every quest; `validate.py` aims for ~40% and warns outside 16–66%); the
+  mod's palette is tier-sorted with the reachable window
   sliding deeper as the chapter progresses; and item IDs avoid the junk
   blacklist (color variants, discs, spawn eggs, statues, seasonal/creative
   items). Details in the authoring guide's "Selecting rewards mechanically".

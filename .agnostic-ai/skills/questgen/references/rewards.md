@@ -38,8 +38,6 @@ Enchanted/premium rewards for late-tier quests:
   "count": 1 }
 ```
 
-On 1.20.1 the equivalent uses NBT keys instead of components.
-
 ## `questlog:experience`
 
 ```json
@@ -50,7 +48,7 @@ On 1.20.1 the equivalent uses NBT keys instead of components.
 - `levels`: `true` to grant **levels** instead of points. (Field is `levels`,
   not `level`.)
 
-Typical ladder: 25–100 points for short quests, 100–500 mid, levels for major
+Typical ladder (same as SKILL.md): ~100 points early, 250–500 mid, levels for major
 milestones.
 
 ## `questlog:loot_table`
@@ -69,9 +67,8 @@ milestones.
 The reward only points at a table; the table itself lives in a datapack
 alongside your quest files. Write it like any vanilla loot table:
 
-- **Location:** `data/<namespace>/loot_table/<path>.json` on 1.21+ (folder is
-  `loot_table`, singular). On 1.20.1 it is `data/<namespace>/loot_tables/<path>.json`
-  — if you support both versions in one pack, ship both paths.
+- **Location:** `data/<namespace>/loot_table/<path>.json` (1.21+: the folder
+  is `loot_table`, singular; the old plural `loot_tables` no longer loads).
 - **Reward ID:** `questlog:loot_table` references the table as
   `<namespace>:<path>`, e.g. `data/mypack/loot_table/quests/crate.json`
   → `"loot_table": "mypack:quests/crate"`.
@@ -91,8 +88,9 @@ alongside your quest files. Write it like any vanilla loot table:
     ]
   }
   ```
-  (On 1.20.1+, `rolls`/`entries` accept objects with `type: minecraft:uniform`
-  etc. if you need ranged rolls; the plain-number form is fine for quest crates.)
+  (`rolls` also accepts a number provider such as
+  `{"type": "minecraft:uniform", "min": 1, "max": 3}` for ranged rolls; a plain
+  number is fine for quest crates.)
 - The roll context (player = killer entity and origin) means condition types
   like `minecraft:killed_by_player` pass, and functions such as
   `minecraft:set_potion` or `minecraft:enchant_randomly` work normally.

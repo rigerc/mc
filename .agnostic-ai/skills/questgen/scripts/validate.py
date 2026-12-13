@@ -633,7 +633,7 @@ def reward_audit(quests, graph, default_chapter=None):
                     warn(
                         ch,
                         "capability reward share %.0f%% over %d item rewards "
-                        "(target ~40%%, i.e. mostly materials with ~1 shiny per 3)"
+                        "(target ~40%%, warned outside 16-66%%: mostly materials, ~1 capability item per 2-3 rewards)"
                         % (share * 100, total),
                     )
 
@@ -720,7 +720,7 @@ def main():
         "graph",
         nargs="?",
         default=None,
-        help="quest_graph.json from recipe_graph.py (enables reward audit)",
+        help="quest_graph.json from pack_graph.py (enables reward audit)",
     )
     ap.add_argument("-o", "--out", default=None, help="write full report JSON here")
     ap.add_argument(

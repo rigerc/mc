@@ -15,7 +15,7 @@
 #
 # Every pack lives in packs/<id>/ and gets the Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
 # Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
-# MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, PRISM_BIN, PRISM_DATA.
+# MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, MCDEV_KEEP_OPTIONS, PRISM_BIN, PRISM_DATA.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
@@ -257,6 +257,20 @@ run_installer() {
 # Its spark_* tools need the spark profiler, so fetch_spark.py makes sure a spark jar is in
 # the instance (the pack's own copy counts; otherwise Modrinth, SHA-512 verified).
 # MCDEV_REQUIRE_BRIDGE=1 turns "no applicable build" into an error; MCDEV_MCP_TAG pins a release.
+# Dev-only game options (GUI scale, FPS cap, no pause on focus loss, ...) from
+# tools/local/defaults/. Layers, later wins: options.txt < <pack>/options.txt < local.txt
+# (gitignored). Only the keys they name are set, on every up/sync, so test runs start the same;
+# MCDEV_KEEP_OPTIONS=1 skips this. They never reach the pack, so players are unaffected.
+apply_options() {
+  [ "${MCDEV_KEEP_OPTIONS:-0}" = 1 ] && return 0
+  local d="$TOOL_DIR/defaults" layers=() f out base="-"
+  for f in "$d/options.txt" "$d/$PACK/options.txt" "$d/local.txt"; do [ -f "$f" ] && layers+=("$f"); done
+  [ "${#layers[@]}" -gt 0 ] || return 0
+  [ -f "$PACK_DIR/config/defaultoptions/options.txt" ] && base="$PACK_DIR/config/defaultoptions/options.txt"
+  out="$(python3 -I "$TOOL_DIR/apply_options.py" "$MC_DIR/options.txt" "$base" "${layers[@]}")" || die "could not apply dev options"
+  if [ -n "$out" ]; then log "dev options applied:"; printf '%s\n' "$out" | sed 's/^/           /'; fi
+}
+
 # Make sure `[features] actions = true` in the dev instance's mc-mcp config. The mod creates
 # the file on first start, so a missing file is seeded with just that key (the mod fills in
 # every other default); an existing one is edited in place and keeps its other settings.
@@ -533,8 +547,8 @@ main() {
   case "$cmd" in
     packs)  cmd_packs ;;
     new-pack) cmd_new_pack "$@" ;;
-    up)     require_pack; bridge_busy_check; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; launch_game ;;
-    sync)   require_pack; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge ;;
+    up)     require_pack; bridge_busy_check; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; apply_options; launch_game ;;
+    sync)   require_pack; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; apply_options ;;
     check)  require_pack; cmd_check ;;
     update-test) require_pack; cmd_update_test ;;
     logs)   cmd_logs "$@" ;;

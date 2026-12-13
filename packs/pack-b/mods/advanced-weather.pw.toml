@@ -1,0 +1,13 @@
+name = "Advanced Weather"
+filename = "advancedweather-0.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BU2Tm2Hq/versions/gUazS9Ck/advancedweather-0.1.4.jar"
+hash-format = "sha512"
+hash = "b822ba828f705a54e38dc421b573e35282238c74bbc0d3c6334c7505fd2ea817d3b76e8aaab475fd2418382015e0ce271de045d9b9bc01c0ced8a5516217f8fd"
+
+[update]
+[update.modrinth]
+mod-id = "BU2Tm2Hq"
+version = "gUazS9Ck"

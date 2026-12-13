@@ -129,7 +129,8 @@ applied after the palette is built — adopt them as a pass over every chapter:
   jetpack, ring, relic… — things the chapter is about), *usables* (furnace,
   chest, barrel, pipe, pump, battery, food…), *materials* (ingot, gem,
   crystal, alloy, shard, nugget, dust, seed…). Then pay quests with a mix:
-  mostly materials, roughly one capability item per three quests. Paying every
+  mostly materials, roughly one capability item per three quests (`validate.py`
+  aims for ~40% of item rewards and warns outside 16–66%). Paying every
   quest with the mod's shiny machines is the "one cosmetic per chapter"
   exploit in reverse — it inflates progression; paying only ingots reads as
   random dealing.
@@ -240,13 +241,18 @@ IDs flat, with no ordering — so build the graph explicitly.
 game):
 
 ```bash
-python3 <skill>/scripts/pack_graph.py <pack>/mods -o /tmp/quest_graph.json
+# this repo (packwiz pack): explicit scratch paths, never inside the pack
+python3 <skill>/scripts/pack_graph.py packs/<id> \
+  -o quests/.work/<id>/quest_graph.json --stage quests/.work/<id>/stage
+# an instance with real jars elsewhere: pass -o outside the pack too
+python3 <skill>/scripts/pack_graph.py <instance>/mods -o <scratch>/quest_graph.json
 # optional, for full vanilla tags: --vanilla-dir <unpacked mcmeta data dir>
 ```
 
-Without `-o` the graph is written next to the pack: `<target>/quest_graph.json`
-(or the mods folder's parent when the target is a `mods/` dir) — pass `-o` to
-put it somewhere else.
+Always pass `-o`. Without it the graph (tens of MB) lands next to the target
+— `<target>/quest_graph.json`, or the mods folder's parent — which for a
+real instance is inside the pack and would get shipped. Packwiz packs default
+to a stage under `~/.cache/questgen/`; see packwiz.md.
 
 It is a vendored fork of [mckg-build](https://github.com/Goldferret/mckg-build)
 (MIT; the upstream PyPI wheel is broken — always install from git, which is
@@ -315,8 +321,9 @@ Practical rules:
 - Tie rewards to what the player just did (smelter quest → smeltery blocks, not
   food), and chain rewards into later requirements (bone meal now, flower quest
   later).
-- Scale with effort: short quests 3–8 items or ~100 XP; long quests
-  10–20 premium items; save one unique item for the book's final quest.
+- Scale with effort: early quests 3–8 starter items or ~100 XP; mid quests
+  10–20 components/machines or 250–500 XP; late quests premium items or
+  levels; save one unique item for the book's final quest.
 - Keep amounts consistent within a chapter.
 - Watch for reward inflation — the classic complaint: rewards that hand over
   late-game capability (dragon egg, ender chest, netherite) far earlier than a

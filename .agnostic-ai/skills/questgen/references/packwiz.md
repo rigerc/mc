@@ -21,18 +21,22 @@ pack root, because a packwiz pack root *is* a game directory.
 ## Commands
 
 ```bash
-python3 questgen/scripts/pack_graph.py packs/my_pack                 # stage + scan (side both)
-python3 questgen/scripts/pack_graph.py packs/my_pack --side client --fetch-installer
-python3 questgen/scripts/pack_graph.py packs/my_pack --reuse-stage   # rescan, no downloads
-python3 questgen/scripts/packwiz_resolve.py packs/my_pack            # stage only; last stdout line = instance dir
-python3 questgen/scripts/validate.py packs/my_pack <stage>/quest_graph.json
+S=.claude/skills/questgen/scripts   # or wherever your agent installed the skill
+python3 $S/pack_graph.py packs/<id> -o quests/.work/<id>/quest_graph.json \
+  --stage quests/.work/<id>/stage                       # stage + scan (side both)
+python3 $S/pack_graph.py packs/<id> -o quests/.work/<id>/quest_graph.json \
+  --stage quests/.work/<id>/stage --reuse-stage         # rescan, no downloads
+python3 $S/packwiz_resolve.py packs/<id> --stage quests/.work/<id>/stage  # stage only
+python3 $S/validate.py packs/<id> quests/.work/<id>/quest_graph.json
 ```
 
-**In this repo, override the defaults below** so nothing lands in `~/.cache`:
-`pack_graph.py <pack dir> -o quests/.work/<id>/quest_graph.json --stage quests/.work/<id>/stage`
-(`<pack dir>` is `packs/<id>`; `quests/.work/` is gitignored; approved plans live in `quests/plans/<id>/`).
+Add `--side client` to scan only what a player installs, `--fetch-installer`
+the first time if the bootstrap jar is missing. In this repo always pass the
+`-o`/`--stage` paths above (see SKILL.md "Where things live"), so nothing
+lands in `~/.cache`.
 
-`pack_graph.py` prints the stage and graph paths. Defaults:
+`pack_graph.py` prints the stage and graph paths. Defaults when `--stage`/`-o`
+are omitted (not used in this repo):
 
 | What | Where |
 |------|-------|
@@ -92,9 +96,3 @@ Don't hand-edit `index.toml`/`pack.toml`, and don't run `refresh` or commit
 unless the user asks. Players only get the new quests after the pack is
 re-hosted / pulled (`packwiz serve` for local testing); `/ql reload` reloads
 only what is on disk.
-
-## Tests
-
-`python3 -m unittest discover -s tests -v` (stdlib only). The installer
-round-trip test runs automatically when Java, the packwiz CLI and the bootstrap
-jar are available.

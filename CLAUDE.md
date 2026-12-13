@@ -17,7 +17,7 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 
 - Target versions: Minecraft `1.21.1`, NeoForge (version pinned in the pack's `pack.toml`).
 - Prefer packwiz commands (`packwiz modrinth add`, `packwiz curseforge add`, `packwiz update`, `packwiz remove`) over hand-editing `.pw.toml` or `index.toml`. Never invent mod IDs, file IDs, URLs or hashes.
-- After any manual change inside a pack folder, run `packwiz refresh`.
+- After any manual change inside a pack folder, run `packwiz refresh` (CI also does this on push to `packs/`).
 - Only add mods that support NeoForge 1.21.1. Set correct `side` (client/server/both) and mark optional mods deliberately.
 - Use the `packwiz` skill for pack work.
 
@@ -39,12 +39,12 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 - Launch the pack only with `tools/local/mcdev.sh up` (refresh, local packwiz server, sync a dedicated `<pack>-dev` Prism instance, launch; add `--pack <id>` for a pack under `packs/`). Never hand-build instances or import exported zips to test. Other commands: `sync`, `check`, `update-test`, `logs`, `status`, `reset`.
 - `up` opens the user's real game with their account: run it only when asked. `reset` deletes saves: ask first.
 - **Bridge mod.** Every launched packwiz modpack gets the `mc-mcp` mod (watdafawx/mc-mcp, NeoForge only) plus spark, installed by `mcdev` into the dev instance only, never into a pack folder. It serves the `minecraft` MCP server (`.agnostic-ai/mcps/minecraft.yaml`, `127.0.0.1:47860`) while the game runs. `mcdev` always sets `actions = true` in the dev instance, so the action tools (menus, movement, teleport, `config_set`) are available for testing; `actionsCommands` (`run_command`) stays off unless the user asks. Do not use the `ghost_*` tools.
+- Dev-only game options (GUI scale 2, 70 FPS cap, no pause on focus loss) live in `tools/local/defaults/` and are applied to the dev instance on every `up`/`sync`; change them there, never in a pack.
 - Use the `mcdev` skill for launch, test and MCP details.
 
 ### Syncing
 
 - `.agnostic-ai/` is the source of truth for agent config (skills, rules, hooks). After changing anything there, run `agnostic-ai sync`. Do not edit generated files (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.opencode/`, `.pi/`, `.codex/`) directly.
-- Keep the pack index in sync: `packwiz refresh` after manual edits (CI also does this on push to `packs/`).
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
@@ -101,49 +101,7 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
 - If a required sync or push is blocked, stop and report the exact command and error.
 <!-- END BEADS INTEGRATION -->
 
-
-## Build & Test
-
-_Add your build and test commands here_
-
-```bash
-# Example:
-# npm install
-# npm test
-```
-
-## Architecture Overview
-
-_Add a brief overview of your project architecture_
-
-## Conventions & Patterns
-
-_Add your project-specific conventions here_
-
-# Agent Instructions
-
-This project uses **bd** (beads) for issue tracking. Run `bd prime` for full workflow context.
-
-> **Architecture in one line:** Issues live in a local Dolt database
-> (`.beads/dolt/`); cross-machine sync uses `bd dolt push/pull` (a
-> git-compatible protocol), stored under `refs/dolt/data` on your git
-> remote — separate from `refs/heads/*` where your code lives.
-> `.beads/issues.jsonl` is a passive export, not the wire protocol.
->
-> See [sync-concepts](https://github.com/gastownhall/beads/blob/main/docs/core-concepts/sync-concepts.md)
-> for the one-screen overview and anti-patterns (don't treat JSONL as the
-> source of truth; don't `bd import` during normal operation; don't
-> reach for third-party Dolt hosting before trying the default).
-
-## Quick Reference
-
-```bash
-bd ready              # Find available work
-bd show <id>          # View issue details
-bd update <id> --claim  # Claim work atomically
-bd close <id>         # Complete work
-bd dolt push          # Push beads data to remote
-```
+Beads workflow guidance also lives in the `beads` skill (`.agents/skills/beads/SKILL.md`). `bd setup <recipe>` writes straight into generated files (`AGENTS.md`, `CLAUDE.md`); if you run it, move its changes into this file and run `agnostic-ai sync`, or the next sync drops them.
 
 ## Non-Interactive Shell Commands
 
@@ -168,56 +126,3 @@ cp -rf source dest          # NOT: cp -r source dest
 - `ssh` - use `-o BatchMode=yes` to fail instead of prompting
 - `apt-get` - use `-y` flag
 - `brew` - use `HOMEBREW_NO_AUTO_UPDATE=1` env var
-
-<!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:46cd31e7 -->
-
-## Session Completion
-
-This protocol applies when ending a Beads implementation workflow. It is subordinate to explicit user, repository, and orchestrator instructions.
-
-1. **File issues for remaining work** - Create beads for anything that needs follow-up
-2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
-4. **Handle git/sync by active profile**:
-   ```bash
-   # Conservative/minimal/default: report status and proposed commands; wait for approval.
-   git status
-
-   # Team-maintainer opt-in only, unless current instructions forbid it:
-   git pull --rebase
-   bd dolt push
-   git push
-   git status
-   ```
-5. **Hand off** - Summarize changes, validation, issue status, and any blocked sync/commit/push step
-
-**Critical rules:**
-- Explicit user or orchestrator instructions override this Beads block.
-- Do not commit or push without clear authority from the active profile or the current user request.
-- If a required sync or push is blocked, stop and report the exact command and error.
-<!-- END BEADS INTEGRATION -->
-
-<!-- BEGIN BEADS CODEX SETUP: generated by bd setup codex -->
-
-## Beads Issue Tracker
-
-Use Beads (`bd`) for durable task tracking in repositories that include it. Use the `beads` skill at `.agents/skills/beads/SKILL.md` (project install) or `~/.agents/skills/beads/SKILL.md` (global install) for Beads workflow guidance, then use the `bd` CLI for issue operations.
-
-### Quick Reference
-
-```bash
-bd ready                # Find available work
-bd show <id>            # View issue details
-bd update <id> --claim  # Claim work
-bd close <id>           # Complete work
-bd prime                # Refresh Beads context
-```
-
-### Rules
-
-- Use `bd` for all task tracking; do not create markdown TODO lists.
-- Run `bd prime` when Beads context is missing or stale. Codex 0.129.0+ can load Beads context automatically through native hooks; use `/hooks` to inspect or toggle them.
-- Keep persistent project memory in Beads via `bd remember`; do not create ad hoc memory files.
-
-**Architecture in one line:** issues live in a local Dolt DB; sync uses `refs/dolt/data` on your git remote; `.beads/issues.jsonl` is a passive export. See https://github.com/gastownhall/beads/blob/main/docs/core-concepts/sync-concepts.md for details and anti-patterns.
-<!-- END BEADS CODEX SETUP -->
