@@ -1,0 +1,9 @@
+name: minecraft
+description: >-
+  Live Minecraft game MCP (watdafawx/mc-mcp) for the packwiz-dev instance that
+  tools/local/mcdev.sh launches. Action tools are enabled by mcdev (run_command is not). Read tools: status, frame_stats, tick_stats,
+  client_world_state, server_world_state, jvm_state, mods, mixins, config_list, and spark
+  profiling (spark_start/stop/analyze). The endpoint only exists while the game runs, so
+  reconnect after `mcdev up`. Listens on 127.0.0.1:47860 only.
+type: http
+url: http://127.0.0.1:47860/mcp

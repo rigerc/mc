@@ -11,9 +11,12 @@
 /.claude/skills/
 /.codex/config.toml
 /.codex/hooks.json
+/.mcp.json
 /.opencode/skills/
+/.pi/mcp.json
 /.pi/skills/
 /AGENTS.md
 /CLAUDE.md
 /agnostic-ai.local.yaml
+/opencode.json
 # <<< agnostic-ai (managed) <<<

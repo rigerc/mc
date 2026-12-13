@@ -31,6 +31,24 @@ mods**; lore and challenge come second. Keep that framing in every decision.
 
 - `<config>` is the game's `config/` directory (server-side in multiplayer; the
   server loads the files and syncs them to clients).
+- **In this repo `<config>` is `packwiz/config`**: save quests to
+  `packwiz/config/questlog/quests/<chapter>/<id>.json` and chapters to
+  `packwiz/config/questlog/chapters/<id>.json`.
+- **In this repo plans, progress and scratch output have fixed homes** (all at
+  the repo root, never inside `packwiz/`):
+
+  | What | Path | Git |
+  |------|------|-----|
+  | Approved plan + progress, one file per chapter | `quests/plans/<chapter>.json` | committed |
+  | Quest graph, `.mods.md`, HTML previews, validator reports | `quests/.work/` | ignored |
+  | Staged packwiz instance | `quests/.work/stage/` | ignored |
+
+  Mark progress in the plan JSON with a `"status"` on the chapter and on each
+  quest: `planned` → `written` → `validated` → `tested` (extra keys are ignored
+  by `render_book.py`). Always pass explicit paths — `pack_graph.py packwiz -o
+  quests/.work/quest_graph.json --stage quests/.work/stage`, `render_book.py
+  <plan> -o quests/.work/<chapter>_plan.html` — instead of the defaults
+  (`~/.cache/questgen/...`).
 - A quest's `chapter` field accepts `"main"` / `"questlog:main"` or any chapter
   file's path (e.g. `"create"` → `questlog:create`).
 - A `config/questlog/chapters/main.json` chapter is auto-created if missing and
@@ -119,7 +137,8 @@ Read these as needed — don't load all of them at once:
       existing one? (default: the mod(s) the request names)
    2. **Target** — write into the named instance's `config/questlog/` or stage
       in a scratch folder for review? (default: write in if the pack already
-      has `config/questlog/`, else stage)
+      has `config/questlog/`, else stage; in this repo always write into
+      `packwiz/config/questlog/` unless the user asks to stage)
    3. **Depth** — skeleton (chapters + chained milestones) or fully written?
       (default: fully written)
    4. **Rewards** — lean/standard/generous; any "XP only" preference?
@@ -183,7 +202,9 @@ Read these as needed — don't load all of them at once:
    entry per quest: title, objective, headline reward, sort_order,
    prerequisites) and generate quest files from it — it is the source of
    truth for the bulk write and for phase-2 resumption, and it makes any
-   deviation from the signed-off plan diffable.
+   deviation from the signed-off plan diffable. In this repo save it to
+   `quests/plans/<chapter>.json` and update each quest's `status` as it
+   advances (see "Where things live").
 7. **Validate**: run the bundled `scripts/validate.py` on the pack (passing
    the quest graph from step 4) — it checks structure, field types, reference
    resolution, reachability, duplicate sort_orders, and runs the mechanical

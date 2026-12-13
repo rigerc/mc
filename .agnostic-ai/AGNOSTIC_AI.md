@@ -19,6 +19,26 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 - Only add mods that support NeoForge 1.21.1. Set correct `side` (client/server/both) and mark optional mods deliberately.
 - Use the `packwiz` skill for pack work.
 
+### Questlog quests
+
+- Save all Questlog files under `packwiz/config/questlog/` (the pack root is a game directory, so this is the game's `config/questlog/`):
+  - chapters → `packwiz/config/questlog/chapters/<id>.json`
+  - quests → `packwiz/config/questlog/quests/<chapter>/<id>.json` (one subfolder per chapter, e.g. `main/`, `create_basics/`)
+- File paths are the IDs (`questlog:<relative path without .json>`). Do not rename or move existing quest/chapter files.
+- Questgen plans, progress and scratch output never go inside `packwiz/`. Use this layout at the repo root:
+  - `quests/plans/<chapter>.json` — **committed**. The approved plan for one chapter (questgen plan JSON schema) and its progress: set `"status"` on each quest (`planned` → `written` → `validated` → `tested`) and on the chapter. This is the source of truth for bulk writes and for resuming work in a later session. Update it as you go.
+  - `quests/.work/` — **gitignored**, regenerable. Quest graph and mod-context sidecar (`quests/.work/quest_graph.json`, `.mods.md`), HTML previews (`quests/.work/*.html`), validator reports, and the staged instance (`quests/.work/stage/`). Pass these paths explicitly (`pack_graph.py packwiz -o quests/.work/quest_graph.json --stage quests/.work/stage`); never rely on the script defaults.
+  - Do not use `/tmp` or the home cache for questgen output.
+- After writing quests, tell the user to run `packwiz refresh` from `packwiz/`; do not hand-edit `index.toml`.
+- Use the `questgen` skill for quest work.
+
+### Local testing and launching (mcdev)
+
+- Launch the pack only with `tools/local/mcdev.sh up` (refresh, local packwiz server, sync a dedicated `packwiz-dev` Prism instance, launch). Never hand-build instances or import exported zips to test. Other commands: `sync`, `check`, `update-test`, `logs`, `status`, `reset`.
+- `up` opens the user's real game with their account: run it only when asked. `reset` deletes saves: ask first.
+- **Bridge mod.** Every launched packwiz modpack gets the `mc-mcp` mod (watdafawx/mc-mcp, NeoForge only) plus spark, installed by `mcdev` into the dev instance only, never into `packwiz/`. It serves the `minecraft` MCP server (`.agnostic-ai/mcps/minecraft.yaml`, `127.0.0.1:47860`) while the game runs. `mcdev` always sets `actions = true` in the dev instance, so the action tools (menus, movement, teleport, `config_set`) are available for testing; `actionsCommands` (`run_command`) stays off unless the user asks. Do not use the `ghost_*` tools.
+- Use the `mcdev` skill for launch, test and MCP details.
+
 ### Syncing
 
 - `.agnostic-ai/` is the source of truth for agent config (skills, rules, hooks). After changing anything there, run `agnostic-ai sync`. Do not edit generated files (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`, `.opencode/`, `.pi/`, `.codex/`) directly.

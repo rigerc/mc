@@ -28,11 +28,19 @@
 /.codex/config.toml.bak
 /.codex/hooks.json
 /.codex/hooks.json.bak
+/.mcp.json
+/.mcp.json.bak
 /.opencode/skills/
+/.pi/mcp.json
+/.pi/mcp.json.bak
 /.pi/skills/
 /AGENTS.md
 /AGENTS.md.bak
 /CLAUDE.md
 /CLAUDE.md.bak
 /agnostic-ai.local.yaml
+/opencode.json
+/opencode.json.bak
 # <<< agnostic-ai (managed) <<<
+# questgen scratch (graph, previews, staged instance); plans in quests/plans/ are committed
+/quests/.work/
