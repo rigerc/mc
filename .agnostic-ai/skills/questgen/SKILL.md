@@ -188,9 +188,13 @@ Scripts (run each with `--help` for flags):
 7. **Validate**: run the bundled `scripts/validate.py` on the pack — or on
    the plan dir, which has the same `chapters/` + `quests/` layout and gets the
    same checks — passing the quest graph from step 1. It checks structure,
-   field types, reference resolution, reachability, duplicate sort_orders, and
-   runs the mechanical reward audit (namespace match, depth window, junk
-   blacklist, inventory existence, interleave share). Fix everything it
+   field types, reference resolution, reachability (AND semantics; reports
+   prerequisite cycles with their path), chapter files, duplicate
+   sort_orders, and runs the mechanical reward audit (namespace match, junk
+   blacklist, inventory existence, interleave share, and a tier-window check
+   that warns when a reward's known tier is at least 4 above the highest tier
+   reachable from the quest's own objectives or its prerequisites; unknown
+   tiers and loot-only rewards are skipped). Fix everything it
    reports and re-run until it exits clean. Chapters entered via another
    chapter's `quest_complete` chain are legitimate — only unreachable quests
    error.
@@ -248,9 +252,13 @@ is in the authoring guide.
   A warning is information, not an instruction: fix what it points at, or
   state why the design stands — never strip approved rewards just to silence
   an audit.
-- **Random pools: relevant items only, zero `empty_weight`** (an empty weight
-  equal to an entry's weight = 50% chance of nothing). Document the odds from
-  the weights — chance = entry weight / total weight (see rewards reference).
+- **Random pools: relevant items only, zero `empty_weight` by default.** An
+  entry's chance is its weight ÷ (all entry weights + `empty_weight`), so
+  `empty_weight` equal to a *single* entry's weight is only a 50% chance of
+  nothing when that pool has one entry; in a larger pool the "nothing" outcome
+  becomes the most likely roll once `empty_weight` reaches the heaviest entry's
+  weight. Keep `empty_weight` at 0 unless a disappointing roll is intended.
+  Document the odds from the weights (see the rewards reference).
 - **Write for newcomers.** Lead with the task and the *why*; give a description
   to every quest; avoid manual line breaks; use quest links
   (`[text](quest:quest_id)`) for "see also" notes instead of repeating text.

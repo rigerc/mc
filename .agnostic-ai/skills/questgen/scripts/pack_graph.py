@@ -9,6 +9,9 @@ framework, villager-trade and worldgen stages, and extended with everything the
 quest-authoring skill needs. Sections marked `[pack_graph]` are local additions;
 everything else is upstream modulo the nested-JAR support noted inline.
 
+The upstream MIT license text and attribution are in
+`THIRD_PARTY_LICENSES.md` at the skill root.
+
 Usage:
     python3 pack_graph.py <mods-folder-or-instance-dir-or-packwiz-pack> [-o out.json]
                           [--dump <kubejs/dumps>] [--vanilla-dir <mcmeta-data>]

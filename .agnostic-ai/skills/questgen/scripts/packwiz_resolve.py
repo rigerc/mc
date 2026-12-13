@@ -49,6 +49,9 @@ BOOTSTRAP_URL = (
     "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/"
     "v0.0.3/packwiz-installer-bootstrap.jar"
 )
+# sha256 of the pinned v0.0.3 asset (checked 2026-12-13). The bootstrap is run
+# with `java -jar`, so a fetched copy is verified before it is used.
+BOOTSTRAP_SHA256 = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
 BOOTSTRAP_NAME = "packwiz-installer-bootstrap.jar"
 SIDES = ("both", "client", "server")
 MAX_BLOCKED_RETRIES = 25
@@ -260,14 +263,44 @@ def _find_tool(name, explicit=None):
     return found
 
 
+def _sha256_bytes(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def find_installer(explicit=None, fetch=False):
-    cands = [explicit, os.environ.get("QUESTGEN_PACKWIZ_BOOTSTRAP")]
-    cands.append(str(cache_root() / BOOTSTRAP_NAME))
-    for c in cands:
-        if c and Path(c).expanduser().is_file():
-            return str(Path(c).expanduser())
+    cache_jar = cache_root() / BOOTSTRAP_NAME
+    explicit_path = Path(explicit).expanduser() if explicit else None
+    if explicit_path and explicit_path.is_file():
+        return str(explicit_path)  # user-supplied: never digest-checked
+    env_path = (
+        Path(os.environ["QUESTGEN_PACKWIZ_BOOTSTRAP"]).expanduser()
+        if os.environ.get("QUESTGEN_PACKWIZ_BOOTSTRAP")
+        else None
+    )
+    if env_path and env_path.is_file():
+        return str(env_path)  # user-supplied too
     if explicit:
         raise PackwizError("installer jar not found at %s" % explicit)
+
+    # Both the cached jar and a fresh download are ours to verify.
+    if cache_jar.is_file():
+        actual = _sha256_file(cache_jar)
+        if actual != BOOTSTRAP_SHA256:
+            raise PackwizError(
+                "cached %s failed its sha256 check (expected %s, got %s). "
+                "Delete %s and rerun, or pass --installer-jar PATH."
+                % (BOOTSTRAP_NAME, BOOTSTRAP_SHA256, actual, cache_jar)
+            )
+        return str(cache_jar)
+
     if not fetch:
         raise PackwizError(
             "packwiz-installer-bootstrap.jar not found. Download it from the "
@@ -275,16 +308,23 @@ def find_installer(explicit=None, fetch=False):
             "(or set QUESTGEN_PACKWIZ_BOOTSTRAP), or rerun with --fetch-installer "
             "to download the pinned release (%s) into %s" % (BOOTSTRAP_URL, cache_root())
         )
-    dest = cache_root() / BOOTSTRAP_NAME
-    dest.parent.mkdir(parents=True, exist_ok=True)
+    cache_jar.parent.mkdir(parents=True, exist_ok=True)
     print("downloading %s" % BOOTSTRAP_URL, file=sys.stderr)
     req = urllib.request.Request(BOOTSTRAP_URL, headers={"User-Agent": "questgen"})
     with urllib.request.urlopen(req, timeout=60) as resp:  # noqa: S310 - pinned https URL
         data = resp.read(20 * 1024 * 1024)
-    tmp = dest.with_suffix(".part")
+    actual = _sha256_bytes(data)
+    tmp = cache_jar.with_suffix(".part")
+    if actual != BOOTSTRAP_SHA256:
+        tmp.unlink(missing_ok=True)
+        raise PackwizError(
+            "downloaded %s failed its sha256 check (expected %s, got %s) - "
+            "the download was discarded; pass --installer-jar PATH to use a "
+            "jar you supplied yourself." % (BOOTSTRAP_NAME, BOOTSTRAP_SHA256, actual)
+        )
     tmp.write_bytes(data)
-    tmp.replace(dest)
-    return str(dest)
+    tmp.replace(cache_jar)
+    return str(cache_jar)
 
 
 def _run(argv, cwd, log_path=None, timeout=3600):

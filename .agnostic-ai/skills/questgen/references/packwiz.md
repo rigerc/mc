@@ -15,7 +15,8 @@ pack root, because a packwiz pack root *is* a game directory.
   `--packwiz PATH` if it is not on PATH or `~/go/bin`).
 - `packwiz-installer-bootstrap.jar`: pass `--installer-jar PATH`, set
   `QUESTGEN_PACKWIZ_BOOTSTRAP`, or add `--fetch-installer` once to download the
-  pinned release into `~/.cache/questgen/`.
+  pinned release into `~/.cache/questgen/` (the fetched/cached bootstrap is
+  sha256-checked; a user-supplied `--installer-jar` is not).
 - Network (Modrinth CDN, CurseForge API via the installer).
 
 ## Commands

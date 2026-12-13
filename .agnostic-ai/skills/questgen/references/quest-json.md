@@ -159,7 +159,8 @@ Don't hard-code pixel offsets you haven't seen rendered; prefer defaults.
 The string `description` supports a Markdown-ish link syntax:
 
 - **Quest link** — `[Display text](quest:quest_id)` — clickable, jumps to that
-  quest. IDs use `:`-separated paths: `[Next!](quest:chapter1/step_2)`.
+  quest. IDs are namespaced paths (`questlog:chapter1/step_2`), and the link
+  form drops the `questlog:` prefix: `[Next!](quest:chapter1/step_2)`.
 - **Hover image** — `[Hover text](image:ns:path.png)` or with explicit size
   `[text](image:ns:path.png:width:height)` or animated
   `[text](image:ns:path.png:width:height:frames:frame_time)`

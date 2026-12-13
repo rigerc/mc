@@ -24,6 +24,18 @@ JSON layout as a live book) validates with exactly the same structure, schema
 and reward checks - no separate plan schema. The optional `status` key used for
 plan progress only warns when it holds an unknown value.
 
+Reachability follows the game's AND semantics: top-level prerequisites are all
+required, `or`/`and`/`not` groups recurse, `quest_complete` needs its target,
+and every other leaf objective is assumed satisfiable. `not` is treated as
+satisfiable because absence-based gating cannot be proven unsatisfiable
+statically. Prerequisite cycles are reported with their path.
+
+The tier window is the highest recipe tier reachable from a quest's own
+objective items, or inherited from its prerequisite quests when those carry no
+tier (None when unknown). A reward whose known tier is at least
+`TIER_WINDOW_SLACK` (default 4) above that window is flagged; loot-only rewards
+and unknown tiers are never flagged.
+
 Exit code 0 = no errors (warnings allowed), 1 = errors found, 2 = usage error
 (no questlog/ directory found). Without a quest graph, inventory/tier/interleave
 checks degrade to warnings.
@@ -82,6 +94,15 @@ _KNOWN_REWARDS = {"questlog:" + k: v for k, v in REWARD_FIELDS.items()}
 # file (draft plan dirs): planned -> written -> validated -> tested.
 STATUS_VALUES = ("planned", "written", "validated", "tested")
 
+# A reward tier this far above the reachable tier window is worth checking:
+# some slack is normal (a lucky find, a mod's tiering being approximate), a
+# large jump usually means an out-of-progression reward.
+TIER_WINDOW_SLACK = 4
+
+# Objective/logic groups deeper than this are rejected rather than recursed
+# into forever (JSON itself cannot be cyclic, but a hand-written book can nest).
+MAX_OBJECTIVE_DEPTH = 8
+
 JUNK_PATTERNS = (
     "music_disc",
     "spawn_egg",
@@ -92,7 +113,6 @@ JUNK_PATTERNS = (
     "floating_",
     "miniature",
     "_logo",
-    "_hand",
     "_gui",
     "_in_hand",
     "_icon",
@@ -112,16 +132,20 @@ JUNK_PATTERNS = (
     "unknown_",
     "_variant",
 )
+# Two-token colours first: a compound colour name (`light_blue`, `light_gray`)
+# is matched as a unit before the single-token colours, so `light`/`blue` are
+# never mistaken for independent colour words. Only a single-token base colour
+# prefix marks a generic dye variant; compound colour names are kept.
 COLOURS = (
+    "light_blue",
+    "light_gray",
     "white",
     "orange",
     "magenta",
-    "light_blue",
     "yellow",
     "lime",
     "pink",
     "gray",
-    "light_gray",
     "cyan",
     "purple",
     "blue",
@@ -130,6 +154,10 @@ COLOURS = (
     "red",
     "black",
 )
+_JUNK_TOKEN_PATTERNS = tuple(
+    tuple(t for t in p.strip("_").split("_") if t) for p in JUNK_PATTERNS
+)
+_COLOUR_TOKEN_PATTERNS = tuple((c, tuple(c.split("_"))) for c in COLOURS)
 
 CAPABILITY = (
     "machine",
@@ -197,18 +225,260 @@ def norm_type(t, prefix="questlog:"):
 
 
 def chapter_id(q):
+    if not isinstance(q, dict):
+        return "questlog:main"
     ch = q.get("chapter", "questlog:main")
+    if not isinstance(ch, str) or not ch:
+        return "questlog:main"
     return ch if ":" in ch else "questlog:" + ch
 
 
+def _has_token_sequence(tokens, sequence):
+    """True when `sequence` appears contiguously in `tokens`."""
+    n = len(sequence)
+    if not n or n > len(tokens):
+        return False
+    return any(tokens[i : i + n] == list(sequence) for i in range(len(tokens) - n + 1))
+
+
+def _tokens(short):
+    return [t for t in re.split(r"[^a-z0-9]+", short.lower()) if t]
+
+
 def is_junk(item_id):
-    short = item_id.split(":", 1)[-1]
+    short = str(item_id).split(":", 1)[-1]
     if "." in short:
         return True
-    low = short.lower()
-    if any(p in low for p in JUNK_PATTERNS):
+    tokens = _tokens(short)
+    if not tokens:
+        return False
+    if any(_has_token_sequence(tokens, p) for p in _JUNK_TOKEN_PATTERNS):
         return True
-    return low.split("_")[0] in COLOURS
+    for _name, colour_tokens in _COLOUR_TOKEN_PATTERNS:
+        if tokens[: len(colour_tokens)] == list(colour_tokens):
+            # Compound colour names are consumed before the single-token
+            # colours below; only a base colour marks a generic variant.
+            return len(colour_tokens) == 1
+    return False
+
+
+def _as_list(value):
+    return value if isinstance(value, list) else []
+
+
+def _sort_order(q):
+    """sort_order for sorting/duplicate checks, ignoring malformed values."""
+    if not isinstance(q, dict):
+        return 0
+    value = q.get("sort_order", q.get("order", 0))
+    return value if isinstance(value, int) and not isinstance(value, bool) else 0
+
+
+def _prereqs(q):
+    if not isinstance(q, dict):
+        return []
+    return _as_list(q.get("prerequisites", q.get("requirements", [])))
+
+
+def _objective_children(o):
+    """[(key, index, child), ...] for an and/or objective's children."""
+    out = []
+    if not isinstance(o, dict):
+        return out
+    for key in ("objectives", "children"):
+        for i, child in enumerate(_as_list(o.get(key))):
+            out.append((key, i, child))
+    return out
+
+
+def _walk_goal_children(node):
+    """Children of a prerequisite/objective node, regardless of logic type."""
+    out = [c for _key, _i, c in _objective_children(node)]
+    child = node.get("objective") if isinstance(node, dict) else None
+    if isinstance(child, dict):
+        out.append(child)
+    return out
+
+
+def _quest_id_of(node):
+    if not isinstance(node, dict):
+        return None
+    if norm_type(node.get("type", "")).split(":", 1)[-1] != "quest_complete":
+        return None
+    target = node.get("quest")
+    return target if isinstance(target, str) else None
+
+
+def quest_prereq_refs(q, known):
+    """Known quest IDs referenced by quest_complete anywhere in prerequisites."""
+    out, stack = [], list(_prereqs(q))
+    seen = 0
+    while stack and seen < 4096:  # pathological books must not hang validation
+        seen += 1
+        node = stack.pop()
+        if not isinstance(node, dict):
+            continue
+        target = _quest_id_of(node)
+        if target in known:
+            out.append(target)
+        stack.extend(_walk_goal_children(node))
+    return out
+
+
+def _goal_satisfied(node, reachable, depth=0):
+    """AND/OR/NOT satisfiability of one prerequisite under the current set."""
+    if not isinstance(node, dict):
+        return False
+    if depth > 64:
+        return True
+    base = norm_type(node.get("type", "")).split(":", 1)[-1]
+    if base == "quest_complete":
+        return node.get("quest") in reachable
+    if base == "or":
+        children = _walk_goal_children(node)
+        return any(_goal_satisfied(c, reachable, depth + 1) for c in children)
+    if base == "and":
+        children = _walk_goal_children(node)
+        return all(_goal_satisfied(c, reachable, depth + 1) for c in children)
+    if base == "not":
+        # Absence-based gating cannot be proven unsatisfiable statically.
+        return True
+    # Every other leaf objective is something the player can do.
+    return True
+
+
+def compute_reachability(quests):
+    """Fixed point under AND semantics: a quest unlocks when all prereqs do."""
+    reachable = set()
+    changed = True
+    while changed:
+        changed = False
+        for qid, q in quests.items():
+            if qid in reachable or not isinstance(q, dict):
+                continue
+            if all(_goal_satisfied(p, reachable) for p in _prereqs(q)):
+                reachable.add(qid)
+                changed = True
+    return reachable
+
+
+def _find_cycle(start, refs, allowed, finished):
+    """One cycle path from `start` (iterative DFS), or None."""
+    path, position = [start], {start: 0}
+    stack = [(start, iter(refs.get(start, [])))]
+    while stack:
+        node, children = stack[-1]
+        advanced = False
+        for target in children:
+            if target not in allowed:
+                continue
+            if target in position:
+                return path[position[target] :] + [target]
+            if target in finished:
+                continue
+            position[target] = len(path)
+            path.append(target)
+            stack.append((target, iter(refs.get(target, []))))
+            advanced = True
+            break
+        if not advanced:
+            stack.pop()
+            position.pop(node, None)
+            finished.add(node)
+    return None
+
+
+def find_prereq_cycles(quests, dead):
+    """Cycle paths among unreachable quests (one per cyclic region, deduped)."""
+    known = set(quests)
+    refs = {
+        qid: [r for r in quest_prereq_refs(quests[qid], known) if r in dead]
+        for qid in dead
+    }
+    finished, cycles, seen_cycles = set(), [], set()
+    for qid in sorted(dead):
+        if qid in finished:
+            continue
+        cycle = _find_cycle(qid, refs, dead, finished)
+        if cycle:
+            key = frozenset(cycle)
+            if key not in seen_cycles:
+                seen_cycles.add(key)
+                cycles.append(cycle)
+    return cycles
+
+
+def compute_depths(quests):
+    """Longest quest_complete prerequisite chain, cycle-safe (fixed point)."""
+    known = set(quests)
+    refs = {
+        qid: quest_prereq_refs(q, known)
+        for qid, q in quests.items()
+        if isinstance(q, dict)
+    }
+    depth = {qid: 0 for qid in quests}
+    # A DAG settles in at most len(quests) passes; the cap keeps a cycle from
+    # growing forever while still giving its members a stable depth.
+    for _ in range(len(quests) + 1):
+        changed = False
+        for qid, parents in refs.items():
+            if not parents:
+                continue
+            candidate = 1 + max((depth.get(p, 0) for p in parents), default=0)
+            if candidate > depth[qid]:
+                depth[qid] = candidate
+                changed = True
+        if not changed:
+            break
+    return depth
+
+
+def compute_tier_windows(quests, tiers):
+    """Per quest: own objective-item tier max, else inherited from prereqs."""
+    known = set(quests)
+    refs = {
+        qid: quest_prereq_refs(q, known)
+        for qid, q in quests.items()
+        if isinstance(q, dict)
+    }
+    windows = {}
+    for qid, q in quests.items():
+        ids = []
+        collect_item_ids(q.get("objectives") if isinstance(q, dict) else [], ids)
+        own = [
+            tiers[i]
+            for i in ids
+            if isinstance(tiers.get(i), (int, float))
+            and not isinstance(tiers.get(i), bool)
+        ]
+        windows[qid] = max(own) if own else None
+    # Inherit only where there is no own window; a cycle simply never inherits.
+    for _ in range(len(quests) + 1):
+        changed = False
+        for qid, parents in refs.items():
+            if windows.get(qid) is not None:
+                continue
+            inherited = [
+                windows[p]
+                for p in parents
+                if isinstance(windows.get(p), (int, float))
+                and not isinstance(windows.get(p), bool)
+            ]
+            if inherited:
+                windows[qid] = max(inherited)
+                changed = True
+        if not changed:
+            break
+    return windows
+
+
+def _item_id(value):
+    """Item ID from either a plain string or an {"id": ...} item object."""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict) and isinstance(value.get("id"), str):
+        return value["id"]
+    return None
 
 
 def is_capability(item_id):
@@ -269,8 +539,55 @@ def schema_vocabulary(schema, kind):
     return allowed
 
 
+def check_chapters(chapters):
+    """Structure checks for chapter files (they are not part of quest loops)."""
+    defaults, by_order = [], {}
+    for cid, c in chapters.items():
+        if not isinstance(c, dict):
+            err(cid, "chapter file is not a JSON object")
+            continue
+        name = c.get("name")
+        if not isinstance(name, str) or not name.strip():
+            err(cid, "missing or empty name")
+        icon = c.get("icon")
+        if not (
+            (isinstance(icon, str) and icon.strip())
+            or (
+                isinstance(icon, dict)
+                and isinstance(icon.get("item") or icon.get("texture"), str)
+                and (icon.get("item") or icon.get("texture")).strip()
+            )
+        ):
+            err(cid, "missing icon (item-ID string or {item|texture} object)")
+        order = c.get("order")
+        if order is not None and (
+            not isinstance(order, int) or isinstance(order, bool)
+        ):
+            err(cid, "order must be an integer")
+        elif isinstance(order, int):
+            by_order.setdefault(order, []).append(cid)
+        if c.get("default_chapter") is True:
+            defaults.append(cid)
+    if len(defaults) > 1:
+        err(
+            "(book)",
+            "more than one default_chapter chapter: %s" % ", ".join(defaults),
+        )
+    for order, ids in sorted(by_order.items()):
+        if len(ids) > 1:
+            warn(
+                "(book)",
+                "chapters %s share order %d - tab order is ambiguous"
+                % (", ".join(ids), order),
+            )
+
+
 def check_structure(quests, chapters, schema=None):
+    check_chapters(chapters)
     for qid, q in quests.items():
+        if not isinstance(q, dict):
+            err(qid, "quest file is not a JSON object")
+            continue
         if not isinstance(q.get("title"), str) or not q["title"].strip():
             err(qid, "missing or empty title")
         d = q.get("description")
@@ -300,29 +617,36 @@ def check_structure(quests, chapters, schema=None):
         if ch_id not in chapters:
             err(qid, "chapter %r has no chapter file" % ch)
 
-        for r in q.get("prerequisites", q.get("requirements", [])) or []:
+        prereqs = q.get("prerequisites", q.get("requirements", []))
+        if not isinstance(prereqs, list):
+            err(qid, "prerequisites must be a list")
+            prereqs = []
+        for i, r in enumerate(prereqs):
+            label = "prerequisite[%d]" % i
             if not isinstance(r, dict):
-                err(qid, "prerequisite is not an object: %r" % (r,))
+                err(qid, "%s is not an object: %r" % (label, r))
                 continue
-            rt = norm_type(r.get("type", ""))
-            if rt != "questlog:quest_complete":
-                if "type" not in r:
-                    err(qid, "prerequisite object without type")
-                continue
-            target = r.get("quest")
-            if not target:
-                err(qid, "quest_complete prerequisite without quest field")
-            elif target not in quests:
-                err(qid, "prerequisite references unknown quest %r" % target)
+            check_objective(qid, r, label, quests, schema)
 
         objs = q.get("objectives", [])
+        if not isinstance(objs, list):
+            err(qid, "objectives must be a list")
+            objs = []
         if not objs:
             warn(qid, "no objectives - completes instantly (OK only for lore quests)")
         for i, o in enumerate(objs):
             check_objective(qid, o, "[%d]" % i, quests, schema)
-        for f in q.get("failures", []) or []:
-            check_objective(qid, f, "failure", quests, schema)
-        for i, r in enumerate(q.get("rewards", []) or []):
+        failures = q.get("failures", [])
+        if not isinstance(failures, list):
+            err(qid, "failures must be a list")
+            failures = []
+        for i, f in enumerate(failures):
+            check_objective(qid, f, "failure[%d]" % i, quests, schema)
+        rewards = q.get("rewards", [])
+        if not isinstance(rewards, list):
+            err(qid, "rewards must be a list")
+            rewards = []
+        for i, r in enumerate(rewards):
             check_reward(qid, r, "[%d]" % i, schema)
 
     # Optional plan-progress key (`status`: planned/written/validated/tested).
@@ -341,49 +665,46 @@ def check_structure(quests, chapters, schema=None):
     # per-chapter sort_order duplicates
     by_ch = {}
     for qid, q in quests.items():
-        by_ch.setdefault(chapter_id(q), []).append(qid)
+        by_ch.setdefault(chapter_id(q) if isinstance(q, dict) else "questlog:main", []).append(qid)
     for ch, members in by_ch.items():
-        orders = [quests[m].get("sort_order", 0) for m in members]
+        orders = [_sort_order(quests[m]) for m in members]
+        orders = [o for o in orders if o is not None]
         if len(orders) != len(set(orders)):
             warn(ch, "duplicate sort_order values in chapter")
 
-    # Book-level reachability. A quest is an entry if no prerequisite is a
-    # known quest; everything reachable from the entries (following
-    # quest_complete chains across chapters) is fine. A chapter entered
-    # entirely through another chapter's milestone chain is legitimate -
-    # chapters are organizational, and the skill explicitly endorses
-    # cross-chapter quest_complete chaining - so only quests reachable from
-    # NO entry are an error (cycle or bad prerequisite).
-    def has_quest_req(q):
-        return any(
-            isinstance(r, dict) and r.get("quest") in quests
-            for r in q.get("prerequisites", q.get("requirements", [])) or []
-        )
-
-    entries = [qid for qid, q in quests.items() if not has_quest_req(q)]
-    reachable = set()
-    stack = list(entries)
-    while stack:
-        cur = stack.pop()
-        if cur in reachable:
-            continue
-        reachable.add(cur)
-        for other, oq in quests.items():
-            if other not in reachable and any(
-                isinstance(r, dict) and r.get("quest") == cur
-                for r in oq.get("prerequisites", oq.get("requirements", [])) or []
-            ):
-                stack.append(other)
+    # Book-level reachability. A quest is an entry if all of its prerequisites
+    # are already satisfied (top-level prerequisites are an AND). Follow the
+    # fixed point across quest_complete chains under AND/OR/NOT semantics.
+    # Chapters are organizational, so only quests that can never trigger are
+    # errors; a chapter entered through another chapter's chain is legitimate.
+    reachable = compute_reachability(quests)
     dead = set(quests) - reachable
     if dead:
+        cycles = find_prereq_cycles(quests, dead)
+        in_cycle = {qid for cycle in cycles for qid in cycle[:-1]}
+        for cycle in cycles:
+            err(
+                "(book)",
+                "prerequisite cycle: %s (these quests can never trigger)"
+                % " -> ".join(cycle),
+            )
+        dependent = dead - in_cycle
+        if dependent:
+            err(
+                "(book)",
+                "unreachable quests (depend on a quest that can never trigger): %s"
+                % ", ".join(sorted(dependent)),
+            )
+
+
+def check_objective(qid, o, label, quests, schema=None, depth=0):
+    if depth > MAX_OBJECTIVE_DEPTH:
         err(
-            "(book)",
-            "unreachable quests (cycle or bad prerequisite): %s"
-            % ", ".join(sorted(dead)),
+            qid,
+            "objective %s nests deeper than %d levels"
+            % (label, MAX_OBJECTIVE_DEPTH),
         )
-
-
-def check_objective(qid, o, label, quests, schema=None):
+        return
     if not isinstance(o, dict) or "type" not in o:
         err(qid, "objective %s without type" % label)
         return
@@ -410,10 +731,27 @@ def check_objective(qid, o, label, quests, schema=None):
         target = o.get("quest")
         if target and target not in quests:
             err(qid, "objective %s references unknown quest %r" % (label, target))
-    if base in ("and", "or") and not o.get("objectives"):
-        err(qid, "objective %s (%s) has empty objectives list" % (label, base))
-    if base == "not" and "objective" not in o:
-        err(qid, "objective %s (not) missing child objective" % label)
+    if base in ("and", "or"):
+        children = _objective_children(o)
+        if not children:
+            err(qid, "objective %s (%s) has empty objectives list" % (label, base))
+        for key, i, child in children:
+            check_objective(
+                qid,
+                child,
+                "%s.%s[%d]" % (label, key, i),
+                quests,
+                schema,
+                depth + 1,
+            )
+    if base == "not":
+        child = o.get("objective")
+        if not isinstance(child, dict):
+            err(qid, "objective %s (not) missing child objective" % label)
+        else:
+            check_objective(
+                qid, child, "%s.objective" % label, quests, schema, depth + 1
+            )
     allowed = schema_vocabulary(schema, "objective")
     if allowed:
         for k in o:
@@ -458,7 +796,9 @@ def check_reward(qid, r, label, schema=None):
                     % (label, base, k, (schema or {}).get("version") or "jar"),
                 )
     if base == "random":
-        entries = r.get("entries") or []
+        entries = r.get("entries")
+        if not isinstance(entries, list):
+            entries = []
         if not entries:
             err(qid, "reward %s (random) has no entries" % label)
         for j, e in enumerate(entries):
@@ -475,7 +815,13 @@ def check_reward(qid, r, label, schema=None):
         empty = r.get("empty_weight", 0)
         if isinstance(empty, (int, float)) and empty > 0:
             heaviest = max(
-                (e.get("weight", 1) for e in entries if isinstance(e, dict)), default=0
+                (
+                    e.get("weight", 1)
+                    for e in entries
+                    if isinstance(e, dict)
+                    and isinstance(e.get("weight", 1), (int, float))
+                ),
+                default=0,
             )
             if empty >= heaviest:
                 warn(
@@ -483,14 +829,14 @@ def check_reward(qid, r, label, schema=None):
                     "random reward %s: empty_weight >= heaviest entry - "
                     "nothing may be the most likely outcome" % label,
                 )
-    if base == "choice" and not r.get("choices"):
+    if base == "choice" and not isinstance(r.get("choices"), list):
         err(qid, "reward %s (choice) has no choices" % label)
 
 
 def check_packwiz(quests, graph, target):
     """Packwiz-aware checks; only runs when the graph carries a `packwiz` section."""
-    pw = graph.get("packwiz") if graph else None
-    if not pw:
+    pw = graph.get("packwiz") if isinstance(graph, dict) else None
+    if not isinstance(pw, dict) or not pw:
         return
     unresolved = pw.get("unresolved") or []
     if unresolved:
@@ -521,9 +867,11 @@ def check_packwiz(quests, graph, target):
 
     # namespace -> (side, optional) via the annotated mod entries
     ns_info = {}
-    for m in graph.get("mods") or []:
+    for m in _as_list(graph.get("mods")):
+        if not isinstance(m, dict):
+            continue
         info = m.get("packwiz")
-        if info and m.get("id"):
+        if isinstance(info, dict) and m.get("id"):
             ns_info[str(m["id"]).lower()] = (m.get("name") or m["id"], info)
     for qid, q in quests.items():
         ids = []
@@ -573,64 +921,140 @@ def vanilla_coverage(items):
     return "full" if all(s in items for s in sentinels) else "partial"
 
 
+def iter_item_rewards(reward, label, depth=0):
+    """Yield (item_id, label) for every item reward nested in a reward tree.
+
+    Handles `questlog:item` (string or `{"id": ...}` object), `choice`
+    (`choices` or `rewards`) and `random` (`entries[].reward` /
+    `entries[].rewards`). Labels carry the nesting path for audit messages.
+    """
+    if not isinstance(reward, dict) or depth > 16:
+        return
+    base = norm_type(reward.get("type", "questlog:item")).split(":", 1)[-1]
+    if base == "item":
+        item_id = _item_id(reward.get("item"))
+        if item_id:
+            yield item_id, label
+    elif base == "choice":
+        for key in ("choices", "rewards"):
+            children = reward.get(key)
+            if not isinstance(children, list):
+                continue
+            for j, child in enumerate(children):
+                yield from iter_item_rewards(
+                    child, "%s.%s[%d]" % (label, key, j), depth + 1
+                )
+    elif base == "random":
+        entries = reward.get("entries")
+        if not isinstance(entries, list):
+            return
+        for j, entry in enumerate(entries):
+            if not isinstance(entry, dict):
+                continue
+            child = entry.get("reward")
+            if isinstance(child, dict):
+                yield from iter_item_rewards(
+                    child, "%s.entries[%d].reward" % (label, j), depth + 1
+                )
+            children = entry.get("rewards")
+            if isinstance(children, list):
+                for k, child in enumerate(children):
+                    yield from iter_item_rewards(
+                        child,
+                        "%s.entries[%d].rewards[%d]" % (label, j, k),
+                        depth + 1,
+                    )
+
+
 def reward_audit(quests, graph, default_chapter=None):
     noted = {}  # one-shot notes (vanilla coverage) shared across quests
     items = set()
-    for ns, lst in (graph.get("items") or {}).items():
-        items.update(lst)
-    tiers = graph.get("tiers") or {}
-    palettes = graph.get("palettes") or {}
+    graph_items = graph.get("items")
+    if isinstance(graph_items, dict):
+        for _ns, lst in graph_items.items():
+            items.update(_as_list(lst))
+    tiers = graph.get("tiers") if isinstance(graph.get("tiers"), dict) else {}
+    palettes = graph.get("palettes") if isinstance(graph.get("palettes"), dict) else {}
+    loot = (
+        graph.get("obtainable_from_loot")
+        if isinstance(graph.get("obtainable_from_loot"), dict)
+        else {}
+    )
+    windows = compute_tier_windows(quests, tiers)
+    depths = compute_depths(quests)
 
-    for qid, q in sorted(
-        quests.items(),
-        key=lambda kv: (kv[1].get("chapter", ""), kv[1].get("sort_order", 0)),
-    ):
-        obj_ns = {
-            (o.get("item", "").split(":", 1)[0]).lstrip("#")
-            for o in q.get("objectives", [])
-            if isinstance(o.get("item"), str)
-        }
-        for r in q.get("rewards", []) or []:
-            it = r.get("item")
-            if norm_type(r.get("type", "questlog:item")) != "questlog:item":
-                continue
-            if not isinstance(it, str):
-                continue
-            ns = it.split(":", 1)[0]
-            if items and it not in items:
-                if ns == "minecraft" and vanilla_coverage(items) == "partial":
-                    if not noted.get("vanilla"):
-                        noted["vanilla"] = True
-                        warn(
-                            "(graph)",
-                            "vanilla coverage incomplete (graph built without "
-                            "--vanilla-dir) - minecraft: reward IDs are not "
-                            "verified against the inventory",
-                        )
-                else:
-                    warn(qid, "reward item %r not found in scanned inventory" % it)
-            if is_junk(it):
-                warn(qid, "reward %r matches the junk blacklist" % it)
-            if obj_ns and ns not in obj_ns:
-                warn(
-                    qid,
-                    "reward %r namespace %s does not match objective namespaces %s"
-                    % (it, ns, sorted(obj_ns)),
-                )
-            if tiers:
-                t = tiers.get(it)
-                if t is None:
-                    # uncraftable via the recipe graph - is it at least a loot drop?
-                    loot_sources = (graph.get("obtainable_from_loot") or {}).get(it)
-                    if loot_sources:
-                        pass  # legitimately loot-only (boss drops, chest uniques)
-                    elif ns == "minecraft" and vanilla_coverage(items) == "partial":
-                        pass  # vanilla data not scanned - tier unknown, not suspicious
+    def audit_key(kv):
+        q = kv[1]
+        chapter = q.get("chapter", "") if isinstance(q, dict) else ""
+        return (str(chapter), _sort_order(q))
+
+    for qid, q in sorted(quests.items(), key=audit_key):
+        if not isinstance(q, dict):
+            continue
+        obj_ns = set()
+        for o in _as_list(q.get("objectives")):
+            if isinstance(o, dict) and isinstance(o.get("item"), str):
+                obj_ns.add(o["item"].split(":", 1)[0].lstrip("#"))
+        window = windows.get(qid)
+        depth = depths.get(qid, 0)
+        for i, reward in enumerate(_as_list(q.get("rewards"))):
+            for it, label in iter_item_rewards(reward, "[%d]" % i):
+                ns = it.split(":", 1)[0]
+                if items and it not in items:
+                    if ns == "minecraft" and vanilla_coverage(items) == "partial":
+                        if not noted.get("vanilla"):
+                            noted["vanilla"] = True
+                            warn(
+                                "(graph)",
+                                "vanilla coverage incomplete (graph built without "
+                                "--vanilla-dir) - minecraft: reward IDs are not "
+                                "verified against the inventory",
+                            )
                     else:
                         warn(
                             qid,
-                            "reward %r has no recipe-graph tier and no loot "
-                            "source - how does the player obtain it?" % it,
+                            "reward %s item %r not found in scanned inventory"
+                            % (label, it),
+                        )
+                if is_junk(it):
+                    warn(
+                        qid,
+                        "reward %s item %r matches the junk blacklist" % (label, it),
+                    )
+                if obj_ns and ns not in obj_ns:
+                    warn(
+                        qid,
+                        "reward %s item %r namespace %s does not match objective "
+                        "namespaces %s" % (label, it, ns, sorted(obj_ns)),
+                    )
+                if tiers:
+                    t = tiers.get(it)
+                    if t is None:
+                        # uncraftable via the recipe graph - is it at least a loot drop?
+                        loot_sources = loot.get(it)
+                        if loot_sources:
+                            pass  # legitimately loot-only (boss drops, chest uniques)
+                        elif ns == "minecraft" and vanilla_coverage(items) == "partial":
+                            pass  # vanilla data not scanned - tier unknown, not suspicious
+                        else:
+                            warn(
+                                qid,
+                                "reward %s item %r has no recipe-graph tier and no "
+                                "loot source - how does the player obtain it?"
+                                % (label, it),
+                            )
+                    elif (
+                        isinstance(t, (int, float))
+                        and not isinstance(t, bool)
+                        and isinstance(window, (int, float))
+                        and not isinstance(window, bool)
+                        and t >= window + TIER_WINDOW_SLACK
+                    ):
+                        warn(
+                            qid,
+                            "reward %s item %r tier %s is above the reachable tier "
+                            "window %s (depth %d, slack %d)"
+                            % (label, it, t, window, depth, TIER_WINDOW_SLACK),
                         )
 
     # interleave share per chapter (capability vs. non-capability item rewards)
@@ -641,19 +1065,27 @@ def reward_audit(quests, graph, default_chapter=None):
     if palettes:
         by_ch = {}
         for qid, q in quests.items():
-            by_ch.setdefault(chapter_id(q), []).append(qid)
+            by_ch.setdefault(
+                chapter_id(q) if isinstance(q, dict) else "questlog:main", []
+            ).append(qid)
         for ch, members in by_ch.items():
             if ch == default_chapter:
                 continue
             caps, total, non_vanilla = 0, 0, 0
             for m in members:
-                for r in quests[m].get("rewards", []) or []:
-                    if norm_type(r.get("type", "")) == "questlog:item" and isinstance(
-                        r.get("item"), str
-                    ):
+                q = quests[m]
+                if not isinstance(q, dict):
+                    continue
+                for r in _as_list(q.get("rewards")):
+                    if not isinstance(r, dict):
+                        continue
+                    if norm_type(r.get("type", "")) == "questlog:item":
+                        item_id = _item_id(r.get("item"))
+                        if not item_id:
+                            continue
                         total += 1
-                        caps += 1 if is_capability(r["item"]) else 0
-                        if not r["item"].startswith("minecraft:"):
+                        caps += 1 if is_capability(item_id) else 0
+                        if not item_id.startswith("minecraft:"):
                             non_vanilla += 1
             if total >= 4 and non_vanilla:
                 share = caps / total
@@ -667,16 +1099,19 @@ def reward_audit(quests, graph, default_chapter=None):
 
 
 def collect_item_ids(node, out):
-    """Recursively gather every item-ID string found under an `item` key."""
+    """Recursively gather every item ID under an `item` key.
+
+    Accepts both the plain `"item": "ns:id"` form and the item-object form
+    `"item": {"id": "ns:id", "components": ...}` used for enchanted rewards.
+    """
     if isinstance(node, dict):
         for k, v in node.items():
-            if (
-                k == "item"
-                and isinstance(v, str)
-                and ":" in v
-                and not v.startswith("#")
-            ):
-                out.append(v)
+            if k == "item":
+                item_id = _item_id(v)
+                if item_id and ":" in item_id and not item_id.startswith("#"):
+                    out.append(item_id)
+                if isinstance(v, dict):
+                    collect_item_ids(v, out)
             else:
                 collect_item_ids(v, out)
     elif isinstance(node, list):
@@ -690,15 +1125,15 @@ def check_ids(paths, graph):
     Returns exit code: 1 if any ID is unknown, else 0.
     """
     items = set()
-    if graph is None:
+    if not isinstance(graph, dict):
         print(
             "error: quest_graph.json could not be loaded - cannot check IDs "
             "against the pack inventory",
             file=sys.stderr,
         )
         return 2
-    for ns, lst in (graph.get("items") or {}).items():
-        items.update(lst)
+    for _ns, lst in (graph.get("items") or {}).items():
+        items.update(_as_list(lst))
     partial_vanilla = vanilla_coverage(items) == "partial"
     if partial_vanilla:
         print(
@@ -771,6 +1206,9 @@ def main():
         try:
             with open(args.graph, encoding="utf-8") as fh:
                 graph = json.load(fh)
+            if not isinstance(graph, dict):
+                warn("(graph)", "%s is not a JSON object" % args.graph)
+                graph = None
         except Exception as e:
             warn("(graph)", "could not load %s: %s" % (args.graph, e))
     elif args.check_ids:
