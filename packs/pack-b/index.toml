@@ -2094,7 +2094,7 @@ hash = "ffdada207fe73265e0dd9ff49020baf879361a365b5f15ac32c8a7a94ecffe16"
 
 [[files]]
 file = "config/serilum/starterstructure/schematics/brokenbot.nbt"
-hash = "0b8e42ebf0d4895f93aa3983c2617a32d332c79353e3847a22d763ad43659b43"
+hash = "6aaef155211313058553c66e3415c620fedd272e60c0c916d6990cabb2b6f0d4"
 
 [[files]]
 file = "config/simpleradio-client.toml"
@@ -2924,6 +2924,11 @@ hash = "cee812e4fd2739fadae28e5d697c17b625da1ffcf943f4de7616f1cf596a31ff"
 metafile = true
 
 [[files]]
+file = "mods/controlify.pw.toml"
+hash = "e753411e53ae58f46754b5ef60e70af81a9ec6b5e31f99c47777cc59fbbc5fe4"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
 metafile = true
@@ -3516,6 +3521,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
