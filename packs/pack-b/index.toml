@@ -93,10 +93,6 @@ file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
 [[files]]
-file = "config/almostunified/debug.json"
-hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
-
-[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
@@ -1143,10 +1139,6 @@ hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
 [[files]]
 file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
-
-[[files]]
-file = "config/fancymenu/user_variables.db"
-hash = "d6f723aad7cff009c647d7cf3defa6e9128f7bd8c519153fd6afd7632e796038"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -2537,10 +2529,6 @@ file = "config/zfastnoise.mixin.properties"
 hash = "323be97f22e0b02458a4df8cb3222528e61f064de9e7803c69a3dcf9aa6ef64c"
 
 [[files]]
-file = "datapacks/CreateRubberworks_Compat_v8.zip"
-hash = "27175a008709a006ec10ac0b2b8f9dbc5510d216b4ec24ee9e27bffa89e0f7d4"
-
-[[files]]
 file = "datapacks/craftablenametag-1.21.1-0.1.jar"
 hash = "5df432a3d8fa77f1f18d29c3507b70f5daf9860e041875907f0d78ff551b83fe"
 
@@ -2549,20 +2537,12 @@ file = "datapacks/saddle-crafting-backport-v1.0.1.jar"
 hash = "4b7e2ae7228e21f02d9ccb06f765c89d7da85db80726a3419d0820fd745cd86d"
 
 [[files]]
-file = "datapacks/shvairPressure.zip"
-hash = "6a548c932c0a061eb1a1744eb41a440ca55de27cf317ba763008d7570d1e9b0f"
-
-[[files]]
 file = "datapacks/shvairPressure/data/shvair_pressure/dimension_physics/overworld.json"
 hash = "aa48b27686ddd58d42f3a60fc9a23a4c5826c9a03226f0c04fd362aa225c6c2e"
 
 [[files]]
 file = "datapacks/shvairPressure/pack.mcmeta"
 hash = "4a4ce1e5f8332e98238b01f79a376b5c5c869fca113130085acf26441b6c4ef9"
-
-[[files]]
-file = "datapacks/sturdy_leaves.zip"
-hash = "de08db2e23d6b43823a4fe465f97a1e1e7ac1be16e99168a9cae993f40b13ea5"
 
 [[files]]
 file = "datapacks/sturdy_leaves/data/sturdy_leaves/physics_block_properties/leaves.json"
@@ -4250,27 +4230,3 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
-
-[[files]]
-file = "resourcepacks/Create LootR Chest.zip"
-hash = "04bfc424629cbbeeb0d2cfa88cfee388da893b84f55906aba2e8f8136368941c"
-
-[[files]]
-file = "resourcepacks/Create Style Interface 1.21 - v0.3.zip"
-hash = "fa8404b91545f33b8b1e0ad9c91b19c5e42d4ecfc93769f2e2d4b3f6dd656eb9"
-
-[[files]]
-file = "resourcepacks/CreateSophBackpacks.zip"
-hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
-
-[[files]]
-file = "resourcepacks/CreateSophiStorage.zip"
-hash = "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580"
-
-[[files]]
-file = "resourcepacks/JustExpressions_v1.2.1.zip"
-hash = "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5"
-
-[[files]]
-file = "resourcepacks/create-trash-cans-1.2.zip"
-hash = "532a8e930427821d506435a54e1a606c08d0ff8fdcc9ca016801cb2b0db7af59"
