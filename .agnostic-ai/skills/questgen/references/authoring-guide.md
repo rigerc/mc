@@ -390,43 +390,83 @@ See rewards.md for the schema and math. Design rules:
 ### Presenting the plan (HTML preview)
 
 For sign-off (step 5) and visual review (step 8), render a self-contained HTML
-page with the bundled renderer:
+page with the bundled renderer. A plan dir and a book render the same way:
 
 ```bash
-python3 <skill>/scripts/render_book.py plan.json [-o plan.html] [--graph quest_graph.json]
+python3 <skill>/scripts/render_book.py <plan-dir> [-o out.html] [--graph quest_graph.json]
 python3 <skill>/scripts/render_book.py <config-dir> [-o book_preview.html] [--graph quest_graph.json]
 ```
 
 `--graph` enables display names and flags unknown item IDs (warnings only;
 `validate.py` is authoritative). Vanilla item icons load lazily from
 minecraft.wiki by default and fall back to initials when offline; pass
-`--no-online-icons` for a fully offline page.
+`--no-online-icons` for a fully offline page. For a plan dir under
+`quests/plans/<pack>/` the default output is
+`quests/.work/<pack>/plan_preview.html` (never inside the committed plan dir).
 
-**Plan JSON schema** (input for plan mode) — one entry per quest, mirroring the
-step-5 sign-off line:
+**Plan dir** (input for plan mode) — the plan is *real Questlog JSON*, the same
+files and schema as the live book, so promoting an approved plan is a copy into
+`<pack>/config/questlog/` with no translation. File paths are the IDs:
+
+```
+quests/plans/<pack>/
+  chapters/<chapter>.json          # questlog:<chapter>
+  quests/<chapter>/<quest>.json    # questlog:<chapter>/<quest>
+```
+
+`quests/plans/<pack>/chapters/main.json`:
 
 ```json
 {
-  "pack_name": "My Pack",
-  "chapters": [
-    { "id": "create", "name": "Create", "icon": "create:cogwheel", "order": 10,
-      "quests": [
-        { "id": "create/entry", "title": "Andesite Age", "sort_order": 10,
-          "objectives": ["item_obtain create:andesite_alloy x10"],
-          "rewards": ["item create:cogwheel x4", "xp 50"],
-          "prereqs": ["main/iron_age"],
-          "notes": "One-line design note (shown as description)." }
-      ]
-    }
-  ]
+  "name": "First Steps",
+  "icon": { "item": "minecraft:compass" },
+  "order": 0,
+  "default_chapter": true,
+  "status": "written"
 }
 ```
 
-Objectives/rewards accept compact strings (`item_obtain <id> xN`, `item <id> xN`,
-`xp <n>`, `command /...`) or full Questlog objective/reward objects. Prereqs
-accept quest IDs (treated as `quest_complete`) or full prerequisite objects.
-Keep the plan JSON on disk — it is the source of truth for bulk writes and
-phase-2 resumption.
+`quests/plans/<pack>/quests/main/get_wood.json` (the step-5 sign-off line is
+just title + objective + headline reward + sort_order + prereqs read off this
+file):
+
+```json
+{
+  "title": "Get Wood",
+  "description": "Every factory starts with a log. Punch a few trees, then craft an axe so the next ones are faster.",
+  "icon": "minecraft:oak_log",
+  "chapter": "main",
+  "sort_order": 10,
+  "prerequisites": [],
+  "objectives": [
+    { "type": "questlog:item_obtain", "item": "#minecraft:logs", "required_amount": 16 }
+  ],
+  "rewards": [
+    { "type": "questlog:item", "item": "minecraft:wooden_axe", "count": 1 }
+  ],
+  "status": "planned"
+}
+```
+
+The optional `status` key is plan metadata, not game data: `planned` ->
+`written` -> `validated` -> `tested`. The game ignores unknown keys, the
+renderer shows it as a color-coded badge on every quest card/table row and in
+the chapter header (and as per-status counts in the page header), and
+`validate.py` warns — never errors — on values outside that set. Keep the plan
+dir on disk: it is the source of truth for bulk writes and phase-2 resumption,
+and deviations stay diffable against the sign-off copy.
+
+Validate and preview the plan dir directly (no separate plan schema, no
+translation step):
+
+```bash
+python3 <skill>/scripts/validate.py <plan-dir> quest_graph.json
+python3 <skill>/scripts/render_book.py <plan-dir> -o quests/.work/<pack>/plan_preview.html
+```
+
+The old one-file custom plan JSON (`pack_name` + `chapters[].quests[]` with
+compact strings like `item_obtain create:andesite_alloy x10`) is deprecated and
+kept read-only so an old local file still previews.
 
 ## 9. Full quality checklist
 

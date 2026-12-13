@@ -5,14 +5,30 @@ Used for workflow step 5 (plan sign-off) and step 8 (visual review before
 /ql reload). Stdlib-only, no server, no mod required.
 
 Usage:
-    python3 render_book.py <plan.json> [-o out.html] [--graph quest_graph.json]
+    python3 render_book.py <plan-dir> [-o out.html] [--graph quest_graph.json]
     python3 render_book.py <instance-or-config-dir> [-o out.html] [--graph quest_graph.json]
+    python3 render_book.py <legacy-plan.json> [-o out.html]   # deprecated
 
 Modes:
-  plan.json  - draft plan (chapters with quest one-liners) for sign-off.
-  directory  - real config/questlog/ book (reads chapters/*.json, quests/**/*.json).
+  plan dir   - a draft plan committed as real Questlog JSON:
+               <dir>/chapters/*.json + <dir>/quests/**/*.json (e.g.
+               quests/plans/<pack>/). Rendered exactly like a book, plus the
+               optional per-file "status" key (planned -> written -> validated
+               -> tested) as a badge on every quest and chapter.
+  book dir   - a real config/questlog/ book (same files, same rendering).
+  plan.json  - DEPRECATED custom one-file plan schema (top-level "chapters"
+               list whose entries carry a "quests" list). Read-only leftover
+               support so an old local file still previews; new plans use the
+               plan dir above.
 
-Output defaults: plan.json -> plan.html beside it; book -> <questlog>/book_preview.html.
+A plan dir is recognised by its path (under quests/plans/) or as a directory
+that holds chapters/ and/or quests/ but is not a config/questlog book. A single
+real quest or chapter JSON is not a plan; pass its directory.
+
+Output defaults: plan dir under quests/plans/<pack>/ ->
+quests/.work/<pack>/plan_preview.html (never inside the committed plan dir);
+other plan dir -> <dir>/plan_preview.html; book -> <questlog>/book_preview.html;
+legacy plan.json -> plan.html beside it.
 Exit 0 on success, 2 on usage error.
 """
 from __future__ import annotations
@@ -34,15 +50,11 @@ except Exception:  # pragma: no cover
 
     def find_questlog_dir(target):
         p = Path(target)
-        if (p / "quests").is_dir():
+        for cand in (p, p / "config", p / "minecraft" / "config", p / ".minecraft" / "config"):
+            if (cand / "questlog").is_dir():
+                return cand / "questlog"
+        if p.is_dir() and ((p / "quests").is_dir() or (p / "chapters").is_dir()):
             return p
-        if (p / "config" / "questlog" / "quests").is_dir():
-            return p / "config" / "questlog"
-        if (p / "questlog" / "quests").is_dir():
-            return p / "questlog"
-        mc = p / "minecraft"
-        if (mc / "config" / "questlog" / "quests").is_dir():
-            return mc / "config" / "questlog"
         return None
 
     def load_book(qdir):
@@ -315,6 +327,11 @@ OBJ_TYPES = {
 }
 
 def parse_compact_objective(s):
+    """DEPRECATED: compact objective string from the legacy custom plan schema.
+
+    Only reachable from `normalize_plan()` and from string objectives left in an
+    old plan file. New plans use real Questlog objective objects.
+    """
     if isinstance(s, dict):
         return s
     if not isinstance(s, str):
@@ -376,6 +393,7 @@ def parse_compact_objective(s):
 
 
 def parse_compact_reward(s):
+    """DEPRECATED: compact reward string from the legacy custom plan schema."""
     if isinstance(s, dict):
         return s
     if not isinstance(s, str):
@@ -418,6 +436,7 @@ def parse_compact_reward(s):
 
 
 def parse_prereq(p):
+    """DEPRECATED: prereq from the legacy custom plan schema (ID string or object)."""
     if isinstance(p, dict):
         return p
     if not isinstance(p, str):
@@ -481,6 +500,12 @@ def normalize_book(qdir):
 
 
 def normalize_plan(plan_path):
+    """DEPRECATED: read the legacy custom one-file plan schema.
+
+    Kept read-only so an old local plan.json still previews. New plans are a
+    real Questlog-shaped directory (chapters/*.json + quests/**/*.json) and go
+    through normalize_book() like a live book.
+    """
     data = json.loads(Path(plan_path).read_text(encoding="utf-8"))
     pack_name = data.get("pack_name") or Path(plan_path).stem
     chapters = {}
@@ -494,6 +519,7 @@ def normalize_plan(plan_path):
             "order": ch.get("order", 0),
             "default_chapter": ch.get("default_chapter", False),
             "hidden": ch.get("hidden", False),
+            "status": ch.get("status"),
         }
         for q in ch.get("quests") or []:
             qidv = qid(q.get("id") or (short_id(cid) + "/" + re.sub(r'[^a-z0-9]+', '_', (q.get("title") or "quest").lower()).strip('_')))
@@ -518,6 +544,7 @@ def normalize_plan(plan_path):
                 "repeatable": q.get("repeatable", False),
                 "global": q.get("global", False),
                 "include_in_main": q.get("include_in_main", False),
+                "status": q.get("status"),
                 "_plan": True,
             }
     return pack_name, chapters, quests, broken
@@ -683,6 +710,31 @@ def badge(text, kind=""):
     return '<span class="badge %s">%s</span>' % (esc(kind), esc(text))
 
 
+# Optional plan-progress key on real quest/chapter files: planned -> written ->
+# validated -> tested. The game ignores unknown keys; this preview surfaces them.
+STATUS_ORDER = ("planned", "written", "validated", "tested")
+STATUS_CLASS = {"planned": "muted", "written": "warn", "validated": "good", "tested": "strong"}
+
+
+def status_of(obj):
+    """Return the normalized `status` value of a quest/chapter, or None."""
+    if not isinstance(obj, dict):
+        return None
+    s = obj.get("status")
+    if not isinstance(s, str):
+        return None
+    s = s.strip().lower()
+    return s or None
+
+
+def status_badge(obj):
+    """Badge HTML for the optional `status` key; "" when absent."""
+    s = status_of(obj)
+    if not s:
+        return ""
+    return badge(s, STATUS_CLASS.get(s, "muted"))
+
+
 def render_reward(r, graph):
     # handle choice/random with structure
     if isinstance(r, dict):
@@ -740,6 +792,8 @@ def render_quest_card(qid, q, graph, known_items, online_icons, prereqs, depth, 
 
     badges = []
     if broken: badges.append(badge("BROKEN", "bad"))
+    sb = status_badge(q)
+    if sb: badges.append(sb)
     if q.get("hidden"): badges.append(badge("hidden", "muted"))
     if q.get("repeatable"): badges.append(badge("repeatable", "good"))
     if q.get("global"): badges.append(badge("global", "warn"))
@@ -850,12 +904,13 @@ def render_table_row(qid, q, graph, prereqs, depth, cycles, all_quests):
     if qid in cycles: flags.append("CYCLE")
     indent = "&nbsp;&nbsp;" * min(d, 8)
     mark = "↳ " if d > 0 else ""
-    return '<tr class="%s"><td class="num">%s</td><td class="t-title"><a href="#%s">%s%s%s</a> <span class="muted">%s</span></td><td>%s</td><td>%s</td><td class="muted">%s</td></tr>' % (
+    return '<tr class="%s"><td class="num">%s</td><td class="t-title"><a href="#%s">%s%s%s</a> <span class="muted">%s</span>%s</td><td>%s</td><td>%s</td><td class="muted">%s</td></tr>' % (
         "broken" if q.get("broken") else ("cycle" if qid in cycles else ""),
         esc(str(q.get("sort_order", 0))),
         esc(anchor(qid)),
         indent, esc(mark), esc(title),
         esc(" ".join("[%s]"%f for f in flags)),
+        status_badge(q),
         esc(obj_s), esc(rew_s), esc(pre),
     )
 
@@ -912,6 +967,7 @@ td.num{width:52px;color:var(--muted)}
 .badge.bad{background:#fde9e6;color:#a33a2f;border-color:#f0c9c3}
 .badge.warn{background:#fbf0d8;color:#8a5a12;border-color:#ecdba8}
 .badge.muted{background:#f4eee0}
+.badge.strong{background:#d6e9d6;color:#1d512f;border-color:#a8c9a8;font-weight:700}
 .desc{margin:10px 0 4px;line-height:1.5;font-size:14px}
 .unknown-ids{margin:8px 0;padding:8px 10px;background:#fde9e6;border:1px solid #f0c9c3;border-radius:8px;color:#8a2f24;font-size:13px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
@@ -1011,6 +1067,11 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
     total_q = len([q for q in quests.keys()])
     total_obj = sum(len((q.get("objectives") or [])) for q in quests.values())
     total_rew = sum(len((q.get("rewards") or [])) for q in quests.values())
+    status_counts = {}
+    for q in quests.values():
+        s = status_of(q)
+        if s:
+            status_counts[s] = status_counts.get(s, 0) + 1
 
     tabs = []
     sections = []
@@ -1022,6 +1083,7 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
             pass
         ch_name = ch.get("name") or short_id(cid)
         ch_slug = slug(short_id(cid))
+        ch_status = status_badge(ch)
         active = "active" if first else ""
         tabs.append('<button class="tab %s" data-ch="%s" onclick="showChapter(\'%s\', this)">%s<span class="count">%d</span></button>' % (
             active, esc(ch_slug), esc(ch_slug), esc(ch_name), len(members)))
@@ -1039,7 +1101,7 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
         sections.append('''
         <section class="chapter %s" id="chapter-%s">
           <div class="chapter-head">
-            <h2>%s</h2>
+            <h2>%s %s</h2>
             <div class="view-toggle">
               <button class="active" data-view="cards" onclick="toggleView('%s','cards')">Cards</button>
               <button data-view="table" onclick="toggleView('%s','table')">Table</button>
@@ -1047,7 +1109,7 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
           </div>
           <div class="view-cards">%s</div>
           <div class="view-table" style="display:none">%s</div>
-        </section>''' % (active, esc(ch_slug), esc(ch_name), esc(ch_slug), esc(ch_slug), cards_html, table))
+        </section>''' % (active, esc(ch_slug), esc(ch_name), ch_status, esc(ch_slug), esc(ch_slug), cards_html, table))
         first = False
 
     stats = [
@@ -1062,6 +1124,9 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
         stats.append("%d in cycle" % len(cycles))
     if graph:
         stats.append("graph: %d items" % len(known_items))
+    for s in STATUS_ORDER + tuple(sorted(set(status_counts) - set(STATUS_ORDER))):
+        if status_counts.get(s):
+            stats.append("%d %s" % (status_counts[s], s))
     stats_html = "".join('<span class="stat">%s</span>' % esc(s) for s in stats)
 
     return '''<!doctype html>
@@ -1094,30 +1159,77 @@ def render_page(title, subtitle, chapters, quests, broken_cards, graph, online_i
     )
 
 def detect_mode(target):
+    """Classify a single JSON file target.
+
+    "plan" only for the DEPRECATED custom plan schema: a top-level `chapters`
+    list whose entries carry a `quests` list. Anything else is a real quest or
+    chapter definition ("json"), which main() rejects with a clear message
+    instead of mis-parsing it as a compact plan.
+    """
     p = Path(target)
-    if p.is_file() and p.suffix.lower() == ".json":
-        # heuristic: plan json has top-level "chapters" list; a quest/chapter def may too, but plan wraps quests inside chapters
-        try:
-            data = json.loads(p.read_text(encoding="utf-8"))
-        except Exception:
-            return "plan"  # will fail later with clear error
-        if isinstance(data, dict) and isinstance(data.get("chapters"), list):
-            # plan schema: chapters[].quests exists
-            if any(isinstance(c, dict) and "quests" in c for c in data.get("chapters") or []):
-                return "plan"
-            # could also be a plan with empty quests arrays
-            if "pack_name" in data or "quests" not in data:
-                # ambiguous; prefer plan when it looks like our plan schema
-                if "pack_name" in data or any(isinstance(c, dict) and ("id" in c or "quests" in c) for c in data.get("chapters") or []):
-                    return "plan"
-        return "plan"
-    return "book"
+    if not (p.is_file() and p.suffix.lower() == ".json"):
+        return "book"
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return "json"
+    if isinstance(data, dict) and isinstance(data.get("chapters"), list):
+        if any(isinstance(c, dict) and isinstance(c.get("quests"), list) for c in data["chapters"]):
+            return "plan"
+    return "json"
+
+
+def is_plan_dir(qdir):
+    """True when qdir is a draft plan dir, False for a config/questlog book.
+
+    A plan has the same on-disk shape as a book; where it lives is the
+    difference: under quests/plans/ (committed) or any directory holding
+    chapters/ and/or quests/ that is not itself a questlog dir.
+    """
+    p = Path(qdir)
+    try:
+        parts = p.resolve().parts
+    except Exception:  # pragma: no cover
+        parts = p.parts
+    for i in range(len(parts) - 1):
+        if parts[i] == "quests" and parts[i + 1] in ("plans", ".work"):
+            return True
+    return p.name != "questlog" and ((p / "quests").is_dir() or (p / "chapters").is_dir())
+
+
+def default_output(qdir, plan):
+    """Default HTML path: never inside a committed plan dir."""
+    p = Path(qdir)
+    if not plan:
+        return p / "book_preview.html"
+    try:
+        parts = p.resolve().parts
+    except Exception:  # pragma: no cover
+        parts = p.parts
+    for i in range(len(parts) - 2):
+        if parts[i] == "quests" and parts[i + 1] == "plans":
+            root = Path(*parts[:i]) if i else Path(".")
+            return root / "quests" / ".work" / parts[i + 2] / "plan_preview.html"
+    return p / "plan_preview.html"
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Render a Questlog quest book or draft plan as a self-contained HTML page.")
-    ap.add_argument("target", help="Plan JSON file, or an instance/minecraft/config dir containing questlog/")
-    ap.add_argument("-o", "--out", default=None, help="Output HTML path (default: beside input)")
+    ap = argparse.ArgumentParser(
+        description="Render a Questlog quest book or a draft plan dir as a self-contained HTML page.",
+        epilog="Examples: python3 render_book.py quests/plans/<pack>/ -o "
+               "quests/.work/<pack>/plan_preview.html --graph "
+               "quests/.work/<pack>/quest_graph.json  |  python3 render_book.py "
+               "<pack>/config/questlog -o quests/.work/<pack>/book_preview.html "
+               "--no-online-icons",
+    )
+    ap.add_argument("target",
+                    help="Plan dir (real Questlog JSON: chapters/ + quests/, e.g. "
+                         "quests/plans/<pack>/), an instance/minecraft/config dir "
+                         "containing questlog/, or a deprecated custom plan JSON file")
+    ap.add_argument("-o", "--out", default=None,
+                    help="Output HTML path (default: quests/.work/<pack>/plan_preview.html "
+                         "for a plan dir under quests/plans/, <dir>/plan_preview.html for "
+                         "other plan dirs, <questlog>/book_preview.html for a book)")
     ap.add_argument("--graph", default=None, help="quest_graph.json for display names / unknown-ID warnings")
     ap.add_argument("--online-icons", action=argparse.BooleanOptionalAction, default=True,
                     help="Lazy-load vanilla item icons from minecraft.wiki (default: on; use --no-online-icons for fully offline)")
@@ -1127,46 +1239,46 @@ def main(argv=None):
     graph = load_graph(args.graph)
 
     if target.is_file() and target.suffix.lower() == ".json" and detect_mode(target) == "plan":
+        # DEPRECATED custom one-file plan schema (read-only leftover support).
         try:
             pack_name, chapters, quests, broken = normalize_plan(target)
         except Exception as e:
             print("error: failed to read plan %s: %s" % (target, e), file=sys.stderr)
             return 2
+        print("warning: the custom plan JSON schema is deprecated; plans are now a "
+              "directory of real Questlog files (chapters/ + quests/)", file=sys.stderr)
         title = "%s — Quest Plan" % pack_name
-        subtitle = "Draft plan preview. Confirm structure before bulk-writing quest JSON."
+        subtitle = "Draft plan preview (legacy custom plan JSON). Confirm structure before bulk-writing quest JSON."
         out = Path(args.out) if args.out else target.with_suffix(".html")
-        mode = "plan"
+        mode = "plan (legacy json)"
     else:
+        if target.is_file():
+            print("error: %s is a single quest/chapter JSON file, not a plan. Pass its "
+                  "directory (a plan dir like quests/plans/<pack>/ or a config/questlog "
+                  "book) so the whole book renders." % target, file=sys.stderr)
+            return 2
         qdir = find_questlog_dir(target)
         if not qdir:
-            # maybe the target is a plan json but detection missed; or bad dir
-            if target.is_file():
-                try:
-                    pack_name, chapters, quests, broken = normalize_plan(target)
-                    title = "%s — Quest Plan" % pack_name
-                    subtitle = "Draft plan preview. Confirm structure before bulk-writing quest JSON."
-                    out = Path(args.out) if args.out else target.with_suffix(".html")
-                    mode = "plan"
-                    page = render_page(title, subtitle, chapters, quests, broken, graph, args.online_icons, mode)
-                    out.write_text(page, encoding="utf-8")
-                    print("wrote %s (%d chapters, %d quests)" % (out, len(chapters), len(quests)))
-                    return 0
-                except Exception:
-                    pass
-            print("error: no questlog/ directory found under %r (or not a plan JSON)" % str(target), file=sys.stderr)
+            print("error: no questlog/ book or plan dir (chapters/ + quests/) found under %r"
+                  % str(target), file=sys.stderr)
             return 2
+        plan = is_plan_dir(qdir)
         chapters, quests, broken = normalize_book(qdir)
-        # name
-        book_name = None
-        # use default chapter name or dir name
-        for c in chapters.values():
-            if c.get("default_chapter") and c.get("name"):
-                book_name = c["name"]
-                break
-        title = (book_name or "Quest Book") + " — Quest Book Preview"
-        subtitle = "Rendered from %s. Review before /ql reload." % qdir
-        out = Path(args.out) if args.out else (qdir / "book_preview.html")
-        mode = "book"
+        if plan:
+            title = "%s — Quest Plan" % (qdir.name or "Quest")
+            subtitle = ("Draft plan preview rendered from %s. Confirm structure before "
+                        "bulk-writing quest JSON; status badges show plan progress." % qdir)
+            mode = "plan (draft)"
+        else:
+            book_name = None
+            for c in chapters.values():
+                if c.get("default_chapter") and c.get("name"):
+                    book_name = c["name"]
+                    break
+            title = (book_name or "Quest Book") + " — Quest Book Preview"
+            subtitle = "Rendered from %s. Review before /ql reload." % qdir
+            mode = "book"
+        out = Path(args.out) if args.out else default_output(qdir, plan)
 
     page = render_page(title, subtitle, chapters, quests, broken, graph, args.online_icons, mode)
     out.parent.mkdir(parents=True, exist_ok=True)

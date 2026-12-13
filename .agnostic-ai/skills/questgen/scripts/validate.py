@@ -18,6 +18,12 @@ Usage:
     python3 validate.py <instance-or-minecraft-or-config-dir> <quest_graph.json>
                         --check-ids <quest.json-or-dir>
 
+A directory that directly contains `quests/` and/or `chapters/` is accepted as
+a questlog root, so a draft plan dir (quests/plans/<pack>/, same real Questlog
+JSON layout as a live book) validates with exactly the same structure, schema
+and reward checks - no separate plan schema. The optional `status` key used for
+plan progress only warns when it holds an unknown value.
+
 Exit code 0 = no errors (warnings allowed), 1 = errors found, 2 = usage error
 (no questlog/ directory found). Without a quest graph, inventory/tier/interleave
 checks degrade to warnings.
@@ -71,6 +77,10 @@ REWARD_FIELDS = {
 }
 _KNOWN_OBJECTIVES = {"questlog:" + k: v for k, v in OBJ_FIELDS.items()}
 _KNOWN_REWARDS = {"questlog:" + k: v for k, v in REWARD_FIELDS.items()}
+
+# Plan-progress values allowed in the optional `status` key of a quest/chapter
+# file (draft plan dirs): planned -> written -> validated -> tested.
+STATUS_VALUES = ("planned", "written", "validated", "tested")
 
 JUNK_PATTERNS = (
     "music_disc",
@@ -207,6 +217,11 @@ def is_capability(item_id):
 
 
 def find_questlog_dir(target):
+    """Resolve a questlog root: a dir holding quests/ and/or chapters/.
+
+    Accepts an instance dir, a minecraft/config dir, a questlog dir, or a draft
+    plan dir laid out the same way (quests/plans/<pack>/).
+    """
     p = Path(target)
     for cand in (
         p,
@@ -216,7 +231,7 @@ def find_questlog_dir(target):
     ):
         if (cand / "questlog").is_dir():
             return cand / "questlog"
-    if p.name == "questlog" and p.is_dir():
+    if p.is_dir() and ((p / "quests").is_dir() or (p / "chapters").is_dir()):
         return p
     return None
 
@@ -309,6 +324,19 @@ def check_structure(quests, chapters, schema=None):
             check_objective(qid, f, "failure", quests, schema)
         for i, r in enumerate(q.get("rewards", []) or []):
             check_reward(qid, r, "[%d]" % i, schema)
+
+    # Optional plan-progress key (`status`: planned/written/validated/tested).
+    # The game ignores it; an unrecognised value is a warning, never an error.
+    for obj_id, obj in list(quests.items()) + list(chapters.items()):
+        s = obj.get("status") if isinstance(obj, dict) else None
+        if s is not None and (
+            not isinstance(s, str) or s.strip().lower() not in STATUS_VALUES
+        ):
+            warn(
+                obj_id,
+                "unknown status %r (expected one of %s)"
+                % (s, ", ".join(STATUS_VALUES)),
+            )
 
     # per-chapter sort_order duplicates
     by_ch = {}
@@ -712,9 +740,13 @@ def check_ids(paths, graph):
 def main():
     import argparse
 
-    ap = argparse.ArgumentParser(description="Validate a Questlog quest book")
+    ap = argparse.ArgumentParser(
+        description="Validate a Questlog quest book or a draft plan dir"
+    )
     ap.add_argument(
-        "target", help="instance, minecraft dir, or config dir containing questlog/"
+        "target",
+        help="instance, minecraft dir, config dir containing questlog/, or a plan "
+        "dir holding chapters/ + quests/ (e.g. quests/plans/<pack>/)",
     )
     ap.add_argument(
         "graph",

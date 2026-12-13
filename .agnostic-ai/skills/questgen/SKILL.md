@@ -41,16 +41,20 @@ mods**; lore and challenge come second. Keep that framing in every decision.
 
   | What | Path | Git |
   |------|------|-----|
-  | Approved plan + progress, one file per chapter | `quests/plans/<id>/<chapter>.json` | committed |
+  | Approved plan + progress, real Questlog JSON | `quests/plans/<id>/` (`chapters/*.json`, `quests/<chapter>/*.json`) | committed |
   | Quest graph, `.mods.md`, HTML previews, validator reports | `quests/.work/<id>/` | ignored |
   | Staged packwiz instance | `quests/.work/<id>/stage/` | ignored |
 
-  Mark progress in the plan JSON with a `"status"` on the chapter and on each
-  quest: `planned` → `written` → `validated` → `tested` (extra keys are ignored
-  by `render_book.py`). Always pass explicit paths — `pack_graph.py <pack dir> -o
-  quests/.work/<id>/quest_graph.json --stage quests/.work/<id>/stage`, `render_book.py
-  <plan> -o quests/.work/<id>/<chapter>_plan.html` — instead of the defaults
-  (`~/.cache/questgen/...`).
+  The plan dir has exactly the same shape as a live book — real chapter and
+  quest JSON, file paths are the IDs — so promoting it is a plain copy into
+  `<pack>/config/questlog/`, with no schema translation. Mark progress with an
+  extra `"status"` key on the chapter and on each quest: `planned` → `written`
+  → `validated` → `tested` (the game ignores unknown keys; `render_book.py`
+  shows them as badges and `validate.py` only warns on values outside that
+  set). Always pass explicit paths — `pack_graph.py <pack dir> -o
+  quests/.work/<id>/quest_graph.json --stage quests/.work/<id>/stage`,
+  `render_book.py quests/plans/<id>/ -o quests/.work/<id>/plan_preview.html` —
+  instead of the defaults (`~/.cache/questgen/...`).
 - A quest's `chapter` field accepts `"main"` / `"questlog:main"` or any chapter
   file's path (e.g. `"create"` → `questlog:create`).
 - A `config/questlog/chapters/main.json` chapter is auto-created if missing and
@@ -88,7 +92,7 @@ Scripts (run each with `--help` for flags):
   reachability, schema cross-check and the mechanical reward audit;
   `--check-ids` for a fast draft-time item-ID check.
 - [scripts/render_book.py](scripts/render_book.py) — HTML preview of a plan
-  JSON or of a written book.
+  dir (real Questlog JSON, with `status` badges) or of a written book.
 - [scripts/ftbq_convert.py](scripts/ftbq_convert.py) — converts an FTB Quests
   (SNBT) book to Questlog JSON; check its `--report` for what it dropped or
   approximated, then validate as usual.
@@ -150,38 +154,46 @@ Scripts (run each with `--help` for flags):
    player would need outside knowledge — each one gets a quest that explains it.
 3. **Create chapters** — one per mod or progression stage is the usual split.
    Every chapter file needs a `name` and `icon`.
-4. **Build the skeleton**: for each chapter, the entry quest and its
-   milestone chain. Link milestones with `questlog:quest_complete` in
-   `prerequisites` (prerequisites is a list of *objective* objects, not quest
-   ID strings). Leave `objectives`/`rewards` simple stubs at this stage.
+4. **Build the skeleton in the plan dir**: for each chapter, a real chapter
+   JSON (`quests/plans/<id>/chapters/<chapter>.json`) and the entry quest plus
+   its milestone chain as real quest JSON
+   (`quests/plans/<id>/quests/<chapter>/<quest>.json`). Link milestones with
+   `questlog:quest_complete` in `prerequisites` (prerequisites is a list of
+   *objective* objects, not quest ID strings). Leave `objectives`/`rewards`
+   simple stubs at this stage.
 5. **Get sign-off before bulk writes.** When replacing an existing chapter or
    writing more than a handful of quests into a live book, show the plan
    first and get approval before touching files: one line per quest (title,
    objective, headline reward, sort_order, prerequisite chain), presented
    via your ask-user tool with an approve/adjust choice. Render the plan as
-   a pretty HTML preview with `scripts/render_book.py <plan.json>` (and show
-   the file/path to the user) alongside the text summary so they can review
-   the full book at a glance. Adjust and re-show if the user redirects
-   structurally. Small additions to an existing chapter can skip this.
+   a pretty HTML preview with `scripts/render_book.py quests/plans/<id>/` (a
+   plan dir renders exactly like a book; without `-o` it writes
+   `quests/.work/<id>/plan_preview.html`) and show that file/path to the user
+   alongside the text summary so they can review the full book at a glance.
+   Adjust and re-show if the user redirects structurally. Small additions to an
+   existing chapter can skip this.
 6. **Fill in objectives and rewards** per the references. Prefer existing,
    testable objectives; never leave a quest with zero objectives (it completes
    instantly) unless it's an intentional lore/read-only entry. Plan rewards
    from the graph's per-mod palettes (use `scripts/palette.py` to print one
    compactly), and verify every item ID with `validate.py --check-ids`
-   before moving on. **Keep the approved plan on disk as a JSON file** (one
-   entry per quest: title, objective, headline reward, sort_order,
-   prerequisites) and generate quest files from it — it is the source of
-   truth for the bulk write and for phase-2 resumption, and it makes any
-   deviation from the signed-off plan diffable. In this repo save it to
-   `quests/plans/<id>/<chapter>.json` and update each quest's `status` as it
-   advances (see "Where things live").
-7. **Validate**: run the bundled `scripts/validate.py` on the pack (passing
-   the quest graph from step 1) — it checks structure, field types, reference
-   resolution, reachability, duplicate sort_orders, and runs the mechanical
-   reward audit (namespace match, depth window, junk blacklist,
-   inventory existence, interleave share). Fix everything it reports and
-   re-run until it exits clean. Chapters entered via another chapter's
-   `quest_complete` chain are legitimate — only unreachable quests error.
+   before moving on. **Keep the approved plan on disk as real Questlog JSON**
+   (`quests/plans/<id>/chapters/<chapter>.json` +
+   `quests/plans/<id>/quests/<chapter>/<quest>.json`) and generate the live
+   files from it — it is the source of truth for the bulk write and for
+   phase-2 resumption, and it makes any deviation from the signed-off plan
+   diffable. Update each quest's and chapter's `status` in place as it
+   advances, and promote approved work by copying those files into
+   `<pack>/config/questlog/` unchanged (see "Where things live").
+7. **Validate**: run the bundled `scripts/validate.py` on the pack — or on
+   the plan dir, which has the same `chapters/` + `quests/` layout and gets the
+   same checks — passing the quest graph from step 1. It checks structure,
+   field types, reference resolution, reachability, duplicate sort_orders, and
+   runs the mechanical reward audit (namespace match, depth window, junk
+   blacklist, inventory existence, interleave share). Fix everything it
+   reports and re-run until it exits clean. Chapters entered via another
+   chapter's `quest_complete` chain are legitimate — only unreachable quests
+   error.
    Details: the authoring guide's "Building the recipe graph" and the
    validator's own help. **Report deviations from the signed-off plan**: if
    validation forced changes to gating semantics, rewards, or objectives,
@@ -191,12 +203,12 @@ Scripts (run each with `--help` for flags):
 8. **Test in game**: `/ql reload`, then `/ql open`, `/ql trigger <quest>`,
    `/ql progress complete <quest>`, `/ql progress reset all` to walk the book.
    Optionally render a visual review with `scripts/render_book.py <config-dir>`
-   before handing off. Also playtest from a fresh world for pacing. In this
-   repo the game is launched only with `tools/local/mcdev.sh up --pack <id>`
-   (see the `mcdev` skill), and only when the user asks — it opens their real
-   game. The `/ql` commands need `run_command`, which the dev instance leaves
-   off by default, so hand the user the exact commands to type rather than
-   running them yourself.
+   (or the plan dir before promotion) before handing off. Also playtest from a
+   fresh world for pacing. In this repo the game is launched only with
+   `tools/local/mcdev.sh up --pack <id>` (see the `mcdev` skill), and only when
+   the user asks — it opens their real game. The `/ql` commands need
+   `run_command`, which the dev instance leaves off by default, so hand the
+   user the exact commands to type rather than running them yourself.
 
 ## Design rules that matter most
 
@@ -253,6 +265,8 @@ is in the authoring guide.
 ## Quick quality checklist
 
 - [ ] Every JSON file parses; every quest has a unique, meaningful file name.
+- [ ] Plan files are valid Questlog JSON (same schema as the live book), with
+      `status` values from `planned`/`written`/`validated`/`tested`.
 - [ ] Every quest is reachable; every chapter has an entry quest.
 - [ ] No prerequisite cycles; no unreachable or permanently-locked quests.
 - [ ] Quests with no objectives are intentional (lore/read quests).
