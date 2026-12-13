@@ -1,27 +1,50 @@
 #!/usr/bin/env bash
-# mcdev: launch the pack in packwiz/ locally, in a dedicated Prism instance.
+# mcdev: launch a pack from this repo locally, in a dedicated Prism instance.
 #
-#   mcdev up       refresh index, serve packwiz/ on localhost, sync, launch the game
-#   mcdev sync     refresh index, serve packwiz/, run the installer only (no launch)
-#   mcdev status   show pack, instance and server info
-#   mcdev reset    delete the dev instance's game directory (asks first; -y skips)
-#   mcdev check    fresh client+server installs, verified against index.toml (hashes, sides)
+#   mcdev [-p|--pack <id>] <command>      (default pack: packwiz; or set MCDEV_PACK)
+#
+#   mcdev packs        list the packs in this repo (packwiz/ and packs/<id>/)
+#   mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]   create packs/<id>/ (defaults: primary pack)
+#   mcdev up           refresh index, serve the pack on localhost, sync, launch the game
+#   mcdev sync         refresh index, serve the pack, run the installer only (no launch)
+#   mcdev status       show pack, instance and server info
+#   mcdev reset        delete the pack's dev instance game directory (asks first; -y skips)
+#   mcdev check        fresh client+server installs, verified against index.toml (hashes, sides)
 #   mcdev update-test  add/remove/config/version-bump on a scratch copy; confirm the diff applies
 #   mcdev logs [dir]   summarise latest.log and any recent crash report
 #
-# Environment overrides: MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
+# A pack <id> lives in packwiz/ (id "packwiz", the primary pack) or packs/<id>/, and gets the
+# Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
+# Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
 # MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, PRISM_BIN, PRISM_DATA.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-PACK_DIR="$ROOT/packwiz"
 TOOL_DIR="$ROOT/tools/local"
-CACHE_DIR="$TOOL_DIR/.cache"
-MANUAL_DIR="$TOOL_DIR/manual"
+SHARED_CACHE="$TOOL_DIR/.cache"      # downloads shared by every pack (installer, mc-mcp, spark)
+MANUAL_DIR="$TOOL_DIR/manual"        # hand-downloaded jars for any pack
+PRIMARY_PACK="packwiz"
+
+# -p/--pack may appear anywhere before or after the command.
+PACK="${MCDEV_PACK:-$PRIMARY_PACK}"
+_args=()
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -p|--pack) [ $# -ge 2 ] || { echo "mcdev: $1 needs a pack id" >&2; exit 2; }; PACK="$2"; shift 2 ;;
+    --pack=*)  PACK="${1#*=}"; shift ;;
+    *)         _args+=("$1"); shift ;;
+  esac
+done
+set -- "${_args[@]+"${_args[@]}"}"
+[[ "$PACK" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "mcdev: invalid pack id '$PACK' (use lowercase letters, digits, - and _)" >&2; exit 2; }
+
+pack_dir_of() { if [ "$1" = "$PRIMARY_PACK" ]; then echo "$ROOT/$PRIMARY_PACK"; else echo "$ROOT/packs/$1"; fi; }
+PACK_DIR="$(pack_dir_of "$PACK")"
+CACHE_DIR="$SHARED_CACHE/packs/$PACK"   # per-pack logs, check and update-test scratch dirs
 
 PRISM_BIN="${PRISM_BIN:-$HOME/Applications/PrismLauncher-Linux-x86_64.AppImage}"
 PRISM_DATA="${PRISM_DATA:-$HOME/.local/share/PrismLauncher}"
-INSTANCE_ID="${MCDEV_INSTANCE:-packwiz-dev}"
+INSTANCE_ID="${MCDEV_INSTANCE:-$PACK-dev}"
 ACCOUNT="${MCDEV_ACCOUNT:-bsgb}"      # Prism profile name
 OFFLINE="${MCDEV_OFFLINE:-}"          # set to a player name to launch offline instead
 PORT="${MCDEV_PORT:-8123}"
@@ -32,7 +55,7 @@ INSTANCE_DIR="$PRISM_DATA/instances/$INSTANCE_ID"
 MC_DIR="$INSTANCE_DIR/minecraft"
 PACK_URL="http://127.0.0.1:$PORT/pack.toml"
 INSTALLER_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar"
-INSTALLER_JAR="$CACHE_DIR/packwiz-installer-bootstrap.jar"
+INSTALLER_JAR="$SHARED_CACHE/packwiz-installer-bootstrap.jar"
 
 SERVER_PID=""
 
@@ -68,7 +91,7 @@ refresh_pack() {
 }
 
 ensure_installer() {
-  mkdir -p "$CACHE_DIR"
+  mkdir -p "$SHARED_CACHE"
   if [ ! -s "$INSTALLER_JAR" ]; then
     log "downloading packwiz-installer-bootstrap"
     curl -fsSL "$INSTALLER_URL" -o "$INSTALLER_JAR.tmp" && mv -f "$INSTALLER_JAR.tmp" "$INSTALLER_JAR"
@@ -223,7 +246,7 @@ run_installer() {
 # mc-mcp (watdafawx/mc-mcp) is the bridge mod behind the `minecraft` MCP server: it runs an
 # MCP endpoint inside the game client (http://127.0.0.1:47860/mcp, loopback only,
 # read-only unless `actions = true` in config/mcmcp-common.toml, which mcdev always sets). NeoForge only. It is
-# installed into the dev instance only, never into packwiz/, so players never receive it, and
+# installed into the dev instance only, never into the pack folder, so players never receive it, and
 # packwiz-installer leaves unknown jars alone. Sources, in order:
 #   1. any mcmcp*.jar in tools/local/manual/ (e.g. your own build)
 #   2. the latest release jar for this Minecraft version, downloaded and checked against the
@@ -255,12 +278,12 @@ ensure_bridge() {
     if python3 -I -c 'import sys,tomllib;sys.exit(0 if sys.argv[2] in tomllib.load(open(sys.argv[1],"rb"))["versions"] else 1)' \
          "$PACK_DIR/pack.toml" "$l"; then loader="$l"; break; fi
   done
-  mkdir -p "$MC_DIR/mods" "$CACHE_DIR"
+  mkdir -p "$MC_DIR/mods" "$SHARED_CACHE"
   # Older bridges (aomarai/minecraft-mcp, DebugBridge) and earlier mc-mcp builds are replaced.
   rm -f "$MC_DIR"/mods/minecraft-mcp-*.jar "$MC_DIR"/mods/debugbridge-*.jar "$MC_DIR"/mods/mcmcp-*.jar
   jar="$(ls "$MANUAL_DIR"/mcmcp*.jar 2>/dev/null | sort -V | tail -1 || true)"
   if [ -z "$jar" ] && [ -n "$loader" ]; then
-    jar="$(python3 -I "$TOOL_DIR/fetch_mcp.py" "$mc" "$loader" "$CACHE_DIR")" || jar=""
+    jar="$(python3 -I "$TOOL_DIR/fetch_mcp.py" "$mc" "$loader" "$SHARED_CACHE")" || jar=""
   fi
   if [ -n "$jar" ]; then
     cp -f "$jar" "$MC_DIR/mods/$(basename "$jar")"
@@ -268,7 +291,7 @@ ensure_bridge() {
     # dev instance, which is a throwaway test game. run_command stays off (actionsCommands).
     enable_bridge_actions
     # The bridge's spark_* tools need spark; the pack's own copy is used when it ships one.
-    if spark="$(python3 -I "$TOOL_DIR/fetch_spark.py" "$mc" "$loader" "$MC_DIR/mods" "$CACHE_DIR/spark")"; then
+    if spark="$(python3 -I "$TOOL_DIR/fetch_spark.py" "$mc" "$loader" "$MC_DIR/mods" "$SHARED_CACHE/spark")"; then
       log "MCP bridge enabled: $(basename "$jar") + $spark (actions on; http://127.0.0.1:47860/mcp while the game runs)"
     else
       printf '\033[1;33m[mcdev] spark could not be installed; the bridge'"'"'s spark_* profiling tools will not work.\033[0m\n' >&2
@@ -410,6 +433,7 @@ PYEND
 }
 
 cmd_status() {
+  log "pack id:   $PACK ($PACK_DIR)"
   log "pack:      $(pack_get name) $(pack_get version)"
   log "minecraft: $(pack_get versions minecraft)   neoforge: $(pack_get versions neoforge)"
   log "mods:      $(find "$PACK_DIR/mods" -name '*.pw.toml' 2>/dev/null | wc -l) in pack, $(find "$MC_DIR/mods" -maxdepth 1 -name '*.jar' 2>/dev/null | wc -l) installed"
@@ -431,18 +455,84 @@ cmd_reset() {
   log "deleted $MC_DIR"
 }
 
+require_pack() {
+  [ -f "$PACK_DIR/pack.toml" ] && return 0
+  printf '\033[1;31m[mcdev] no pack "%s": %s/pack.toml does not exist.\033[0m\n' "$PACK" "$PACK_DIR" >&2
+  cmd_packs >&2 || true
+  exit 1
+}
+
+# Only one game can hold the MCP bridge port, so refuse to launch a second one.
+bridge_busy_check() {
+  if (exec 3<>/dev/tcp/127.0.0.1/47860) 2>/dev/null; then
+    die "a game with the MCP bridge is already running (port 47860). Close it before launching '$PACK'."
+  fi
+}
+
+cmd_packs() {
+  local d id
+  printf '%-14s %-22s %-8s %-8s %-10s %5s  %s\n' PACK NAME VERSION MC NEOFORGE MODS INSTANCE
+  for d in "$ROOT/$PRIMARY_PACK" "$ROOT"/packs/*/; do
+    [ -f "$d/pack.toml" ] || continue
+    d="${d%/}"; id="$(basename "$d")"
+    python3 -I -c '
+import sys, pathlib, tomllib
+d = tomllib.load(open(sys.argv[1] + "/pack.toml", "rb")); v = d.get("versions", {})
+mods = len(list(pathlib.Path(sys.argv[1], "mods").glob("*.pw.toml")))
+print("%-14s %-22s %-8s %-8s %-10s %5d  %s" % (sys.argv[2] + ("*" if sys.argv[2] == sys.argv[3] else ""), d.get("name", "?")[:22],
+      d.get("version", "?"), v.get("minecraft", "?"), v.get("neoforge", v.get("fabric", v.get("quilt", "?"))), mods, sys.argv[2] + "-dev"))
+' "$d" "$id" "$PRIMARY_PACK"
+  done
+  echo "(* = primary pack; select another with: mcdev --pack <id> <command>)"
+}
+
+# Create packs/<id>/ with packwiz init. Minecraft and NeoForge default to the primary pack's.
+cmd_new_pack() {
+  local id="${1:-}" name="" mc="" nf=""
+  [ -n "$id" ] || die "usage: mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]"
+  [[ "$id" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "invalid pack id '$id' (lowercase letters, digits, - and _)"
+  [ "$id" != "$PRIMARY_PACK" ] || die "'$PRIMARY_PACK' is the primary pack and already exists"
+  shift
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --name) name="${2:?--name needs a value}"; shift 2 ;;
+      --mc) mc="${2:?--mc needs a value}"; shift 2 ;;
+      --neoforge) nf="${2:?--neoforge needs a value}"; shift 2 ;;
+      *) die "unknown option: $1" ;;
+    esac
+  done
+  local dest="$ROOT/packs/$id"
+  [ ! -e "$dest" ] || die "$dest already exists"
+  local base="$ROOT/$PRIMARY_PACK/pack.toml"
+  if [ -z "$mc" ] && [ -f "$base" ]; then mc="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"]["minecraft"])' "$base")"; fi
+  if [ -z "$nf" ] && [ -f "$base" ]; then nf="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"].get("neoforge",""))' "$base")"; fi
+  [ -n "$mc" ] && [ -n "$nf" ] || die "give --mc and --neoforge (no primary pack to copy them from)"
+  mkdir -p "$dest"
+  (cd "$dest" && "$(find_packwiz)" init --name "${name:-$id}" --version 1.0.0 \
+      --mc-version "$mc" --modloader neoforge --neoforge-version "$nf" -y >/dev/null) \
+    || { rm -rf "$dest"; die "packwiz init failed"; }
+  # Exports land in the pack root; ignore only those, never resource-pack or datapack zips in subfolders.
+  printf '# Exported archives (packwiz curseforge/modrinth export)\n/*.zip\n*.mrpack\n' > "$dest/.gitignore"
+  (cd "$dest" && "$(find_packwiz)" refresh >/dev/null)
+  log "created $dest (Minecraft $mc, NeoForge $nf)"
+  log "next: cd packs/$id && packwiz modrinth add <mod>;  then: tools/local/mcdev.sh --pack $id up"
+  log "CI picks up packs/$id automatically (.github/scripts/list-packs.sh)"
+}
+
 main() {
   need curl; need python3; need ss
   local cmd="${1:-}"; shift || true
   case "$cmd" in
-    up)     refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; launch_game ;;
-    sync)   refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge ;;
-    check)  cmd_check ;;
-    update-test) cmd_update_test ;;
+    packs)  cmd_packs ;;
+    new-pack) cmd_new_pack "$@" ;;
+    up)     require_pack; bridge_busy_check; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; launch_game ;;
+    sync)   require_pack; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge ;;
+    check)  require_pack; cmd_check ;;
+    update-test) require_pack; cmd_update_test ;;
     logs)   cmd_logs "$@" ;;
-    status) cmd_status ;;
+    status) require_pack; cmd_status ;;
     reset)  cmd_reset "$@" ;;
-    *)      sed -n '2,14p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; [ -z "$cmd" ] || exit 2 ;;
+    *)      sed -n '2,19p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; [ -z "$cmd" ] || exit 2 ;;
   esac
 }
 

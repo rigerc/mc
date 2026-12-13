@@ -29,8 +29,8 @@ python3 questgen/scripts/validate.py packs/my_pack <stage>/quest_graph.json
 ```
 
 **In this repo, override the defaults below** so nothing lands in `~/.cache`:
-`pack_graph.py packwiz -o quests/.work/quest_graph.json --stage quests/.work/stage`
-(`quests/.work/` is gitignored; approved plans live in `quests/plans/`).
+`pack_graph.py <pack dir> -o quests/.work/<id>/quest_graph.json --stage quests/.work/<id>/stage`
+(`<pack dir>` is `packwiz` or `packs/<id>`; `quests/.work/` is gitignored; approved plans live in `quests/plans/<id>/`).
 
 `pack_graph.py` prints the stage and graph paths. Defaults:
 

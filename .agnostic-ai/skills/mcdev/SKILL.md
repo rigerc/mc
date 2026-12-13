@@ -7,7 +7,7 @@ description: Launch, test and debug this packwiz modpack locally. Use when asked
 
 ## Launch and test
 
-Always go through `tools/local/mcdev.sh` from the repo root.
+Always go through `tools/local/mcdev.sh` from the repo root. It works on one pack at a time: the primary pack `packwiz/` by default, or any pack in `packs/<id>/` with `--pack <id>` (or `MCDEV_PACK`). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V]` creates `packs/<id>/` with the primary pack's versions by default. Downloaded jars are shared; logs and check scratch dirs are per pack. CI builds every pack (`.github/scripts/list-packs.sh` lists them for the workflow matrices).
 
 | Goal | Command |
 |---|---|
@@ -19,7 +19,7 @@ Always go through `tools/local/mcdev.sh` from the repo root.
 | Instance, versions, ports | `tools/local/mcdev.sh status` |
 | Wipe the dev instance (deletes saves) | `tools/local/mcdev.sh reset` |
 
-Edit the pack, run `packwiz refresh` in `packwiz/`, then re-run `up`; there is no push or export step. Long commands (`up`, `check`, `update-test`) take minutes: run them in the background and poll the log instead of blocking.
+Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there is no push or export step. Long commands (`up`, `check`, `update-test`) take minutes: run them in the background and poll the log instead of blocking.
 
 ## Rules
 
@@ -31,7 +31,7 @@ Edit the pack, run `packwiz refresh` in `packwiz/`, then re-run `up`; there is n
 
 ## Bridge mod and the `minecraft` MCP server
 
-Every launched modpack runs with the `mc-mcp` mod (watdafawx/mc-mcp) and the spark profiler. `mcdev up` and `mcdev sync` install them into the `packwiz-dev` instance only, never into `packwiz/` (players must not receive them). The jar is downloaded from the project's latest GitHub release and checked against the SHA-256 GitHub records for the asset (the project publishes no checksum file, so this proves integrity, not trust). spark is reused if the pack ships it, otherwise fetched from Modrinth and SHA-512 checked. An `mcmcp*.jar` in `tools/local/manual/` overrides the download; `MCDEV_REQUIRE_BRIDGE=1` makes a missing build an error; `MCDEV_MCP_TAG` pins a release. mc-mcp is NeoForge-only.
+Every launched modpack runs with the `mc-mcp` mod (watdafawx/mc-mcp) and the spark profiler. `mcdev up` and `mcdev sync` install them into the pack's `<id>-dev` instance only, never into the pack folder (players must not receive them). The jar is downloaded from the project's latest GitHub release and checked against the SHA-256 GitHub records for the asset (the project publishes no checksum file, so this proves integrity, not trust). spark is reused if the pack ships it, otherwise fetched from Modrinth and SHA-512 checked. An `mcmcp*.jar` in `tools/local/manual/` overrides the download; `MCDEV_REQUIRE_BRIDGE=1` makes a missing build an error; `MCDEV_MCP_TAG` pins a release. mc-mcp is NeoForge-only.
 
 The MCP server is `minecraft` (`.agnostic-ai/mcps/minecraft.yaml`), a plain HTTP server at `http://127.0.0.1:47860/mcp`. The endpoint is loopback-only, rejects non-local browser origins, and needs no token. Nothing secret lives in git or in any agent config.
 

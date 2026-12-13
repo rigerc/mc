@@ -9,11 +9,13 @@ on:
     branches: [ 1.21.1-NeoForge ]
     paths:
       - 'packwiz/**'
+      - 'packs/**'
       - '.github/workflows/packwiz-refresh.yml'
   pull_request:
     branches: [ 1.21.1-NeoForge ]
     paths:
       - 'packwiz/**'
+      - 'packs/**'
       - '.github/workflows/packwiz-refresh.yml'
 
 concurrency:
@@ -21,8 +23,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  discover:
+    name: Discover packs
+    runs-on: ubuntu-latest
+    outputs:
+      packs: ${{ steps.list.outputs.packs }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: List packs (packwiz/ and packs/*/)
+        id: list
+        run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
+
   update:
     name: Refresh Mod Index
+    needs: discover
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -53,9 +68,15 @@ jobs:
           chmod +x ./packwiz-bin/packwiz
           sudo mv ./packwiz-bin/packwiz /usr/local/bin/
 
-      - name: Refresh pack index
-        working-directory: ./packwiz
-        run: packwiz refresh || true
+      - name: Refresh pack indexes
+        env:
+          PACKS: ${{ needs.discover.outputs.packs }}
+        run: |
+          for pack in $(echo "$PACKS" | jq -r '.[]'); do
+            echo "::group::Refresh $pack"
+            (cd "$pack" && packwiz refresh) || true
+            echo "::endgroup::"
+          done
 
       - name: Commit refresh
         run: |

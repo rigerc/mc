@@ -5,7 +5,7 @@ description: Profile and diagnose performance of this NeoForge modpack with the 
 
 # spark: profiling this modpack
 
-spark is a sampling profiler plus health monitor. Docs: https://spark.lucko.me/docs. The pack ships `spark` (`packwiz/mods/spark.pw.toml`), and `mcdev` makes sure it is present in the dev instance. Run `/mcdev` for launch details; this skill covers what to profile and how to read it.
+spark is a sampling profiler plus health monitor. Docs: https://spark.lucko.me/docs. The pack ships `spark` (`<pack>/mods/spark.pw.toml`), and `mcdev` makes sure it is present in the dev instance. Run `/mcdev` for launch details; this skill covers what to profile and how to read it.
 
 ## Pick the tool
 
@@ -71,7 +71,7 @@ Idle time (parked, sleeping, waiting) is dropped by default, so percentages are 
 - spark prints a "Java agent loaded dynamically" warning on Java 21+. It is harmless; spark falls back to a less effective class lookup. Add `-XX:+EnableDynamicAgentLoading` to JVM args to silence it (relevant to `server/` Java args if the user asks).
 - The async-profiler engine (more accurate, no safepoint bias) is used automatically on Linux/macOS x86_64/aarch64 and falls back to the Java sampler elsewhere. In containers it may need `libstdc++`; without perf-events access it uses itimer mode, which is fine for Java code.
 - Sampling is statistical: very short profiles or low load give noisy results. Do not conclude from a few seconds.
-- Do not ship extra spark config or profiles inside `packwiz/`. Profiles and `.hprof` files belong outside the pack.
+- Do not ship extra spark config or profiles inside a pack folder. Profiles and `.hprof` files belong outside the pack.
 - Raw data of a shared profile: `https://spark.lucko.me/<id>?raw=1` (JSON metadata; add `&full=true` for everything, tens of MB). Only fetch links the user supplied.
 
 ## References

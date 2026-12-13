@@ -18,12 +18,30 @@ env:
   maven_repo: "https://maven.neoforged.net/releases"
   maven_path: "net/neoforged/neoforge"
   prefix: "21.1."
-  pack_file: "packwiz/pack.toml"
 
 jobs:
-  update-modloader:
-    name: Update NeoForge Modloader
+  discover:
+    name: Discover packs
     runs-on: ubuntu-latest
+    outputs:
+      packs: ${{ steps.list.outputs.packs }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: List packs (packwiz/ and packs/*/)
+        id: list
+        run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
+
+  update-modloader:
+    name: Update NeoForge Modloader (${{ matrix.pack }})
+    needs: discover
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJson(needs.discover.outputs.packs) }}
+    env:
+      pack_file: ${{ matrix.pack }}/pack.toml
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -40,9 +58,12 @@ jobs:
           echo "Fetching $url"
           curl -fsSL "$url" -o "$tmp"
           versions=$(awk -F'[<>]' '/<version>/{print $3}' "$tmp" || true)
-          PREFIX_REGEX=$(printf '%s' "$prefix" | sed 's/\./\\./g')
-          latest=$(printf "%s\n" $versions | grep -E "^${PREFIX_REGEX}" | sort -V | tail -n1 || true)
           current=$(sed -n 's/^neoforge\s*=\s*"\([^"]*\)".*/\1/p' "$pack_file" || true)
+          # stay on the pack's own Minecraft line (21.1.x for 1.21.1), whichever pack this is
+          pack_prefix="$prefix"
+          if [ -n "$current" ]; then pack_prefix="$(printf '%s' "$current" | cut -d. -f1-2)."; fi
+          PREFIX_REGEX=$(printf '%s' "$pack_prefix" | sed 's/\./\\./g')
+          latest=$(printf "%s\n" $versions | grep -E "^${PREFIX_REGEX}" | sort -V | tail -n1 || true)
           echo "latest=$latest" >> "$GITHUB_OUTPUT"
           echo "current=$current" >> "$GITHUB_OUTPUT"
 
@@ -60,7 +81,7 @@ jobs:
         if: ${{ steps.parse.outputs.latest != '' && steps.parse.outputs.latest != steps.parse.outputs.current }}
         run: |
           sanitized_branch=$(printf '%s' "${{ github.ref_name }}" | sed 's/\./-/g')
-          branch="github-actions/${sanitized_branch}/packwiz/update/neoforge"
+          branch="github-actions/${sanitized_branch}/${{ matrix.pack }}/update/neoforge"
           echo "branch=$branch" >> $GITHUB_OUTPUT
 
       - name: Prepare git user
@@ -78,7 +99,7 @@ jobs:
           current="${{ steps.parse.outputs.current }}"
           pr_file=/tmp/pr_body.txt
 
-          echo "Bumps neoforge in /packwiz/pack.toml from ${current} to ${latest}." > "$pr_file"
+          echo "Bumps neoforge in /${{ matrix.pack }}/pack.toml from ${current} to ${latest}." > "$pr_file"
           echo "" >> "$pr_file"
 
           changelog_url="${{ env.maven_repo }}/${{ env.maven_path }}/${latest}/neoforge-${latest}-changelog.txt"
@@ -141,7 +162,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: ${{ steps.branch_name.outputs.branch }}
-          commit-message: "chore(deps): bump neoforge from ${{ steps.parse.outputs.current }} to ${{ steps.parse.outputs.latest }} in /packwiz/pack.toml"
-          title: "chore(deps): bump neoforge from ${{ steps.parse.outputs.current }} to ${{ steps.parse.outputs.latest }} in /packwiz/pack.toml"
+          commit-message: "chore(deps): bump neoforge from ${{ steps.parse.outputs.current }} to ${{ steps.parse.outputs.latest }} in /${{ matrix.pack }}/pack.toml"
+          title: "chore(deps): bump neoforge from ${{ steps.parse.outputs.current }} to ${{ steps.parse.outputs.latest }} in /${{ matrix.pack }}/pack.toml"
           body: ${{ steps.compose.outputs.body }}
           delete-branch: false

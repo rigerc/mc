@@ -17,9 +17,26 @@ concurrency:
 env: 
   origin-branch: ${{ github.ref_name }}
 jobs:
-  update:
-    name: Refresh & Update Mods
+  discover:
+    name: Discover packs
     runs-on: ubuntu-latest
+    outputs:
+      packs: ${{ steps.list.outputs.packs }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: List packs (packwiz/ and packs/*/)
+        id: list
+        run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
+
+  update:
+    name: Refresh & Update Mods (${{ matrix.pack }})
+    needs: discover
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJson(needs.discover.outputs.packs) }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -31,8 +48,10 @@ jobs:
         id: branch_name
         run: |
           sanitized_branch=$(printf '%s' "${{ github.ref_name }}" | sed 's/\./-/g')
-          branch="github-actions/${sanitized_branch}/packwiz/update/mods"
+          branch="github-actions/${sanitized_branch}/${{ matrix.pack }}/update/mods"
           echo "update-branch=$branch" >> $GITHUB_OUTPUT
+          if [ "${{ matrix.pack }}" = packwiz ]; then suffix=""; else suffix=" (${{ matrix.pack }})"; fi
+          echo "title-suffix=$suffix" >> $GITHUB_OUTPUT
 
       - name: Pull existing PR branch
         run: |
@@ -72,11 +91,11 @@ jobs:
           sudo mv ./packwiz-bin/packwiz /usr/local/bin/
 
       - name: Refresh pack index
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: packwiz refresh || true
 
       - name: Update mods
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: packwiz update --all --yes | tee /tmp/packwiz_update.out || true
 
       - name: Parse update output and prepare PR body
@@ -154,8 +173,8 @@ jobs:
         uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: 'chore: update mods'
-          title: 'chore: update mods'
+          commit-message: 'chore: update mods${{ steps.branch_name.outputs.title-suffix }}'
+          title: 'chore: update mods${{ steps.branch_name.outputs.title-suffix }}'
           body: ${{ steps.pr_check.outputs.exists == 'true' && steps.pr_check.outputs.existing_body || steps.update_parse.outputs.body }}
           branch: ${{ steps.branch_name.outputs.update-branch }}
           delete-branch: false

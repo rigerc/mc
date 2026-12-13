@@ -5,12 +5,16 @@ on:
     branches: [ 1.21.1-NeoForge ]
     paths:
       - 'packwiz/**'
+      - 'packs/**'
+      - '.github/scripts/list-packs.sh'
       - 'server/**'
       - '.github/workflows/modpack-build.yml'
   pull_request:
     branches: [ 1.21.1-NeoForge ]
     paths:
       - 'packwiz/**'
+      - 'packs/**'
+      - '.github/scripts/list-packs.sh'
       - 'server/**'
       - '.github/workflows/modpack-build.yml'
   workflow_dispatch:
@@ -24,6 +28,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  discover:
+    name: Discover packs
+    runs-on: ubuntu-latest
+    outputs:
+      packs: ${{ steps.list.outputs.packs }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+      - name: List packs (packwiz/ and packs/*/)
+        id: list
+        run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
+
   prepare:
     name: Prepare toggles
     runs-on: ubuntu-latest
@@ -38,10 +54,14 @@ jobs:
           echo "modrinth=${MODRINTH}" >> $GITHUB_OUTPUT
 
   build-modrinth:
-    name: Build Modrinth Modpack
-    needs: prepare
+    name: Build Modrinth Modpack (${{ matrix.pack }})
+    needs: [prepare, discover]
     if: ${{ needs.prepare.outputs.MODRINTH != 'false' }}
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJson(needs.discover.outputs.packs) }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -69,19 +89,19 @@ jobs:
           sudo mv ./packwiz-bin/packwiz /usr/local/bin/
 
       - name: Refresh pack index
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: packwiz refresh || true
       - name: Parse pack info
         id: pack_info
         run: |
-          NAME=$(grep '^name = ' packwiz/pack.toml | cut -d '"' -f 2)
-          VERSION=$(grep '^version = ' packwiz/pack.toml | cut -d '"' -f 2)
+          NAME=$(grep '^name = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
+          VERSION=$(grep '^version = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
           SANITIZED_NAME=$(printf '%s' "$NAME" | sed 's/[":<>|*?\\\/]/-/g')
           echo "name=$SANITIZED_NAME" >> $GITHUB_OUTPUT
           echo "version=$VERSION" >> $GITHUB_OUTPUT
 
       - name: Export Modrinth modpack
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: |
           packwiz modrinth export --output '${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-MODRINTH.mrpack'
       
@@ -90,15 +110,19 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: ${{ steps.pack_info.outputs.name }} ${{ steps.pack_info.outputs.version }} - Modrinth
-          path: packwiz/${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-MODRINTH.mrpack
+          path: ${{ matrix.pack }}/${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-MODRINTH.mrpack
           compression-level: 0
 
 
   build-curseforge-client:
-    name: Build CurseForge Client Modpack
-    needs: prepare
+    name: Build CurseForge Client Modpack (${{ matrix.pack }})
+    needs: [prepare, discover]
     if: ${{ needs.prepare.outputs.CURSEFORGE != 'false' }}
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJson(needs.discover.outputs.packs) }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -126,19 +150,19 @@ jobs:
           sudo mv ./packwiz-bin/packwiz /usr/local/bin/
 
       - name: Refresh pack index
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: packwiz refresh || true
       - name: Parse pack info
         id: pack_info
         run: |
-          NAME=$(grep '^name = ' packwiz/pack.toml | cut -d '"' -f 2)
-          VERSION=$(grep '^version = ' packwiz/pack.toml | cut -d '"' -f 2)
+          NAME=$(grep '^name = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
+          VERSION=$(grep '^version = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
           SANITIZED_NAME=$(printf '%s' "$NAME" | sed 's/[":<>|*?\\\/]/-/g')
           echo "name=$SANITIZED_NAME" >> $GITHUB_OUTPUT
           echo "version=$VERSION" >> $GITHUB_OUTPUT
 
       - name: Export CurseForge client modpack
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: |
           packwiz curseforge export --side client --output '${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-CLIENT-CURSEFORGE.zip'
 
@@ -147,14 +171,18 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: ${{ steps.pack_info.outputs.name }} ${{ steps.pack_info.outputs.version }} - CurseForge Client
-          path: packwiz/${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-CLIENT-CURSEFORGE.zip
+          path: ${{ matrix.pack }}/${{ steps.pack_info.outputs.name }}-${{ steps.pack_info.outputs.version }}-CLIENT-CURSEFORGE.zip
 
 
   build-curseforge-server:
-    name: Build CurseForge Server Modpack
-    needs: prepare
+    name: Build CurseForge Server Modpack (${{ matrix.pack }})
+    needs: [prepare, discover]
     if: ${{ needs.prepare.outputs.CURSEFORGE != 'false' }}
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJson(needs.discover.outputs.packs) }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -182,7 +210,7 @@ jobs:
           sudo mv ./packwiz-bin/packwiz /usr/local/bin/
 
       - name: Refresh pack index
-        working-directory: ./packwiz
+        working-directory: ./${{ matrix.pack }}
         run: |
           packwiz refresh || true
 
@@ -194,7 +222,7 @@ jobs:
       - name: Set up Neoforge installer
         working-directory: ./modpack-server
         run: |
-          NEOFORGE_VERSION=$(grep '^neoforge = ' pack.toml | cut -d '"' -f 2)
+          NEOFORGE_VERSION=$(grep '^neoforge = ' ../${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
           echo "NeoForge version: $NEOFORGE_VERSION"
           sed -i "s/\\$NEOFORGE_VERSION/${NEOFORGE_VERSION}/g" startserver.sh || true
           sed -i "s/%NEOFORGE_VERSION%/${NEOFORGE_VERSION}/g" startserver.bat || true
@@ -204,8 +232,8 @@ jobs:
       - name: Parse pack info
         id: pack_info
         run: |
-          NAME=$(grep '^name = ' packwiz/pack.toml | cut -d '"' -f 2)
-          VERSION=$(grep '^version = ' packwiz/pack.toml | cut -d '"' -f 2)
+          NAME=$(grep '^name = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
+          VERSION=$(grep '^version = ' ${{ matrix.pack }}/pack.toml | cut -d '"' -f 2)
           SANITIZED_NAME=$(printf '%s' "$NAME" | sed 's/[":<>|*?\\\/]/-/g')
           echo "name=$SANITIZED_NAME" >> $GITHUB_OUTPUT
           echo "version=$VERSION" >> $GITHUB_OUTPUT
@@ -216,7 +244,7 @@ jobs:
           wget https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
           
           echo "Running first pass to collect CurseForge-excluded files..."
-          java -jar packwiz-installer-bootstrap.jar -g -s server ../packwiz/pack.toml 2>&1 | tee install.log || true
+          java -jar packwiz-installer-bootstrap.jar -g -s server ../${{ matrix.pack }}/pack.toml 2>&1 | tee install.log || true
           
           echo "Downloading CurseForge-excluded files from CDN..."
           while IFS= read -r line; do
@@ -240,7 +268,7 @@ jobs:
           done < <(grep -F "Please go to" install.log || true)
           
           echo "Running second pass to complete installation..."
-          java -jar packwiz-installer-bootstrap.jar -g -s server ../packwiz/pack.toml
+          java -jar packwiz-installer-bootstrap.jar -g -s server ../${{ matrix.pack }}/pack.toml
           
           echo "Removing client-only folders (resourcepacks, shaderpacks)..."
           rm -rf resourcepacks shaderpacks || true
