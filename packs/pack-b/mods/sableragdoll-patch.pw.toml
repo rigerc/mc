@@ -1,0 +1,13 @@
+name = "Sable: Ragdoll - Patch"
+filename = "sable_player_ragdoll_patch-1.21.1-1.9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4q2Q9rk1/versions/xooVwSQi/sable_player_ragdoll_patch-1.21.1-1.9.2.jar"
+hash-format = "sha512"
+hash = "1815dd6d514e1f93f1d78b1a885e4c9246fffdae842d5bdb3132355480bc208261459c4f2cd526dc775afec6bdfb6cd2d6068ff7c27106ce138a6879045919ad"
+
+[update]
+[update.modrinth]
+mod-id = "4q2Q9rk1"
+version = "xooVwSQi"

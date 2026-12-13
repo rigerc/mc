@@ -2389,10 +2389,6 @@ file = "config/tconstruct-common.toml"
 hash = "c084ba0db9ce00d375f183a939451fd6a6c3c7bb4c82e64432afd6791b929a10"
 
 [[files]]
-file = "config/tectonic.json"
-hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
-
-[[files]]
 file = "config/tinkerstoolevolution-client.toml"
 hash = "0a62eb79faa76d6ab5a8460321c3f7c6bc0501bfaa57c2fc32e693db76eb52d0"
 
@@ -2551,10 +2547,6 @@ hash = "5f4805d0715aab6bf4e6655b9c6c52fb2afb0b06bdce9b10f0a61809b78eb823"
 [[files]]
 file = "datapacks/sturdy_leaves/pack.mcmeta"
 hash = "ad3469b9a418c22cf9bb041367f5a6cce98b50937c9257e678f2d40651ad583d"
-
-[[files]]
-file = "datapacks/tectonic-3.0.28-neoforge-21.1.jar"
-hash = "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -2814,6 +2806,11 @@ metafile = true
 [[files]]
 file = "mods/betterf3.pw.toml"
 hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
+file = "mods/biolith.pw.toml"
+hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
 metafile = true
 
 [[files]]
@@ -3742,6 +3739,16 @@ hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
+file = "mods/natures-delight.pw.toml"
+hash = "da7f4de25d9376a5ea8beac1b2b9a79c04b46e93e6754261acb1a8a1da69cd6f"
+metafile = true
+
+[[files]]
+file = "mods/natures-spirit.pw.toml"
+hash = "0a8f29f12290d91ad92eb2023c7b1497ee48fc21297281b32f39fceebdefa831"
+metafile = true
+
+[[files]]
 file = "mods/nearby-crafting.pw.toml"
 hash = "6bd8afd9085b6620049bd0ebfc9680b6f86a80436b9d13da4439455777376665"
 metafile = true
@@ -3759,6 +3766,11 @@ metafile = true
 [[files]]
 file = "mods/neotinkers.pw.toml"
 hash = "9df2bf85146d3c673f4a1198b1441bde9f236672bad50dcc5aeab33a89c5dc84"
+metafile = true
+
+[[files]]
+file = "mods/no-mans-land.pw.toml"
+hash = "d5cef080d071a3e9dcc3514417fd8eedbaa1da5c79a28a0989b2beaa7164835f"
 metafile = true
 
 [[files]]
@@ -3794,6 +3806,11 @@ metafile = true
 [[files]]
 file = "mods/oritech.pw.toml"
 hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+metafile = true
+
+[[files]]
+file = "mods/overquartz.pw.toml"
+hash = "b3eb506a190515fc9debf632a545d0d4b285386d4094373c01cd04e09c3fd555"
 metafile = true
 
 [[files]]
@@ -3927,6 +3944,11 @@ hash = "a853620e7a9fff71bb22f2e467b5861bafdea792d4e679709800c587c98ae95c"
 metafile = true
 
 [[files]]
+file = "mods/sable-ragdoll-corpse.pw.toml"
+hash = "9c418d8a79d2e1cbe199b2e1e78d36dd51e18a0858c7de90de4e64ac7dc5484f"
+metafile = true
+
+[[files]]
 file = "mods/sable-ragdoll-revival.pw.toml"
 hash = "4662bb5d15b8aafe6dd49b4211959508d63c0e8b570635f048f1c02db06b3475"
 metafile = true
@@ -3949,6 +3971,11 @@ metafile = true
 [[files]]
 file = "mods/sablecompat.pw.toml"
 hash = "b9ceb0fa4707ced2e0467f334ce8b6cb2fd60c729b47aee065e2bb0d5b905189"
+metafile = true
+
+[[files]]
+file = "mods/sableragdoll-patch.pw.toml"
+hash = "efc8b5b43e91b42a3374db2619557db039e6431464051276f2a87ff1e2bbcf78"
 metafile = true
 
 [[files]]
