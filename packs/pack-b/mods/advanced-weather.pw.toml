@@ -1,13 +1,13 @@
 name = "Advanced Weather"
-filename = "advancedweather-0.1.4.jar"
+filename = "advancedweather-0.1.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BU2Tm2Hq/versions/gUazS9Ck/advancedweather-0.1.4.jar"
+url = "https://cdn.modrinth.com/data/BU2Tm2Hq/versions/74wHZAl3/advancedweather-0.1.5.jar"
 hash-format = "sha512"
-hash = "b822ba828f705a54e38dc421b573e35282238c74bbc0d3c6334c7505fd2ea817d3b76e8aaab475fd2418382015e0ce271de045d9b9bc01c0ced8a5516217f8fd"
+hash = "999b10786bb272510f373823b9d2102f7a41d8aa07dc731af1b25b8e2f31c74c8a70f6bdc7c0d04f64681116d3c76cf47964f7b568a9aae70bca5b4f2bb10dfc"
 
 [update]
 [update.modrinth]
 mod-id = "BU2Tm2Hq"
-version = "gUazS9Ck"
+version = "74wHZAl3"
