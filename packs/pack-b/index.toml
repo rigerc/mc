@@ -6894,7 +6894,7 @@ metafile = true
 
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
-hash = "d4643e7fd8fd1227500f19e6011b33b10ef09a543adccd790345f91f3d3fcff8"
+hash = "ddf1892eef3ee557d3219433edd0133f910b20c5c14fb90e81be6aa2c25acb1f"
 metafile = true
 
 [[files]]
@@ -7549,7 +7549,7 @@ metafile = true
 
 [[files]]
 file = "mods/village-reputation-gossip.pw.toml"
-hash = "9558f2ea7518f198c1a3e2c024227ec73ab2bfdda0a405e5c8188ad2bca9b199"
+hash = "86c0927604314a5367776c332c67768f83efebea4c78f2c1bed15e72937fca7a"
 metafile = true
 
 [[files]]
