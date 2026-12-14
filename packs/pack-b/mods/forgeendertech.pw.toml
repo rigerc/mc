@@ -1,0 +1,13 @@
+name = "ForgeEndertech"
+filename = "ForgeEndertech-1.21.1-12.1.6.1-NeoForge-build.1501.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EgS8gGp8/versions/FRC3wiwO/ForgeEndertech-1.21.1-12.1.6.1-NeoForge-build.1501.jar"
+hash-format = "sha512"
+hash = "d50a2baafacf181e5348010fcb6ec83d0429d8d4b9b61b2823eb5a4b703d8694103a8bc3103c1a56458399c05c76f987e03e9dc8cd2b322c5e2c21368d51e5ae"
+
+[update]
+[update.modrinth]
+mod-id = "EgS8gGp8"
+version = "FRC3wiwO"
