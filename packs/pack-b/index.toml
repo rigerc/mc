@@ -6539,7 +6539,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "6b4dec337714fc0a642b808627c7d67f183ed48c47229fa7381026d68b78607e"
+hash = "4abbae1354bc8e14a1235d3bdace8dad59fab9a760c45ca03a6f12f40e1f84a9"
 metafile = true
 
 [[files]]
@@ -6639,7 +6639,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
+hash = "fc8bd339da642f099cf0c964940e9b69d0059440f0ccd925e800179326b659a8"
 metafile = true
 
 [[files]]
@@ -7104,7 +7104,7 @@ metafile = true
 
 [[files]]
 file = "mods/natures-spirit.pw.toml"
-hash = "a0284e5df6023d44e3455b305671f55284d6a9e99b193164a82eac3d0d27de04"
+hash = "63135851fff299b0cc1f0f616e20742a1629b2ed3f6e5f99955a2bb7e0b45597"
 metafile = true
 
 [[files]]
@@ -7114,7 +7114,7 @@ metafile = true
 
 [[files]]
 file = "mods/neomantle.pw.toml"
-hash = "f9a361671f9c4232ba105ef79b9788240605663ec2c9b435e1622702f1315df8"
+hash = "ca25cce9cf0fd0083eca6ff5d1b8553f9bd3059dcbc5cee187e4712204584ed2"
 metafile = true
 
 [[files]]
@@ -7124,7 +7124,7 @@ metafile = true
 
 [[files]]
 file = "mods/neotinkers.pw.toml"
-hash = "b1fc80a11f3095d45e60e63618a5a7b5a67f5b5ab6d5a55eb6790baf3dab71e7"
+hash = "acba46ee892abcad57438a893b50c8e1c6812f5e4c59a2ae184925774258b645"
 metafile = true
 
 [[files]]
@@ -7244,7 +7244,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+hash = "20140ed1edd0a9208a9c6cc4d88b49a92f5800f9ff159c3efcabe2552985ea71"
 metafile = true
 
 [[files]]
@@ -7384,12 +7384,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
+hash = "b2652a820301e1f47c3e6f37e217a30e9b2560f50823412ac73af7092bcd2233"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
