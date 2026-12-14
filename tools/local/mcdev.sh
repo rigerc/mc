@@ -12,6 +12,9 @@
 #   mcdev check        fresh client+server installs, verified against index.toml (hashes, sides)
 #   mcdev update-test  add/remove/config/version-bump on a scratch copy; confirm the diff applies
 #   mcdev logs [dir]   summarise latest.log and any recent crash report
+#   mcdev report [file.html]   build an HTML report for the selected pack
+#   mcdev export-recipes [--check]   launch the game once with the JEI exporter, copy the result to
+#                      quests/.work/<pack>/jei_export/ (NeoForge 1.21.1 only); --check: fresh/stale/missing, no launch
 #
 # Every pack lives in packs/<id>/ and gets the Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
 # Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
@@ -61,8 +64,11 @@ INSTALLER_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/l
 INSTALLER_JAR="$SHARED_CACHE/packwiz-installer-bootstrap.jar"
 
 SERVER_PID=""
+EXTRA_PRISM_ARGS=()   # extra Prism CLI args for launch_game (export-recipes adds quick-play)
+JEI_EXPORT_SRC="$TOOL_DIR/jei-export"
 
 log() { printf '\033[1;34m[mcdev]\033[0m %s\n' "$*"; }
+warn() { printf '\033[1;33m[mcdev] %s\033[0m\n' "$*" >&2; }
 die() { printf '\033[1;31m[mcdev] %s\033[0m\n' "$*" >&2; exit 1; }
 
 need() { command -v "$1" >/dev/null 2>&1 || die "missing required command: $1"; }
@@ -75,6 +81,14 @@ v = d[sys.argv[2]]
 if len(sys.argv) > 3:
     v = v[sys.argv[3]]
 print(v)' "$PACK_DIR/pack.toml" "$@"
+}
+
+pack_loader() { # neoforge | fabric | quilt | (empty)
+  local l
+  for l in neoforge fabric quilt; do
+    if python3 -I -c 'import sys,tomllib;sys.exit(0 if sys.argv[2] in tomllib.load(open(sys.argv[1],"rb"))["versions"] else 1)' \
+         "$PACK_DIR/pack.toml" "$l"; then echo "$l"; return; fi
+  done
 }
 
 find_packwiz() {
@@ -322,6 +336,121 @@ ensure_bridge() {
   return 0
 }
 
+# Dev-only JEI exporter (tools/local/jei-export, mod id questgen_export): dumps what JEI shows so
+# questgen can build its graph from it. Installed into the dev instance only, never into a pack.
+# NeoForge 1.21.1 only. The jar is built with the Gradle wrapper (JDK 21 is downloaded by
+# Gradle) and cached by a hash of the sources under $SHARED_CACHE/jei-export/. If the pack has
+# no JEI, one is fetched from Modrinth (fetch_jei.py) into the instance. Failures only warn.
+jei_export_hash() {
+  (cd "$JEI_EXPORT_SRC" && find . -type f -not -path './build/*' -not -path './.gradle/*' -not -path './run/*' \
+     -not -path './.idea/*' | LC_ALL=C sort | xargs sha256sum | sha256sum | cut -c1-16)
+}
+
+ensure_jei_export() {
+  local mc loader hash dir jar
+  mc="$(pack_get versions minecraft)"; loader="$(pack_loader)"
+  rm -f "$MC_DIR"/mods/questgen-export-*.jar
+  if [ "$loader" != neoforge ] || [ "$mc" != 1.21.1 ]; then
+    log "JEI exporter skipped (needs NeoForge 1.21.1; this pack is ${loader:-unknown} $mc)"
+    return 0
+  fi
+  [ -d "$JEI_EXPORT_SRC" ] || { warn "JEI exporter sources missing: $JEI_EXPORT_SRC"; return 0; }
+  hash="$(jei_export_hash)" || { warn "could not hash the JEI exporter sources"; return 0; }
+  dir="$SHARED_CACHE/jei-export/$hash"
+  jar="$(ls "$dir"/questgen-export-*.jar 2>/dev/null | head -1 || true)"
+  if [ -z "$jar" ]; then
+    log "building the JEI exporter (first build downloads Gradle, JDK 21 and the Minecraft sources; can take minutes)"
+    mkdir -p "$dir"
+    if (cd "$JEI_EXPORT_SRC" && ./gradlew build --no-daemon -q) >"$dir/build.log" 2>&1; then
+      cp -f "$JEI_EXPORT_SRC"/build/libs/questgen-export-*.jar "$dir/" 2>/dev/null || true
+      jar="$(ls "$dir"/questgen-export-*.jar 2>/dev/null | head -1 || true)"
+    fi
+    if [ -z "$jar" ]; then
+      cp -f "$dir/build.log" "$SHARED_CACHE/jei-export/build-failed.log" 2>/dev/null || true
+      rm -rf "$dir"
+      warn "JEI exporter build failed (see $SHARED_CACHE/jei-export/build-failed.log); export-recipes is unavailable"
+      return 0
+    fi
+  fi
+  mkdir -p "$MC_DIR/mods"
+  cp -f "$jar" "$MC_DIR/mods/$(basename "$jar")"
+  local jei
+  if jei="$(python3 -I "$TOOL_DIR/fetch_jei.py" "$mc" "$loader" "$MC_DIR/mods" "$SHARED_CACHE/jei")"; then
+    log "JEI exporter enabled: $(basename "$jar") + $jei"
+  else
+    warn "JEI could not be installed; the exporter needs JEI to run."
+    log "JEI exporter enabled: $(basename "$jar") (without JEI)"
+  fi
+  return 0
+}
+
+# The exporter reads <game dir>/questgen-export.request on launch (and deletes it once the export
+# starts). A file, not JVM args: a running Prism keeps instance settings in memory and ignores
+# edits to instance.cfg, so per-launch JVM args cannot be set reliably.
+request_export() { printf 'export=true\nquit=true\n' >"$MC_DIR/questgen-export.request"; }
+clear_export_request() { rm -f "$MC_DIR/questgen-export.request"; }
+
+# export-recipes [--check]
+cmd_export_recipes() {
+  local check=0 out="$ROOT/quests/.work/$PACK/jei_export" a
+  for a in "$@"; do
+    case "$a" in
+      --check) check=1 ;;
+      *) die "usage: mcdev export-recipes [--check]" ;;
+    esac
+  done
+  local mc loader
+  mc="$(pack_get versions minecraft)"; loader="$(pack_loader)"
+  if [ "$loader" != neoforge ] || [ "$mc" != 1.21.1 ]; then
+    die "export-recipes needs a NeoForge 1.21.1 pack (this is ${loader:-unknown} $mc). Use the offline jar scanner instead (pack_graph.py without a JEI export)."
+  fi
+  if [ "$check" = 1 ]; then
+    python3 -I "$TOOL_DIR/export_check.py" "$out" "$MC_DIR/mods"
+    return $?
+  fi
+  bridge_busy_check
+  refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; ensure_jei_export; apply_options
+  ls "$MC_DIR"/mods/questgen-export-*.jar >/dev/null 2>&1 || die "the JEI exporter is not installed (build failed above); cannot export"
+  ls "$MC_DIR"/mods/jei-*.jar >/dev/null 2>&1 || die "JEI is not installed in the dev instance; cannot export"
+
+  # The mod empties this folder itself, but a stale 'done' must not end the wait early.
+  rm -rf "$MC_DIR/questgen-export"
+  EXTRA_PRISM_ARGS=()
+  local world="${MCDEV_EXPORT_WORLD:-questgen}"
+  if [ -f "$MC_DIR/saves/$world/level.dat" ]; then
+    EXTRA_PRISM_ARGS=(-w "$world")
+    log "joining the '$world' world via Prism quick-play"
+  else
+    warn "no 'questgen' world in the dev instance: when the game opens, create or join any singleplayer world (name it 'questgen' to be auto-joined next time). The export starts a few seconds after you are in."
+  fi
+  trap 'clear_export_request; stop_server' EXIT INT TERM
+  request_export
+  local timeout="${MCDEV_EXPORT_TIMEOUT:-3600}" waited=0 pid
+  ( launch_game ) &
+  pid=$!
+  log "waiting for the export to finish (timeout ${timeout}s; the game quits itself when done)"
+  while [ ! -f "$MC_DIR/questgen-export/done" ]; do
+    if ! kill -0 "$pid" 2>/dev/null; then break; fi
+    if [ "$waited" -ge "$timeout" ]; then
+      clear_export_request
+      die "timed out after ${timeout}s without a 'done' marker; the game is still running (close it yourself). Partial output: $MC_DIR/questgen-export"
+    fi
+    sleep 5; waited=$((waited + 5))
+  done
+  # Let the game exit on its own (questgen.quit); the instance config is restored once it is gone.
+  for _ in $(seq 1 24); do kill -0 "$pid" 2>/dev/null || break; sleep 5; done
+  if kill -0 "$pid" 2>/dev/null; then warn "export finished but the game is still open; close it when you like"; fi
+  clear_export_request
+  [ -f "$MC_DIR/questgen-export/done" ] || die "the game exited without a 'done' marker; see $MC_DIR/logs/latest.log (grep questgen-export)"
+  rm -rf "$out"; mkdir -p "$(dirname "$out")"
+  cp -rf "$MC_DIR/questgen-export" "$out"
+  log "export copied to $out"
+  python3 -I -c '
+import json, sys
+m = json.load(open(sys.argv[1] + "/meta.json"))
+print("           counts:", json.dumps(m.get("counts")), "errors:", m.get("errors"))' "$out" || true
+}
+
 # Prism only scans its instance list at startup and on folder changes. If it says the
 # instance doesn't exist, rename the folder out and back so a running Prism rescans.
 prism_rescan() {
@@ -340,6 +469,7 @@ launch_game() {
   [ -x "$PRISM_BIN" ] || die "Prism not found at $PRISM_BIN (set PRISM_BIN)"
   local args=(-l "$INSTANCE_ID")
   if [ -n "$OFFLINE" ]; then args+=(-o "$OFFLINE"); else args+=(-a "$ACCOUNT"); fi
+  args+=("${EXTRA_PRISM_ARGS[@]+"${EXTRA_PRISM_ARGS[@]}"}")
   local attempt before ppid seen waited
   for attempt in 1 2; do
     before="$(prism_unknown_count)"
@@ -369,6 +499,12 @@ launch_game() {
 }
 
 cmd_logs() { python3 -I "$TOOL_DIR/scanlog.py" "${1:-$MC_DIR}"; }
+
+cmd_report() {
+  local output="${1:-$ROOT/pack-report-${PACK}.html}"
+  [ "$#" -le 1 ] || die "usage: mcdev report [file.html]"
+  python3 -I "$TOOL_DIR/pack_report_builder.py" "$PACK_DIR" -o "$output"
+}
 
 # Fresh, never-launched installs for both sides, verified against index.toml. Hashes can
 # only be trusted on directories the game has not run in (mods rewrite their own configs),
@@ -547,14 +683,16 @@ main() {
   case "$cmd" in
     packs)  cmd_packs ;;
     new-pack) cmd_new_pack "$@" ;;
-    up)     require_pack; bridge_busy_check; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; apply_options; launch_game ;;
-    sync)   require_pack; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; apply_options ;;
+    up)     require_pack; bridge_busy_check; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; ensure_jei_export; apply_options; launch_game ;;
+    sync)   require_pack; refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; ensure_jei_export; apply_options ;;
     check)  require_pack; cmd_check ;;
     update-test) require_pack; cmd_update_test ;;
     logs)   cmd_logs "$@" ;;
+    report) require_pack; cmd_report "$@" ;;
+    export-recipes) require_pack; cmd_export_recipes "$@" ;;
     status) require_pack; cmd_status ;;
     reset)  cmd_reset "$@" ;;
-    *)      sed -n '2,19p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; [ -z "$cmd" ] || exit 2 ;;
+    *)      sed -n '2,21p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; [ -z "$cmd" ] || exit 2 ;;
   esac
 }
 
