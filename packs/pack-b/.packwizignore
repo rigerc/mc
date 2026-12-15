@@ -9,3 +9,6 @@ config/boundless/quest_state/
 config/boundless/pins/
 config/boundless/exports/
 config/boundless/questpacks/boundless/
+# Runtime state, not pack content
+config/fancymenu/user_variables.db
+config/almostunified/debug.json

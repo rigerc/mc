@@ -1,5 +1,6 @@
-# Exclude exported CurseForge zip files
-*.zip
+# Exclude exported CurseForge zip files (pack root only; datapacks and
+# resourcepacks ship as zips, so they must stay tracked)
+/*.zip
 
 # Exclude exported Modrinth modpacks
-*.mrpack
+/*.mrpack

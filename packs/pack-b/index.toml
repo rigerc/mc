@@ -1245,10 +1245,6 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
-file = "config/chunky/tasks/minecraft/overworld.properties"
-hash = "d549c144f099eb628e2aea624dc3a772ecad58a755ef621454ed5aeb655621c8"
-
-[[files]]
 file = "config/climbable_ropes-client.toml"
 hash = "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab"
 
@@ -6705,6 +6701,10 @@ file = "config/zfastnoise.mixin.properties"
 hash = "323be97f22e0b02458a4df8cb3222528e61f064de9e7803c69a3dcf9aa6ef64c"
 
 [[files]]
+file = "datapacks/CreateRubberworks_Compat_v8.zip"
+hash = "27175a008709a006ec10ac0b2b8f9dbc5510d216b4ec24ee9e27bffa89e0f7d4"
+
+[[files]]
 file = "datapacks/craftablenametag-1.21.1-0.1.jar"
 hash = "5df432a3d8fa77f1f18d29c3507b70f5daf9860e041875907f0d78ff551b83fe"
 
@@ -6940,7 +6940,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "70497b956ae51f80de2e2a47f19e47c4ea139b200feaea4a5272a64ff7d1a053"
+hash = "0ac1dfe68b22c9c0a853859faaa31d3388ee971660a09ed8e76702927f7837a1"
 metafile = true
 
 [[files]]
@@ -8531,6 +8531,31 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Create LootR Chest.zip"
+hash = "04bfc424629cbbeeb0d2cfa88cfee388da893b84f55906aba2e8f8136368941c"
+
+[[files]]
+file = "resourcepacks/Create Style Interface 1.21 - v0.3.zip"
+hash = "fa8404b91545f33b8b1e0ad9c91b19c5e42d4ecfc93769f2e2d4b3f6dd656eb9"
+
+[[files]]
+file = "resourcepacks/CreateSophBackpacks.zip"
+hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+
+[[files]]
+file = "resourcepacks/CreateSophiStorage.zip"
+hash = "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580"
+
+[[files]]
+file = "resourcepacks/JustExpressions_v1.2.1.zip"
+hash = "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5"
+
+[[files]]
+file = "resourcepacks/create-trash-cans.pw.toml"
+hash = "0fd567e155cbba6c29c9ce07de8799d6dc8e6dca899ab28326869d1f095bfe22"
 metafile = true
 
 [[files]]
