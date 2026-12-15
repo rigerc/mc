@@ -1,0 +1,14 @@
+{
+  "id": "pack-b",
+  "name": "pack-b",
+  "version": "1.0.0",
+  "author": "rigerc",
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "loader_version": "21.1.268",
+  "mods": 333,
+  "icons": "1256/1290",
+  "commit": "755a089892d7",
+  "dirty": false,
+  "built": "2026-12-15 00:33 UTC"
+}
