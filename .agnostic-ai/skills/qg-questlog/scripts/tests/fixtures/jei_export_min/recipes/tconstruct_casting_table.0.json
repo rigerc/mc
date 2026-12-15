@@ -1,0 +1,99 @@
+{
+ "category": "tconstruct:casting_table",
+ "recipes": [
+  {
+   "slots": [
+    {
+     "role": "OUTPUT",
+     "name": "result",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head",
+       "count": 1,
+       "components": "{Material:iron}"
+      },
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head",
+       "count": 1,
+       "components": "{Material:gold}"
+      }
+     ]
+    },
+    {
+     "role": "CATALYST",
+     "name": "cast",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head_cast",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "name": "fluid",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "tconstruct:molten_iron",
+       "amount": 90
+      }
+     ]
+    },
+    {
+     "role": "RENDER_ONLY",
+     "name": "faucet",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "tconstruct:molten_iron",
+       "amount": 90
+      }
+     ]
+    }
+   ],
+   "index": 0
+  },
+  {
+   "slots": [
+    {
+     "role": "OUTPUT",
+     "name": "result",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head_cast",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "name": "cast",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "name": "fluid",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "tconstruct:molten_gold",
+       "amount": 90
+      }
+     ]
+    }
+   ],
+   "index": 1
+  }
+ ]
+}

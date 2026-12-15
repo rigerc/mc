@@ -1,0 +1,127 @@
+{
+ "category": "create:mixing",
+ "recipes": [
+  {
+   "id": "create:mixing/brass_ingot",
+   "source_ids": [
+    "create:mixing/brass_ingot"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "c:ingots/iron"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:gold_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "minecraft:water",
+       "amount": 250
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:brass_ingot",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "role": "RENDER_ONLY",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:blaze_burner",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 0
+  },
+  {
+   "id": "create:mixing/cake_base",
+   "source_ids": [
+    "create:mixing/cake_base"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:gold_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "minecraft:lava",
+       "amount": 100
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:blaze_cake_base",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "CATALYST",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:blaze_cake",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "RENDER_ONLY",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:blaze_burner",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 1
+  }
+ ]
+}

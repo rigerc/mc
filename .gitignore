@@ -15,6 +15,8 @@
 /.agnostic-ai/local/
 /.agnostic-ai/packs/
 /.claude/agent-memory-local/
+/.claude/agents/
+/.claude/commands/
 /.claude/rules/
 /.claude/scheduled_tasks.lock
 /.claude/scheduled_tasks.lock.bak
@@ -24,15 +26,19 @@
 /.claude/settings.local.json.bak
 /.claude/skills/
 /.claude/worktrees/
+/.codex/agents/
 /.codex/config.toml
 /.codex/config.toml.bak
 /.codex/hooks.json
 /.codex/hooks.json.bak
 /.mcp.json
 /.mcp.json.bak
+/.opencode/agents/
+/.opencode/commands/
 /.opencode/skills/
 /.pi/mcp.json
 /.pi/mcp.json.bak
+/.pi/prompts/
 /.pi/skills/
 /AGENTS.md
 /AGENTS.md.bak
@@ -42,5 +48,14 @@
 /opencode.json
 /opencode.json.bak
 # <<< agnostic-ai (managed) <<<
-# questgen scratch (graph, previews, staged instance); plans in quests/plans/ are committed
+# quest-skill scratch (graph, previews, staged instance); plans in quests/questlog/ and quests/boundless/ are committed
 /quests/.work/
+
+# Python bytecode (skill scripts and their tests)
+__pycache__/
+
+# local tool state (not part of the repo)
+/logs/
+
+# mcdev state when MCDEV_HOME is not set (this repo uses tools/local/)
+/.mcdev/

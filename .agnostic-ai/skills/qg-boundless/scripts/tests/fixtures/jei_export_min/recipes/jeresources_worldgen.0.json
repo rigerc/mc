@@ -1,0 +1,40 @@
+{
+ "category": "jeresources:worldgen",
+ "recipes": [
+  {
+   "slots": [
+    {
+     "role": "OUTPUT",
+     "name": "oreSlot",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "c:ores/iron"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ore",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:deepslate_iron_ore",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:raw_iron",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "index": 0
+  }
+ ]
+}

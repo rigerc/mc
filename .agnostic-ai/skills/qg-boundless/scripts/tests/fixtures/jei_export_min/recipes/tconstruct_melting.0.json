@@ -1,0 +1,41 @@
+{
+ "category": "tconstruct:melting",
+ "recipes": [
+  {
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "name": "fluid",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "tconstruct:molten_iron",
+       "amount": 90
+      }
+     ]
+    },
+    {
+     "role": "RENDER_ONLY",
+     "alternatives": [
+      {
+       "type": "fluid_stack",
+       "id": "minecraft:lava",
+       "amount": 50
+      }
+     ]
+    }
+   ],
+   "index": 0
+  }
+ ]
+}

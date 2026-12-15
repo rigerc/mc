@@ -1,0 +1,44 @@
+{
+ "category": "create:sequenced_assembly",
+ "recipes": [
+  {
+   "id": "create:sequenced_assembly/precision_mechanism",
+   "source_ids": [
+    "create:sequenced_assembly/precision_mechanism"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:andesite_alloy",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:precision_mechanism",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:cogwheel",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 0
+  }
+ ]
+}

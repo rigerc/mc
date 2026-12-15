@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "minecraft": "1.21.1",
+ "loader": "neoforge",
+ "neoforge": "21.1.0",
+ "jei": "19.0",
+ "mods": [
+  {
+   "id": "create",
+   "version": "6.0"
+  }
+ ],
+ "signature": "fixture-signature",
+ "jar_signature": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "counts": {
+  "categories": 14,
+  "recipes": 122,
+  "items": 81,
+  "fluids": 5,
+  "loot_tables": 5
+ },
+ "errors": 0
+}

@@ -1,0 +1,203 @@
+{
+ "categories": [
+  {
+   "uid": "minecraft:crafting",
+   "recipe_class": "x.Crafting",
+   "title": "Crafting",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "minecraft:crafting_table",
+     "count": 1
+    }
+   ],
+   "recipe_count": 7,
+   "files": [
+    "recipes/minecraft_crafting.0.json"
+   ]
+  },
+  {
+   "uid": "create:mixing",
+   "recipe_class": "x.Mixing",
+   "title": "Mixing",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "create:mechanical_mixer",
+     "count": 1
+    },
+    {
+     "type": "item_stack",
+     "id": "create:basin",
+     "count": 1
+    }
+   ],
+   "recipe_count": 2,
+   "files": [
+    "recipes/create_mixing.0.json"
+   ]
+  },
+  {
+   "uid": "create:sequenced_assembly",
+   "recipe_class": "x.RecipeSequence",
+   "title": "Recipe Sequence",
+   "catalysts": [],
+   "recipe_count": 1,
+   "files": [
+    "recipes/create_sequenced_assembly.0.json"
+   ]
+  },
+  {
+   "uid": "create:mechanical_crafting",
+   "recipe_class": "x.MechanicalCrafting",
+   "title": "Mechanical Crafting",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "create:mechanical_crafter",
+     "count": 1
+    }
+   ],
+   "recipe_count": 2,
+   "files": [
+    "recipes/create_mechanical_crafting.0.json"
+   ]
+  },
+  {
+   "uid": "create:automatic_shaped",
+   "recipe_class": "x.AutomatedShapedCrafting",
+   "title": "Automated Shaped Crafting",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "create:mechanical_crafter",
+     "count": 1
+    }
+   ],
+   "recipe_count": 2,
+   "files": [
+    "recipes/create_automatic_shaped.0.json"
+   ]
+  },
+  {
+   "uid": "tconstruct:melting",
+   "recipe_class": "x.Melting",
+   "title": "Melting",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "tconstruct:smeltery_controller",
+     "count": 1
+    }
+   ],
+   "recipe_count": 1,
+   "files": [
+    "recipes/tconstruct_melting.0.json"
+   ]
+  },
+  {
+   "uid": "tconstruct:casting_table",
+   "recipe_class": "x.CastingTable",
+   "title": "Casting Table",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "tconstruct:seared_table",
+     "count": 1
+    }
+   ],
+   "recipe_count": 2,
+   "files": [
+    "recipes/tconstruct_casting_table.0.json"
+   ]
+  },
+  {
+   "uid": "jeresources:worldgen",
+   "recipe_class": "x.WorldGen",
+   "title": "World Gen",
+   "catalysts": [],
+   "recipe_count": 1,
+   "files": [
+    "recipes/jeresources_worldgen.0.json"
+   ]
+  },
+  {
+   "uid": "jeresources:mob",
+   "recipe_class": "x.MobDrops",
+   "title": "Mob Drops",
+   "catalysts": [],
+   "recipe_count": 1,
+   "files": [
+    "recipes/jeresources_mob.0.json"
+   ]
+  },
+  {
+   "uid": "minecraft:anvil",
+   "recipe_class": "x.Anvil",
+   "title": "Anvil",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "minecraft:anvil",
+     "count": 1
+    }
+   ],
+   "recipe_count": 1,
+   "files": [
+    "recipes/minecraft_anvil.0.json"
+   ]
+  },
+  {
+   "uid": "jei:information",
+   "recipe_class": "x.Information",
+   "title": "Information",
+   "catalysts": [],
+   "recipe_count": 1,
+   "files": [
+    "recipes/jei_information.0.json"
+   ]
+  },
+  {
+   "uid": "somemod:widget_press",
+   "recipe_class": "x.WidgetPress",
+   "title": "Widget Press",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "somemod:widget_press",
+     "count": 1
+    }
+   ],
+   "recipe_count": 1,
+   "files": [
+    "recipes/somemod_widget_press.0.json"
+   ]
+  },
+  {
+   "uid": "minecraft:tag_recipes/item",
+   "recipe_class": "x.TagRecipe",
+   "title": "Item Tags",
+   "catalysts": [],
+   "recipe_count": 99,
+   "files": [
+    "recipes/minecraft_tag_recipes_item.0.json"
+   ]
+  },
+  {
+   "uid": "tconstruct:part_builder",
+   "recipe_class": "x.PartBuilder",
+   "title": "Part Builder",
+   "catalysts": [
+    {
+     "type": "item_stack",
+     "id": "tconstruct:part_builder",
+     "count": 1
+    }
+   ],
+   "recipe_count": 1,
+   "files": [
+    "recipes/tconstruct_part_builder.0.json"
+   ]
+  }
+ ]
+}

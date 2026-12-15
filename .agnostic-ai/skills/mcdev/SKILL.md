@@ -1,23 +1,36 @@
 ---
 name: mcdev
-description: Launch, test and debug this packwiz modpack locally. Use when asked to run, launch, playtest or smoke-test the pack, check that it installs, test an add/remove/update of mods, read game logs or crash reports, or use the minecraft MCP tools. Wraps tools/local/mcdev.sh (dedicated Prism instance + local packwiz server) and the minecraft MCP server (mc-mcp bridge mod + spark).
+description: Launch, test and debug a packwiz modpack locally in Prism Launcher. Use when asked to run, launch, playtest or smoke-test the pack, check that it installs, test an add/remove/update of mods, read game logs or crash reports, build an HTML pack report, export JEI recipes for quest work, or use the minecraft MCP tools. Bundles scripts/mcdev.sh (dedicated Prism instance + local packwiz server) and works with the minecraft MCP server (mc-mcp bridge mod + spark).
 ---
 
 # mcdev: local launch and testing
 
 ## Launch and test
 
-Always go through `tools/local/mcdev.sh` from the repo root. It works on one pack at a time, a folder in `packs/<id>/`: with exactly one pack it is used automatically, otherwise pass `--pack <id>` (or set `MCDEV_PACK`). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]` creates `packs/<id>/`, copying the Minecraft and NeoForge versions from `--from` or the selected pack by default. Downloaded jars are shared; logs and check scratch dirs are per pack. CI builds every pack (`.github/scripts/list-packs.sh` lists them for the workflow matrices).
+`mcdev` below means `bash <skill>/scripts/mcdev.sh` (`<skill>` = this skill's folder). If the project has its own wrapper script (its `CLAUDE.md`/`AGENTS.md` names it), use that: it sets the project's paths. Needs bash, python3 3.11+, curl, Java and Prism Launcher (Linux; `PRISM_BIN` points at the binary, default the AppImage in `~/Applications`).
+
+**Project layout.** mcdev finds the project root from the current folder (or `MCDEV_ROOT`): either `<root>/packs/<id>/pack.toml` (several packs; with exactly one it is used automatically, otherwise pass `--pack <id>` or set `MCDEV_PACK`) or `<root>/pack.toml` (one pack; its id is the folder name, lowercased). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]` creates `packs/<id>/` (multi-pack layout only), copying the Minecraft and NeoForge versions from `--from` or the selected pack by default.
+
+**Project state** lives in `MCDEV_HOME` (default `<root>/.mcdev/`; add it to `.gitignore`): `.cache/` (downloads shared by every pack, per-pack logs and check dirs under `.cache/packs/<id>/`), `manual/` (hand-downloaded jars), `local.env` and `defaults/`. Quest-tool scratch (JEI exports, snapshots) goes to `MCDEV_WORK_DIR` (default `<root>/quests/.work`), per pack.
 
 | Goal | Command |
 |---|---|
-| Launch the pack in a real game | `tools/local/mcdev.sh up` |
-| Install only, no launch | `tools/local/mcdev.sh sync` |
-| Prove a fresh client and server install matches the index | `tools/local/mcdev.sh check` |
-| Prove an add/remove/config/version bump applies cleanly (scratch copy) | `tools/local/mcdev.sh update-test` |
-| Read the last game log and any crash | `tools/local/mcdev.sh logs` |
-| Instance, versions, ports | `tools/local/mcdev.sh status` |
-| Wipe the dev instance (deletes saves) | `tools/local/mcdev.sh reset` |
+| Launch the pack in a real game | `mcdev up` |
+| Install only, no launch | `mcdev sync` |
+| Prove a fresh client and server install matches the index | `mcdev check` |
+| Prove an add/remove/config/version bump applies cleanly (scratch copy) | `mcdev update-test` |
+| Read the last game log and any crash | `mcdev logs` |
+| Instance, versions, ports | `mcdev status` |
+| Wipe the dev instance (deletes saves) | `mcdev reset` |
+| HTML report of mods, quests and KubeJS | `mcdev report [file.html]` |
+| Prune old quest-work snapshots (asks first) | `mcdev clean-work [--keep N] [--stage]` |
+| Same, but installed by Riven into the `<id>-riven` instance | `mcdev --via riven up` / `mcdev --via riven sync` |
+| Riven's dependency/conflict/loader check, no install | `mcdev riven-check` |
+| Install the pack into any folder with Riven (server, Riven app instance) | `mcdev riven-install --dir <dir> [--side server]` |
+| Export JEI recipes for the quest skills (launches the game) | `mcdev export-recipes` |
+| Is that export still current? (no launch) | `mcdev export-recipes --check` |
+
+Personal settings (Prism account, Prism path, memory, offline name) go in `<MCDEV_HOME>/local.env` (`KEY=value` lines, only `MCDEV_*`, `PRISM_BIN`, `PRISM_DATA`; template `assets/local.env.example`). Environment variables win over it. With no `MCDEV_ACCOUNT`, Prism's default account is used. Never commit an account name.
 
 Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there is no push or export step. Long commands (`up`, `check`, `update-test`) take minutes: run them in the background and poll the log instead of blocking.
 
@@ -25,19 +38,40 @@ Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there
 
 - `up` starts the user's real game with their Microsoft account. Run it only when asked, not during their play session. Never touch tokens or logins.
 - `reset` deletes saves. Ask first.
-- Mods CurseForge will not serve through its API are copied from `tools/local/manual/` automatically. If `mcdev` prints "manual downloads needed", give the user the exact URL and filename it prints; do not look for another source.
+- Mods CurseForge will not serve through its API are copied from `<MCDEV_HOME>/manual/` automatically. If `mcdev` prints "manual downloads needed", give the user the exact URL and filename it prints; do not look for another source.
 - `check` verifies freshly installed, never-launched directories. Config hashes in the played dev instance legitimately differ because mods rewrite their configs; do not report those as failures.
-- The repo pack in git can differ from the local one: the local refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows `packs/<id>/index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
+- The pack in git can differ from the local one: the local refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows the pack's `index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
+
+## JEI recipe export (`export-recipes`)
+
+`up` and `sync` also install the dev-only `questgen_export` mod (source in `assets/jei-export/`, a Gradle project built from a copy so this folder stays clean; never copied into a pack) into the `<id>-dev` instance, next to mc-mcp and spark. NeoForge 1.21.1 packs only. The jar is built with the Gradle wrapper on first use and cached in `<MCDEV_HOME>/.cache/jei-export/<source hash>/` (Gradle downloads JDK 21 itself, so the first build takes minutes); a build failure only warns. If the pack has no JEI, `fetch_jei.py` installs one into the instance from Modrinth (pinned in `<MCDEV_HOME>/.cache/jei/`).
+
+`mcdev export-recipes` (opens the user's real game: only when asked) writes `<instance>/minecraft/questgen-export.request` (`export=true`, `quit=true`; the mod deletes it when the export starts) and launches. It is a file, not JVM args, because a running Prism ignores edits to `instance.cfg`. If the instance has a world named `questgen` (or the one named by `MCDEV_EXPORT_WORLD`), Prism quick-play joins it; otherwise the user must create or join any singleplayer world (loot tables need the integrated server). The mod waits a few seconds in the world, spreads the work over client ticks, writes `<instance>/minecraft/questgen-export/` (`meta.json`, `categories.json`, `recipes/`, `registries/`, `loot/`, `errors.json`, then a `done` marker), and quits the game. mcdev copies the result to `<MCDEV_WORK_DIR>/<pack>/jei_export/`. `MCDEV_EXPORT_TIMEOUT` (seconds, default 3600) bounds the wait. In a running game, `/questgen export` does the same (the bridge's `run_client_command` can send it once `features.devClientCommands = true`).
+
+`mcdev export-recipes --check` compares `jar_signature` in the export's `meta.json` with the instance's current top-level mod jars (names and sizes, ignoring mc-mcp, spark and the exporter) and reports fresh, stale or missing without launching (exit code 0 fresh, 1 stale, 3 missing). Non-NeoForge packs are refused; they use the offline jar scanner.
 
 ## Dev game options
 
-`mcdev up` and `mcdev sync` set a few `options.txt` keys in the dev instance (GUI scale 2, 70 FPS cap, windowed, no pause on focus loss, no accessibility onboarding or multiplayer warning) from `tools/local/defaults/`. Layers, later wins: `options.txt` (all packs), `<pack-id>/options.txt`, `local.txt` (gitignored, personal). Files use Minecraft's own `key:value` lines and only the named keys are touched; everything else (keybinds, resource packs) is kept. They are enforced every run, so an in-game change lasts until the next `up`: put lasting changes in `local.txt`, or set `MCDEV_KEEP_OPTIONS=1` to skip for a run. A brand-new instance with no `options.txt` starts from the pack's `config/defaultoptions/options.txt` (what players get) plus these overrides. These never go into a pack; to change what players get, edit the pack's Default Options config instead. While the game runs, the bridge's `video_set` changes video options live.
+`mcdev up` and `mcdev sync` set a few `options.txt` keys in the dev instance (GUI scale 2, 70 FPS cap, windowed, no pause on focus loss, no accessibility onboarding or multiplayer warning) Layers, later wins: `assets/defaults/options.txt` (this skill), then in `<MCDEV_HOME>/defaults/`: `options.txt` (all packs), `<pack-id>/options.txt`, `local.txt` (personal, keep out of git). Files use Minecraft's own `key:value` lines and only the named keys are touched; everything else (keybinds, resource packs) is kept. They are enforced every run, so an in-game change lasts until the next `up`: put lasting changes in `local.txt`, or set `MCDEV_KEEP_OPTIONS=1` to skip for a run. A brand-new instance with no `options.txt` starts from the pack's `config/defaultoptions/options.txt` (what players get) plus these overrides. These never go into a pack; to change what players get, edit the pack's Default Options config instead. While the game runs, the bridge's `video_set` changes video options live.
+
+## Riven next to Prism (`--via riven`, `riven-check`, `riven-install`)
+
+packwiz stays the source of truth; Riven (the `riven` CLI, see the `riven` skill) is only another installer. Each run imports the pack into a scratch Riven project (`<MCDEV_HOME>/.cache/packs/<id>/riven/pack/`, never committed), runs `riven check`, exports `<id>.riven` and installs from it. The summary lists entries that became direct CurseForge links, files Riven could not identify, and check findings (`riven check` problems make `riven-check` fail; jars it cannot read are only reported).
+
+- `mcdev --via riven up|sync|status|logs|reset` work on a separate Prism instance `<id>-riven` (override with `MCDEV_RIVEN_INSTANCE`), with no packwiz pre-launch step. The bridge mod, spark, JEI and the exporter are added as for `<id>-dev`. Riven and packwiz-installer never share a folder: each removes only its own files, so mixing them leaves duplicate jars. `check`, `update-test` and `export-recipes` stay packwiz-only.
+- `mcdev riven-install --dir <dir> [--side client|server] [-y]` installs into any folder (a dedicated server, a Riven app instance). It refuses the `<id>-dev` instance, the pack and the project folder, and a non-empty folder Riven did not install unless `-y`. Servers need the loader installed separately.
+- The CLI cannot launch the game (riven 1.3.x has no `test`), so Prism launches `<id>-riven`; in the Riven app the user launches it themselves.
+- Never run `riven deploy`, `riven publish` or `riven gc` from here.
+
+## HTML report (`report`)
+
+`mcdev report [file.html]` runs `scripts/pack_report_builder.py` on the pack (default output `<MCDEV_HOME>/.cache/packs/<id>/pack-report.html`): mods by category, Questlog chapters, Boundless questpacks with dependency graphs, KubeJS files, with item icons and names read from the mod jars and the vanilla client jar. Run the script directly for other sources: `--mods-dir <dir>` (jars, default the pack's `mods/`, then the `<id>-dev` instance or a staged instance), `--vanilla-jar <jar>` (default from Prism's libraries or `~/.minecraft`), `--no-icons`, `--assets <path>` (repeatable). Boundless graphs need the `qg-boundless` skill next to this one or `QG_BOUNDLESS_SCRIPTS`; without it they are skipped.
 
 ## Bridge mod and the `minecraft` MCP server
 
-Every launched modpack runs with the `mc-mcp` mod (watdafawx/mc-mcp) and the spark profiler. `mcdev up` and `mcdev sync` install them into the pack's `<id>-dev` instance only, never into the pack folder (players must not receive them). The jar is downloaded from the project's latest GitHub release and checked against the SHA-256 GitHub records for the asset (the project publishes no checksum file, so this proves integrity, not trust). spark is reused if the pack ships it, otherwise fetched from Modrinth and SHA-512 checked. An `mcmcp*.jar` in `tools/local/manual/` overrides the download; `MCDEV_REQUIRE_BRIDGE=1` makes a missing build an error; `MCDEV_MCP_TAG` pins a release. mc-mcp is NeoForge-only.
+Every launched modpack runs with the `mc-mcp` mod (watdafawx/mc-mcp) and the spark profiler. `mcdev up` and `mcdev sync` install them into the pack's `<id>-dev` instance only, never into the pack folder (players must not receive them). The jar is downloaded from the project's latest GitHub release and checked against the SHA-256 GitHub records for the asset (the project publishes no checksum file, so this proves integrity, not trust). spark is reused if the pack ships it, otherwise fetched from Modrinth and SHA-512 checked. An `mcmcp*.jar` in `<MCDEV_HOME>/manual/` overrides the download; `MCDEV_REQUIRE_BRIDGE=1` makes a missing build an error; `MCDEV_MCP_TAG` pins a release. mc-mcp is NeoForge-only.
 
-The MCP server is `minecraft` (`.agnostic-ai/mcps/minecraft.yaml`), a plain HTTP server at `http://127.0.0.1:47860/mcp`. The endpoint is loopback-only, rejects non-local browser origins, and needs no token. Nothing secret lives in git or in any agent config.
+The MCP server is `minecraft`, a plain HTTP server at `http://127.0.0.1:47860/mcp`. If the project has not registered it, add it to the agent's MCP config as an HTTP server with that URL (for Claude Code: `.mcp.json` → `{"mcpServers": {"minecraft": {"type": "http", "url": "http://127.0.0.1:47860/mcp"}}}`). The endpoint is loopback-only, rejects non-local browser origins, and needs no token. Nothing secret lives in git or in any agent config.
 
 - The endpoint exists **while the game is running** (the title screen is enough for client tools; world tools need a world). Sequence: `mcdev up`, then (re)connect the `minecraft` server in the host (`/mcp` in Claude Code). Before that the tools fail with a connection error; that is not a bug.
 - Start with the read tools: `status`, `frame_stats`, `tick_stats`, `client_world_state`, `server_world_state`, `jvm_state`, `mods`, `mixins`, `config_list`, `measure`. Profile with `spark_start`, `spark_stop`, `spark_analyze`, `spark_status`.

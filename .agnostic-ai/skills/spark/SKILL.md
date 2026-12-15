@@ -1,11 +1,11 @@
 ---
 name: spark
-description: Profile and diagnose performance of this NeoForge modpack with the spark profiler. Use when asked about lag, low TPS or high MSPT, FPS drops, lag spikes, memory or GC problems, which mod is slow, heap dumps, reading a spark report or spark.lucko.me link, spark commands (/spark, /sparkc), spark config.json, or the spark_* tools of the minecraft MCP server.
+description: Profile and diagnose performance of a Minecraft (NeoForge, Forge or Fabric) modpack with the spark profiler. Use when asked about lag, low TPS or high MSPT, FPS drops, lag spikes, memory or GC problems, which mod is slow, heap dumps, reading a spark report or spark.lucko.me link, spark commands (/spark, /sparkc), spark config.json, or the spark_* tools of the minecraft MCP server.
 ---
 
-# spark: profiling this modpack
+# spark: profiling a modpack
 
-spark is a sampling profiler plus health monitor. Docs: https://spark.lucko.me/docs. The pack ships `spark` (`<pack>/mods/spark.pw.toml`), and `mcdev` makes sure it is present in the dev instance. Run `/mcdev` for launch details; this skill covers what to profile and how to read it.
+spark is a sampling profiler plus health monitor. Docs: https://spark.lucko.me/docs. The pack (or the test instance) needs the `spark` mod; a packwiz pack ships it as `<pack>/mods/spark.pw.toml`. If the `mcdev` skill is installed, it puts spark into its dev instance and covers launching; this skill covers what to profile and how to read it.
 
 ## Pick the tool
 
@@ -33,11 +33,11 @@ spark is a sampling profiler plus health monitor. Docs: https://spark.lucko.me/d
 /spark gc / gcmonitor / heapsummary          # GC history, GC events, heap histogram
 ```
 
-`profiler stop` uploads to spark.lucko.me and prints a link unless `--save-to-file` is given. Uploading sends the profile (class and method names, mod ids, thread names, system info, the player name) to a third party. In this repo prefer `--save-to-file` and analyse locally; upload only when the user asks to share a link.
+`profiler stop` uploads to spark.lucko.me and prints a link unless `--save-to-file` is given. Uploading sends the profile (class and method names, mod ids, thread names, system info, the player name) to a third party. Prefer `--save-to-file` and analyse locally; upload only when the user asks to share a link.
 
 ## Via the minecraft MCP server (local dev instance)
 
-Needs the game running (`mcdev up`, see the `mcdev` skill). Profiles are saved to `config/spark/` and never uploaded.
+Needs a game running with the mc-mcp bridge mod (for example `mcdev up` from the `mcdev` skill). Profiles are saved to `config/spark/` and never uploaded.
 
 1. `spark_status`: confirm spark is installed and see saved profiles.
 2. Reproduce the load first (get into the world, go to the heavy area, let chunks and machines run). A profile of an idle title screen shows nothing.
