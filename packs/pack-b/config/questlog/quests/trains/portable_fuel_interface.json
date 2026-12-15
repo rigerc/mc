@@ -1,0 +1,29 @@
+{
+  "title": "Refuelling Station",
+  "description": "A §6Portable Fuel Interface§r at a station pumps fuel into a train's tanks while it waits, so long routes never run dry.",
+  "icon": {
+    "item": "railways:portable_fuel_interface"
+  },
+  "chapter": "trains",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/fuel_tank"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:portable_fuel_interface"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

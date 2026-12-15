@@ -1,0 +1,55 @@
+{
+  "title": "Copycats+",
+  "description": "§6Copycats+§r adds dozens of copycat shapes: blocks, slopes, beams, boards, stairs and more. Each one takes on the look of any block you apply to it.",
+  "icon": {
+    "item": "copycats:copycat_slope"
+  },
+  "chapter": "create_extras",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a Copycats+ block",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_block"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_slope"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_beam"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_board"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_vertical_slope"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "copycats:copycat_layer"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "copycats:copycat_slope",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

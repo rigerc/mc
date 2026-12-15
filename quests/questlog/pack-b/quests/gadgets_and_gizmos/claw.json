@@ -1,0 +1,22 @@
+{
+  "title": "Claw",
+  "description": "Hangs from a rope and grabs nearby Rope Connectors, with redstone strength controlling how firmly it holds them.\n\n§7Crafted from Iron Ingot, Cogwheel and Andesite Casing.§r",
+  "icon": {
+    "item": "createthrusters:claw"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:claw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

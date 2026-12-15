@@ -1,0 +1,35 @@
+{
+  "title": "A Refined Beginning",
+  "description": "Refined Storage is a digital storage network. Everything starts with Quartz Enriched Iron - mix iron with quartz. You'll need a lot of it, so batch craft.",
+  "icon": {
+    "item": "refinedstorage:quartz_enriched_iron"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 0,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:quartz_enriched_iron",
+      "required_amount": 32,
+      "name": "Craft 32 Quartz Enriched Iron"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:quartz_enriched_iron",
+      "count": 32
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:quartz",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

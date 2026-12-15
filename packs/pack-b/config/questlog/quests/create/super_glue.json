@@ -1,0 +1,33 @@
+{
+  "title": "Super Glue",
+  "description": "§9Attaching blocks using Super Glue§r\n• Super Glue groups blocks together into moving contraptions\n• Clicking two endpoints creates a new 'glued' area\n• To remove a box, punch it with the glue item in hand\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any Slimeball, Iron Nugget and Iron Sheet.§r",
+  "icon": {
+    "item": "create:super_glue"
+  },
+  "chapter": "create",
+  "sort_order": 620,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:super_glue"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:super_glue",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

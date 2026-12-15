@@ -1,0 +1,29 @@
+{
+  "title": "Gamepad Driving",
+  "description": "The §6Tweaked Linked Controller§r maps a real game controller's buttons and sticks to Redstone Link frequencies. Bind it, then drive with a gamepad, analog sticks included. Place it in a lectern to use it hands-free.",
+  "icon": {
+    "item": "create_tweaked_controllers:tweaked_linked_controller"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_link"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_tweaked_controllers:tweaked_linked_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

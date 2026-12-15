@@ -1,0 +1,45 @@
+{
+  "id": "rs_autocrafting",
+  "name": "Autocrafting",
+  "icon": "refinedstorage:autocrafter",
+  "description": "Encode recipes as /wPatterns/x in a Pattern Grid and place them in /wAutocrafters/x. Then request any item from the grid and the network crafts the whole tree.",
+  "category": "storage",
+  "sub-category": "refined",
+  "dependencies": [
+    "rs_disks",
+    "rs_io"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:autocrafter",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:pattern_grid",
+        "count": 1
+      },
+      {
+        "achieve": "refinedstorage:autocrafting"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:pattern",
+        "count": 32
+      },
+      {
+        "item": "refinedstorage:autocrafter",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 192
+}

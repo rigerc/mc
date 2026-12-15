@@ -1,0 +1,29 @@
+{
+  "title": "Blackstone Casing",
+  "description": "The casing tier for Gadgets & Gizmos machines.\n\n§7Made by using one item on another: any stripped logs and Blackstone Alloy.§r",
+  "icon": {
+    "item": "createthrusters:blackstone_casing"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 270,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:blackstone_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:stripped_oak_log",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Stirling Engine",
+  "description": "§9Powering a Stirling Engine§r\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Iron Sheet, Copper Sheet, Precision Mechanism, Shaft and Andesite Alloy.§r",
+  "icon": {
+    "item": "createpropulsion:stirling_engine"
+  },
+  "chapter": "propulsion",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/solid_burner"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/liquid_burner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:stirling_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "dndesires:multimeter"
+    }
+  ],
+  "status": "validated"
+}

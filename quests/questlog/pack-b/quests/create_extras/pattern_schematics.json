@@ -1,0 +1,24 @@
+{
+  "title": "Pattern Schematics",
+  "description": "A §6Pattern Schematic§r repeats a saved design across an area, for tiled floors, facades and rows of anything.",
+  "icon": {
+    "item": "create_pattern_schematics:empty_pattern_schematic"
+  },
+  "chapter": "create_extras",
+  "sort_order": 140,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_pattern_schematics:empty_pattern_schematic"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Speaker",
+  "description": "The §6Speaker§r plays note-block sounds, any game sound, or even raw audio from a program.\n\n§7Crafted from Stone, Note Block and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:speaker"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:speaker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

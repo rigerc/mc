@@ -1,0 +1,22 @@
+{
+  "title": "Burner",
+  "description": "Ponder me!",
+  "icon": {
+    "item": "createdieselgenerators:burner"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

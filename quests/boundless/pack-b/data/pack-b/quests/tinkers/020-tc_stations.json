@@ -1,0 +1,41 @@
+{
+  "id": "tc_stations",
+  "name": "Workstations",
+  "icon": "tconstruct:part_builder",
+  "description": "The /wPart Builder/x carves tool parts from patterns and materials such as wood, stone and flint. The /wTinker Station/x assembles the parts into tools and repairs them.",
+  "category": "tinkers",
+  "sub-category": "tools",
+  "dependencies": [
+    "tc_book"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:part_builder",
+        "count": 1
+      },
+      {
+        "collect": "tconstruct:tinker_station",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:pattern",
+        "count": 32
+      },
+      {
+        "item": "tconstruct:crafting_station",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

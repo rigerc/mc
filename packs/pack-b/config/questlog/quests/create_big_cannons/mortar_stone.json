@@ -1,0 +1,23 @@
+{
+  "title": "Mortar Stone",
+  "description": "Powerful stone that §6explodes on impact.§r §6Flies further§r than other projectiles. Good for attacking §6walls and fortifications.§r §6Cannot be fuzed and detonated.§r Will §6break§r if the propellant is too strong.\n\n§7Crafted from any stone and any Acacia Slab.§r",
+  "icon": {
+    "item": "createbigcannons:mortar_stone"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:mortar_stone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

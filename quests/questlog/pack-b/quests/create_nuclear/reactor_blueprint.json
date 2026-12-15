@@ -1,0 +1,33 @@
+{
+  "title": "Reactor Blueprint",
+  "description": "Fill the §6Reactor Blueprint§r with fuel rods and cooling rods to set the reactor's rod pattern. More uranium means more power and more heat.",
+  "icon": {
+    "item": "createnuclear:reactor_blueprint_item"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/uranium_rod"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/graphite_rod"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_blueprint_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

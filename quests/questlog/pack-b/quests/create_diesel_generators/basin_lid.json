@@ -1,0 +1,22 @@
+{
+  "title": "Basin Lid",
+  "description": "Ponder me!",
+  "icon": {
+    "item": "createdieselgenerators:basin_lid"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:basin_lid"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

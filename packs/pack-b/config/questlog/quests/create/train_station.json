@@ -1,0 +1,33 @@
+{
+  "title": "Train Station",
+  "description": "A §6deployer§r holding a §6wrench§r can automatically assemble and disassemble trains by hitting a §6station§r. §6Hint§r: hoppers can be used to put a wrench in a deployer.\n\n§7Crafted from Train Casing and Compass.§r",
+  "icon": {
+    "item": "create:track_station"
+  },
+  "chapter": "create",
+  "sort_order": 1000,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:track_station"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:track_signal",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

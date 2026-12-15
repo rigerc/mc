@@ -1,0 +1,57 @@
+{
+  "title": "Cannon",
+  "description": "Cannon barrels are §6cast§r. Build a mould layer with a cast mould, fill it with molten metal from a Basin Foundry, then bore it out with a Cannon Drill.\n\n§7Cut with a Mechanical Saw from any Acacia Log.§r\n\nAlso collect: Small Cast Mould, Medium Cast Mould, Large Cast Mould and more.",
+  "icon": {
+    "item": "createbigcannons:very_small_cast_mould"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 590,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:very_small_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:small_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:medium_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:large_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:very_large_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:cannon_end_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:sliding_breech_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:screw_breech_cast_mould"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

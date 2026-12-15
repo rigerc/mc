@@ -1,0 +1,33 @@
+{
+  "title": "Chef's Precision",
+  "description": "The §lKnife§r is the most essential tool, used for harvesting, slicing, and preparing food ingredients.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/welcome_to_the_farm"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "farmersdelight:main/craft_knife",
+      "name": "Advancement: Hunt and Gather"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cutting_board"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Autocrafting",
+  "description": "Autocrafters handle crafting on demand. Put patterns (made in a Pattern Grid) into an Autocrafter, and the network can craft items automatically when you request them.",
+  "icon": {
+    "item": "refinedstorage:autocrafter"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 6,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/grid"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:pattern_grid",
+      "required_amount": 1,
+      "name": "Craft a Pattern Grid"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:autocrafter",
+      "required_amount": 1,
+      "name": "Craft an Autocrafter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:autocrafter",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:pattern",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:interface",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

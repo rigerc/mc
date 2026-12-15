@@ -1,0 +1,28 @@
+{
+  "title": "§eCopper Magnet",
+  "description": "The §6Copper Magnet§r pulls nearby items towards you.\n\n§7Crafted from Copper Ingot and Netherite Ingot.§r",
+  "icon": {
+    "item": "create_sa:copper_magnet"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/brass_drone"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:copper_magnet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

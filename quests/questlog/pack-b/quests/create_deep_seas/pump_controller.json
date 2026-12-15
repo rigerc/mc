@@ -1,0 +1,23 @@
+{
+  "title": "Pump Controller",
+  "description": "Pipe a §6Pump Controller§r between the Ballast Vent and the Ballast Tanks. The Onboard Computer finds it automatically.\n\n§7Crafted from Block of Copper, Mechanical Pump and Transmitter.§r",
+  "icon": {
+    "item": "create_submarine:pump_controller"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 190,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:pump_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

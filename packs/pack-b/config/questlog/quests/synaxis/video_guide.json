@@ -1,0 +1,22 @@
+{
+  "title": "Video Guide",
+  "description": "Synaxis contraptions are easier to understand when you can see them move. Find the creators' tutorial channels in the [Welcome chapter](quest:main/big_jim).\n\n§7Optional: just open this page to complete it.§r",
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "chapter": "synaxis",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

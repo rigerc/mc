@@ -1,0 +1,30 @@
+{
+  "title": "Quicksilver",
+  "description": "Refine cinnabar into §6Mercury§r and bottle it in §6Mercury Vials§r. Thermometers need it.\n\n§7Crush Raw Cinnabar, wash the dust in a water cauldron, distill it into a Mercury Cauldron, then dip empty vials into it.§r\n\n§8Check JEI for the exact recipes.§r",
+  "icon": {
+    "item": "advancedweather:mercury_vial"
+  },
+  "chapter": "weather",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/cinnabar"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:mercury_vial",
+      "required_amount": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

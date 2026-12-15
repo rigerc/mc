@@ -1,0 +1,33 @@
+{
+  "title": "Radar",
+  "description": "§6Create: Radars§r gives your guns eyes. Build a §6Radar Bearing§r with a §6Radar Dish§r on it. As it turns it sweeps the area and picks up ships, mobs and players.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "create_radar:radar_dish_block"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 700,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/cannon_mount"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:radar_bearing"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:radar_dish_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Redstone Levitite",
+  "description": "§6Hot's Aerostuff§r: place a Redstone Torch on top of Levitite Blend to get §6Redstone Levitite§r, a levitite that you can switch with redstone.",
+  "icon": {
+    "item": "hotstuff:redstone_levitite"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 520,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "hotstuff:redstone_levitite"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

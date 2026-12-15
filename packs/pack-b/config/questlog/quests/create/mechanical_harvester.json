@@ -1,0 +1,33 @@
+{
+  "title": "Mechanical Harvester",
+  "description": "§9Using Mechanical Harvesters on Contraptions§r\n• Whenever Harvesters are moved as part of an animated Contraption...\n• They will harvest and reset any mature crops on their way\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy, Andesite Casing and Iron Sheet.§r",
+  "icon": {
+    "item": "create:mechanical_harvester"
+  },
+  "chapter": "create",
+  "sort_order": 570,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_harvester"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_harvester",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

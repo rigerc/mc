@@ -1,0 +1,28 @@
+{
+  "title": "Brass Jetpack",
+  "description": "Brass jetpack: fast, efficient flight.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_sa:brass_jetpack_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/andesite_jetpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_jetpack_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "create",
+  "name": "Create: Kinetics",
+  "icon": "create:cogwheel",
+  "order": 10,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Rotation",
+      "x": 48,
+      "y": 42,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Processing",
+      "x": -16,
+      "y": 162,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Moving Items and Fluids",
+      "x": 112,
+      "y": 282,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Contraptions",
+      "x": 304,
+      "y": 402,
+      "scale": 1.0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "or_laser",
+  "name": "Laser Arm",
+  "icon": "oritech:laser_arm_block",
+  "description": "The /wLaser Arm/x mines distant blocks, fells trees and charges machines. Aim it at a resource node or an amethyst cluster for fluxite.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_power"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:laser_arm_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:enderic_lens",
+        "count": 2
+      },
+      {
+        "item": "oritech:fluxite",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 192
+}

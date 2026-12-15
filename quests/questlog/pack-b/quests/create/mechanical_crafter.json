@@ -1,0 +1,33 @@
+{
+  "title": "Mechanical Crafter",
+  "description": "§9Setting up Mechanical Crafters§r\n• An array of Mechanical Crafters can be used to automate any Crafting Recipe\n• Using a Wrench, the Crafters' paths can be arranged\n• For a valid setup, all paths have to converge into one exit at any side\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Electron Tube, Brass Casing and Crafting Table.§r",
+  "icon": {
+    "item": "create:mechanical_crafter"
+  },
+  "chapter": "create",
+  "sort_order": 950,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/brass_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_crafter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_crafter",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

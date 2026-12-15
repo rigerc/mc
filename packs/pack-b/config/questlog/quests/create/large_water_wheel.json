@@ -1,0 +1,33 @@
+{
+  "title": "Large Water Wheel",
+  "description": "§9Generating Rotational Force using Large Water Wheels§r\n• Large Water Wheels draw force from adjacent Water Currents\n• Covering additional sides will not improve its kinetic output further\n• These rotate only at half the speed of regular water wheels...\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Water Wheel and any Acacia Planks.§r",
+  "icon": {
+    "item": "create:large_water_wheel"
+  },
+  "chapter": "create",
+  "sort_order": 590,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/water_wheel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:large_water_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:large_cogwheel",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

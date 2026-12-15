@@ -1,0 +1,23 @@
+{
+  "title": "Wooden Propeller",
+  "description": "A propeller for generating thrust",
+  "icon": {
+    "item": "aeronautics:wooden_propeller"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 500,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:wooden_propeller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeronautics:wooden_propeller",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

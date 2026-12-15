@@ -1,0 +1,33 @@
+{
+  "id": "ex_weather",
+  "name": "Weather Watcher",
+  "icon": "advancedweather:weather_station",
+  "description": "/oAdvanced Weather/x adds storms, fronts and a full atmosphere. A /wWeather Station/x forecasts what is coming.",
+  "category": "explore",
+  "sub-category": "overworld",
+  "dependencies": [
+    "ex_compasses"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "advancedweather:weather_station",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "advancedweather:portable_barometer",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 96
+}

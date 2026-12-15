@@ -1,0 +1,29 @@
+{
+  "title": "Andesite Cable",
+  "description": "A simple FE cable for moving electrical power between machines.\n\n§7Crafted from Andesite Alloy and Iron Sheet.§r",
+  "icon": {
+    "item": "createthrusters:andesite_cable"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 330,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/industrial_alternator"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:andesite_cable"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:andesite_cable",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

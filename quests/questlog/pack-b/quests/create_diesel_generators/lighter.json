@@ -1,0 +1,22 @@
+{
+  "title": "Lighter",
+  "description": "A §6Lighter§r. Fill with §6Liquid Fuel§r using a §6spout§r to use.\n\n§7Crafted from Andesite Alloy, Flint and Steel, Brass Sheet and String.§r",
+  "icon": {
+    "item": "createdieselgenerators:lighter"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:lighter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

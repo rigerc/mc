@@ -1,0 +1,22 @@
+{
+  "title": "Copper Diving Boots",
+  "description": "A pair of §6heavy§r §6boots§r, allowing for better traversal of the Ocean floor.\n\n§7Crafted from Andesite Alloy and Copper Ingot.§r",
+  "icon": {
+    "item": "create:copper_diving_boots"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 150,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:copper_diving_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "status": "validated"
+}

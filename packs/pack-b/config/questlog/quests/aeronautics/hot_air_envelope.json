@@ -1,0 +1,23 @@
+{
+  "title": "Hot Air Envelope",
+  "description": "Holds hot air for gaining altitude. can encase shafts.",
+  "icon": {
+    "item": "aeronautics:white_envelope"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 360,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:white_envelope"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeronautics:white_envelope",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

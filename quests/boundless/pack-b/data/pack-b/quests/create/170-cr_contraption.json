@@ -1,0 +1,45 @@
+{
+  "id": "cr_contraption",
+  "name": "Moving Structures",
+  "icon": "create:mechanical_bearing",
+  "description": "Bearings, pistons, pulleys and gantries can turn blocks into a moving /wContraption/x. Super Glue or chassis mark what moves together.\n\nThis is how drills, farms, doors and later trains and airships work.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_deployer"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_bearing",
+        "count": 1
+      },
+      {
+        "collect": "create:super_glue",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:linear_chassis",
+        "count": 4
+      },
+      {
+        "item": "create:radial_chassis",
+        "count": 4
+      },
+      {
+        "item": "create:super_glue",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 432
+}

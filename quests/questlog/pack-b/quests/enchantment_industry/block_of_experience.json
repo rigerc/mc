@@ -1,0 +1,32 @@
+{
+  "title": "Block of Experience",
+  "description": "Its mostly for crafting, but you can also feed these to the §6Blaze Forger§r",
+  "icon": {
+    "item": "create:experience_block"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/item_drain"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:experience_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "dndesires:fluid_hatch"
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

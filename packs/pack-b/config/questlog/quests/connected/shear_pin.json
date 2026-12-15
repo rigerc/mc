@@ -1,0 +1,23 @@
+{
+  "title": "Shear Pin",
+  "description": "A §6Shear Pin§r passes rotation like a shaft, but it §cbreaks§r when the network is overstressed. It's a cheap fuse that protects the rest of the line.",
+  "icon": {
+    "item": "create_connected:shear_pin"
+  },
+  "chapter": "connected",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:shear_pin"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:shear_pin",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

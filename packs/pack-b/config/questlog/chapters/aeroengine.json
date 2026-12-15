@@ -1,0 +1,8 @@
+{
+  "name": "AeroEngine",
+  "icon": {
+    "item": "aeroengineering:engine_turbine"
+  },
+  "order": 255,
+  "status": "validated"
+}

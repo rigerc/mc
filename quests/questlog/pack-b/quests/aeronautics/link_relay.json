@@ -1,0 +1,29 @@
+{
+  "title": "Link Relay",
+  "description": "A §6Link Relay§r maps input frequencies to output frequencies. It can store as many mappings as you need, so one controller can drive many systems.",
+  "icon": {
+    "item": "hotstuff:link_relay"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 540,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeronautics/redstone_levitite"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "hotstuff:link_relay"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "The End, Rebuilt",
+  "description": "§6BetterEnd§r turns the End into a full dimension with forests, lakes, caves and new materials. Get there, kill the dragon or slip past it, and start exploring the outer islands.",
+  "icon": {
+    "item": "minecraft:end_stone"
+  },
+  "chapter": "beyond",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:visit_dimension",
+      "dimension": "minecraft:the_end",
+      "name": "Enter the End"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "betterend:ender_dust",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

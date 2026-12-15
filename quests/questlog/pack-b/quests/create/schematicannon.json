@@ -1,0 +1,28 @@
+{
+  "title": "Schematicannon",
+  "description": "Shoots blocks to recreate a deployed §6Schematic§r in the World. Uses items from adjacent Inventories and §6Gunpowder§r as fuel.\n\n§7Crafted from Dispenser, Block of Iron, any Acacia Log and Smooth Stone.§r",
+  "icon": {
+    "item": "create:schematicannon"
+  },
+  "chapter": "create",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:schematicannon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

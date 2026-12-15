@@ -1,0 +1,33 @@
+{
+  "title": "Sticker",
+  "description": "§9Attaching blocks using the Sticker§r\n• Stickers are ideal for Redstone-controlled block attachment\n• Upon receiving a signal, it will toggle its state\n• If it is now moved in a contraption, the block will move with it\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any cobblestones, Andesite Alloy, any redstone dusts and any Slimeball.§r",
+  "icon": {
+    "item": "create:sticker"
+  },
+  "chapter": "create",
+  "sort_order": 850,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:sticker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

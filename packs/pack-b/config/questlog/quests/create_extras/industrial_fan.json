@@ -1,0 +1,29 @@
+{
+  "title": "Industrial Fan",
+  "description": "§6Dreams n' Desires§r adds bigger machines. The §6Industrial Fan§r is a heavy-duty fan for large-scale bulk processing.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "dndesires:industrial_fan"
+  },
+  "chapter": "create_extras",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "dndesires:industrial_fan"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "dndesires:industrial_casing",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

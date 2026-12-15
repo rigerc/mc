@@ -1,0 +1,8 @@
+{
+  "name": "Synaxis",
+  "icon": {
+    "item": "synaxis:dynamic_revolute_motor"
+  },
+  "order": 230,
+  "status": "validated"
+}

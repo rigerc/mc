@@ -1,0 +1,23 @@
+{
+  "title": "Scissor Piston",
+  "description": "Uses §6rotational power§r to extend and retract a scissor lift, moving an attached structure. Reverse the rotation to change direction.\n\n§7Crafted from any Acacia Planks, Slimeball, Block of Industrial Iron, Scissor Arms and Shaft.§r",
+  "icon": {
+    "item": "createthrusters:scissor_piston"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:scissor_piston"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:scissor_arms",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

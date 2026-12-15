@@ -1,0 +1,33 @@
+{
+  "title": "Chain Conveyor",
+  "description": "§9Relaying rotational force using Chain Conveyors§r\n• Right-click two conveyors with chains to connect them\n• Chain conveyors relay rotational power between each other..\n• ..and connect to shafts above or below them\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Large Cogwheel and Andesite Casing.§r",
+  "icon": {
+    "item": "create:chain_conveyor"
+  },
+  "chapter": "create",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:chain_conveyor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

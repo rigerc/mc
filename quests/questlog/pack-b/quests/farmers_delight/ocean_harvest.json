@@ -1,0 +1,32 @@
+{
+  "title": "Ocean Harvest",
+  "description": "The §lSquid Ink Pasta§r is a high-tier specialty dish that uses squid to create a unique and flavorful meal.",
+  "icon": {
+    "item": "farmersdelight:squid_ink_pasta"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/the_cutting_edge"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:squid_ink_pasta"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 40
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:salmon_roll"
+    }
+  ],
+  "status": "validated"
+}

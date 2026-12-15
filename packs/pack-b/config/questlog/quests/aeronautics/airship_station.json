@@ -1,0 +1,37 @@
+{
+  "title": "Airship Stations",
+  "description": "§6Automated Logistics§r gives airships routes like trains. Build an §6Airship Station§r, give your ship a §6Ship Transponder§r, and watch the routes on a §6Logistics Terminal§r.",
+  "icon": {
+    "item": "create_aeronautics_automated_logistics:airship_station"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 550,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeronautics/physics_assembler"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_aeronautics_automated_logistics:airship_station"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_aeronautics_automated_logistics:ship_transponder"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_aeronautics_automated_logistics:logistics_terminal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

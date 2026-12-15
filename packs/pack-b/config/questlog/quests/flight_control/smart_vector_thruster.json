@@ -1,0 +1,27 @@
+{
+  "title": "Smart Vector Thruster",
+  "description": "Executes vector thrust allocated by the player or a Flight Control Computer. Installation and Supply The nozzle faces the player on placement; all six axes are valid. Install a nozzle by right-clicking with the nozzle component.\n\n§7Made by Sequenced Assembly, starting from Copper Casing.§r\n\nAlso collect: Smart Vector Ion Thruster.",
+  "icon": {
+    "item": "create_flight_control:smart_vector_thruster"
+  },
+  "chapter": "flight_control",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:smart_vector_thruster"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:smart_vector_ion_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

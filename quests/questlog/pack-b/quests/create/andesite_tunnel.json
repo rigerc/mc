@@ -1,0 +1,33 @@
+{
+  "title": "Andesite Tunnel",
+  "description": "§9Using Andesite Tunnels§r\n• Andesite Tunnels can be used to cover up your belts\n• Whenever an Andesite Tunnel has connections to the sides...\n• ...they will split exactly one item off of any passing stacks\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy and Rubber Sheet.§r",
+  "icon": {
+    "item": "create:andesite_tunnel"
+  },
+  "chapter": "create",
+  "sort_order": 530,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:andesite_tunnel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber_sheet",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

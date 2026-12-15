@@ -1,0 +1,28 @@
+{
+  "title": "Large Fueling Tank",
+  "description": "A large tank that refuels jetpacks and fuel-powered gear.\n\n§7Crafted from Sturdy Sheet and Medium Fueling Tank.§r",
+  "icon": {
+    "item": "create_sa:large_fueling_tank"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/large_filling_tank"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:large_fueling_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

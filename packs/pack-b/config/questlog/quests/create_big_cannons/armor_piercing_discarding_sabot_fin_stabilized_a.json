@@ -1,0 +1,22 @@
+{
+  "title": "Armor Piercing Discarding Sabot Fin Stabilized (APDSFS) Heavy Autocannon Round",
+  "description": "Heavy-autocannon fin-stabilised APDS round.\n\n§7Crafted from any ingot cast iron, Iron Nugget and any nugget cast iron.§r",
+  "icon": {
+    "item": "cbc_at:ha_apdsfs_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 410,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:ha_apdsfs_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder"
+    }
+  ],
+  "status": "validated"
+}

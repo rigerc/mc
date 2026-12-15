@@ -1,0 +1,33 @@
+{
+  "title": "Deployer",
+  "description": "§9Using the Deployer§r\n• Given Rotational Force, a Deployer can imitate player interactions\n• It will always interact with the position 2 blocks in front of itself\n• Blocks directly in front will not obstruct it\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Electron Tube, Andesite Casing and Brass Hand.§r",
+  "icon": {
+    "item": "create:deployer"
+  },
+  "chapter": "create",
+  "sort_order": 940,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/brass_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:deployer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

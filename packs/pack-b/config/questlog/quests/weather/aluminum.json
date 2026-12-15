@@ -1,0 +1,30 @@
+{
+  "title": "Aluminium",
+  "description": "Collect §6Bauxite§r, refine it into Alumina and smelt it with carbon into §6Aluminium§r, the light metal weather instruments are made from.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "advancedweather:aluminum_ingot"
+  },
+  "chapter": "weather",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:aluminum_ingot",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "advancedweather:aluminum_sheet",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

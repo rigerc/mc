@@ -1,0 +1,33 @@
+{
+  "title": "Stock Ticker",
+  "description": "§9Ordering items with Stock tickers§r\n• Right-click a Stock link before placement to connect to its network\n• Stock-linked packagers make their attached inventory available to the network\n• Stock tickers can order items from these inventories\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Stock Link, any gold ingots and any Connecting Glass.§r",
+  "icon": {
+    "item": "create:stock_ticker"
+  },
+  "chapter": "create",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:stock_ticker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

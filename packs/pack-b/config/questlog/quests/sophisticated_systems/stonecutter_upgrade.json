@@ -1,0 +1,28 @@
+{
+  "title": "Stonecutter Upgrade",
+  "description": "Stonecutter in an upgrade tab\n\n§7Crafted from Upgrade Base, Iron Ingot, any redstone dusts and Stonecutter.§r",
+  "icon": {
+    "item": "sophisticatedstorage:stonecutter_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stonecutter_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Fan Component",
+  "description": "A fan component for your Brass Drone.\n\n§7Crafted from Zinc Ingot, Andesite Alloy and Propeller.§r",
+  "icon": {
+    "item": "create_sa:fan_component"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/brass_drone"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:fan_component"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

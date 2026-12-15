@@ -1,0 +1,33 @@
+{
+  "id": "tr_fuel",
+  "name": "Fuel Tanks",
+  "icon": "railways:fuel_tank",
+  "description": "Trains with /wFuel Tanks/x can burn liquid fuel from the Power tab instead of filling a chest with coal.",
+  "category": "trains",
+  "sub-category": "railways",
+  "dependencies": [
+    "tr_conductor_whistle"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "railways:fuel_tank",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "railways:portable_fuel_interface",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 288
+}

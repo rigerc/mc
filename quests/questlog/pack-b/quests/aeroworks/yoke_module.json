@@ -1,0 +1,27 @@
+{
+  "title": "Yoke Module",
+  "description": "The §6Yoke§r is the classic aircraft control for pitch and roll. Pair it with §6Pedals§r for yaw.\n\n§7Crafted from Brass Ingot, Brass Casing and Lever Module.§r\n\nAlso collect: Copper Yoke Module.",
+  "icon": {
+    "item": "aeroworks:yoke_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 130,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:yoke_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_yoke_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

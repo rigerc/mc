@@ -1,0 +1,22 @@
+{
+  "title": "Liquid Burner",
+  "description": "§9Generating heat with Liquid Burner§r\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Chute, Propeller, Iron Sheet, Copper Sheet and Blaze Burner and more.§r",
+  "icon": {
+    "item": "createpropulsion:liquid_burner"
+  },
+  "chapter": "propulsion",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:liquid_burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:diesel_bucket"
+    }
+  ],
+  "status": "validated"
+}

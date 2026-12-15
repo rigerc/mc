@@ -18,7 +18,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "bc33559adbd81c6814c4dd704623f79443bad99b4eaa78c8cb35ffd7ce4fffd8"
+hash = "ab7c8c8209c2b0f6e604a5eb9a4ee788c615bff5af7e8e703fb621924b8d64f6"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -303,6 +303,922 @@ hash = "857fb8885d78aaa6d06d15eefd7038fad3c383e9bcdc77b0dd8fb7f976fded41"
 [[files]]
 file = "config/bl_accessories_layer.json"
 hash = "bbf3216efd58f14f268d0b30ad1c50fdcac9a194c6ee6f82282b63f1d8515c7b"
+
+[[files]]
+file = "config/boundless-common.toml"
+hash = "3509a7ca7a68b1586e445a7e1135f4b205996d99c0850528720ca30407c7e17a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/boundless/pack.json"
+hash = "a5843a101de3d4eaeab6a8d95269e1d4d27c4228c09d5f42828649ccd5a2de84"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/010-br_blaze_burner.json"
+hash = "1ccb31ee116d464a25323b5d0dd2a12a527811db223f7508e9b8dc936250c528"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/020-br_brass.json"
+hash = "97f8b17d6797a05cfbf0fae67917e0f3b62aa4c793afbb53f3af33d65cefd56a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/030-br_precision.json"
+hash = "2e764ed6ac75342a9e9961555b633f7c297968b5d8f901e4f3060fd0f8586ab2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/040-br_smart_logistics.json"
+hash = "23b4d8f4d069fbe9cfb61b49dd4e4b145420c6157b74e32b9f75297c80de1aff"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/050-br_arm.json"
+hash = "7aea6bbb4025345b9b0ad27dc7222d962443222056f62285c150e6a4de173687"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/060-br_crafters.json"
+hash = "9d84b961a9b23f525f651f0b7fd061be437cafd4c06461318713a1a5df2ff1c9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/070-br_speed_controller.json"
+hash = "6b4201d3b2db61c14d925d0bca42a78cf4da0d02e0fc39dae313c0361fdba052"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/080-br_display.json"
+hash = "e72bc4b4eaaacd2dc0af310a15adb7b1ca79bab654feb01af76548b3edcf9232"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/090-br_packages.json"
+hash = "ab32a2aa4e2934f3677c3d70ae6dfc78824427c263c2e08da611c08c8b45252f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/100-br_stock.json"
+hash = "87dc7b3fc18d5054aeae5b89dd3dd218bd409db374d291528dde36597de02d8b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/110-br_factory_gauge.json"
+hash = "e63e5e74ae32948ff484db48b3648dc95948065a1f0b9f8cad129a2a360e60a0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/120-br_schematics.json"
+hash = "3b70dcbde372ed285fc37cae7a72bd2be08653517f2c54bb292db1d9661e9b7c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/130-br_backtank.json"
+hash = "f704ebef9fead4730d572798fa7513b54caa475625dd170fd6a70827f3df3835"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/140-br_enchanting.json"
+hash = "93f76ed3ea8fec619a68f666a5a9ae92cb7917c0141a7eff6c2432df2f18a4ae"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/150-br_printer.json"
+hash = "07f00b2bc2031c0085939a24069da3fdefe5f93bdad5d4ef4198ae0380cfee09"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/160-br_connected.json"
+hash = "7dd515e3e290a89561ee95e5d818652509dc1c82f9de3c19200f3bbe687037e6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/170-br_desires.json"
+hash = "b78689f4333fc80e6d876bfe21f46361eeb19d17214263a6f100e29a945b57ab"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/180-br_jetpack.json"
+hash = "c5107137ab149faae6b5c9cc90d57d7e19f6202f056b331ad6d59d4705da93b6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/190-br_cobblegen.json"
+hash = "97384bf2f7d3d9374fa239583ffc28c4246f1a5c4a66bcf24836ddbe6c0d77a2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/200-br_computers.json"
+hash = "84c8f1c0f28b6f06527a8b1ca9c79036c6472fe4bb39fc2b409bbd95470faa5c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/210-br_numismatics.json"
+hash = "07aec010803fe7a908c82e2bf42a68cb7f2c973ef26bcad84b61977c93357a6b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/010-cb_cast_iron.json"
+hash = "43d1c81dafbd4e46458346cd4d682f634ef518523855796a5a472be1faa4d852"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/020-cb_foundry.json"
+hash = "15bbfbeb289985b3ce7a318199dea2888dfea7c1fd3cd5e8737fa642942460f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/030-cb_casting.json"
+hash = "0bf15f64b95d9a346218a5b3238b15252985999a5a81095c9e105def036dc531"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/040-cb_drill.json"
+hash = "c35a7d0251c81233e62a8529a6f4f06aec6d2298d98688df81270b2ef4adeb21"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/050-cb_mount.json"
+hash = "b9fbe8a6e5ee8ac67e7936b93db4b411197b7559d595969ea81ed3c4098eb5d2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/060-cb_ammo.json"
+hash = "83aa0d4f04440a62ad01d8cda2443b631a64679309a9ba52918b96ef8b9aa645"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/070-cb_fuzes.json"
+hash = "642cce35b9305a0571ee36cb80c6b3ec938470085c8086d3626afd61326f8705"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/080-cb_loader.json"
+hash = "70c72b87d6949e786aa5118b7efc51159e17e07b7a443dee1183470e54e8fd38"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/090-cb_autocannon.json"
+hash = "567fb0a1ea4db03403117700f8f272435526965a3666f5b01dca81ba5dee72b2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/100-cb_steel.json"
+hash = "b560264ecd8ad1c0f7b2279d0f48914f3905fe6a55eb3e08440fc34c02a0a99e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/110-cb_nethersteel.json"
+hash = "2077e848ebdf0424b4fdb9abf90848d8493f905c6bae07d3b1774a6ef28b0e1b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/120-cb_rockets.json"
+hash = "b8bac78538177c1025bf140a8a38b3a4b62db019e9cb658059a0fb3d920659df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/brass.json"
+hash = "4b16e966f8b4ab2fcb1205aaa4b18616e9e51ed7ffdfa4f86bb3104b5a750eca"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/cannons.json"
+hash = "f1f21abcb9433ebc3729fa0243aab190b3b93db30beaf6c8b5db5cc68525fa14"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/create.json"
+hash = "a2b01244a27bcb077595cdb1ddef4ef29214c1cf120a84dc1f48b027a2510513"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/explore.json"
+hash = "e8b6230635a3f881cfaf443e9cea336cc0fca32e80a40fb0cd9cc6935ddb7b9e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/flight.json"
+hash = "a88a5aeb7d18cdae93696f5fc67896176b1a812cc5696f7caa7c06a8ea2e785c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/gs.json"
+hash = "7d70b1db22d68cad49c684407c0a006a980e5e9123f0327faad345aeb0b7a8da"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/kitchen.json"
+hash = "0a315d3303e3405fcdbd53f2dc77fb4ac1b245a748749d4b1100317c293f8d67"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/oritech.json"
+hash = "f17717a16b15b08ee4f279a9fed505f64b603b5b4204324226375e89bee2a42a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/power.json"
+hash = "f7bb086bec18e00d761b4a4f6ce916302fbc56314fb23c19908992ca87427cfb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/storage.json"
+hash = "0b6ed4f09552cefca940ef13ac5a0418b2e459d33502d3d12932a1cdd8f81032"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/tinkers.json"
+hash = "13991aa5dfda562a001f2e569208bd03befa8a112e372cf2567aa49b6ae060dc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/trains.json"
+hash = "3d401ad820b407c3f21f5eef43d38a3fb4259a9ea770c381562a156ed830a728"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/010-cr_andesite_alloy.json"
+hash = "913b9cf290b524be43a413b941c09ad8b880c03d59c7861f3d602acba208fc40"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/020-cr_wrench_goggles.json"
+hash = "44965eb1721a4dd613cb12853e052ced07deda9d1f6b3ea1e2b2b139d69cab26"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/030-cr_water_wheel.json"
+hash = "998f6531f37248dceae2b36e06098d8cde5477813ece54637880f0dad332e7e8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/040-cr_stress.json"
+hash = "d45c147e0de392f1b8738e6b32c2b2ece1e38dad79bc2856cf31438eea2a1136"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/050-cr_windmill.json"
+hash = "50687c3414d5d494b0d1d5561512452cca79246f49df27d6f5c3070e23fa0e7b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/060-cr_millstone.json"
+hash = "1ffbcb9ff1c60deb62007ff67ba91fd4e8e32458d657d82ca52c51116953164a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/070-cr_zinc.json"
+hash = "61dce0d92ca556998384dd5edb1bb8a31c6621211f1bad04203ebae1c3ed6f31"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/080-cr_press.json"
+hash = "b2e22d7f2fcba64fa98bcae7c5592066000eb7e81840af5791f143ce45932731"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/090-cr_mixer.json"
+hash = "e732b0aa96bb1d81ff25ae0c5a537cc57115b7ced4b2c0975a4709298dff1f52"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/100-cr_fan.json"
+hash = "423e2c6df757adbc8a7b77d2540b7d0dd8e90e02c5feae51cd039e2e496e55a8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/110-cr_crushing.json"
+hash = "6354884a17191c960b1de054d83013a10808a2fdfd28eeb18bc1b640881befcc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/120-cr_deployer.json"
+hash = "21ce8344923f16967ffdadbd90d57f97e2aaa8b8bed9b7462dc32be9bf3066f5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/130-cr_belts.json"
+hash = "8b70280895ab480ec5d9891664774763aa6eea4cace29cadfbbab2e12cfd34d9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/140-cr_funnels.json"
+hash = "da983eddb0340b0c4de406f32636f05b8672e4912b5b75440de70e69e82cfce9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/150-cr_fluids.json"
+hash = "e86d30250d2682a6d0147c573efb986e3273413b2d20960b1a9bca3a91f93279"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/160-cr_spout.json"
+hash = "c9962b15debe7bae6aa289232a1e4995936737d366b84ece354d4465553bec07"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/170-cr_contraption.json"
+hash = "eee740db94e23ca9e6ac994f96dde445f9fcb5b0b239291d06752d0bc4761d01"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/180-cr_piston.json"
+hash = "691744bc535630e582c0d009099e66a0c6ae56a699b2ead3816765a1f7ac1d15"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/190-cr_drill_saw.json"
+hash = "28921fd981b58a78dba77dbc9e032c1b65dc3ad14cbb5daf3d0dd5963e41feea"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/010-ex_compasses.json"
+hash = "2c5e72019e2e67a7feaadb1584bc789b66cc948cea295a9841979f176ef56e52"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/020-ex_trade.json"
+hash = "000241569b5962f4f19dbff9155a68897c225746800e577dbf19f4af8a567a8c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/030-ex_wildlife.json"
+hash = "1987f510eb7010015f9ab0bcb33e065aad1a416800bd47ce63cc45c0e7aa4069"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/040-ex_weather.json"
+hash = "de0f36a57695933423678e909f409ec3a047bcfa46c90523fbc0924f2fd124af"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/050-ex_nether.json"
+hash = "05c1923a6c60ea74844492332ccb460f6db297620e9f1ac12f009a357fce5a42"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/060-ex_fortress.json"
+hash = "24ebc9f815091145eaadc34ae3e4b8f1130ded7ec790a11d3cfc94fc68c5db10"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/070-ex_blaze.json"
+hash = "7f0df81e93d92d330d50113558fd2369fb8af062640f07143dd14694a83f2298"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/080-ex_better_nether.json"
+hash = "b26b9f5f370f0d271dd6984ae26c1a51e948ebcc31cc93ff328255e5743092f3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/090-ex_wither.json"
+hash = "083aacb08f22525a030db5760574614a9ba65397bea665c56cc26549ddf079e0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/100-ex_eyes.json"
+hash = "f015b61c503eac4f377f11f3af10199f0c3f7b3c282076fa0feba09249982cb6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/110-ex_end.json"
+hash = "40d7f486be4a3b6eff219f17f55fc7f9727cec234b1c8d0606f53c2c4c9c87cf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/120-ex_dragon.json"
+hash = "8a5bd80fa8dc03408644c5c08fdc51fd303fee93a78938db83f2e73ff5385959"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/130-ex_better_end.json"
+hash = "25f50fea256b1602a47b764b76922b22734490a8bc6ef800da980dbf3b20e5ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/140-ex_terminite.json"
+hash = "4aea53c7b13db75ca2c86e0da7b756d0613b9f35702df5fefc6e1231fc63a92b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/150-ex_aeternium.json"
+hash = "7387fa66a1071c1ec23ce36ee177205417aedbf38031af47f3a944fb1e1cfcb3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/160-ex_elytra.json"
+hash = "8adc91981f0e71633bad69c4de5a5fe31e1eadd6e5ca4a651f1cbfb605b47668"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/010-fl_assembler.json"
+hash = "d1f0643f582077c3c2f6799a9ca6af3e944b31a958499643ecd7c02dec0e40a8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/020-fl_steering.json"
+hash = "0d0b2870a90e88b302f4e44cfccb6d1b672492d4d570fbcb6bf6e46bbba8583f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/030-fl_propeller.json"
+hash = "d3c4ab7392b6902913a2026a803158b0941511c7b2b54bf4b658ea080add6e95"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/040-fl_hot_air.json"
+hash = "366391097993a1702ef06672f0547caf46e414ad91803881836420cd1505fe24"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/050-fl_levitite.json"
+hash = "c580ff0e69148ac2b7ebbac91c205ab1ad1a7846baa7ddfb34dd20dd337e426a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/060-fl_smart_prop.json"
+hash = "8772808992e17c950f1e104a1e67f4ad32929779748dcb4b20f686208f09c088"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/070-fl_flight_control.json"
+hash = "3cfa267aaf18336d5f1a436cee19c6e359de6b33ae46c7edbba4698dd5f6cee0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/080-fl_wheels.json"
+hash = "15e9d59350321db10ff6b22c68a275f1ceab32f857cf886c66c5b7a322127c77"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/090-fl_walker.json"
+hash = "eba244a45edfa096a28d4ee0dc22947c40d94f22fbc7ac960c1902a544a8101d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/100-fl_submarine.json"
+hash = "a17f3c2fcce7add22d5d6a03d5f3f4b6e27968c89263e25af525b6ffbd7b28bf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/110-fl_abyss.json"
+hash = "89b428099f0a2246e32c467ae206dfec90a2f4b92d4359f33c357436f654d56b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/120-fl_platinum.json"
+hash = "e11527b60f3521bea557b8ce089edb49bc14882d50b9aa90b4d882450c4be7e4"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/130-fl_thruster.json"
+hash = "966ad71447a8a730be439d316204a86add21a8ad4f29cba0689c4b1ef81627a9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/140-fl_jet.json"
+hash = "abb330631ac794cf2d595f9320e5677cd5a60e61d7d46cb5fcf06f515faf007b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/010-gs_welcome.json"
+hash = "ed553cc5ee4c34825d7ba2212567ead9896cf95a250ff2ad8fb0ed4dddcbe5fc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/020-gs_wood.json"
+hash = "e4d1c2bac0311b1173054b38cd372f833aeafa219bfc125f7f5ffbe56a2b7f92"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/030-gs_paxel.json"
+hash = "f07af43d584f66dceafbff141925ca9993bd04642059b306807e0e334b1edb63"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/040-gs_iron.json"
+hash = "41cd9e82771de8740d9ba4cd083508ced052036a974d22484ce3a3832406ad85"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/050-gs_sleep.json"
+hash = "e4973eb76765df07f96a3052a2365b1077b3aa5654f0dc4e5487e24ebe545026"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/060-gs_backpack.json"
+hash = "fd8bad5bf22c291ff1f9922fbd26f3172468c2e7f78b367664e9cba76ea9afe5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/070-gs_megatorch.json"
+hash = "ff48501376228ed9b06cec13368ebbfc1c24869ce6f6147af950c6a223811049"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/080-gs_diamonds.json"
+hash = "35566d030dc6b23f24e21ed698e32ad99ee7521e3ecf92690aeebd083f7389df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/090-gs_nether.json"
+hash = "c838fed6f0a4cbeb89d6ab6592088ef1218fb990d04dea01c879a5502d11b25e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/010-ki_knife.json"
+hash = "48a5d7049ef36cbb23c9267dfde4b874f2d18363cb3aec7cb30344882ba18a41"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/020-ki_cutting_board.json"
+hash = "1503708f83d47e71f68f912545db51175cf47d61c91f8f119fefd4180217f5fa"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/030-ki_crops.json"
+hash = "9a7706c3fdff5569d81c613b8d52c49c5677b10cd85054586b567f5e869c2837"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/040-ki_rich_soil.json"
+hash = "cbb09d03e4a442720367d6197b092c3ef2ded3b026d719da539456b81471f215"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/050-ki_cooking_pot.json"
+hash = "af0e0858ccd82819627f02b8129a1111f4bac5d08bdc949c085abaa19ded6e5a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/060-ki_stove.json"
+hash = "38cb002e42d890efbe0c1be7483a8d37c79f8938eb45de1417e5ca7699c0c127"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/070-ki_feast.json"
+hash = "08f2b9fe465dc21f25504c63c0e91bbed8581fb323f54893e72aba971b87df1f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/080-ki_cfb.json"
+hash = "11c267d7ff301b7ad7a821b375479b5a4dafeee89e866bdb86d928e8c6b5ccec"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/090-ki_kitchen.json"
+hash = "569965bed7c131a9c5d9f97f0d809164830669bae652b0f4c8e0919b9a81c0fc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/100-ki_rustic.json"
+hash = "9b2e2f7d633a09487594f0888f4db99cbcb59d66f21f625d26475b0fb931e953"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/110-ki_expanded.json"
+hash = "ca8e760956a9c7156e0da911e7e25a9f10f017f508ff4526fe2e0333f410165a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/120-ki_confectionery.json"
+hash = "8a6bd695474b4308c09c2914397616e176a5e88aeef426d630635e3f9cda76cd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/130-ki_slicer.json"
+hash = "b73c1b509f2715363d777af59bf380b406ca022c205c455343b7331760538203"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/140-ki_cutter.json"
+hash = "e0a3bfb62384c6208fd8f05b970f19294cf920c618486f6cb8cece5646f61bf0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/010-or_nickel.json"
+hash = "7677524ef12fbc35e547de3bc1fb431b888487e70e4ce1583c9f6024671124d1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/020-or_generator.json"
+hash = "017f79d4a9e131cb8cb777eec37c0389933da240f2064b6a9006d46746f2e562"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/030-or_cores.json"
+hash = "05cb6c613e54f8eaaef9bca8eb9d6088cf698af3897c27e100e2e8b5c38a8b9b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/040-or_pulverizer.json"
+hash = "6f749e049e4f175215c131f3231c7f147ea5d4dc4bc1990b88af8cb020629411"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/050-or_furnace.json"
+hash = "ab3c87992343de126387facc337b66f3057a8d9b04d258fb61e4194336a556ab"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/060-or_assembler.json"
+hash = "12e768c288aab82cf53ac96863b3dfe767f5c3a21c8d3ff89d85c398405b555e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/070-or_foundry.json"
+hash = "42e02d92ccb0762c612685d1109183b88aefcf001bbd923829db3ec4085fc679"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/080-or_centrifuge.json"
+hash = "92029d2b591018104168b24dae47ab1a3ba8d6d71abb205efec25e94a5d6d3a0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/090-or_power.json"
+hash = "4c97ecf211885aeb66a90862e24991ea2d4ac670f80298077d1a8fdeaf62dd21"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/100-or_addons.json"
+hash = "e86d7c7a40de83b502d80a4204fcafefdfa8fb1a44c1a7b97c0efb83b286831e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/110-or_laser.json"
+hash = "c8d9046aafc3e2456fd3c776e37338f3f388db05da19c3b71369f958982ca17e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/120-or_exosuit.json"
+hash = "36fe2e68303bcafd8d6c79aa0df5888b19b4f07e9195b56fc20568c220f7a5e3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/130-or_atomic_forge.json"
+hash = "0ccdb9e2beef050d1a1f37e6f1015259a22d78db48c7301fdb936419f4ac5885"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/140-or_deep_drill.json"
+hash = "f9b19c6d6f559180f6013f93e53d0b3804513d1372c760b2bbcae4bc3193d978"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/150-or_reactor.json"
+hash = "2d067336201e55267b1bc1ba0a5193f0cbbb9a4404abddc7d59a05edb6a26e42"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/010-pw_steam_engine.json"
+hash = "19793bb6ea2400b196705cb0f46f440f906d0571dd72af3e8db6b89121fdb0ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/020-pw_full_steam.json"
+hash = "b89e23c77377a587583d5d051022d7c19a64ffed7fd5a54fca948f4cc1043b75"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/030-pw_rolling_mill.json"
+hash = "e22f8b7b9082576c7b613325f185c31f4ecf9a78f5a645e739d95c706568234e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/040-pw_alternator.json"
+hash = "34c7f5f59e8da070e6d769538ccaab27fa2ea0702479227c23a7bfef5d93c14f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/050-pw_accumulator.json"
+hash = "c1c6b071dafc200fdab9f800eceadee7e9b28c2d066f92d119813eceb51fa1ff"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/060-pw_electric_motor.json"
+hash = "cd49080a43a9ff4e99b4722fd19659acc2040af5b30866073f4fa0dd8abab100"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/070-pw_tesla.json"
+hash = "77d139d0954033396637734a805446c8f9e79a2eb120fb0543605fcc036b49c7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/080-pw_oil_scanner.json"
+hash = "bdca9b81b74b3a6c00ab54ed2aa721a1e1df9729d6705ac24e3d68cfb4b16ad6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/090-pw_pumpjack.json"
+hash = "8625dd016a486fd7244b92fd7e870a1357b37f5a2d18d3804e0edd598fa3d275"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/100-pw_distillation.json"
+hash = "2bb0be41e49f226329d407c6e4de2a53ef8b93a7da7862e2ddc25df9e3cf5ba1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/110-pw_diesel_engine.json"
+hash = "ea64aa077c301522b51def4e13af4cfd027d9dacf33d40bbd1241848ac5d118b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/120-pw_biofuel.json"
+hash = "32a04c0ed17d46ff310ecf364baeb183f3e229e806be0dcbd4812eeffdb79ed6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/130-pw_uranium.json"
+hash = "8582be8784b4bcfe79450643615b51016e06a4658462a10df90eed99c0d954d8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/140-pw_steel.json"
+hash = "ba3388348c47c4e52c265b18c71c751b22b8c141790674d256172b2245d6a587"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/150-pw_hazmat.json"
+hash = "b407277f629b065898f50626917b8ad1c5dabc86d4792647917d93d9b6ee6aeb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/160-pw_fuel_rod.json"
+hash = "54025ad355b739b80f69d0c4a1d6fcb1266dce5b4dc16e407d84cafe0d76aa9c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/170-pw_reactor.json"
+hash = "3a77f095fa651c98fd2fa1b22b5ac428e24c965f1a5293ed12bd06d72b596ae6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/010-st_chest.json"
+hash = "0a04040129fa96c89d685e1afd0953f21da9e4dba1d12c02ece44c45acdc5d30"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/020-st_tier.json"
+hash = "8bcbf31274e5e2e2ece87bd652998f352170c6207df497821156ece15009b51c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/030-st_controller.json"
+hash = "4181d31ed825e9cb3d7bff26bf9ce7abf7b7051041577da6241d330b8814a5a9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/040-st_compacting.json"
+hash = "e5fa04da23f7a3be2c7ebbcc9d144d3f88306e7382a1727c627574d52271586d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/050-st_bp_upgrades.json"
+hash = "f7d4d26829befb855f30a854754f3ecf8041956f16a026c7feaa99de6fa16adb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/060-st_iron_backpack.json"
+hash = "ee9fe3f116d7379a440437e0d981f1ecaff8f4e895d3eb6e82d6ef5d04466d22"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/070-st_diamond_backpack.json"
+hash = "ce55129e6cbbbc71054394a69eda9a871190c69e6ef93dc78100e5553939dbcd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/080-rs_silicon.json"
+hash = "7523f1b00a989b9fa16a72ee27172ef0623f6476c19351250c37853f813a4313"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/090-rs_processors.json"
+hash = "52a16ce3cc32646464bf9e58b14a149b8f6db2d219c200a967698c5877d7dcbb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/100-rs_controller.json"
+hash = "8b2abca03d498b94d70cb895d7108ef55c32a72ad3fc924385259533eacd812f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/110-rs_disks.json"
+hash = "38a02395ea00cc61c5632e21975cb35cd07c23f310b96f676d25df5301b3a5c6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/120-rs_io.json"
+hash = "55f580f91038ac63999f17760dc394118f50420e323b564e4f1fabadf2c9cda3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/130-rs_autocrafting.json"
+hash = "7cc29a52739b30d36edef5260b75771979c05eb1e07f7b27f057341a65a5fc0b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/140-rs_wireless.json"
+hash = "da99e07b0926e79ae44e82103a719120db34c59241f5d5ddb42aa0170fd25515"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/150-rs_64k.json"
+hash = "0e21f5652fb7b73d9a6fcda0c7c24a873017191c31bbfe08cb9376e670fee89d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/160-rs_kitchen.json"
+hash = "dd5c0237471f640edae4cb40b5405ddae6bb83d296c547251230cbb9cf8f8e35"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-brass_brass.json"
+hash = "24bc3a49a7241f496bd3696987b6b816a97daf986a31eb87fe344fb4249dbf43"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-cannons_casting.json"
+hash = "cd522d99f0c8e991587dc99719a0e1ab02f353a71d3770d0b81d5a72f34bfa9e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-create_power.json"
+hash = "c4e842c8fba75377debb4e7689345d3509c8b0b527a8392ad58024eb5e95508b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-explore_overworld.json"
+hash = "0a95f97dcc1684330e9e1a323b43c7a627fc478dbfc012941cbe609ccda6192c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-flight_physics.json"
+hash = "e0dca47677c03362726f26e0d1ea608fa005a887c997d9dde173242c8a8abd0d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-kitchen_farming.json"
+hash = "72bac674718c2efef370da1cb76cfdbe96ebbbeacf89e46037fec626e49416f7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-oritech_basics.json"
+hash = "b8c068cb316e6c98c70d6780a01a971fad7d8de792f58df30c464793ca96babf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-power_steam.json"
+hash = "b7f915fe2ccfbdbad0996c021065cd7067e3064f69630b6ee1efbc9c578b45b9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-storage_sophisticated.json"
+hash = "ed682b56cb560f9e1edfefa13ef0286409a35ad250e4a5578b82c1e70f687693"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-tinkers_tools.json"
+hash = "4773bfe0a49d551c570a4ed1f01f88b3c19fab323082e79149b3ecde2cb1e69c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-trains_first.json"
+hash = "1e75a5eced813f16359e9f9e97ae41d4ec6b67d41705bac777926619d5b23718"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-brass_logistics.json"
+hash = "bdb07dc1d2a43374dd26757c3ceb2fc270115792918a9d12e9758a0ab6bdb07b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-cannons_firing.json"
+hash = "886bf56d08bc7c0dd9d06c7d9752d1c5233d9748d669d034edb0cf321ea57aa2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-create_processing.json"
+hash = "30cca1a2245435afee868a220c3beafc933fc28c2ba42e5e5e3cc68617c236d1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-explore_nether.json"
+hash = "23874c4cc0937c8959f9a9ddd126c25b1024e106ef8e240e2fa8344a1c3517b4"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-flight_air.json"
+hash = "197a602263bee0a0ac11870cd3c38b0a89ce44cf10e506e2f5988daf9720c82b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-kitchen_cooking.json"
+hash = "807387eab403de24ee4e0a4b488a4163b9dc0a7d4544c64aa2ff4485b9168b1d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-oritech_processing.json"
+hash = "075c277a605ce84032a73e3ed3538191e0458f7e71a04429572be88fc31a3992"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-power_electric.json"
+hash = "2550aac0004b5d8fef047d1ff845cf018de16f012cc67c7388f1b26485121845"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-storage_backpacks.json"
+hash = "68a064bfad750669f49e121c385a67bd5be54be28641a35b49986b136d5867f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-tinkers_smeltery.json"
+hash = "d14e438672ac8612fdec5197e4db63436b9a42bcecec4cd686b428cfe6174b4f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-trains_network.json"
+hash = "815c88680bd51e80f640cef6fbfe14de6aa785a87b7a291974b8bf31fce4cd7a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-brass_addons.json"
+hash = "9d21e90437754bdc2fcfb66a9af429f37b5d6ea2e4469917e31426f3a7eca6cd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-cannons_advanced.json"
+hash = "a2a769e34ad70eb7c3e82667222be1351b34b94db2a515c41599b296994c7fb1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-create_moving.json"
+hash = "2b2c1985f339578e7b0740b9952b5c49050ec2583507e8461d892491a7fb6e8d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-explore_end.json"
+hash = "234c83a73471020599a01704f3ba815eb0775a3599b6d4718fc1b6994b8056eb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-flight_ground.json"
+hash = "79be96f379c48164ae4fd6dc5ec7fac0bbd5b47457fc395d24697dab0b0d21b2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-kitchen_addons.json"
+hash = "ab7fd854e1b29dc946e19d900c03712c843e613e5235ffee748b28422041c9ec"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-oritech_advanced.json"
+hash = "005b762623b75709d0877897384edf45a92aee69224c14cbf68d05490454742a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-power_oil.json"
+hash = "bf4de1d99d7a0ef90ebc565307aa7ed0237d0ccb227e8b9d67f611e39f40157b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-storage_refined.json"
+hash = "656505c17cb347d6d0f25f88079ff2c8b3bc6301681b1fdcbdce686a8df77484"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-tinkers_metals.json"
+hash = "920c038cf1c8589b66c7c6b42dfa27ff8950c31a90808469342ec46f7418444b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-trains_railways.json"
+hash = "690b7b9b5558037b40761352e0ea9aabd317c878fc27ccc5c256885bfa21b461"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-create_contraptions.json"
+hash = "a22e6bb8522a7c320f241b04f3ee47da91c4e04991012684d3dec6f48da5a3f7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-flight_advanced.json"
+hash = "0eabc725bc5bc1bd46ec863efef5a4b0ab4b7b505157e53f0080e8220d1f7bfd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-kitchen_automation.json"
+hash = "44a2fd4e74ac0b45e500455a55613f8110278baa156142bed311722a3e4acebf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-power_nuclear.json"
+hash = "7a28909f06a5a30e175dd45adf07aed75b0bbb2330ecb5896c4aab74d34e8754"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-trains_transit.json"
+hash = "401c43738f66f1a04270812e283143a363194db58dbf7b33d4ada4e2a93223d5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/010-tc_book.json"
+hash = "f9732eafd0b935af068f1846de4c7e5d59b2c1ece9b0d36e91563178823c55ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/020-tc_stations.json"
+hash = "3aa5be32c3724e853ee6f19ce7ee106f933ca09ae552d9ad46499944f4f45626"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/030-tc_tool.json"
+hash = "23aeda26b465b8d0a21d5fd6ee128bf97569eb93723bfd944332dffcee134eb9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/040-tc_grout.json"
+hash = "6c04c57d3bb20d4193d37a6ee83ba16e4ccf88a7cc7af58a499baa307d07af6d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/050-tc_smeltery.json"
+hash = "0ce1537194591af6800a649d25289069f80b8b9127c03b3f3b60a5088dfef26f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/060-tc_casting.json"
+hash = "2ef8c9a5c4f1e22cb7006033fc0569139bf032fdeb114ec952ddcf6d0f06d4f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/070-tc_slime.json"
+hash = "92ef94aa3a5216550adc7ca5bddf8ffe87197d3798b8130dce411d8cf1eee365"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/080-tc_alloys.json"
+hash = "112e64074ad981d83255a82e281a4e29885281c7d1ebe50bad96a4ac43d8e9df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/090-tc_anvil.json"
+hash = "0a545709f4f3553b5ff019314157e00ec956f12c4ec19e410ab25ecb5df96fe3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/100-tc_cobalt.json"
+hash = "90c0de64db3aef27b80c3b810f31a835f09f52ca695f09cfb8911e5b090a073f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/110-tc_manyullyn.json"
+hash = "c48a5f9829aa9b8c4b3276051f19000a45890498d447a4378f1a25b0e1137819"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/120-tc_foundry.json"
+hash = "d34aac56cc15edc4c35d09d8b2fd86cf935e4a3de01095c9fbf72b2b126a7bb3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/130-tc_queens_slime.json"
+hash = "fad53d38408af78e02d7705e569074c2804d13e0e01490a08e5f79fb98e66fe8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/010-tr_track.json"
+hash = "97fefdaae5b9e6b912e91b9f6c579ee3f2dcd35f5aeeba2c05c1a90fcd6d65bb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/020-tr_station.json"
+hash = "18a11eccaf0ee5a36560a0f32285a456792c5cfc81937c7754022b7252910447"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/030-tr_conductor.json"
+hash = "2f5ec8246e630e79a86fd9f8f3832174da0ca2a2c18d0cc77701886aa0c385d6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/040-tr_signals.json"
+hash = "11956a0933a1f73b6941bdfd5364839b8464b1a7dcb483799e9a92c4340f417e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/050-tr_long_train.json"
+hash = "97f63d83bb81d2ba45444c972e0e119fe895f750afaec8c0f7441cffb964ec51"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/060-tr_conductor_whistle.json"
+hash = "b439972af89ee321a243bd4d7d1baf32b872089389a4e3f87a42bb7c7cf6f330"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/070-tr_semaphore.json"
+hash = "66d16dd81e53c5a55a305c1659855a86cd277e06dabbe4346c12dac2fe0505de"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/080-tr_switch.json"
+hash = "796da6772b87f60983bfdfe9d66f6091ec26c6b250e532148e42a12a21e06cac"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/090-tr_handcar.json"
+hash = "e9d70156e5115571874a50754d7537e445c7170898ad112adff4c3a29d4fb458"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/100-tr_fuel.json"
+hash = "128651c40ea4c239a4de819a0fc1160bec0f33f4326876eb6d1cb11ed8e68259"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/110-tr_hypertube.json"
+hash = "b4cd11ca43bc3678ffa5cdf8f9f79b99fa9f2ffd60d9e486111b167f7af5a425"
 
 [[files]]
 file = "config/buildinggadgets2-common.toml"
@@ -1298,7 +2214,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3565b62b931ac939bb559ba6cdbd8981c9beb6fc1a822acd26d2cf9d3f3a541d"
+hash = "763bae587433b1c7c90875bebb7f160420b0ba8f878f496adbb7d1bc03e15d80"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -5514,19 +6430,11 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725"
+hash = "06ae3496422814a527dc53abbc1ba40dfb2042d86b288ad0b46a197c55e37c2b"
 
 [[files]]
 file = "config/ssrd-common.toml"
 hash = "69c8a1bbbd60cf870e316bbcc47afff88453fe68dd8994b7366c62b5fb3fb862"
-
-[[files]]
-file = "config/stellarcreateoptimization-client.toml"
-hash = "5ceb52378a2023e374a0e0f22bc30c545d6c35490d7148f8ac0495a6f85d3d72"
-
-[[files]]
-file = "config/stellarcreateoptimization-server.toml"
-hash = "c2a32ff8e40e6078e8849312603b5e33b9f54eab40bb327458b7ffb879e09937"
 
 [[files]]
 file = "config/stockbridge-client.toml"
@@ -5633,20 +6541,8 @@ file = "config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json"
 hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
 
 [[files]]
-file = "config/structure_generation_improver.json"
-hash = "0b91fca543717e10cd6846a50f9bbb340a477784abe670b7c4fc6427c4cc227d"
-
-[[files]]
-file = "config/structure_generation_improver.templates.txt"
-hash = "17f51af5385136d043f5eaa6f351ee2c63ede8a893cce40cc822a9b87a1e89fe"
-
-[[files]]
 file = "config/structureessentials.json"
 hash = "2e3d420f5c42b2f52489c30155c4a0c2ba588f08c582a5dac4c32b8695235b85"
-
-[[files]]
-file = "config/structurify.json"
-hash = "0c84b5b0b47d3dd0fafd83a27156c1835585abe73f402b0c9bb2a6a822e5c8ba"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -5942,7 +6838,7 @@ hash = "5bc699921aa4481db49e50c75136e229448b59610226364151e73afb6ef4442c"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "c66ec2e6cf7c0527306e702407394341436f14303b3ed1a348d8e6770b79dd79"
+hash = "cdb109f1fc9d5d0701fa67e26a58d88861a2a98c378dd3edc74deec79315c734"
 
 [[files]]
 file = "kubejs/data/create/recipe/crushing/prismarine.json"
@@ -6058,11 +6954,6 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
-file = "mods/ati-structures-fabricforge.pw.toml"
-hash = "489f70d4d99d9746b3fe825560175a809e6aa016422a4140bc31fac9b2101bfc"
-metafile = true
-
-[[files]]
 file = "mods/ati-structures-vanilla-edition.pw.toml"
 hash = "6b0cc79adaf736f3d73a3dc647a627e017d9bc2067355700b259cf7fc872b274"
 metafile = true
@@ -6155,6 +7046,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/boundless-quests.pw.toml"
+hash = "303bdfd0990d3ee0034f1f455ab3aa6753f6874ca52b666616cf82487b538323"
 metafile = true
 
 [[files]]
@@ -7438,6 +8334,11 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/sparsestructures.pw.toml"
+hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
+metafile = true
+
+[[files]]
 file = "mods/spider-overhaul.pw.toml"
 hash = "0a3eb13dcb17341686dd5e19869d05dffb5d72faa3b411d0f6e4e2f3dc5b558f"
 metafile = true
@@ -7675,3 +8576,8 @@ hash = "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5"
 [[files]]
 file = "resourcepacks/create-trash-cans-1.2.zip"
 hash = "532a8e930427821d506435a54e1a606c08d0ff8fdcc9ca016801cb2b0db7af59"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true

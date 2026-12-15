@@ -1,0 +1,23 @@
+{
+  "title": "Liquid Trash Can",
+  "description": "Throw away fluids",
+  "icon": {
+    "item": "trashcans:liquid_trash_can"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "trashcans:liquid_trash_can"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bucket",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

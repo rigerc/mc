@@ -1,0 +1,44 @@
+{
+  "title": "Smoking and Blasting Upgrades",
+  "description": "Fast food and fast ores.\n\nThe §lSmoking§r and §lBlasting§r upgrades add a portable Smoker (for food) and Blast Furnace (for ores) to your backpack, with Auto versions available.",
+  "icon": {
+    "item": "sophisticatedbackpacks:smoking_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 410,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:smoking_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:auto_smoking_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:blasting_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:auto_blasting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:auto_blasting_upgrade"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:auto_smoking_upgrade"
+    }
+  ],
+  "status": "validated"
+}

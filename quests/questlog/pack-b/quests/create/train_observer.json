@@ -1,0 +1,33 @@
+{
+  "title": "Train Observer",
+  "description": "§9Detecting Trains§r\n• Select a Train Track then place the Observer nearby\n• The Observer will detect any Trains passing over the marker\n• Observers can be filtered to activate for matching cargo\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Train Casing and any Acacia Pressure Plate.§r",
+  "icon": {
+    "item": "create:track_observer"
+  },
+  "chapter": "create",
+  "sort_order": 1030,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:track_observer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:track",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

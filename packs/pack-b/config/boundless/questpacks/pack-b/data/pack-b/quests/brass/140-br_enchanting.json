@@ -1,0 +1,37 @@
+{
+  "id": "br_enchanting",
+  "name": "Enchantment Industry",
+  "icon": "create_enchantment_industry:blaze_enchanter",
+  "description": "/oCreate: Enchantment Industry/x turns experience into a fluid. Grind mobs or items into liquid XP, then let a /wBlaze Enchanter/x enchant items with it, guided by enchanting templates.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_enchantment_industry:blaze_enchanter",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_enchantment_industry:experience_bucket",
+        "count": 4
+      },
+      {
+        "item": "create_enchantment_industry:enchanting_template",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 336
+}

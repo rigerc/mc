@@ -1,0 +1,23 @@
+{
+  "title": "Redstone Accumulator",
+  "description": "Stores an analog signal that can be modified over time.",
+  "icon": {
+    "item": "simulated:redstone_accumulator"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:redstone_accumulator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:polished_rose_quartz",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

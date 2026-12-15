@@ -1,0 +1,29 @@
+{
+  "title": "Copycat Panel",
+  "description": "§6Converts§r any §6full block§r into a decorative panel. Also accepts §6Bars§r and §6Trapdoors§r.\n\n§7Cut in a Stonecutter from Zinc Ingot.§r",
+  "icon": {
+    "item": "create:copycat_panel"
+  },
+  "chapter": "create",
+  "sort_order": 290,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/andesite_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:copycat_panel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:copycat_panel",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

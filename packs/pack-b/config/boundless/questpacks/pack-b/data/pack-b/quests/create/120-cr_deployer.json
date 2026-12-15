@@ -1,0 +1,37 @@
+{
+  "id": "cr_deployer",
+  "name": "A Robot Hand",
+  "icon": "create:deployer",
+  "description": "The /wDeployer/x acts like a player: it right-clicks, places blocks and uses items. On a belt, it applies items to whatever passes under it. This is the key to sequenced assembly later.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [
+    "cr_mixer"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:deployer",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:andesite_alloy",
+        "count": 32
+      },
+      {
+        "item": "create:andesite_casing",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 240
+}

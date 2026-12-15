@@ -1,0 +1,30 @@
+{
+  "title": "Girder Struts",
+  "description": "§6Bits 'n' Bobs§r adds the §6Girder Strut§r, a girder that spans the distance between two anchor points at any angle.",
+  "icon": {
+    "item": "bits_n_bobs:girder_strut"
+  },
+  "chapter": "create_extras",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "bits_n_bobs:girder_strut",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "bits_n_bobs:girder_strut",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

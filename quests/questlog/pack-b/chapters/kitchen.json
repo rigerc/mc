@@ -1,0 +1,8 @@
+{
+  "name": "Kitchen",
+  "icon": {
+    "item": "cookingforblockheads:cooking_table"
+  },
+  "order": 42,
+  "status": "validated"
+}

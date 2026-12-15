@@ -1,0 +1,26 @@
+{
+  "title": "Gimbal Sensor",
+  "description": "Outputs a redstone signal based on its orientation",
+  "icon": {
+    "item": "simulated:gimbal_sensor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:gimbal_sensor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:compass"
+    },
+    {
+      "type": "questlog:item",
+      "item": "simulated:gyroscopic_mechanism"
+    }
+  ],
+  "status": "validated"
+}

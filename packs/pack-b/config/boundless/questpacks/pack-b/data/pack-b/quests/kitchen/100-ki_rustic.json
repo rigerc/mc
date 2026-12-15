@@ -1,0 +1,41 @@
+{
+  "id": "ki_rustic",
+  "name": "Rustic Delight",
+  "icon": "rusticdelight:coffee",
+  "description": "/oRustic Delight/x adds coffee, cotton, bell peppers and pancakes. Find wild coffee and cotton.",
+  "category": "kitchen",
+  "sub-category": "addons",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "rusticdelight:coffee_beans",
+        "count": 4
+      },
+      {
+        "collect": "rusticdelight:cotton_boll",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "rusticdelight:coffee",
+        "count": 4
+      },
+      {
+        "item": "rusticdelight:syrup",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 288
+}

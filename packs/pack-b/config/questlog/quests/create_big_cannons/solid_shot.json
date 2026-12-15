@@ -1,0 +1,23 @@
+{
+  "title": "Solid Shot",
+  "description": "§6High penetrating force.§r Best suited for §6soft targets§r such as §6wooden structures and thin walls§r. §6Cannot be fuzed and detonated.§r\n\n§7Crafted from Iron Ingot, any Acacia Slab and Iron Nugget.§r",
+  "icon": {
+    "item": "createbigcannons:solid_shot"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:solid_shot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

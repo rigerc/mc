@@ -1,0 +1,22 @@
+{
+  "title": "Sophisticated Systems Introduction",
+  "description": "The §lSophisticated§r mods bring tiered, modular storage to your world. Unlock the core concepts before diving into the Portable (Backpacks) or Static (Barrels/Chests) solutions.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read up on the basics"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

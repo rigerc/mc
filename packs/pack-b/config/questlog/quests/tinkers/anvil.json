@@ -1,0 +1,46 @@
+{
+  "title": "Anvil and Modifiers",
+  "description": "The Tinker's Anvil lets you apply modifiers, and modifiers are what make a Tinkers' tool better than diamond. Reinforcement adds durability; Silky Cloth gives silk touch. Start with a reinforcement.",
+  "icon": {
+    "item": "tconstruct:tinkers_anvil"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 11,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/gold_casts"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:tinkers_anvil",
+      "required_amount": 1,
+      "name": "Craft a Tinker's Anvil"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:slimesteel_reinforcement",
+      "required_amount": 1,
+      "name": "Cast a slimesteel reinforcement"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:slimesteel_reinforcement",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:tinkers_anvil",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 450
+    }
+  ],
+  "status": "validated"
+}

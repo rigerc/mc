@@ -1,0 +1,51 @@
+{
+  "title": "Hammers",
+  "description": "BetterEnd §6Hammers§r crush ores on an anvil into more output, and better hammers work on harder materials.",
+  "icon": {
+    "item": "betterend:terminite_hammer"
+  },
+  "chapter": "beyond",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/the_end"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a hammer",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:iron_hammer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:golden_hammer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:diamond_hammer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:thallasium_hammer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:terminite_hammer"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

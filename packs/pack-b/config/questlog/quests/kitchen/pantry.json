@@ -1,0 +1,109 @@
+{
+  "title": "Stocking the Pantry",
+  "description": "Add storage to the kitchen: §6Kitchen Counters§r, §6Cabinets§r and a §6Fridge§r. Everything in them shows up in the Cooking Table.",
+  "icon": {
+    "item": "cookingforblockheads:white_fridge"
+  },
+  "chapter": "kitchen",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/cooking_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:counter",
+      "required_amount": 4
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:cabinet"
+    },
+    {
+      "type": "questlog:or",
+      "name": "Craft a Fridge (any colour)",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:white_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:orange_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:magenta_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:light_blue_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:yellow_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:lime_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:pink_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:gray_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:light_gray_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:cyan_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:purple_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:blue_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:brown_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:green_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:red_fridge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:black_fridge"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "cookingforblockheads:counter",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

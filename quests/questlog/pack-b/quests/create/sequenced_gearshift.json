@@ -1,0 +1,33 @@
+{
+  "title": "Sequenced Gearshift",
+  "description": "§9Controlling Rotational Speed using Sequenced Gearshifts§r\n• Seq. Gearshifts relay rotation by following a timed list of instructions\n• Right-click it to open the Configuration UI\n• Upon receiving a Redstone Signal, it will start running its configured sequence\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Casing, Cogwheel and Electron Tube.§r",
+  "icon": {
+    "item": "create:sequenced_gearshift"
+  },
+  "chapter": "create",
+  "sort_order": 630,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/gearbox"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:sequenced_gearshift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 16
+    }
+  ],
+  "status": "validated"
+}

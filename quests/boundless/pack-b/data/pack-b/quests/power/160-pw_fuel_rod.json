@@ -1,0 +1,42 @@
+{
+  "id": "pw_fuel_rod",
+  "name": "Fuel Rods",
+  "icon": "createnuclear:uranium_rod",
+  "description": "Process uranium into yellowcake, enrich it, and form /wUranium Rods/x for fuel. /wGraphite Rods/x moderate the reaction. Follow the chain in JEI.",
+  "category": "power",
+  "sub-category": "nuclear",
+  "dependencies": [
+    "pw_steel",
+    "pw_hazmat"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createnuclear:uranium_rod",
+        "count": 4
+      },
+      {
+        "collect": "createnuclear:graphite_rod",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createnuclear:graphite_rod",
+        "count": 8
+      },
+      {
+        "item": "createnuclear:enriched_yellowcake",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 264
+}

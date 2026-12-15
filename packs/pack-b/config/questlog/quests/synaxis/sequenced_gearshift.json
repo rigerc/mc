@@ -1,0 +1,29 @@
+{
+  "title": "Sequenced Gearshift",
+  "description": "The §6Sequenced Gearshift§r runs a programmed list of rotations. It's the easy way to time Synaxis motors and actuators.\n\n§9Controlling Rotational Speed using Sequenced Gearshifts§r\n• Seq. Gearshifts relay rotation by following a timed list of instructions\n• Right-click it to open the Configuration UI\n• Upon receiving a Redstone Signal, it will start running its configured sequence\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Casing, Cogwheel and Electron Tube.§r",
+  "icon": {
+    "item": "create:sequenced_gearshift"
+  },
+  "chapter": "synaxis",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/synaxis_basics"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:sequenced_gearshift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

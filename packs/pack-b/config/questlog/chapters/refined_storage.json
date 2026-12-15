@@ -1,0 +1,10 @@
+{
+  "name": "Refined Storage",
+  "icon": {
+    "item": "refinedstorage:controller"
+  },
+  "order": 310,
+  "default_chapter": false,
+  "hidden": false,
+  "status": "validated"
+}

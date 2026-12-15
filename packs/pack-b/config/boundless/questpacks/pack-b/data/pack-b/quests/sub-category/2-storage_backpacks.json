@@ -1,0 +1,9 @@
+{
+  "id": "backpacks",
+  "category": "storage",
+  "name": "Backpacks",
+  "icon": "sophisticatedbackpacks:backpack",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

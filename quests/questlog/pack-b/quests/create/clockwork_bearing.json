@@ -1,0 +1,33 @@
+{
+  "title": "Clockwork Bearing",
+  "description": "§9Animating Structures using Clockwork Bearings§r\n• Clockwork Bearings attach to blocks in front of them\n• Upon receiving Rotational Force, the structure will be rotated according to the hour of the day\n• 3:00\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any Acacia Slab, Brass Casing and Electron Tube.§r",
+  "icon": {
+    "item": "create:clockwork_bearing"
+  },
+  "chapter": "create",
+  "sort_order": 890,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:clockwork_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

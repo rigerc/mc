@@ -1,0 +1,8 @@
+{
+  "name": "Gadgets n' Gizmos",
+  "icon": {
+    "item": "createthrusters:thruster"
+  },
+  "order": 220,
+  "status": "validated"
+}

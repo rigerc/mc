@@ -1,0 +1,29 @@
+{
+  "title": "ACC Display (Board)",
+  "description": "Connects to adjacent ACC Displays to form one larger interactive screen for graphs, widgets, Display Link data, external sources, and navigation data.\n\n§7Crafted from Blackstone Alloy, Sturdy Sheet and Display Board.§r",
+  "icon": {
+    "item": "createthrusters:acc_display"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 240,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:acc_display"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:display_board",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

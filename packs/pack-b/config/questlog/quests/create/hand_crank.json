@@ -1,0 +1,33 @@
+{
+  "title": "Hand Crank",
+  "description": "§9Generating Rotational Force using Hand Cranks§r\n• Hand Cranks can be used by players to apply rotational force manually\n• Hold Right-Click to rotate it Counter-Clockwise\n• Sneak and Hold Right-Click to rotate it Clockwise\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy and any Acacia Planks.§r",
+  "icon": {
+    "item": "create:hand_crank"
+  },
+  "chapter": "create",
+  "sort_order": 340,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rotational_power"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:hand_crank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

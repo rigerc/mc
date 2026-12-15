@@ -1,0 +1,28 @@
+{
+  "title": "Steam Engine",
+  "description": "§9Setting up Steam Engines§r\n• Steam Engines can be placed on a Fluid Tank\n• Clicking the engine with a Shaft creates the Kinetic Output\n• With sufficient Heat, Water and Boiler space...\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy, any Block of Copper and Golden Sheet.§r",
+  "icon": {
+    "item": "create:steam_engine"
+  },
+  "chapter": "create",
+  "sort_order": 350,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rotational_power"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:steam_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

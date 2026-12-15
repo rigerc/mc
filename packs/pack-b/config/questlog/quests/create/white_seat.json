@@ -1,0 +1,28 @@
+{
+  "title": "White Seat",
+  "description": "Seats hold players and mobs on contraptions. Right-click one to sit.\n\n§7Crafted from White Wool and any Acacia Slab.§r",
+  "icon": {
+    "item": "create:white_seat"
+  },
+  "chapter": "create",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:white_seat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Joystick",
+  "description": "A standalone §6Joystick§r with two tilt axes, for when you don't need a full console.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "aeroworks:joystick"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:joystick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

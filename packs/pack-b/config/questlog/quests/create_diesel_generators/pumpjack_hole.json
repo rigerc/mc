@@ -1,0 +1,28 @@
+{
+  "title": "Pumpjack Hole",
+  "description": "The pumpjack hole goes over an oil deposit (find one with the Oil Scanner) and completes the pumpjack.\n\n§7Crafted from Copper Casing, Chain and Fluid Pipe.§r",
+  "icon": {
+    "item": "createdieselgenerators:pumpjack_hole"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/pumpjack_bearing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:pumpjack_hole"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:stone"
+    }
+  ],
+  "status": "validated"
+}

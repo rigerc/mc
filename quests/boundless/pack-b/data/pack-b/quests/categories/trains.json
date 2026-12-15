@@ -1,0 +1,39 @@
+{
+  "id": "trains",
+  "name": "Trains and Rails",
+  "icon": "create:track_station",
+  "order": 40,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Your First Train",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Networks",
+      "x": 176,
+      "y": 42,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Steam 'n' Rails",
+      "x": 112,
+      "y": 162,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Other Transit",
+      "x": 48,
+      "y": 330,
+      "scale": 1.0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Conductor",
+  "description": "A §6Conductor's Cap§r turns a small helper into a §6Conductor§r: a little crew member that can ride and drive your trains and press buttons on board. Its Ponder scene shows how to make one.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "railways:black_conductor_cap"
+  },
+  "chapter": "trains",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#railways:conductor_caps",
+      "required_amount": 1,
+      "name": "Obtain any Conductor's Cap"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

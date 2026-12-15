@@ -1,0 +1,22 @@
+{
+  "title": "High Explosive Fragmentation (HE-F) Heavy Autocannon Round",
+  "description": "Heavy-autocannon high-explosive fragmentation round: blast plus shrapnel.\n\n§7Crafted from Packed Guncotton, Iron Sheet and Shot Balls.§r",
+  "icon": {
+    "item": "cbc_at:ha_hef_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 490,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:ha_hef_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder"
+    }
+  ],
+  "status": "validated"
+}

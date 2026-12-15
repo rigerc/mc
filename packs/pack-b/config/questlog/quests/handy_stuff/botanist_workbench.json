@@ -1,0 +1,58 @@
+{
+  "title": "Chipped Workbenches",
+  "description": "Each §6Chipped§r workbench turns one kind of block into dozens of decorative variants: the Botanist's Workbench does plants and wood, the Glassblower does glass, the Mason Table does stone, and so on. Craft any one to start.",
+  "icon": {
+    "item": "chipped:botanist_workbench"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/so_many_blocks"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft any Chipped workbench",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:botanist_workbench"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:glassblower"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:carpenters_table"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:loom_table"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:mason_table"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:alchemy_bench"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "chipped:tinkering_table"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

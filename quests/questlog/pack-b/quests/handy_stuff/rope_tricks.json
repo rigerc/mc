@@ -1,0 +1,39 @@
+{
+  "title": "Rope Tricks",
+  "description": "Supplementaries §6Rope§r can be climbed and hung from blocks, and a §6Pulley Block§r reels it in and out. It's also good for wells and elevators.",
+  "icon": {
+    "item": "supplementaries:rope"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 380,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/pack_animal"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "supplementaries:rope",
+      "required_amount": 16
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "supplementaries:pulley_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "supplementaries:rope",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

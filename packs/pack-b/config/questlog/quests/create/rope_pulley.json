@@ -1,0 +1,33 @@
+{
+  "title": "Rope Pulley",
+  "description": "§9Moving Structures using Rope Pulleys§r\n• Rope Pulleys can move blocks vertically when given Rotational Force\n• Direction and Speed of movement depend on the Rotational Input\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Casing, any Black Wool and Iron Sheet.§r",
+  "icon": {
+    "item": "create:rope_pulley"
+  },
+  "chapter": "create",
+  "sort_order": 870,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:rope_pulley"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

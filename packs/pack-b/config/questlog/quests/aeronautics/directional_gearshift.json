@@ -1,0 +1,23 @@
+{
+  "title": "Directional Gearshift",
+  "description": "Apply redstone power to turn. one side turns left while the other goes right ",
+  "icon": {
+    "item": "simulated:directional_gearshift"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:directional_gearshift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lever",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

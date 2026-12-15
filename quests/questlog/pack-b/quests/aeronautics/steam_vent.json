@@ -1,0 +1,23 @@
+{
+  "title": "Steam Vent",
+  "description": "A steam powered burner for generating LOTS of hot air",
+  "icon": {
+    "item": "aeronautics:steam_vent"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 490,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:steam_vent"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:fluid_tank",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

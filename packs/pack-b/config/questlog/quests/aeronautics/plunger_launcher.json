@@ -1,0 +1,22 @@
+{
+  "title": "Plunger Launcher",
+  "description": "Good for handling a shipwreck ",
+  "icon": {
+    "item": "simulated:plunger_launcher"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:plunger_launcher"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

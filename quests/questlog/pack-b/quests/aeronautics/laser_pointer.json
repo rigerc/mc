@@ -1,0 +1,22 @@
+{
+  "title": "Laser Pointer",
+  "description": "Emits a laser when powered by redstone. dyeable, black is invisible",
+  "icon": {
+    "item": "simulated:laser_pointer"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 270,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:laser_pointer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:budding_amethyst"
+    }
+  ],
+  "status": "validated"
+}

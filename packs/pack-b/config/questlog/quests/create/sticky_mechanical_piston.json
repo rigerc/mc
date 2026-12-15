@@ -1,0 +1,33 @@
+{
+  "title": "Sticky Mechanical Piston",
+  "description": "A Mechanical Piston that pulls its attached blocks back when it retracts.\n\n§7Crafted from Mechanical Piston and any Slimeball.§r",
+  "icon": {
+    "item": "create:sticky_mechanical_piston"
+  },
+  "chapter": "create",
+  "sort_order": 840,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:sticky_mechanical_piston"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:linear_chassis",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

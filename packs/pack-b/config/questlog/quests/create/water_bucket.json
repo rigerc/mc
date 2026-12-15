@@ -1,0 +1,28 @@
+{
+  "title": "Water Bucket",
+  "description": "An Encased Fan blowing through water bulk-§6washes§r items, for example crushed ore into nuggets and gravel into flint.",
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "chapter": "create",
+  "sort_order": 720,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/encased_fan"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

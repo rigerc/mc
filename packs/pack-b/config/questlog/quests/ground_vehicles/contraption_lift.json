@@ -1,0 +1,24 @@
+{
+  "title": "Lift n' Load",
+  "description": "The §6Contraption Lift§r raises and lowers physics contraptions, like a car lift in a garage.",
+  "icon": {
+    "item": "create_lnl:contraption_lift"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_lnl:contraption_lift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

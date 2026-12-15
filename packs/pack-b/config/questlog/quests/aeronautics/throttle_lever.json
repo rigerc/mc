@@ -1,0 +1,22 @@
+{
+  "title": "Throttle Lever",
+  "description": "A precise source of redstone power",
+  "icon": {
+    "item": "simulated:throttle_lever"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 150,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:throttle_lever"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing"
+    }
+  ],
+  "status": "validated"
+}

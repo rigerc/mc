@@ -1,0 +1,22 @@
+{
+  "title": "Canister",
+  "description": "Also holds liquids",
+  "icon": {
+    "item": "createdieselgenerators:canister"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:canister"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

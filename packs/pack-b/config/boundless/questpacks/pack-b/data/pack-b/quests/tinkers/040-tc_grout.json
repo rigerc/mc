@@ -1,0 +1,33 @@
+{
+  "id": "tc_grout",
+  "name": "Seared Bricks",
+  "icon": "tconstruct:seared_brick",
+  "description": "Mix gravel, sand and clay into /wGrout/x and smelt it into /wSeared Bricks/x. You need a lot of them for a smeltery.",
+  "category": "tinkers",
+  "sub-category": "smeltery",
+  "dependencies": [
+    "tc_book"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:seared_brick",
+        "count": 64
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:grout",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 72
+}

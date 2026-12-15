@@ -1,0 +1,47 @@
+{
+  "title": "Make It Rain",
+  "description": "Load a crystal into a §6Seeding Rocket§r and fire it into the sky to change the weather: rain, clear skies, frost or warmth.",
+  "icon": {
+    "item": "advancedweather:seeding_rocket_rain"
+  },
+  "chapter": "weather",
+  "sort_order": 80,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/crystals"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a seeding rocket",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:seeding_rocket_rain"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:seeding_rocket_clear"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:seeding_rocket_frost"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:seeding_rocket_warm"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

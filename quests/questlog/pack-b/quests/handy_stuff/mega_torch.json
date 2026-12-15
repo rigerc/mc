@@ -1,0 +1,23 @@
+{
+  "title": "Mega Torch",
+  "description": "Mega torches make a \"Hostile Mob free\" zone in a large area",
+  "icon": {
+    "item": "torchmaster:megatorch"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "torchmaster:megatorch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

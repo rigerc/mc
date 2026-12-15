@@ -1,0 +1,33 @@
+{
+  "title": "Redstone Link",
+  "description": "§9Using Redstone Links§r\n• Redstone Links can transmit redstone signals wirelessly\n• Right-click while Sneaking to toggle receive mode\n• A simple Right-click with a Wrench can do the same\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Transmitter and Andesite Casing.§r",
+  "icon": {
+    "item": "create:redstone_link"
+  },
+  "chapter": "create",
+  "sort_order": 440,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:redstone_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:redstone_link",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

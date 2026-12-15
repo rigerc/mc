@@ -1,0 +1,33 @@
+{
+  "title": "Item Hatch",
+  "description": "§6Quickly solves§r your §6inventory§r clutter and makes it someone else's problem.\n\n§7Crafted from Andesite Alloy and Iron Trapdoor.§r",
+  "icon": {
+    "item": "create:item_hatch"
+  },
+  "chapter": "create",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:item_hatch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

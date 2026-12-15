@@ -1,0 +1,28 @@
+{
+  "title": "Fan Blasting Catalyst",
+  "description": "Fill a fan catalyst with lava for §6blasting§r, so no lava source sits in front of your fan.",
+  "icon": {
+    "item": "create_connected:fan_blasting_catalyst"
+  },
+  "chapter": "connected",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:connected/empty_fan_catalyst"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:fan_blasting_catalyst"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:encased_fan"
+    }
+  ],
+  "status": "validated"
+}

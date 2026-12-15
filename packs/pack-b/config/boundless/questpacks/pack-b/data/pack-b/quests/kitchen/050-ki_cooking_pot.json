@@ -1,0 +1,37 @@
+{
+  "id": "ki_cooking_pot",
+  "name": "Cooking Pot",
+  "icon": "farmersdelight:cooking_pot",
+  "description": "The /wCooking Pot/x makes soups, stews and pasta. It needs heat below: a stove, campfire or fire.\n\nMeals from the pot give Nourishment or Comfort, effects that keep you fed and healing.",
+  "category": "kitchen",
+  "sub-category": "cooking",
+  "dependencies": [
+    "ki_knife"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "farmersdelight:cooking_pot",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:skillet",
+        "count": 1
+      },
+      {
+        "item": "farmersdelight:tomato_sauce",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 120
+}

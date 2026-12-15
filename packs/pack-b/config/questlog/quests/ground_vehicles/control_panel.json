@@ -1,0 +1,34 @@
+{
+  "title": "Dashboard",
+  "description": "§6Dashpanels§r gives you modular control panels. Place a §6Control Panel§r, add modules to it with the Panel Wrench, and wire them up with §6Control Cable§r.",
+  "icon": {
+    "item": "dashpanels:control_panel"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "dashpanels:control_panel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "dashpanels:cable",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "dashpanels:cable",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

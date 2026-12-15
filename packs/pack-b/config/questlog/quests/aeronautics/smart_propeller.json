@@ -1,0 +1,22 @@
+{
+  "title": "Smart Propeller",
+  "description": "Atempts to face upwards along only one axis",
+  "icon": {
+    "item": "aeronautics:smart_propeller"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 370,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:smart_propeller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:gyroscopic_mechanism"
+    }
+  ],
+  "status": "validated"
+}

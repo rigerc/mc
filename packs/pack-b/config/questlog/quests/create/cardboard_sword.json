@@ -1,0 +1,28 @@
+{
+  "title": "Cardboard Sword",
+  "description": "Bonk. A §6mostly§r §6harmless§r, yet powerful weapon of choice.\n\n§7Crafted from Cardboard and any wooden rods.§r",
+  "icon": {
+    "item": "create:cardboard_sword"
+  },
+  "chapter": "create",
+  "sort_order": 240,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_sword"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

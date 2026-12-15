@@ -1,0 +1,29 @@
+{
+  "title": "Golden Mixer",
+  "description": "The §6Golden Mixer§r with its §6Golden Whisk§r is a faster Mechanical Mixer.",
+  "icon": {
+    "item": "dndesires:gold_mixer"
+  },
+  "chapter": "create_extras",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "dndesires:gold_mixer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "dndesires:gold_whisk",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

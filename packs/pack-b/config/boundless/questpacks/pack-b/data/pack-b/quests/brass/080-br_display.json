@@ -1,0 +1,45 @@
+{
+  "id": "br_display",
+  "name": "Signals and Displays",
+  "icon": "create:display_link",
+  "description": "/wRedstone Links/x send redstone signals wirelessly on frequencies set by two items. /wDisplay Links/x read inventories, gauges and train stations and show them on boards, nixie tubes or signs.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:redstone_link",
+        "count": 2
+      },
+      {
+        "collect": "create:display_link",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:display_board",
+        "count": 8
+      },
+      {
+        "item": "create:nixie_tube",
+        "count": 4
+      },
+      {
+        "item": "create:redstone_link",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 96
+}

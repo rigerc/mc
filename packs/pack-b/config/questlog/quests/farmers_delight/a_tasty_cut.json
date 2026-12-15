@@ -1,0 +1,32 @@
+{
+  "title": "A Tasty Cut",
+  "description": "Obtain a §lHam§r! Ham is a valuable meat that can be cooked over a campfire or used in high-tier recipes. Try cooking the §lHoney Glazed Ham Block§r!",
+  "icon": {
+    "item": "farmersdelight:honey_glazed_ham_block"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/a_simple_byproduct"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:honey_glazed_ham_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:smoked_ham"
+    }
+  ],
+  "status": "validated"
+}

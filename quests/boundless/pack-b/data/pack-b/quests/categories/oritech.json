@@ -1,0 +1,32 @@
+{
+  "id": "oritech",
+  "name": "Oritech",
+  "icon": "oritech:pulverizer_block",
+  "order": 80,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Basics",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Processing",
+      "x": 176,
+      "y": 42,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Advanced",
+      "x": 304,
+      "y": 162,
+      "scale": 1.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Chipped Workbenches I",
+  "description": "§lChipped§r upgrades add the full functionality of Chipped's decoration workbenches to your backpack. Essential for creative building on the go.",
+  "icon": {
+    "item": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 480,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/glassblower_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/carpenters_table_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:chipped/glassblower_upgrade"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Pulse Timer",
+  "description": "§9Redstone output of the Pulse Timer§r\n• Pulse Timers repeatedly emit short pulses\n• Using the value panel, the time interval can be configured\n• Powering the input side will pause and reset them\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Sheet, Amethyst Shard, any Andesite and Redstone Torch.§r",
+  "icon": {
+    "item": "create:pulse_timer"
+  },
+  "chapter": "create",
+  "sort_order": 170,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:pulse_timer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Powered Latch",
+  "description": "§9Controlling signals using the Powered Latch§r\n• Powered Latches are redstone controllable Levers\n• Signals at the back switch it on\n• Signals from the side switch it back off\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Lever, any redstone dusts, any Andesite and Redstone Torch.§r",
+  "icon": {
+    "item": "create:powered_latch"
+  },
+  "chapter": "create",
+  "sort_order": 400,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:powered_latch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

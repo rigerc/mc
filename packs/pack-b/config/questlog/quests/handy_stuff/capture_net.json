@@ -1,0 +1,24 @@
+{
+  "title": "Wildlife Catcher",
+  "description": "§6Naturalist§r adds lots of wildlife. A §6Capture Net§r catches small creatures like butterflies, snails and fireflies so you can move them or keep them.",
+  "icon": {
+    "item": "naturalist:capture_net"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 420,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "naturalist:capture_net"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Welcome to the Farm",
+  "description": "§lFarmer's Delight§r expands farming and cooking: new crops, knives, a cutting board, cooking pots and skillets, and meals that give lasting buffs. Open this page to get started.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:flint_knife"
+    }
+  ],
+  "status": "validated"
+}

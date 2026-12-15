@@ -1,0 +1,22 @@
+{
+  "title": "Video Guide",
+  "description": "This chapter pairs well with the creators' tutorial videos. Find their channels in the [Welcome chapter](quest:main/big_jim).\n\n§7Optional: just open this page to complete it.§r",
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

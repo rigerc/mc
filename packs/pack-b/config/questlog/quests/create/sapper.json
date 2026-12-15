@@ -1,0 +1,38 @@
+{
+  "title": "Tapping Trees",
+  "description": "For rubber at scale, place a §6Sapper§r against a tree. Logs with matching leaves slowly give §6Resin§r, a fluid. Catch it in a bucket (Spout or Basin) to get a Resin Bucket.",
+  "icon": {
+    "item": "rubberworks:sapper"
+  },
+  "chapter": "create",
+  "sort_order": 274,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rubber"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rubberworks:sapper"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "rubberworks:resin_bucket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

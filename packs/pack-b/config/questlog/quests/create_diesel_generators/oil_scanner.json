@@ -1,0 +1,23 @@
+{
+  "title": "Oil Scanner",
+  "description": "Use this tool to locate oil diposits \n\nit works on chunks! try F3+G",
+  "icon": {
+    "item": "createdieselgenerators:oil_scanner"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:oil_scanner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:gold_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

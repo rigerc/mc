@@ -1,0 +1,29 @@
+{
+  "title": "Tuning the Suspension",
+  "description": "The §6Suspension Key§r tunes the track and wheel suspension on all connected mounts: spring, damping, grip and more. Sneak-use it to cycle modes backwards.",
+  "icon": {
+    "item": "tracks:suspension_key"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/track_mount"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:suspension_key"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

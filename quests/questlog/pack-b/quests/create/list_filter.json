@@ -1,0 +1,33 @@
+{
+  "title": "List Filter",
+  "description": "§6Matches items§r against a collection of §6items§r or §6other filters§r. Can be used in §6Filter Slots§r of Create's Components\n\n§7Crafted from Iron Nugget and any Black Wool.§r",
+  "icon": {
+    "item": "create:filter"
+  },
+  "chapter": "create",
+  "sort_order": 550,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:filter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

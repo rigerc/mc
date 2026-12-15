@@ -1,0 +1,29 @@
+{
+  "title": "Conductor Whistle",
+  "description": "Bind a §6Conductor Whistle§r to a conductor-driven train, then use it to call the train to where you stand.",
+  "icon": {
+    "item": "railways:conductor_whistle"
+  },
+  "chapter": "trains",
+  "sort_order": 80,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/conductor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:conductor_whistle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

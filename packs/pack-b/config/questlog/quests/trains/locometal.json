@@ -1,0 +1,39 @@
+{
+  "title": "Looking the Part",
+  "description": "Locometal blocks, boilers and smokestacks make a train look like a real engine. Paint them with the Paint Brush.",
+  "icon": {
+    "item": "railways:smokestack_coalburner"
+  },
+  "chapter": "trains",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a smokestack or a boiler",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:smokestack_coalburner"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:locometal_boiler"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

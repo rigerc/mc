@@ -1,0 +1,37 @@
+{
+  "id": "st_compacting",
+  "name": "Compacting and Voiding",
+  "icon": "sophisticatedstorage:compacting_upgrade",
+  "description": "A /wCompacting Upgrade/x turns nuggets into ingots and ingots into blocks. A /wVoid Upgrade/x deletes overflow, which suits farms.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_tier"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:compacting_upgrade",
+        "acceptedItems": [
+          "sophisticatedstorage:compacting_upgrade",
+          "sophisticatedstorage:void_upgrade"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedstorage:stack_upgrade_tier_2",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 48
+}

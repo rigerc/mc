@@ -1,0 +1,37 @@
+{
+  "id": "pw_distillation",
+  "name": "Distillation",
+  "icon": "createdieselgenerators:distillation_controller",
+  "description": "A /wDistillation Controller/x on a tall fluid-tank column splits crude oil into fuels. A heated column outputs one fuel per level. Fill a bucket with /wDiesel/x.",
+  "category": "power",
+  "sub-category": "oil",
+  "dependencies": [
+    "pw_pumpjack"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createdieselgenerators:diesel_bucket",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createdieselgenerators:diesel_bucket",
+        "count": 4
+      },
+      {
+        "item": "createdieselgenerators:gasoline_bucket",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 192
+}

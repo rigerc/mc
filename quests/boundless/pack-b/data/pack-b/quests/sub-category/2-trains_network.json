@@ -1,0 +1,9 @@
+{
+  "id": "network",
+  "category": "trains",
+  "name": "Networks",
+  "icon": "create:track_signal",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

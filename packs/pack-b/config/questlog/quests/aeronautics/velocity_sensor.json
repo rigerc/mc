@@ -1,0 +1,22 @@
+{
+  "title": "Velocity Sensor",
+  "description": "Outputs a redstone signal based on its speed. Shows precise information when wearing goggles",
+  "icon": {
+    "item": "simulated:velocity_sensor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 250,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:velocity_sensor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:propeller"
+    }
+  ],
+  "status": "validated"
+}

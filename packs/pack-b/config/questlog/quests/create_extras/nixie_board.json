@@ -1,0 +1,30 @@
+{
+  "title": "Nixie Boards",
+  "description": "§6Nixie Boards§r are glowing display boards. Dye them, place several above or below each other to make a bigger display, and set the text with a Clipboard, Display Link or Name Tag. They make good signs for stations and factories.\n\n§7Crafted from Polished Rose Quartz and an Iron Sheet.§r",
+  "icon": {
+    "item": "bits_n_bobs:nixie_board"
+  },
+  "chapter": "create_extras",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_extras/girder_strut"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "bits_n_bobs:nixie_board",
+      "name": "Craft a Nixie Board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

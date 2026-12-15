@@ -1,0 +1,37 @@
+{
+  "id": "or_cores",
+  "name": "Machine Cores",
+  "icon": "oritech:machine_core_1",
+  "description": "Most Oritech machines are multiblocks. Right-click a placed machine to highlight where its /wMachine Core/x blocks go, or right-click it holding a core to place the next one. Better cores do not make a machine faster: they raise its quality, which sets how many addon extenders it can take. Without addons, the cheapest cores are fine.",
+  "category": "oritech",
+  "sub-category": "basics",
+  "dependencies": [
+    "or_generator"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:machine_core_1",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_core_1",
+        "count": 8
+      },
+      {
+        "item": "oritech:machine_frame_block",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

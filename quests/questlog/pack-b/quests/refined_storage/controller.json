@@ -1,0 +1,45 @@
+{
+  "title": "The Brain of the Network",
+  "description": "The Controller powers your RS network. Every device must be connected to it (by cable or touching). Give it FE/RF power and it brings the whole system online.",
+  "icon": {
+    "item": "refinedstorage:controller"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 2,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/processors"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:controller",
+      "required_amount": 1,
+      "name": "Craft a Controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:cable",
+      "count": 32
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:machine_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:quartz",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

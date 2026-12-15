@@ -1,0 +1,22 @@
+{
+  "title": "Smart Glasses",
+  "description": "Shows live force, propulsion, and assembly information while they're equipped.\n\n§7Crafted from Aviator's Goggles and Shears.§r",
+  "icon": {
+    "item": "createthrusters:physics_goggles"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 180,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:physics_goggles"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

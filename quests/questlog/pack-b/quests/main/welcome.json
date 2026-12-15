@@ -1,0 +1,22 @@
+{
+  "title": "Welcome to the Pack",
+  "description": "This quest book is your guide through the pack: Create and its addons, Oritech, Refined Storage, airships and a proper kitchen. Start with Getting Started, then follow whichever chapter interests you - several lines can run in parallel. Rewards are claimed from the book once a quest completes.",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "chapter": "main",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Open the quest book"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Marshmallows on a Stick",
+  "description": "Put a marshmallow on a stick. Roast it for a caramelized version that grants Speed.\n\n§7Crafted from Marshmallow and Stick.§r",
+  "icon": {
+    "item": "create_confectionery:marshmallow_on_a_stick"
+  },
+  "chapter": "confectionary",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/marshmallow"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:marshmallow_on_a_stick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:marshmallow",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

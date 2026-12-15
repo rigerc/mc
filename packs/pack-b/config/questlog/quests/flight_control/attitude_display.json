@@ -1,0 +1,28 @@
+{
+  "title": "Attitude Display",
+  "description": "Displays a real-time attitude hologram above the ship. Hologram Shows a level horizon grid in the world frame. Shows body X/Y/Z axes in the body frame.\n\n§7Crafted from Brass Casing, Control Unit, Diamond, Brass Ingot and Nether Star.§r",
+  "icon": {
+    "item": "create_flight_control:attitude_display"
+  },
+  "chapter": "flight_control",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:attitude_display"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "status": "validated"
+}

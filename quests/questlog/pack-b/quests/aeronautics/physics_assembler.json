@@ -1,0 +1,22 @@
+{
+  "title": "Physics Assembler",
+  "description": "The §9Physics Asembler§r infuses physics to anything its attached to. (you might want some honey glue for this)",
+  "icon": {
+    "item": "simulated:physics_assembler"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 320,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:physics_assembler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

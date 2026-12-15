@@ -1,0 +1,32 @@
+{
+  "title": "Jukebox Upgrades",
+  "description": "The §lJukebox Upgrade§r allows you to play records placed in the storage block. The §lAdvanced§r version adds multiple slots and playback controls.",
+  "icon": {
+    "item": "sophisticatedstorage:jukebox_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:jukebox_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:advanced_jukebox_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:advanced_jukebox_upgrade"
+    }
+  ],
+  "status": "validated"
+}

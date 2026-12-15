@@ -1,0 +1,23 @@
+{
+  "title": "Decompression Chamber",
+  "description": "An airlock valve. Pipe water through its back face to flood or empty a room.\n\n§9Building an Airlock§r\n• An airlock lets the crew leave and board a submarine underwater. It is a small sealed room with an outer door to the sea and an inner door to the ship.\n• Place a Decompression Chamber so one of its faces opens into the airlock. Its back face is the pipe port and must stay reachable.\n• Place a second Chamber so one of its faces opens onto the sea. Facing the sea, it gives and takes water without limit.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Copper Sheet, any Connecting Glass and Mechanical Pump.§r",
+  "icon": {
+    "item": "create_submarine:decompression_chamber"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:decompression_chamber"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:copper_sheet",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

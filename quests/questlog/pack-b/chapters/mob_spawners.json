@@ -1,0 +1,8 @@
+{
+  "name": "Mob Spawners",
+  "icon": {
+    "item": "create_mob_spawners:empty_soul_catcher"
+  },
+  "order": 140,
+  "status": "validated"
+}

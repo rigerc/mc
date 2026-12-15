@@ -1,0 +1,41 @@
+{
+  "id": "br_brass",
+  "name": "Brass",
+  "icon": "create:brass_ingot",
+  "description": "Mix copper and zinc in a Basin heated by a Blaze Burner to get molten brass, then /wBrass Ingots/x.\n\nBrass unlocks Create's smart blocks: brass funnels and tunnels, mechanical arms, crafters and more.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_blaze_burner"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:brass_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:brass_casing",
+        "count": 8
+      },
+      {
+        "item": "create:electron_tube",
+        "count": 4
+      },
+      {
+        "item": "create:brass_sheet",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

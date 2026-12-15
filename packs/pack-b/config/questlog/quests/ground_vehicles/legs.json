@@ -1,0 +1,37 @@
+{
+  "title": "Building a Leg",
+  "description": "A leg is a chain of joints that ends in a foot: §6Leg Hinges§r and §6Leg Joints§r bend, and a §6Leg Foot§r helps the walker step better. Without a foot, a limb counts as an arm.",
+  "icon": {
+    "item": "let_it_walk:leg_joint"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 160,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/klaxium"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:leg_hinge"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:leg_joint"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:leg_foot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

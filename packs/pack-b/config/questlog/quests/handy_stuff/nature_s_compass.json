@@ -1,0 +1,22 @@
+{
+  "title": "Nature's Compass",
+  "description": "Finding bimes can be handy even in the sky!",
+  "icon": {
+    "item": "naturescompass:naturescompass"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "naturescompass:naturescompass"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

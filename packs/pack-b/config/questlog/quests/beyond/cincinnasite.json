@@ -1,0 +1,25 @@
+{
+  "title": "Cincinnasite",
+  "description": "§6BetterNether§r fills the Nether with new biomes and materials. §6Cincinnasite§r is a golden ore you'll find in the Nether.",
+  "icon": {
+    "item": "betternether:cincinnasite"
+  },
+  "chapter": "beyond",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betternether:cincinnasite",
+      "required_amount": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

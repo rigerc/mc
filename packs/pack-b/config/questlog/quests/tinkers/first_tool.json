@@ -1,0 +1,52 @@
+{
+  "title": "Your First Tinkers' Tool",
+  "description": "Use the Part Builder with a pattern and a material to make a Tool Handle, a Tool Binding and a Pickaxe Head, then assemble them at the Tinker Station. Wood and stone parts are fine for the first pick - the point is learning the loop.",
+  "icon": {
+    "item": "tconstruct:pickaxe"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 5,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/part_builder"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:tool_handle",
+      "required_amount": 1,
+      "name": "Make a tool handle"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:tool_binding",
+      "required_amount": 1,
+      "name": "Make a tool binding"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:pickaxe",
+      "required_amount": 1,
+      "name": "Assemble a pickaxe"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:tool_handle",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:tool_binding",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

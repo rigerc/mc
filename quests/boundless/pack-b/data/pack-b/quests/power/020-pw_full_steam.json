@@ -1,0 +1,36 @@
+{
+  "id": "pw_full_steam",
+  "name": "Full Steam",
+  "icon": "create:steam_whistle",
+  "description": "Run a boiler at its maximum level. That needs enough tank volume, water and heat for 18 engines, with superheated burners (fed Blaze Cake) for the top levels.",
+  "category": "power",
+  "sub-category": "steam",
+  "dependencies": [
+    "pw_steam_engine"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "create:steam_engine_maxed"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:steam_whistle",
+        "count": 2
+      },
+      {
+        "item": "create:blaze_cake",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

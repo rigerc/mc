@@ -1,0 +1,37 @@
+{
+  "title": "Farmstead Ropework",
+  "description": "Crafting §lRope§r is a versatile recipe, useful for decorating, building, or moving items vertically. Also craft a §lStraw Bale§r for storage/decoration.",
+  "icon": {
+    "item": "farmersdelight:rope"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/a_simple_byproduct"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:rope"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:straw_bale"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:safety_net",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

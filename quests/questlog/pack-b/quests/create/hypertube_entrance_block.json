@@ -1,0 +1,49 @@
+{
+  "title": "Hypertube Entrance Block",
+  "description": "§6Hypertubes§r shoot players through tubes at high speed, powered by Create rotation. The Entrance is where you get in. It needs rotation to work.\n\n§7Crafted from Smart Chute, Rubber Sheet and Cogwheel.§r",
+  "icon": {
+    "item": "create_hypertube:hypertube_entrance"
+  },
+  "chapter": "create",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_hypertube:hypertube_entrance"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "create:mechanical_press"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:mechanical_mixer"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:encased_fan"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:mechanical_drill"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:mechanical_saw"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:deployer"
+        }
+      ],
+      "name": "Pick one Create machine"
+    }
+  ],
+  "status": "validated"
+}

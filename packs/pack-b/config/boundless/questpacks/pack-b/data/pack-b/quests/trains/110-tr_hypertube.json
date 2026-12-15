@@ -1,0 +1,41 @@
+{
+  "id": "tr_hypertube",
+  "name": "Hypertubes",
+  "icon": "create_hypertube:hypertube",
+  "description": "/oCreate Hypertube/x shoots you through tubes between places in your base. It is faster than walking and simpler than a train for short trips.",
+  "category": "trains",
+  "sub-category": "transit",
+  "dependencies": [
+    "tr_track"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_hypertube:hypertube",
+        "count": 16
+      },
+      {
+        "collect": "create_hypertube:hypertube_entrance",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_hypertube:hypertube",
+        "count": 32
+      },
+      {
+        "item": "create_hypertube:hypertube_accelerator",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 360
+}

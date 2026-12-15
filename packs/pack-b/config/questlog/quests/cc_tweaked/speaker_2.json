@@ -1,0 +1,41 @@
+{
+  "title": "Speaker",
+  "description": "Wire a §6Computer§r, a §6Speaker§r and a §6Laser Pointer§r together for a programmable alarm or signal. The rest is up to you.\n\n§7Crafted from Stone, Note Block and any redstone dusts.§r\n\nAlso collect: Computer, Laser Pointer.",
+  "icon": {
+    "item": "computercraft:speaker"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 170,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/speaker"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:speaker"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:computer_normal"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:laser_pointer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": {
+        "id": "minecraft:paper",
+        "components": {
+          "minecraft:custom_name": "Noise complaint from the neighbours"
+        }
+      }
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "fl_wheels",
+  "name": "Wheels",
+  "icon": "offroad:tire",
+  "description": "/oOffroad/x wheels let you build cars, trucks and rovers. Mount /wTires/x on /wWheel Mounts/x, power them with rotation, and steer with a steering wheel.",
+  "category": "flight",
+  "sub-category": "ground",
+  "dependencies": [
+    "fl_steering"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "offroad:wheel_mount",
+        "count": 2
+      },
+      {
+        "collect": "offroad:tire",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "offroad:large_tire",
+        "count": 4
+      },
+      {
+        "item": "offroad:wheel_mount",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 192
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Item Silo",
+  "description": "§6Item Silos§r are item vaults that stack vertically. They're good for tall, narrow storage.",
+  "icon": {
+    "item": "create_connected:item_silo"
+  },
+  "chapter": "connected",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:item_silo"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:item_silo",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

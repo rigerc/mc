@@ -1,0 +1,32 @@
+{
+  "title": "Mechanical Slicing (Slice and Dice)",
+  "description": "The Slicer provides a means for mechanical cutting, speeding up the preparation of large batches of ingredients",
+  "icon": {
+    "item": "sliceanddice:slicer"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/the_cutting_edge"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sliceanddice:slicer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 40
+    },
+    {
+      "type": "questlog:item",
+      "item": "sliceanddice:fertilizer_bucket"
+    }
+  ],
+  "status": "validated"
+}

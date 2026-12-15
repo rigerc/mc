@@ -1,0 +1,23 @@
+{
+  "title": "Cross Connector",
+  "description": "The §6Cross Connector§r lets two shafts cross through each other in one block without connecting.",
+  "icon": {
+    "item": "create_connected:cross_connector"
+  },
+  "chapter": "connected",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:cross_connector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

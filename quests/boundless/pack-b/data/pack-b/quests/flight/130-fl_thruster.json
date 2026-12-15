@@ -1,0 +1,37 @@
+{
+  "id": "fl_thruster",
+  "name": "Thrusters",
+  "icon": "createpropulsion:thruster",
+  "description": "A /wThruster/x burns liquid fuel for raw push, much stronger than a propeller. Feed it with pipes from a tank on board.",
+  "category": "flight",
+  "sub-category": "advanced",
+  "dependencies": [
+    "fl_platinum"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createpropulsion:thruster",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createpropulsion:thruster",
+        "count": 1
+      },
+      {
+        "item": "createpropulsion:liquid_burner",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 360
+}

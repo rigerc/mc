@@ -1,0 +1,28 @@
+{
+  "title": "Control Chair",
+  "description": "Sit in the §6Control Chair§r to pilot a Synaxis contraption.\n\n§7Crafted from Linked Controller, Display Board, Nixie Tube, any Black Seat and Andesite Casing.§r",
+  "icon": {
+    "item": "synaxis:control_chair"
+  },
+  "chapter": "synaxis",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/synaxis_basics"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:control_chair"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

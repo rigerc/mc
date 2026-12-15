@@ -1,0 +1,49 @@
+{
+  "title": "Advanced Cannon Tech",
+  "description": "These moulds cast advanced barrel parts: rapid-cycling modules, traverse gears, muzzle brakes and fume extractors.\n\n§7Cut with a Mechanical Saw from any Acacia Log.§r\n\nAlso collect: Traverse Gear Module Cast Mould, Muzzle Brake Cast Mould, Fume Extractor Cast Mould and more.",
+  "icon": {
+    "item": "cbcatfix:rapid_cycling_module_mould"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 600,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbcatfix:rapid_cycling_module_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbcatfix:traverse_gear_module_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:muzzle_brake_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:fume_extractor_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:silencer_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:rifled_barrel_cast_mould"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

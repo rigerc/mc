@@ -1,0 +1,41 @@
+{
+  "title": "Part Builder and Tinker Station",
+  "description": "The Part Builder turns a pattern plus a material into a tool part. The Tinker Station combines those parts into a working tool. Build both before you start collecting materials.",
+  "icon": {
+    "item": "tconstruct:part_builder"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 2,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/patterns"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:part_builder",
+      "required_amount": 1,
+      "name": "Craft a Part Builder"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:tinker_station",
+      "required_amount": 1,
+      "name": "Craft a Tinker Station"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:pattern",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

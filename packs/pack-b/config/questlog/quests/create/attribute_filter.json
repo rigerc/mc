@@ -1,0 +1,33 @@
+{
+  "title": "Attribute Filter",
+  "description": "§6Matches items§r against a set of §6attributes§r or §6categories§r. Can be used in §6Filter Slots§r of Create's Components\n\n§7Crafted from Brass Nugget and any Black Wool.§r",
+  "icon": {
+    "item": "create:attribute_filter"
+  },
+  "chapter": "create",
+  "sort_order": 790,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/list_filter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:attribute_filter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

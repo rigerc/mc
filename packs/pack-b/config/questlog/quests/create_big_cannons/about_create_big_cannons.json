@@ -1,0 +1,22 @@
+{
+  "title": "Create Big Cannons",
+  "description": "§lCreate Big Cannons§r lets you cast, bore and assemble artillery, from autocannons to heavy built-up guns, plus a full arsenal of shells, cartridges and rockets.\n\nThe path: §6Casting Sand§r → moulds → molten metal in a §6Basin Foundry§r → bore with a §6Cannon Drill§r → assemble on a §6Cannon Mount§r → load with a §6Cannon Loader§r. The Ponder scenes cover every step.",
+  "icon": {
+    "item": "createbigcannons:cannon_mount"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

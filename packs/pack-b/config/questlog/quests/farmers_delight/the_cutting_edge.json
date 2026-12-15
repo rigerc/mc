@@ -1,0 +1,33 @@
+{
+  "title": "The Cutting Edge",
+  "description": "Craft the §lCutting Board§r. Place it and right-click with a §lKnife§r to rapidly slice and chop large amounts of ingredients.",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/chef_s_precision"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cutting_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:minced_beef",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

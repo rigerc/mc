@@ -1,0 +1,8 @@
+{
+  "name": "Flight Control",
+  "icon": {
+    "item": "create_flight_control:flight_control_computer"
+  },
+  "order": 240,
+  "status": "validated"
+}

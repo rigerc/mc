@@ -1,0 +1,8 @@
+{
+  "name": "Weather",
+  "icon": {
+    "item": "advancedweather:portable_barometer"
+  },
+  "order": 12,
+  "status": "validated"
+}

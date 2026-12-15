@@ -1,0 +1,32 @@
+{
+  "title": "Deposit Upgrades",
+  "description": "Quickly dump inventory items.\n\nThe §lDeposit§r upgrade (paired with the §lRestock§r) allows you to quickly dump items from your inventory into the backpack, speeding up drops after mining.",
+  "icon": {
+    "item": "sophisticatedbackpacks:deposit_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 360,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:deposit_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_deposit_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_deposit_upgrade"
+    }
+  ],
+  "status": "validated"
+}

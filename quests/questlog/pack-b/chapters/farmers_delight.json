@@ -1,0 +1,8 @@
+{
+  "name": "Farmers Delight",
+  "icon": {
+    "item": "farmersdelight:diamond_knife"
+  },
+  "order": 40,
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Oil Barrel",
+  "description": "Holds liquids",
+  "icon": {
+    "item": "createdieselgenerators:oil_barrel"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:oil_barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

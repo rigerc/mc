@@ -1,0 +1,22 @@
+{
+  "title": "High Explosive (HE) Autocannon Round",
+  "description": "Explosive autocannon round.\n\n§7Crafted from any sheet iron and any gunpowder.§r",
+  "icon": {
+    "item": "cbc_at:he_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 360,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:he_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:packed_gunpowder"
+    }
+  ],
+  "status": "validated"
+}

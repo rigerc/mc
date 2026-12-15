@@ -1,0 +1,35 @@
+{
+  "title": "Yellowcake",
+  "description": "Refine uranium in steps: crush §6Raw Uranium§r into §6Uranium Powder§r, mix the powder into §6Uranium§r, then compact it into §6Yellowcake§r in a Basin under a Mechanical Press.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "createnuclear:yellowcake"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/uranium"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:yellowcake",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:raw_uranium",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

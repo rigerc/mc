@@ -1,0 +1,48 @@
+{
+  "title": "Endgame Gear",
+  "description": "Make the best gear the End offers: an Aeternium weapon, the Crystalite armour set, or an Armored Elytra.",
+  "icon": {
+    "item": "betterend:aeternium_sword"
+  },
+  "chapter": "beyond",
+  "sort_order": 140,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/aeternium"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft endgame End gear",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:aeternium_sword"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:aeternium_hammer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:crystalite_chestplate"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betterend:elytra_armored"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

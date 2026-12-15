@@ -1,0 +1,22 @@
+{
+  "title": "Brass Chute",
+  "description": "An improved chute for high-throughput item transport. Moves up to §664 items§r at a time.",
+  "icon": {
+    "item": "create_connected:brass_chute"
+  },
+  "chapter": "connected",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:brass_chute"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_block"
+    }
+  ],
+  "status": "validated"
+}

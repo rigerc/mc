@@ -1,0 +1,22 @@
+{
+  "title": "SO MANY BLOCKS",
+  "description": "Both Chipped and Rechiseled blocks can be automated with create or made in your backpack!",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "SO MANY BLOCKS"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

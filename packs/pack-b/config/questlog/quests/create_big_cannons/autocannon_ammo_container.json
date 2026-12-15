@@ -1,0 +1,67 @@
+{
+  "title": "Autocannon Ammo Container",
+  "description": "The §6Autocannon Ammo Container§r feeds rounds into an autocannon breech, so you don't have to hand-load every shot. It can hold a mix of tracer and regular rounds.\n\n§7Crafted from Brass Ingot and Iron Sheet.§r",
+  "icon": {
+    "item": "createbigcannons:autocannon_ammo_container"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 370,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:autocannon_ammo_container"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 1,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder"
+    },
+    {
+      "type": "questlog:random",
+      "roll_count": 1,
+      "empty_weight": 0,
+      "name": "Munitions crate",
+      "entries": [
+        {
+          "weight": 10,
+          "reward": {
+            "type": "questlog:item",
+            "item": "createbigcannons:nitropowder",
+            "count": 16
+          }
+        },
+        {
+          "weight": 6,
+          "reward": {
+            "type": "questlog:item",
+            "item": "createbigcannons:packed_gunpowder",
+            "count": 8
+          }
+        },
+        {
+          "weight": 3,
+          "reward": {
+            "type": "questlog:item",
+            "item": "createbigcannons:steel_ingot",
+            "count": 4
+          }
+        },
+        {
+          "weight": 1,
+          "reward": {
+            "type": "questlog:item",
+            "item": "createbigcannons:nethersteel_ingot",
+            "count": 2
+          }
+        }
+      ]
+    }
+  ],
+  "status": "validated"
+}

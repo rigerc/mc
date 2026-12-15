@@ -1,0 +1,9 @@
+{
+  "id": "cooking",
+  "category": "kitchen",
+  "name": "Cooking",
+  "icon": "farmersdelight:cooking_pot",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

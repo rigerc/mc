@@ -1,0 +1,29 @@
+{
+  "title": "Worm Head",
+  "description": "The §6Worm Head§r clears a jammed cannon by pulling stuck projectiles back out.\n\n§7Crafted from Iron Bars and Piston Extension Pole.§r",
+  "icon": {
+    "item": "createbigcannons:worm_head"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 680,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/cannon_loader"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:worm_head"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:packed_gunpowder",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

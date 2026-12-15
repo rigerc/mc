@@ -1,0 +1,23 @@
+{
+  "title": "Encased Fan",
+  "description": "Encased fans can produce thrust",
+  "icon": {
+    "item": "create:encased_fan"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 460,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:encased_fan"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:encased_fan",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

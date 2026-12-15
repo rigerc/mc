@@ -1,0 +1,22 @@
+{
+  "title": "Vector Bearing",
+  "description": "Tilts its top assembly toward a direction built from four redstone signals.\n\n§7Crafted from Swivel Bearing, Precision Mechanism and Redstone Dust.§r",
+  "icon": {
+    "item": "createthrusters:vector_bearing"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:vector_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

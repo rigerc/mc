@@ -1,0 +1,45 @@
+{
+  "title": "Motors and Coils",
+  "description": "Motors are a core crafting component for mid-tier Oritech machines. They're made from coils, nickel, and steel - so your pulverizer/foundry line needs to be running.",
+  "icon": {
+    "item": "oritech:motor"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 5,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/foundry"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:motor",
+      "required_amount": 2,
+      "name": "Craft 2 Motors"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:motor",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:magnetic_coil",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:steel_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

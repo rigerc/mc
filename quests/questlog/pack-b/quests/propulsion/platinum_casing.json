@@ -1,0 +1,29 @@
+{
+  "title": "Platinum Casing",
+  "description": "Platinum casing, the casing tier for Propulsion machines.\n\n§7Made with a Deployer from Block of Industrial Iron and Platinum Ingot.§r",
+  "icon": {
+    "item": "createpropulsion:platinum_casing"
+  },
+  "chapter": "propulsion",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/platinum_ingot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:platinum_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:platinum_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Adjustable Chain Gearshift",
+  "description": "Like a chain drive, but a redstone signal changes the speed ratio of the attached drives.\n\n§7Crafted from Encased Chain Drive and Electron Tube.§r",
+  "icon": {
+    "item": "create:adjustable_chain_gearshift"
+  },
+  "chapter": "create",
+  "sort_order": 660,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/gearbox"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:adjustable_chain_gearshift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_casing",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

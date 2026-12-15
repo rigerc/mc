@@ -1,0 +1,33 @@
+{
+  "title": "Computation Mechanism",
+  "description": "The §6Computation Mechanism§r is the electronics component behind the control computers and ship systems.\n\n§7Made by Sequenced Assembly, starting from Blackstone Sheet.§r",
+  "icon": {
+    "item": "createthrusters:computation_mechanism"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 390,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_sheet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:computation_mechanism"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube",
+      "count": 5
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

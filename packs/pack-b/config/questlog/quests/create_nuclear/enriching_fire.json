@@ -1,0 +1,29 @@
+{
+  "title": "Enriching Fire",
+  "description": "§6Enriching Fire§r is a green fire that works like Soul Fire for fan processing. Make it with an §6Enriching Campfire§r (from Enriched Soul Soil) and blow items through it with an Encased Fan.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "createnuclear:enriching_campfire"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/yellowcake"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:enriching_campfire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

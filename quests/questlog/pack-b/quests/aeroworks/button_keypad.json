@@ -1,0 +1,27 @@
+{
+  "title": "Button Keypad",
+  "description": "A keypad module with a full grid of buttons. Use it for many separate functions like landing gear, lights and weapons.\n\n§7Made via transform module from Copper Button Keypad and Andesite Alloy.§r\n\nAlso collect: Copper Button Keypad.",
+  "icon": {
+    "item": "aeroworks:button_keypad_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:button_keypad_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_button_keypad_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

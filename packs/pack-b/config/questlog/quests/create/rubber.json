@@ -1,0 +1,35 @@
+{
+  "title": "Rubber",
+  "description": "In this pack §6Rubberworks§r replaces Dried Kelp in Create's recipes. Mechanical Belts, Funnels, Tunnels, the Spout and the pulleys all need rubber.\n\nThe early way to get it: compact §6small flowers§r into §6Rubber§r in a Basin under a Mechanical Press.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "rubberworks:rubber"
+  },
+  "chapter": "create",
+  "sort_order": 271,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rubberworks:rubber",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

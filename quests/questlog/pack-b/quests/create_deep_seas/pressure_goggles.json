@@ -1,0 +1,22 @@
+{
+  "title": "Pressure Goggles",
+  "description": "Engineer's Goggles that also show where the water presses on the hull of every ship nearby.\n\n§7Crafted from Electron Tube, Red Stained Glass Pane and Engineer's Goggles.§r",
+  "icon": {
+    "item": "create_submarine:pressure_goggles"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:pressure_goggles"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube"
+    }
+  ],
+  "status": "validated"
+}

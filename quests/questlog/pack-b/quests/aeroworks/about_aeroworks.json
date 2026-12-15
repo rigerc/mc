@@ -1,0 +1,22 @@
+{
+  "title": "Aeroworks: Cockpits & Controls",
+  "description": "§lAeroworks§r adds cockpit controls. Build a §6console§r (Control Desk or Stand), mount §6Control Modules§r in its sockets, then right-click with an empty hand to take control.\n\nEach module turns your keyboard and mouse into Redstone Link signals; how far a control is moved sets the signal strength. Sneak-right-click a module to set its keys and frequencies. §6Servos§r turn those signals into precise rotation angles.",
+  "icon": {
+    "item": "aeroworks:control_desk"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

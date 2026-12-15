@@ -1,0 +1,29 @@
+{
+  "title": "Ram Head",
+  "description": "The §6Ram Head§r goes on a Cannon Loader to push shells and propellant into the barrel.\n\n§7Crafted from any Acacia Planks and Piston Extension Pole.§r",
+  "icon": {
+    "item": "createbigcannons:ram_head"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 670,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/cannon_loader"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:ram_head"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:packed_gunpowder",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

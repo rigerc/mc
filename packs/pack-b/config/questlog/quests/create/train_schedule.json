@@ -1,0 +1,33 @@
+{
+  "title": "Train Schedule",
+  "description": "A §6Schedule§r tells a train where to go and when. Give it to the conductor to run the train automatically.\n\n§7Crafted from Sturdy Sheet and Paper.§r",
+  "icon": {
+    "item": "create:schedule"
+  },
+  "chapter": "create",
+  "sort_order": 1040,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:schedule"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:railway_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

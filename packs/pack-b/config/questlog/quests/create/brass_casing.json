@@ -1,0 +1,29 @@
+{
+  "title": "Brass Casing",
+  "description": "Apply a §6Brass Ingot§r to stripped wood to make §6Brass Casing§r. It is the gateway to Deployers, Mechanical Crafters and other smart machines.\n\n§7Made by using one item on another: any stripped logs and Brass Ingot.§r",
+  "icon": {
+    "item": "create:brass_casing"
+  },
+  "chapter": "create",
+  "sort_order": 930,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/blaze_burner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:brass_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

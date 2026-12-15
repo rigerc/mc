@@ -1,0 +1,30 @@
+{
+  "title": "Heavy Metal",
+  "description": "§6Lead§r is the shielding metal of nuclear engineering. You need it for the anti-radiation suit and for reactor parts.",
+  "icon": {
+    "item": "createnuclear:lead_ingot"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:lead_ingot",
+      "required_amount": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

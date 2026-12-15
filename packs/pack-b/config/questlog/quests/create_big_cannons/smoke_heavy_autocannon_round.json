@@ -1,0 +1,22 @@
+{
+  "title": "Smoke Heavy Autocannon Round",
+  "description": "Smoke round for the heavy autocannon. It's good for screening your position.\n\n§7Crafted from Iron Sheet and Hay Bale.§r",
+  "icon": {
+    "item": "cbc_at:ha_smoke_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 500,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:ha_smoke_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Large Tire",
+  "description": "a big tire",
+  "icon": {
+    "item": "offroad:large_tire"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 470,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:large_tire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:kelp",
+      "count": 32
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "First Spawn",
+  "description": "Place your §lSoul Catcher§r into the §lMechanical Spawner§r, supply the required liquid (check JEI for recipes, e.g., liquid Regeneration Potion), and give it a minimum of §l128 RPM§r.\nThe spawner will stall if §l6 or more mobs§r of that type are already nearby.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "mob_spawners",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mob_spawners/the_mechanical_spawner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Spawn a mob using the Mechanical Spawner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 10
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    }
+  ],
+  "status": "validated"
+}

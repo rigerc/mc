@@ -1,0 +1,47 @@
+{
+  "title": "Wide and Narrow",
+  "description": "§6Steam 'n' Rails§r adds §6narrow§r and §6wide§r gauge track, plus track made from every wood type. A train only runs on track that matches its bogeys, so pick a gauge per line.\n\nCraft any narrow or wide track to start.",
+  "icon": {
+    "item": "railways:track_oak_wide"
+  },
+  "chapter": "trains",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft narrow or wide track",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_oak_narrow"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_oak_wide"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_create_andesite_narrow"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_create_andesite_wide"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:railway_casing",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

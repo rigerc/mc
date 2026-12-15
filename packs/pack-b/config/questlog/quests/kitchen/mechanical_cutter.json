@@ -1,0 +1,24 @@
+{
+  "title": "Mechanical Cutter",
+  "description": "§6Delightful Creators§r connects Farmer's Delight and Create. The §6Mechanical Cutter§r does the Cutting Board's job automatically, so knife recipes can run on a belt.",
+  "icon": {
+    "item": "delightfulcreators:mechanical_cutter"
+  },
+  "chapter": "kitchen",
+  "sort_order": 120,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "delightfulcreators:mechanical_cutter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

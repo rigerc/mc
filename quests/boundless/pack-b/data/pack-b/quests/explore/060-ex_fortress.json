@@ -1,0 +1,36 @@
+{
+  "id": "ex_fortress",
+  "name": "Fortress",
+  "icon": "minecraft:nether_bricks",
+  "description": "Find a Nether Fortress, remade by /oYUNG's Better Nether Fortresses/x. The Explorer's Compass can point you there.",
+  "category": "explore",
+  "sub-category": "nether",
+  "dependencies": [
+    "ex_nether"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/find_fortress"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:nether_wart",
+        "count": 16
+      },
+      {
+        "item": "minecraft:brewing_stand",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 168
+}

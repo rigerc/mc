@@ -1,0 +1,28 @@
+{
+  "title": "Pocket Computer",
+  "description": "A computer you carry in your inventory. Right-click to use it anywhere.\n\n§7Crafted from Stone, Golden Apple and any Connecting Black Stained Glass Pane.§r",
+  "icon": {
+    "item": "computercraft:pocket_computer_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:pocket_computer_normal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_apple"
+    }
+  ],
+  "status": "validated"
+}

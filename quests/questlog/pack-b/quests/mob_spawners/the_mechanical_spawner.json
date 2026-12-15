@@ -1,0 +1,32 @@
+{
+  "title": "The Mechanical Spawner",
+  "description": "A kinetic block for spawning\n\nThe §lMechanical Spawner§r is a kinetic block that spawns the mob type in the Soul Catcher placed inside.\nIt requires §lRotational Force (Kinetic Energy)§r and a supply of §lliquid§r, such as liquid potions, via pipes.\nIt needs a minimum of §l128 RPM§r.\nIts stress impact depends on the contained mob's max health, but is capped at §l80 SU / RPM§r by default.\nRight-click with an empty hand or a wrench to configure the spawning area.",
+  "icon": {
+    "item": "create_mob_spawners:mechanical_spawner"
+  },
+  "chapter": "mob_spawners",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mob_spawners/catching_souls"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_mob_spawners:mechanical_spawner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_mob_spawners:mechanical_spawner"
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 30
+    }
+  ],
+  "status": "validated"
+}

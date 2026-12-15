@@ -1,0 +1,33 @@
+{
+  "title": "Train Controls",
+  "description": "§6Train Controls§r are the driver's seat of a train. You need them to assemble and drive it.\n\n§7Crafted from Lever, Train Casing and Precision Mechanism.§r",
+  "icon": {
+    "item": "create:controls"
+  },
+  "chapter": "create",
+  "sort_order": 1010,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:controls"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:railway_casing",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

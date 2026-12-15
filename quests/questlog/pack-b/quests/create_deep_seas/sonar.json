@@ -1,0 +1,23 @@
+{
+  "title": "Sonar",
+  "description": "§9Scanning the Sea Floor with the Sonar§r\n• The Sonar maps the water around the submarine: the sea floor, rocks, other ships and underwater mines.\n• It can stand on a floor, hang from a ceiling or be fixed to a wall. Its plates keep spinning while it listens.\n• On the same ship as an Onboard Computer, it unlocks new pages. The arrows in the bottom right corner of the screen switch between them.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Amethyst Shard, Transmitter, Brass Sheet, Precision Mechanism and Copper Sheet.§r",
+  "icon": {
+    "item": "create_submarine:sonar"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 180,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:sonar"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:amethyst_shard",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

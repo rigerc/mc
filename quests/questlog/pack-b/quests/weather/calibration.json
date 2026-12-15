@@ -1,0 +1,33 @@
+{
+  "title": "Calibration",
+  "description": "Instruments read better once calibrated. Use the §6Calibration Bench§r and the §6Calibration Tool§r.",
+  "icon": {
+    "item": "advancedweather:calibration_bench"
+  },
+  "chapter": "weather",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/instruments"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:calibration_bench"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:calibration_tool"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

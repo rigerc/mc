@@ -1,0 +1,9 @@
+{
+  "id": "overworld",
+  "category": "explore",
+  "name": "Overworld",
+  "icon": "minecraft:grass_block",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

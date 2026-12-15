@@ -1,0 +1,33 @@
+{
+  "title": "Train Track",
+  "description": "Place §6Train Track§r by right-clicking one track and then another, which makes curves and slopes automatically.\n\n§7Made by Sequenced Assembly, starting from any Andesite Slab.§r",
+  "icon": {
+    "item": "create:track"
+  },
+  "chapter": "create",
+  "sort_order": 1050,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:track"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:track",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

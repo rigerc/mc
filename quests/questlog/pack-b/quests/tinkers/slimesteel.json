@@ -1,0 +1,40 @@
+{
+  "title": "Slimesteel",
+  "description": "Slimesteel is the first alloy: melt its ingredients together in the smeltery and cast the result. It is tough and makes good tool handles, so it is the natural next step after plain metals.",
+  "icon": {
+    "item": "tconstruct:slimesteel_ingot"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 10,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/casting"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:slimesteel_ingot",
+      "required_amount": 8,
+      "name": "Cast 8 slimesteel ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:slimesteel_ingot",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:slimesteel_nugget",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

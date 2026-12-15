@@ -1,0 +1,29 @@
+{
+  "title": "Typewriter Controls",
+  "description": "The §6Handheld Typewriter Controller§r turns any keyboard key into a redstone link signal or a cable channel. Every key can be its own control.",
+  "icon": {
+    "item": "drivebysable:handheld_typewriter_controller"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 140,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/cable_hub"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "drivebysable:handheld_typewriter_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

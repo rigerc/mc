@@ -1,0 +1,45 @@
+{
+  "title": "Auto Cannon",
+  "description": "Autocannons fire small rounds rapidly. Cast the barrel, recoil spring and breech, then assemble them on a mount.\n\n§7Cut with a Mechanical Saw from any Acacia Log.§r\n\nAlso collect: Autocannon Recoil Spring Cast Mould, Autocannon Breech Cast Mould, Autocannon Muzzle Brake Cast Mould and more.",
+  "icon": {
+    "item": "createbigcannons:autocannon_barrel_cast_mould"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 610,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:autocannon_barrel_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:autocannon_recoil_spring_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:autocannon_breech_cast_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:autocannon_muzzle_brake_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:autocannon_silencer_mould"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

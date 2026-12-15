@@ -1,0 +1,28 @@
+{
+  "title": "Dynamic Revolute Motor",
+  "description": "The §6Dynamic Revolute Motor§r is a powered hinge: it rotates a joint between two physics bodies.\n\n§7Crafted from Flywheel, Sequenced Gearshift, Brass Casing and Large Cogwheel.§r",
+  "icon": {
+    "item": "synaxis:dynamic_revolute_motor"
+  },
+  "chapter": "synaxis",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/sequenced_gearshift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:dynamic_revolute_motor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

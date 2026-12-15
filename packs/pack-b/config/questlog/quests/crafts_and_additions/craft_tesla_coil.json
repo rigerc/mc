@@ -1,0 +1,28 @@
+{
+  "title": "Craft Tesla Coil",
+  "description": "Charges electric items, and can also be used to inflict damage to §cPlayers§r and §cMobs§r.§r",
+  "icon": {
+    "item": "createaddition:tesla_coil"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:tesla_coil"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createaddition:copper_spool",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

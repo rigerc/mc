@@ -1,0 +1,33 @@
+{
+  "title": "Mechanical Roller",
+  "description": "The §6Mechanical Roller§r paves and fills terrain under a moving contraption. It's perfect for laying roads and track beds.\n\n§7Crafted from Electron Tube, Andesite Casing and Crushing Wheel.§r",
+  "icon": {
+    "item": "create:mechanical_roller"
+  },
+  "chapter": "create",
+  "sort_order": 1060,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_roller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

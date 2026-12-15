@@ -1,0 +1,8 @@
+{
+  "name": "Handy Stuff!",
+  "icon": {
+    "item": "explorerscompass:explorerscompass"
+  },
+  "order": 10,
+  "status": "validated"
+}

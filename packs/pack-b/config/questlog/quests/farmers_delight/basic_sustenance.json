@@ -1,0 +1,36 @@
+{
+  "title": "Basic Sustenance",
+  "description": "Make a bowl meal like §lCabbage Rolls§r or a §lBeef Stew§r. These full meals offer high saturation and are great for exploration.",
+  "icon": {
+    "item": "farmersdelight:cabbage_rolls"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 110,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/the_essential_pot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cabbage_rolls"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:beef_stew"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:beef_stew"
+    }
+  ],
+  "status": "validated"
+}

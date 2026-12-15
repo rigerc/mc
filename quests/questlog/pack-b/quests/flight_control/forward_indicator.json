@@ -1,0 +1,28 @@
+{
+  "title": "Forward Indicator",
+  "description": "Supplies one shared forward direction to flight-control displays and controllers. Placement Direction The model's north face records the aircraft's forward direction. Engineer's Goggles show the recorded North / East / South / West direction.\n\n§7Crafted from Brass Casing, Control Unit, Brass Ingot and Rose Quartz.§r",
+  "icon": {
+    "item": "create_flight_control:forward_indicator"
+  },
+  "chapter": "flight_control",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_hud_projector"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:forward_indicator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

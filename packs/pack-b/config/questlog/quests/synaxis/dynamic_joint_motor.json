@@ -1,0 +1,28 @@
+{
+  "title": "Dynamic Joint Motor",
+  "description": "The §6Dynamic Joint Motor§r drives a flexible joint between physics bodies.\n\n§7Crafted from Dynamic Revolute Motor.§r",
+  "icon": {
+    "item": "synaxis:dynamic_joint_motor"
+  },
+  "chapter": "synaxis",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/sequenced_gearshift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:dynamic_joint_motor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

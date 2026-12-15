@@ -1,0 +1,33 @@
+{
+  "id": "fl_walker",
+  "name": "Let It Walk",
+  "icon": "let_it_walk:walker_core",
+  "description": "/oLet It Walk/x builds legged machines that walk with inverse kinematics. The /wWalker Core/x drives the legs.",
+  "category": "flight",
+  "sub-category": "ground",
+  "dependencies": [
+    "fl_steering"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "let_it_walk:walker_core",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "let_it_walk:klaxium_ingot",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 240
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Smeltery Frame",
+  "description": "The full smeltery is a multiblock: a controller, a fuel tank, a drain and a faucet are the minimum. Build the frame from Seared Bricks and keep the inside hollow - the walls hold the molten metal.",
+  "icon": {
+    "item": "tconstruct:seared_fuel_tank"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 6,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/melter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_fuel_tank",
+      "required_amount": 1,
+      "name": "Craft a fuel tank"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_drain",
+      "required_amount": 1,
+      "name": "Craft a drain"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_faucet",
+      "required_amount": 1,
+      "name": "Craft a faucet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_brick",
+      "count": 24
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_faucet",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

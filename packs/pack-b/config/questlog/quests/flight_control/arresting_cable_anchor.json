@@ -1,0 +1,22 @@
+{
+  "title": "Arresting Cable Anchor",
+  "description": "Anchors an arresting cable on a carrier deck, so landing aircraft with a §6Tailhook§r stop short.\n\n§7Crafted from Iron Ingot, Lead and Control Unit.§r",
+  "icon": {
+    "item": "create_flight_control:arrester_wire"
+  },
+  "chapter": "flight_control",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:arrester_wire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

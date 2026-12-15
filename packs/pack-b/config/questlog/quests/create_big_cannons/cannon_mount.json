@@ -1,0 +1,23 @@
+{
+  "title": "Cannon Mount",
+  "description": "Big cannons are assembled on a §6Cannon Mount§r. Power the hammer face with redstone to assemble, then use rotation to aim up/down and side to side.\n\n§7Crafted from Andesite Casing, any gunpowder, Iron Sheet and Shaft.§r",
+  "icon": {
+    "item": "createbigcannons:cannon_mount"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 570,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:cannon_mount"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

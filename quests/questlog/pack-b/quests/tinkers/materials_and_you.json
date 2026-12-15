@@ -1,0 +1,30 @@
+{
+  "title": "Tinker In Training",
+  "description": "Tinkers' Construct replaces vanilla tools with assembled ones: you build a tool from parts, and each part's material decides its stats. Craft the guide book first - it is the in-game manual and explains every step below. Make a Pattern from planks and a stick, then combine it with a book.",
+  "icon": {
+    "item": "tconstruct:materials_and_you"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 0,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:materials_and_you",
+      "required_amount": 1,
+      "name": "Craft Materials and You"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:pattern",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

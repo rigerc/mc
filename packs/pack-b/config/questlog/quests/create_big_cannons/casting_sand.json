@@ -1,0 +1,23 @@
+{
+  "title": "Casting Sand",
+  "description": "§6Casting Sand§r is used to build the moulds that molten metal is poured into to cast cannon barrels.\n\n§7Crafted from Sand, Dirt and Clay Ball.§r",
+  "icon": {
+    "item": "createbigcannons:casting_sand"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 420,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:casting_sand"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

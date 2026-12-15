@@ -1,0 +1,34 @@
+{
+  "title": "Welcome to Create",
+  "description": "§lCreate§r is about building machines that run on §6rotational force§r: shafts and cogwheels carry rotation from a source to the machines that use it.\n\nEvery machine needs a certain speed (RPM) and puts §6stress§r (SU) on the network, so a source can only drive so many machines. Wear §6Engineer's Goggles§r to see speed and stress.\n\nAlmost every block in this chapter has a Ponder scene: hover it in JEI and hold §7[W]§r. Take these torches and bread, then follow the branches that interest you.",
+  "icon": {
+    "item": "create:cogwheel"
+  },
+  "chapter": "create",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:torch",
+      "count": 10
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bread",
+      "count": 10
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/ready_for_create"
+    }
+  ],
+  "status": "validated"
+}

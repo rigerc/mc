@@ -1,0 +1,32 @@
+{
+  "title": "Pickup Upgrades",
+  "description": "Automate item collection.\n\nThe §lPickup§r upgrade absorbs nearby drops into the backpack. The §lMagnet§r draws items from a larger radius. Get the §lAdvanced§r versions for increased range and filtered magnetizing!",
+  "icon": {
+    "item": "sophisticatedbackpacks:pickup_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 290,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:pickup_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_pickup_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    }
+  ],
+  "status": "validated"
+}

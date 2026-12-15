@@ -1,0 +1,33 @@
+{
+  "title": "Blaze Burner",
+  "description": "§9Feeding Blaze Burners§r\n• Blaze Burners can provide Heat to Items processed in a Basin\n• For this, the Blaze has to be fed with flammable items\n• With a Blaze Cake, the Burner can reach an even stronger level of heat\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r",
+  "icon": {
+    "item": "create:blaze_burner"
+  },
+  "chapter": "create",
+  "sort_order": 780,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_mixer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:blaze_burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

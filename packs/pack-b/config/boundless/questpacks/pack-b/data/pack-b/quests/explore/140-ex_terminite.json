@@ -1,0 +1,37 @@
+{
+  "id": "ex_terminite",
+  "name": "Terminite",
+  "icon": "betterend:terminite_ingot",
+  "description": "/wTerminite/x is an alloy forged in the End Stone Smelter. Infusion pedestals then empower items with End materials.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_better_end"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "betterend:terminite_ingot",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "betterend:terminite_ingot",
+        "count": 8
+      },
+      {
+        "item": "betterend:infusion_pedestal",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 336
+}

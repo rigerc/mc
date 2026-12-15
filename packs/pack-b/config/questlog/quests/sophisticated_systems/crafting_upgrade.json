@@ -1,0 +1,32 @@
+{
+  "title": "Crafting Upgrade",
+  "description": "The §lCrafting§r and §lStonecutter§r upgrades add portable versions of these utility stations directly to the container's UI.",
+  "icon": {
+    "item": "sophisticatedstorage:crafting_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:crafting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:crafting_upgrade"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:stonecutter_upgrade"
+    }
+  ],
+  "status": "validated"
+}

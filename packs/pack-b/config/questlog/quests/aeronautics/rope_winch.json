@@ -1,0 +1,23 @@
+{
+  "title": "Rope Winch",
+  "description": "Like a rope pulley but with physics",
+  "icon": {
+    "item": "simulated:rope_winch"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 140,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:rope_winch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:rope_connector",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

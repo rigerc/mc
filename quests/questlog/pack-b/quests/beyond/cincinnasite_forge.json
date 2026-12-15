@@ -1,0 +1,29 @@
+{
+  "title": "Cincinnasite Forge",
+  "description": "The §6Cincinnasite Forge§r is a faster furnace built from Nether materials.",
+  "icon": {
+    "item": "betternether:cincinnasite_forge"
+  },
+  "chapter": "beyond",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/cincinnasite"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betternether:cincinnasite_forge"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

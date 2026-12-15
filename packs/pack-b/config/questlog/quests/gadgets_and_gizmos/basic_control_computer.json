@@ -1,0 +1,33 @@
+{
+  "title": "Basic Control Computer",
+  "description": "The §6Basic Control Computer§r turns your inputs into commands for thrusters and bearings on a contraption.\n\nMaps flight and utility controls to keys, redstone, wireless frequencies, or blocks on the contraption.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "createthrusters:analogue_contraption_controller"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 420,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:analogue_contraption_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:transmitter",
+      "count": 3
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

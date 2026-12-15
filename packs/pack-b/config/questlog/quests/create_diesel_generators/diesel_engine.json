@@ -1,0 +1,22 @@
+{
+  "title": "Diesel Engine",
+  "description": "convert diesel into rotational energy!",
+  "icon": {
+    "item": "createdieselgenerators:diesel_engine"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:diesel_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_block"
+    }
+  ],
+  "status": "validated"
+}

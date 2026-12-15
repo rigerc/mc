@@ -1,0 +1,36 @@
+{
+  "id": "br_blaze_burner",
+  "name": "Catch a Blaze",
+  "icon": "create:blaze_burner",
+  "description": "Craft an /wEmpty Blaze Burner/x, travel to the Nether, and right-click a blaze (or a blaze spawner) with it.\n\nFeed the Blaze Burner fuel and it heats the Basin above it. Heated mixing makes brass, and a burner under a Fluid Tank powers a steam engine.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:blaze_burner",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:blaze_rod",
+        "count": 8
+      },
+      {
+        "item": "create:empty_blaze_burner",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

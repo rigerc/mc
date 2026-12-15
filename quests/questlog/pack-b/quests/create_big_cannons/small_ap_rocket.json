@@ -1,0 +1,23 @@
+{
+  "title": "Small AP Rocket",
+  "description": "A small armour-piercing rocket for rocket pods.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "cbc_at:ap_rocket_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 240,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:ap_rocket_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

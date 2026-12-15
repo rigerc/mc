@@ -1,0 +1,23 @@
+{
+  "title": "Modulating Linked Receiver",
+  "description": "A redstone link with a limited and configurable range",
+  "icon": {
+    "item": "simulated:modulating_linked_receiver"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:modulating_linked_receiver"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:redstone_link",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

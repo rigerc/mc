@@ -1,0 +1,56 @@
+{
+  "title": "Stack Upgrades (T1 to Omega)",
+  "description": "The §lStack Upgrades§r multiply the max stack size of items in the container, up to the §lOmega Tier§r which provides near-infinite storage for single item types.",
+  "icon": {
+    "item": "sophisticatedstorage:stack_upgrade_tier_1"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_1"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_1_plus"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_2"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_3"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_4"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_tier_5"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:stack_upgrade_omega_tier"
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 75
+    }
+  ],
+  "status": "validated"
+}

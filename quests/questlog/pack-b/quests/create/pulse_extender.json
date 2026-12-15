@@ -1,0 +1,33 @@
+{
+  "title": "Pulse Extender",
+  "description": "§9Controlling signals using Pulse Extenders§r\n• Pulse Extenders can lengthen a signal passing through\n• They activate after a short delay...\n• ...and cool down for the configured duration\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Sheet, any redstone dusts, any Andesite and Redstone Torch.§r",
+  "icon": {
+    "item": "create:pulse_extender"
+  },
+  "chapter": "create",
+  "sort_order": 410,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:pulse_extender"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

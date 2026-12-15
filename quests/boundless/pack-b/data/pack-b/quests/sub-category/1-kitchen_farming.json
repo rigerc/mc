@@ -1,0 +1,9 @@
+{
+  "id": "farming",
+  "category": "kitchen",
+  "name": "Farming",
+  "icon": "farmersdelight:tomato",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

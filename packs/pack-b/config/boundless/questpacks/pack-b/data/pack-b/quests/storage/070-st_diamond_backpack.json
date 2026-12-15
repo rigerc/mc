@@ -1,0 +1,41 @@
+{
+  "id": "st_diamond_backpack",
+  "name": "Diamond Backpack",
+  "icon": "sophisticatedbackpacks:diamond_backpack",
+  "description": "A diamond backpack carries about as much as a double chest, plus a full set of upgrades.",
+  "category": "storage",
+  "sub-category": "backpacks",
+  "dependencies": [
+    "st_iron_backpack"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedbackpacks:diamond_backpack",
+        "acceptedItems": [
+          "sophisticatedbackpacks:diamond_backpack",
+          "sophisticatedbackpacks:netherite_backpack"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedbackpacks:stack_upgrade_tier_3",
+        "count": 1
+      },
+      {
+        "item": "sophisticatedbackpacks:restock_upgrade",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

@@ -1,0 +1,29 @@
+{
+  "title": "End of the Line",
+  "description": "A §6Track Buffer§r marks the end of a track and stops trains there safely.",
+  "icon": {
+    "item": "railways:buffer"
+  },
+  "chapter": "trains",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:buffer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

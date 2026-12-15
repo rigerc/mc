@@ -1,0 +1,36 @@
+{
+  "id": "ki_cutting_board",
+  "name": "Cutting Board",
+  "icon": "farmersdelight:cutting_board",
+  "description": "Place a /wCutting Board/x, put an item on it, and use a knife (or an axe, pickaxe or shovel) to process it.",
+  "category": "kitchen",
+  "sub-category": "farming",
+  "dependencies": [
+    "ki_knife"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "farmersdelight:main/use_cutting_board"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:rich_soil",
+        "count": 8
+      },
+      {
+        "item": "farmersdelight:organic_compost",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

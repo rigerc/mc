@@ -1,0 +1,34 @@
+{
+  "title": "Copper Helmet",
+  "description": "A full set of copper armour from Create Stuff 'N Additions.\n\n§7Crafted from Copper Ingot.§r\n\nAlso collect: Copper Chestplate, Copper Leggings, Copper Boots.",
+  "icon": {
+    "item": "create_sa:copper_helmet"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:copper_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:copper_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:copper_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:copper_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "status": "validated"
+}

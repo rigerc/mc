@@ -1,0 +1,28 @@
+{
+  "title": "Ship Dock",
+  "description": "Defines a §6named destination§r for shipping schedules. Link Docking Connectors to give arriving ships a docking point.\n\n§7Crafted from Andesite Alloy, Bell, Compass and Smooth Stone.§r",
+  "icon": {
+    "item": "createthrusters:ship_dock"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 520,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/ship_control_module"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:ship_dock"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

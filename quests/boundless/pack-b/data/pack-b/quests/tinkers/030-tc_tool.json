@@ -1,0 +1,36 @@
+{
+  "id": "tc_tool",
+  "name": "Your First Tinker Tool",
+  "icon": "tconstruct:pickaxe",
+  "description": "Build any tool in the Tinker Station. Tinker tools never fully break: they stop working until you repair them, and they level up modifier slots as you use them.",
+  "category": "tinkers",
+  "sub-category": "tools",
+  "dependencies": [
+    "tc_stations"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:tools/tinker_tool"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:flint",
+        "count": 16
+      },
+      {
+        "item": "tconstruct:pattern",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 250
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

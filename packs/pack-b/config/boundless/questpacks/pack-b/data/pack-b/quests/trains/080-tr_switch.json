@@ -1,0 +1,41 @@
+{
+  "id": "tr_switch",
+  "name": "Track Switches",
+  "icon": "railways:track_switch_andesite",
+  "description": "/wTrack Switches/x choose which way a junction points, by hand, by redstone or automatically for scheduled trains.",
+  "category": "trains",
+  "sub-category": "railways",
+  "dependencies": [
+    "tr_conductor_whistle"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "railways:track_switch_andesite",
+        "acceptedItems": [
+          "railways:track_switch_andesite",
+          "railways:track_switch_brass"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "railways:track_switch_brass",
+        "count": 1
+      },
+      {
+        "item": "create:track",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 192
+}

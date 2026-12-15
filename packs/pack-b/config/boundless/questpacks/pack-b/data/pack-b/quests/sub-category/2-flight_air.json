@@ -1,0 +1,9 @@
+{
+  "id": "air",
+  "category": "flight",
+  "name": "Airships",
+  "icon": "aeronautics:propeller_bearing",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

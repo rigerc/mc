@@ -1,0 +1,32 @@
+{
+  "title": "Kinetic Bridge",
+  "description": "§9Relaying rotational force using a Kinetic Bridge§r\n• A Kinetic Bridge transfers a constant amount of stress capacity from one network to another...\n• ...while keeping the two networks separate\n• The amount of stress capacity transferred can be changed via the value panel\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Casing, Clutch and Shaft.§r",
+  "icon": {
+    "item": "create_connected:kinetic_bridge"
+  },
+  "chapter": "connected",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:kinetic_bridge"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": {
+        "id": "create_connected:kinetic_battery",
+        "components": {
+          "create_connected:kinetic_battery_charge": 36864000.0
+        }
+      }
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Big Data",
+  "description": "As your base grows, 1k disks won't cut it. Scale up to 16k/64k disks (or bigger) so your network can hold an actual factory's worth of stuff.",
+  "icon": {
+    "item": "refinedstorage:64k_storage_part"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 8,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/disk_drive"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:16k_storage_part",
+      "required_amount": 1,
+      "name": "Make a 16k Storage Part"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:64k_storage_part",
+      "required_amount": 1,
+      "name": "Make a 64k Storage Part"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:64k_storage_disk",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:storage_housing",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:quartz_enriched_iron",
+      "count": 64
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350
+    }
+  ],
+  "status": "validated"
+}

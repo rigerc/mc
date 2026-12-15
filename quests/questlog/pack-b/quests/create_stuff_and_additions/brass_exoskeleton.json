@@ -1,0 +1,28 @@
+{
+  "title": "Brass Exoskeleton",
+  "description": "Top-tier brass exoskeleton.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_sa:brass_exoskeleton_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/andesite_exoskeleton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_exoskeleton_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

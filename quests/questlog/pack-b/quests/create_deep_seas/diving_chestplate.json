@@ -1,0 +1,22 @@
+{
+  "title": "Diving Chestplate",
+  "description": "Copper plating that keeps the sea from crushing your chest. Part of the Copper Diving Suit.\n\n§7Crafted from Copper Ingot and Andesite Alloy.§r",
+  "icon": {
+    "item": "create_submarine:diving_chestplate"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:diving_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "status": "validated"
+}

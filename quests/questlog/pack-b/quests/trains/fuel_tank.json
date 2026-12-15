@@ -1,0 +1,29 @@
+{
+  "title": "Liquid Fuel",
+  "description": "A §6Fuel Tank§r on a train holds liquid fuel, so your locomotive doesn't need coal in a chest. Diesel and other burnable fluids work.",
+  "icon": {
+    "item": "railways:fuel_tank"
+  },
+  "chapter": "trains",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:fuel_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

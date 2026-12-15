@@ -1,0 +1,33 @@
+{
+  "title": "Pulse Repeater",
+  "description": "§9Controlling signals using Pulse Repeaters§r\n• Pulse Repeaters emit a short pulse after a delay\n• Using the value panel, the charge time can be configured\n• Configured delays can range up to an hour\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Sheet, any redstone dusts, any Andesite and Redstone Torch.§r",
+  "icon": {
+    "item": "create:pulse_repeater"
+  },
+  "chapter": "create",
+  "sort_order": 390,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:pulse_repeater"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

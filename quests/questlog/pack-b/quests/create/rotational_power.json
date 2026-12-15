@@ -1,0 +1,28 @@
+{
+  "title": "Rotational Power",
+  "description": "Machines don't run on their own: you need a §6rotation source§r. A §6Hand Crank§r works for testing, §6Water Wheels§r and §6Windmills§r give free power, and the §6Steam Engine§r is the big early-game generator.\n\nEach source provides a fixed amount of stress capacity. Check it with §6Engineer's Goggles§r or a §6Stressometer§r before adding more machines.",
+  "icon": {
+    "item": "create:water_wheel"
+  },
+  "chapter": "create",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

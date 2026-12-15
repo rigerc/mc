@@ -1,0 +1,22 @@
+{
+  "title": "Thruster",
+  "description": "The §6Thruster§r burns fuel piped into its back to push your contraption. Bigger builds can combine thrusters into 2x2 or 3x3 arrays.\n\n§7Crafted from Iron Sheet, Portable Fluid Interface, Copper Sheet, Fluid Tank and Chute.§r",
+  "icon": {
+    "item": "createpropulsion:thruster"
+  },
+  "chapter": "propulsion",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:thruster"
+    }
+  ],
+  "status": "validated"
+}

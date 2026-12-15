@@ -1,0 +1,22 @@
+{
+  "title": "Powered Zipline",
+  "description": "A powered trolley that rides along ropes. Ride it yourself, or use it to carry a platform underneath.\n\n§7Crafted from Rope Connector, Brass Sheet, Brass Casing, Cogwheel and Large Cogwheel.§r",
+  "icon": {
+    "item": "createthrusters:powered_zipline"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 130,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:powered_zipline"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:rope_coupling"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Pew Pew (Industrial)",
+  "description": "The Laser Arm transfers energy and can mine/processing targets. It's also used for crafting some advanced Oritech materials. Aim carefully.",
+  "icon": {
+    "item": "oritech:laser_arm_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 8,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/assembler"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:laser_arm_block",
+      "required_amount": 1,
+      "name": "Craft a Laser Arm"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:enderic_lens",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:fluxite",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:motor",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

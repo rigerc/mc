@@ -1,0 +1,63 @@
+{
+  "title": "Catalyst Sails",
+  "description": "Each §6Catalyst Sail§r carries one kind of bulk processing (splashing, blasting, smoking, haunting, freezing, sanding, seething or dragon breathing). You don't need open lava or water for it. The Ponder scene shows how to set them up.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "dndesires:blasting_sail"
+  },
+  "chapter": "create_extras",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_extras/industrial_fan"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft any catalyst sail",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:splashing_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:blasting_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:smoking_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:haunting_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:freezing_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:sanding_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:seething_sail"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:dragon_breathing_sail"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

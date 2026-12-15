@@ -1,0 +1,23 @@
+{
+  "title": "Oxygen Diffuser",
+  "description": "The §6Oxygen Diffuser§r keeps the crew breathing. It uses oxygen from an Electrolyzer (more for bigger subs) and turns on with a redstone signal.\n\n§7Crafted from Propeller, Nozzle, Redstone Link, Item Drain and Electron Tube.§r",
+  "icon": {
+    "item": "create_submarine:oxygene_diffuser"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:oxygene_diffuser"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

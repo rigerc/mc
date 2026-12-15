@@ -1,0 +1,47 @@
+{
+  "title": "Going Critical",
+  "description": "Wire a §6Reactor Alarm§r to the reactor so you hear about overheating before it is too late. Feed rods and coolant, attach a shaft to the output, and the reactor gives off millions of SU.\n\nYou built a nuclear power plant out of cogwheels. Well done.",
+  "icon": {
+    "item": "createnuclear:reactor_alarm"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 150,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/reactor_core"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/reactor_blueprint"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/coolant"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/anti_radiation_suit"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_alarm"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:steel_block",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

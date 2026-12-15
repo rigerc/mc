@@ -1,0 +1,28 @@
+{
+  "title": "Compression Upgrade",
+  "description": "The §lCompression Upgrade§r is a sophisticated version of the Compacting Upgrade, offering flexible block-to-item and item-to-block conversion logic.",
+  "icon": {
+    "item": "sophisticatedstorage:compression_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:compression_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:compression_upgrade"
+    }
+  ],
+  "status": "validated"
+}

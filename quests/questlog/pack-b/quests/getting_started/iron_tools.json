@@ -1,0 +1,45 @@
+{
+  "title": "Ironclad",
+  "description": "Iron is the backbone of early progression. Mine it, smelt it, and make yourself a real set of tools. A shield wouldn't hurt either.",
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 2,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/stone_age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:iron_ingot",
+      "required_amount": 16,
+      "name": "Smelt 16 iron ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bucket",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:shield",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

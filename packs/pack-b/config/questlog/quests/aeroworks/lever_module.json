@@ -1,0 +1,27 @@
+{
+  "title": "Lever Module",
+  "description": "Mount a §6Lever Module§r on a console for a throttle-style control. How far you move it sets the strength of the redstone signal it transmits.\n\n§7Crafted from Analog Lever, Brass Casing and Transmitter.§r\n\nAlso collect: Copper Lever Module.",
+  "icon": {
+    "item": "aeroworks:lever_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:lever_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_lever_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

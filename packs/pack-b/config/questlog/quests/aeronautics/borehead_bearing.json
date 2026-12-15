@@ -1,0 +1,22 @@
+{
+  "title": "Borehead Bearing",
+  "description": "Works perfectly with the rock cutting wheel",
+  "icon": {
+    "item": "offroad:borehead_bearing"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 330,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:borehead_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "offroad:rockcutting_wheel"
+    }
+  ],
+  "status": "validated"
+}

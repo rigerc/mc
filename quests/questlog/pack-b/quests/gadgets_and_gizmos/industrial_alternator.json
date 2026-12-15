@@ -1,0 +1,22 @@
+{
+  "title": "Industrial Alternator",
+  "description": "Turns shaft rotation into FE. More RPM means more power, but also more stress on the kinetic network.\n\n§7Crafted from Block of Industrial Iron, Copper Casing, Redstone Dust, Gold Ingot and Shaft.§r",
+  "icon": {
+    "item": "createthrusters:alternator"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:alternator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Stock Link",
+  "description": "§9Logistics Networks and the Stock Link§r\n• When placed, Stock Links create a new stock network\n• Right-click an existing link before placing it to bind them\n• Stock-linked packagers make their inventory available to the network\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Item Vault and Transmitter.§r",
+  "icon": {
+    "item": "create:stock_link"
+  },
+  "chapter": "create",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:stock_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

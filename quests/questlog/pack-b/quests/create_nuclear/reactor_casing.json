@@ -1,0 +1,35 @@
+{
+  "title": "Reactor Casing",
+  "description": "Apply a §6Steel Ingot§r to §6Brass Casing§r to make §6Reactor Casing§r, which forms the outer shell of the reactor.",
+  "icon": {
+    "item": "createnuclear:reactor_casing"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/steel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_casing",
+      "required_amount": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:steel_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

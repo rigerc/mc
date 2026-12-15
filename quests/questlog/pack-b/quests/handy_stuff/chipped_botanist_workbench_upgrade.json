@@ -1,0 +1,58 @@
+{
+  "title": "Workbench in a Backpack",
+  "description": "Sophisticated Backpacks has an upgrade for every Chipped workbench, so you can restyle blocks straight from your backpack without carrying the table.",
+  "icon": {
+    "item": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 280,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/botanist_workbench"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft any Chipped backpack upgrade",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/glassblower_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/carpenters_table_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/loom_table_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/mason_table_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/alchemy_bench_upgrade"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "sophisticatedbackpacks:chipped/tinkering_table_upgrade"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

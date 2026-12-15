@@ -1,0 +1,99 @@
+{
+  "title": "Oven and Sink",
+  "description": "The §6Oven§r cooks food with fuel. A §6Sink§r next to the kitchen gives endless water for recipes.",
+  "icon": {
+    "item": "cookingforblockheads:white_oven"
+  },
+  "chapter": "kitchen",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/cooking_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft an Oven (any colour)",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:white_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:orange_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:magenta_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:light_blue_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:yellow_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:lime_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:pink_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:gray_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:light_gray_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:cyan_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:purple_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:blue_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:brown_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:green_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:red_oven"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "cookingforblockheads:black_oven"
+        }
+      ]
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:sink"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

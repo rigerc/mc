@@ -1,0 +1,23 @@
+{
+  "title": "Wheel Mount",
+  "description": "TURN by powering the side BRAKE by powering the top",
+  "icon": {
+    "item": "offroad:wheel_mount"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 390,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:wheel_mount"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "offroad:wheel_mount",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

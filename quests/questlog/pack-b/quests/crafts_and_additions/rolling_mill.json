@@ -1,0 +1,23 @@
+{
+  "title": "Rolling Mill",
+  "description": "used to make cylinders of all types",
+  "icon": {
+    "item": "createaddition:rolling_mill"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:rolling_mill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_casing",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

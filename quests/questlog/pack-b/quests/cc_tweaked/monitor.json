@@ -1,0 +1,29 @@
+{
+  "title": "Monitor",
+  "description": "§6Monitors§r are external screens. Place several in a rectangle to form one big display, then draw on it with the §7monitor§r program or the peripheral API.\n\n§7Crafted from Stone and any Connecting Black Stained Glass Pane.§r",
+  "icon": {
+    "item": "computercraft:monitor_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:monitor_normal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "computercraft:monitor_normal",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

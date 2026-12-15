@@ -1,0 +1,27 @@
+{
+  "title": "Button Module",
+  "description": "A momentary push-button for your console. Bind it to a key and a Redstone Link frequency in its configuration (sneak-right-click).\n\n§7Crafted from Brass Ingot, Brass Casing and Transmitter.§r\n\nAlso collect: Copper Button Module.",
+  "icon": {
+    "item": "aeroworks:button_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:button_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_button_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

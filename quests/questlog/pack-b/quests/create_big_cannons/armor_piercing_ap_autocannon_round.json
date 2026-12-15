@@ -1,0 +1,23 @@
+{
+  "title": "Armor Piercing (AP) Autocannon Round",
+  "description": "§6Strong penetrating force.§r Best suited for §6soft targets§r such as §6wooden structures and thin armor.§r §6Cannot be fuzed and detonated.§r\n\n§7Crafted from Cast Iron Ingot and Iron Ingot.§r",
+  "icon": {
+    "item": "createbigcannons:ap_autocannon_round"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 270,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:ap_autocannon_round"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Construction Wands!",
+  "description": "Wands for building! CTRL+SHIFT+RIGHT CLICK in the air to open the menu!",
+  "icon": {
+    "item": "constructionwand:wood_wand"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:wood_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:stone_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:copper_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:iron_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:gold_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:diamond_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:netherite_wand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:core_angel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:core_destruction"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "constructionwand:core_exchange"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:netherite_ingot"
+    }
+  ],
+  "status": "validated"
+}

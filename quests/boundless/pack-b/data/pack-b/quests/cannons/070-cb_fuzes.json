@@ -1,0 +1,50 @@
+{
+  "id": "cb_fuzes",
+  "name": "Explosive Shells",
+  "icon": "createbigcannons:he_shell",
+  "description": "Shells need a /wFuze/x to go off: impact, timed or proximity. HE, shrapnel and fluid shells each suit a different target.",
+  "category": "cannons",
+  "sub-category": "firing",
+  "dependencies": [
+    "cb_ammo"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:he_shell",
+        "count": 2
+      },
+      {
+        "collect": "createbigcannons:impact_fuze",
+        "acceptedItems": [
+          "createbigcannons:impact_fuze",
+          "createbigcannons:timed_fuze",
+          "createbigcannons:proximity_fuze"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:he_shell",
+        "count": 4
+      },
+      {
+        "item": "createbigcannons:impact_fuze",
+        "count": 4
+      },
+      {
+        "item": "createbigcannons:shrapnel_shell",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 72
+}

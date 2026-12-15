@@ -1,0 +1,45 @@
+{
+  "title": "Suit Up",
+  "description": "Oritech's Exo armor is powered gear that can be upgraded. Even the base set is solid protection for dangerous work around machines and lasers.\n\n§8The Exo Helmet needs an Enderic Lens, so it comes later.§r",
+  "icon": {
+    "item": "oritech:exo_chestplate"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 10,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/assembler"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:exo_chestplate",
+      "required_amount": 1,
+      "name": "Craft an Exo Chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:exo_leggings",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:exo_boots",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:still_fuel_bucket",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350
+    }
+  ],
+  "status": "validated"
+}

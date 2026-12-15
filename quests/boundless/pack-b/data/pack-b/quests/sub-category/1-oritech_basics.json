@@ -1,0 +1,9 @@
+{
+  "id": "basics",
+  "category": "oritech",
+  "name": "Basics",
+  "icon": "oritech:basic_generator_block",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

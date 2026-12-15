@@ -1,0 +1,8 @@
+{
+  "name": "Ground Vehicles & Walkers",
+  "icon": {
+    "item": "tracks:track_drive_wheel"
+  },
+  "order": 205,
+  "status": "validated"
+}

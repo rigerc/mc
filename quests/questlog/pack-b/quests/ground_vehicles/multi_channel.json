@@ -1,0 +1,29 @@
+{
+  "title": "More Channels",
+  "description": "A §6Multi-Channel Cable Bus§r bundles many signals into one cable, with extra channels for sensor readings.",
+  "icon": {
+    "item": "drivebysable:multi_channel_cable_bus"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/cable_hub"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "drivebysable:multi_channel_cable_bus"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

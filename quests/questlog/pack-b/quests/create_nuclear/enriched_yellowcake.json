@@ -1,0 +1,35 @@
+{
+  "title": "Enrichment",
+  "description": "Fan Yellowcake through Enriching Fire to turn it into §6Enriched Yellowcake§r, the base for fuel rods.",
+  "icon": {
+    "item": "createnuclear:enriched_yellowcake"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/enriching_fire"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:enriched_yellowcake",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:yellowcake",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

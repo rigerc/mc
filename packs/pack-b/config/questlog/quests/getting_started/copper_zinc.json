@@ -1,0 +1,51 @@
+{
+  "title": "The Engineer's Metals",
+  "description": "Create runs on copper and zinc (zinc makes brass later). Stock up now so your first machines don't stall out.",
+  "icon": {
+    "item": "minecraft:copper_ingot"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 3,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/iron_tools"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:copper_ingot",
+      "required_amount": 32,
+      "name": "Collect 32 copper ingots"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:zinc_ingot",
+      "required_amount": 16,
+      "name": "Collect 16 zinc ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_ingot",
+      "count": 32
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:zinc_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

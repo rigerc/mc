@@ -1,0 +1,47 @@
+{
+  "id": "cr_water_wheel",
+  "name": "Make It Spin",
+  "icon": "create:water_wheel",
+  "description": "Machines need rotational power. A /wWater Wheel/x in flowing water turns forever. A /wWindmill Bearing/x with sails gives more power, and a hand crank works in a pinch.\n\nBuild any one of these. Cogwheels pass rotation sideways; a large and a small cogwheel together change the speed.",
+  "category": "create",
+  "sub-category": "power",
+  "dependencies": [
+    "cr_andesite_alloy"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:water_wheel",
+        "acceptedItems": [
+          "create:water_wheel",
+          "create:large_water_wheel",
+          "create:windmill_bearing",
+          "create:hand_crank"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:large_cogwheel",
+        "count": 4
+      },
+      {
+        "item": "create:cogwheel",
+        "count": 8
+      },
+      {
+        "item": "create:shaft",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 72
+}

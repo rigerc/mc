@@ -1,0 +1,29 @@
+{
+  "title": "Ballast Vent",
+  "description": "§9Letting the Sea In and Out§r\n• The Ballast Vent is the submarine's sea valve. It is how sea water gets into the ballasts, and back out.\n• At least one of its faces must touch the sea, or there is nothing to pump.\n• Pipe it to the Ballast Tanks through a pump. Every face of the vent takes a pipe, and the vent itself needs no rotation or redstone.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Block of Copper and Copper Nugget.§r",
+  "icon": {
+    "item": "create_submarine:ballast_vent"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_deep_seas/submarine_ballast_tank"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:ballast_vent"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

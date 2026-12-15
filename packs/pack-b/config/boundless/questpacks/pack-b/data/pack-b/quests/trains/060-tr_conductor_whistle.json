@@ -1,0 +1,37 @@
+{
+  "id": "tr_conductor_whistle",
+  "name": "Steam 'n' Rails",
+  "icon": "railways:conductor_whistle",
+  "description": "/oSteam 'n' Rails/x extends Create's trains: wide and narrow gauge, new bogeys, locometal bodies, couplers and conductors. The /wConductor Whistle/x calls your train to where you stand.",
+  "category": "trains",
+  "sub-category": "railways",
+  "dependencies": [
+    "tr_station"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "railways:conductor_whistle",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "railways:paint_brush",
+        "count": 1
+      },
+      {
+        "item": "railways:riveted_locometal",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 192
+}

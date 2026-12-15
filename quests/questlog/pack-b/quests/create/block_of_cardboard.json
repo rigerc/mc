@@ -1,0 +1,33 @@
+{
+  "title": "Block of Cardboard",
+  "description": "Cardboard is the base material of Create's package logistics: Packagers, Frogports, Postboxes and Stock Tickers.\n\n§7Crafted from Cardboard.§r",
+  "icon": {
+    "item": "create:cardboard_block"
+  },
+  "chapter": "create",
+  "sort_order": 30,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard_block",
+      "count": 5
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ki_cfb",
+  "name": "Cooking for Blockheads",
+  "icon": "cookingforblockheads:recipe_book",
+  "description": "/oCooking for Blockheads/x's /wRecipe Book/x lists only the food you can make with what you carry. The Crafting Book even crafts it for you.",
+  "category": "kitchen",
+  "sub-category": "cooking",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "cookingforblockheads:recipe_book",
+        "acceptedItems": [
+          "cookingforblockheads:recipe_book",
+          "cookingforblockheads:no_filter_edition"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "cookingforblockheads:crafting_book",
+        "count": 1
+      },
+      {
+        "item": "cookingforblockheads:spice_rack",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 216
+}

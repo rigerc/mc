@@ -1,0 +1,23 @@
+{
+  "title": "Item Trash Can",
+  "description": "Throw away items",
+  "icon": {
+    "item": "trashcans:item_trash_can"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "trashcans:item_trash_can"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cobblestone",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

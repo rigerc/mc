@@ -1,0 +1,33 @@
+{
+  "id": "cb_nethersteel",
+  "name": "Nethersteel",
+  "icon": "createbigcannons:nethersteel_ingot",
+  "description": "The strongest cannon metal, made with netherite. Nethersteel cannons take the biggest charges.",
+  "category": "cannons",
+  "sub-category": "advanced",
+  "dependencies": [
+    "cb_steel"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:nethersteel_ingot",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:nethersteel_block",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 192
+}

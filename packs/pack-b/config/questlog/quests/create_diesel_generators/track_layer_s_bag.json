@@ -1,0 +1,22 @@
+{
+  "title": "Track Layer's Bag",
+  "description": "Stores large amounts of §6tracks§r. Can't create Slopes, Turns, or S-Bends\n\n§7Crafted from Leather, String and Andesite Alloy.§r",
+  "icon": {
+    "item": "createdieselgenerators:track_layers_bag"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:track_layers_bag"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

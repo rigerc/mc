@@ -1,0 +1,23 @@
+{
+  "title": "Bag of Grapeshot",
+  "description": "Contains §6grapeshot§r, which can damage soft blocks such as §6wood§r.\n\n§7Crafted from String, Shot Balls, any Acacia Slab and any Black Wool.§r",
+  "icon": {
+    "item": "createbigcannons:bag_of_grapeshot"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:bag_of_grapeshot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:shot_balls",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

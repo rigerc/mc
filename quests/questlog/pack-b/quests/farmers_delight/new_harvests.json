@@ -1,0 +1,39 @@
+{
+  "title": "New Harvests",
+  "description": "Find or plant your first §lFarmer's Delight§r crop, such as §lCabbage§r or §lTomato§r, to begin diversifying your food supply.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/welcome_to_the_farm"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "farmersdelight:main/get_fd_seed",
+      "name": "Advancement: Crops of the Wild"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cabbage_seeds",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:tomato_seeds",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

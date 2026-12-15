@@ -1,0 +1,33 @@
+{
+  "title": "Networked Kitchen",
+  "description": "§6Refined Cooking§r connects your kitchen to a Refined Storage network: a §6Kitchen Access Point§r lets the Cooking Table use every ingredient in storage.",
+  "icon": {
+    "item": "refinedcooking:kitchen_access_point"
+  },
+  "chapter": "kitchen",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/cooking_table"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/controller"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedcooking:kitchen_access_point"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

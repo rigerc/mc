@@ -1,0 +1,22 @@
+{
+  "title": "Ion Thruster",
+  "description": "The §6Ion Thruster§r produces clean, efficient thrust without burning fuel.\n\n§7Crafted from Brass Sheet, Crafter Slot Cover, Sturdy Sheet, Redstone Magnet and Chute.§r",
+  "icon": {
+    "item": "createpropulsion:ion_thruster"
+  },
+  "chapter": "propulsion",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:ion_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:ion_thruster"
+    }
+  ],
+  "status": "validated"
+}

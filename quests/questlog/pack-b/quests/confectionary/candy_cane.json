@@ -1,0 +1,28 @@
+{
+  "title": "Candy Cane",
+  "description": "Candy canes give a short burst of §6Haste§r. They also craft into candy-cane blocks and a full set of candy-cane tools.\n\n§9Haste (0:10)\n\n§7Crafted from Candy Cane Block.§r",
+  "icon": {
+    "item": "create_confectionery:candy_cane"
+  },
+  "chapter": "confectionary",
+  "sort_order": 60,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:candy_cane"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:candy_cane",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

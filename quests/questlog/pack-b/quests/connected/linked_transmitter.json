@@ -1,0 +1,23 @@
+{
+  "title": "Linked Transmitter",
+  "description": "A §6Linked Transmitter§r turns the button or lever attached to it into a Redstone Link transmitter: wireless redstone with no extra blocks.",
+  "icon": {
+    "item": "create_connected:linked_transmitter"
+  },
+  "chapter": "connected",
+  "sort_order": 210,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:linked_transmitter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:redstone_link",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

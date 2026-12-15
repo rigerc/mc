@@ -1,0 +1,33 @@
+{
+  "title": "Cart Assembler",
+  "description": "§9Moving Structures using Cart Assemblers§r\n• Powered Cart Assemblers mount attached structures to passing Minecarts\n• Without a redstone signal, it disassembles passing cart contraptions back into blocks\n• Using a Wrench on the Minecart will let you carry the Contraption elsewhere\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy, any Acacia Log and any redstone dusts.§r",
+  "icon": {
+    "item": "create:cart_assembler"
+  },
+  "chapter": "create",
+  "sort_order": 820,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cart_assembler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Shipping Containers",
+  "description": "§6Vibrant Vaults§r adds coloured item vaults, vertical vaults and §6Shipping Containers§r: big storage that fits your factory's colour scheme.",
+  "icon": {
+    "item": "create_vibrant_vaults:shipping_container"
+  },
+  "chapter": "create_extras",
+  "sort_order": 120,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/item_vault"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a container or vertical vault",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_vibrant_vaults:shipping_container"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_vibrant_vaults:basic_shipping_container"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_vibrant_vaults:vertical_item_vault"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

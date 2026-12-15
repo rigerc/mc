@@ -1,0 +1,29 @@
+{
+  "title": "Combustor",
+  "description": "The §6Combustor§r burns liquid fuel and powers the engine. Each combustor binds to exactly §6one gearbox§r of any type. AeroEngine Fuel Compat lets it burn the pack's other liquid fuels, not only kerosene.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "aeroengineering:engine_combustor"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/core_components"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_combustor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Engine Silencer",
+  "description": "Use on a §6Diesel Engine§r to §6silence§r it.\n\n§7Crafted from Andesite Alloy, Iron Sheet, any Black Wool and Fluid Pipe.§r",
+  "icon": {
+    "item": "createdieselgenerators:engine_silencer"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 170,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/modular_diesel_engine"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:engine_silencer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

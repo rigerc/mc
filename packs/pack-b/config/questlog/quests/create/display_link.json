@@ -1,0 +1,33 @@
+{
+  "title": "Display Link",
+  "description": "§9Setting up Display Links§r\n• Display Links can be used to visualise dynamic information\n• First, right-click the target display...\n• ...then attach it to the block to read from\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Transmitter and Brass Casing.§r",
+  "icon": {
+    "item": "create:display_link"
+  },
+  "chapter": "create",
+  "sort_order": 560,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:display_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

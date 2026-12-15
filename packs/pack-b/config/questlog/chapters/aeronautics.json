@@ -1,0 +1,8 @@
+{
+  "name": "Aeronautics",
+  "icon": {
+    "item": "simulated:physics_assembler"
+  },
+  "order": 200,
+  "status": "validated"
+}

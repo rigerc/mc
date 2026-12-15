@@ -1,0 +1,27 @@
+{
+  "title": "Throttle Quadrant",
+  "description": "A §6Throttle Quadrant§r gives you several throttle levers side by side, which is ideal for multi-engine craft.\n\n§7Made via transform module from Copper Throttle Quadrant and Andesite Alloy.§r\n\nAlso collect: Copper Throttle Quadrant.",
+  "icon": {
+    "item": "aeroworks:throttle_quadrant_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:throttle_quadrant_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_throttle_quadrant_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

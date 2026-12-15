@@ -1,0 +1,34 @@
+{
+  "title": "Remote Pilot",
+  "description": "Pilot your walker from a distance with §6Pilot Controls§r and the §6Remote Pilot Controller§r.",
+  "icon": {
+    "item": "let_it_walk:remote_pilot_controller"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 200,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/control_desk"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:pilot_controls"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:remote_pilot_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

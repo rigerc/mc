@@ -1,0 +1,33 @@
+{
+  "title": "Processing Upgrade: Smelting Tier 1",
+  "description": "Adds smelting to the thruster's exhaust. Raw ores and other smeltable items on nearby Depots will be processed.\n\n§7Crafted from Furnace, Brass Sheet, Blackstone Alloy and Andesite Alloy.§r",
+  "icon": {
+    "item": "createthrusters:processing_upgrade_smelting_t1"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/thruster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:processing_upgrade_smelting_t1"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:raw_iron",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

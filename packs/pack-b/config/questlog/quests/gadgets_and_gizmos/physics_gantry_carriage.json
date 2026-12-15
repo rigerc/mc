@@ -1,0 +1,28 @@
+{
+  "title": "Physics Gantry Carriage",
+  "description": "Assembles a payload and carries it along a Physics Gantry Shaft.\n\n§7Crafted from any Acacia Slab, Brass Casing and Cogwheel.§r",
+  "icon": {
+    "item": "createthrusters:physics_gantry_carriage"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 360,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/physics_gantry_shaft"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:physics_gantry_carriage"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing"
+    }
+  ],
+  "status": "validated"
+}

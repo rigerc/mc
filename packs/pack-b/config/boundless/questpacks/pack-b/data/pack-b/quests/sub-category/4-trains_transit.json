@@ -1,0 +1,9 @@
+{
+  "id": "transit",
+  "category": "trains",
+  "name": "Other Transit",
+  "icon": "create_hypertube:hypertube",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "gs",
+  "name": "Getting Started",
+  "icon": "minecraft:compass",
+  "order": 0,
+  "layout": "tree",
+  "auto_complete": true,
+  "status": "validated",
+  "stickers": []
+}

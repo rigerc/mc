@@ -1,0 +1,36 @@
+{
+  "id": "ex_end",
+  "name": "The End",
+  "icon": "minecraft:end_stone",
+  "description": "Light the End Portal and jump in. Be ready: the Ender Dragon is waiting.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_eyes"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "dimension": "minecraft:the_end"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:golden_apple",
+        "count": 4
+      },
+      {
+        "item": "minecraft:spectral_arrow",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 288
+}

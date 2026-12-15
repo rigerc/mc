@@ -1,0 +1,22 @@
+{
+  "title": "Chisel",
+  "description": "The §6Chisel§r cycles a block through its Chipped variants right in your hand.\n\n§7Crafted from Mason Table and Iron Ingot.§r",
+  "icon": {
+    "item": "chipped:chisel"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "chipped:chisel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

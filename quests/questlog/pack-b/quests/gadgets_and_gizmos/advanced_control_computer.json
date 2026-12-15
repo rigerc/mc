@@ -1,0 +1,46 @@
+{
+  "title": "Advanced Control Computer",
+  "description": "The §6Advanced Control Computer§r unlocks ship control modules, navigation tables and docking.\n\nA programmable contraption controller built around a node graph, with inputs, logic, data, and outputs you can wire together however you need.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "createthrusters:advanced_contraption_controller"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 470,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/basic_control_computer"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_alloy"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/programming_in_lua"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:advanced_contraption_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:computation_mechanism",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

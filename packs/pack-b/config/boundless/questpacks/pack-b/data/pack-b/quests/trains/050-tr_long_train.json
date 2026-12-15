@@ -1,0 +1,36 @@
+{
+  "id": "tr_long_train",
+  "name": "Ambitious Endeavours",
+  "icon": "create:railway_casing",
+  "description": "Assemble a train with at least six carriages. Long trains need their bogeys spaced on straight track at assembly.",
+  "category": "trains",
+  "sub-category": "network",
+  "dependencies": [
+    "tr_conductor"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "create:long_train"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:railway_casing",
+        "count": 32
+      },
+      {
+        "item": "railways:fuel_tank",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 120
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Flight HUD Projector",
+  "description": "Projects a real-time flight HUD into your view. HUD Display Shows pitch, yaw, and roll angles in real time. Shows real-time flight velocity.\n\n§7Crafted from Brass Casing, Control Unit, Diamond and Nether Star.§r",
+  "icon": {
+    "item": "create_flight_control:hud_projector"
+  },
+  "chapter": "flight_control",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:hud_projector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "status": "validated"
+}

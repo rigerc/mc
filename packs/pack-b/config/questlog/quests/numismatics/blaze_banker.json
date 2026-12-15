@@ -1,0 +1,29 @@
+{
+  "title": "Blaze Banker",
+  "description": "A §6Blaze Banker§r opens a bank account in its own name. It's useful as a shared team or shop account that nobody owns personally.\n\n§7Use a Banking Guide on a Blaze Burner to make one.§r",
+  "icon": {
+    "item": "numismatics:blaze_banker"
+  },
+  "chapter": "numismatics",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:numismatics/vendor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "numismatics:blaze_banker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

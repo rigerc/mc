@@ -1,0 +1,37 @@
+{
+  "id": "rs_kitchen",
+  "name": "Refined Cooking",
+  "icon": "refinedcooking:kitchen_access_point",
+  "description": "/oRefined Cooking/x lets a Cooking for Blockheads kitchen use ingredients straight from your RS network.",
+  "category": "storage",
+  "sub-category": "refined",
+  "dependencies": [
+    "rs_controller"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedcooking:kitchen_access_point",
+        "acceptedItems": [
+          "refinedcooking:kitchen_access_point",
+          "refinedcooking:kitchen_station"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedcooking:kitchen_network_card",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 336
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Control Stand",
+  "description": "The §6Control Stand§r is a compact console with fewer module sockets. Consoles that touch each other form one deck that a single player controls.\n\n§7Crafted from Redstone Link, Copper Casing, Electron Tube, Transmitter and Precision Mechanism.§r\n\nAlso collect: Copycat Control Stand.",
+  "icon": {
+    "item": "aeroworks:control_stand"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:control_stand"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copycat_control_stand"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

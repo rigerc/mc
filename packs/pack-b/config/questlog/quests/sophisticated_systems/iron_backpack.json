@@ -1,0 +1,33 @@
+{
+  "title": "Iron Backpack",
+  "description": "The iron tier: more storage and more upgrade slots.\n\n§7Made via backpack upgrade (see JEI for the recipe).§r",
+  "icon": {
+    "item": "sophisticatedbackpacks:iron_backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 280,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/copper_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:iron_backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

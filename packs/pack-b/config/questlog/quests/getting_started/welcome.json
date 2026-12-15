@@ -1,0 +1,35 @@
+{
+  "title": "A New World",
+  "description": "Welcome to pack-b! This book is your guide through the pack's big mods. Follow the chapters at your own pace - several lines can run in parallel. Start by punching a tree like it's 2011.",
+  "icon": {
+    "item": "minecraft:oak_log"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 0,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:oak_log",
+      "required_amount": 8,
+      "name": "Gather 8 logs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:torch",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cooked_beef",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

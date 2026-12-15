@@ -1,0 +1,51 @@
+{
+  "title": "New Crops",
+  "description": "§6Expanded Delight§r adds wild crops: asparagus, sweet potatoes, chili peppers, peanuts and cranberries. Look for them growing in the wild and plant them at home.",
+  "icon": {
+    "item": "expandeddelight:sweet_potato"
+  },
+  "chapter": "kitchen",
+  "sort_order": 80,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Gather a new crop",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "expandeddelight:asparagus"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "expandeddelight:sweet_potato"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "expandeddelight:chili_pepper"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "expandeddelight:peanut"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "expandeddelight:cranberries"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "expandeddelight:peanut",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

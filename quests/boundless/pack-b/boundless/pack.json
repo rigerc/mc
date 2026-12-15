@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 0,
+    "description": "Pack B quest book"
+  },
+  "boundless": {
+    "enabled": true
+  }
+}

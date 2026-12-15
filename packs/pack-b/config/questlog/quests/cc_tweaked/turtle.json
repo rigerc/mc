@@ -1,0 +1,29 @@
+{
+  "title": "Turtle",
+  "description": "§6Turtles§r are robots that move, mine, dig, build and craft under program control. They need fuel (for example coal), so check §7turtle.getFuelLevel()§r.\n\n§7Crafted from Iron Ingot, Computer and any wooden chests.§r",
+  "icon": {
+    "item": "computercraft:turtle_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:turtle_normal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

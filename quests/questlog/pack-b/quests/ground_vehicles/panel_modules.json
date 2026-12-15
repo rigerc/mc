@@ -1,0 +1,59 @@
+{
+  "title": "Knobs and Switches",
+  "description": "Fill your panel with modules: joysticks, knobs, switches, push buttons, indicator bulbs, a navball or a seven-segment display.",
+  "icon": {
+    "item": "dashpanels:joystick"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/control_panel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a panel module",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:joystick"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:knob"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:switch"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:push_button"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:navball"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:seven_segment"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dashpanels:indicator_bulb"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

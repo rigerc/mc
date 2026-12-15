@@ -1,0 +1,35 @@
+{
+  "id": "cr_zinc",
+  "name": "Zinc",
+  "icon": "create:zinc_ingot",
+  "description": "/wZinc Ore/x generates deep underground and in Create's veins. Zinc is half of brass, the next step of Create, and zinc nuggets work in andesite alloy too.\n\nSmelt 16 zinc ingots.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:zinc_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:zinc_block",
+        "count": 1
+      },
+      {
+        "item": "create:andesite_alloy",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 192
+}

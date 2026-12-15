@@ -1,0 +1,30 @@
+{
+  "title": "Eternal Portal",
+  "description": "Ancient §6Eternal Portals§r stand ruined on the End islands. Place §6Eternal Crystals§r on their pedestals to repair one, and it links to another portal far across the End.",
+  "icon": {
+    "item": "betterend:eternal_crystal"
+  },
+  "chapter": "beyond",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/infusion"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:eternal_crystal",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Jet Engine",
+  "description": "Assemble a jet: §6Engine Compressor§r, §6Combustor§r, §6Engine Turbine§r and an §6Engine Fan§r. The fan makes thrust and airflow.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "aeroengineering:engine_turbine"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/combustor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_compressor"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_turbine"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_fan"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

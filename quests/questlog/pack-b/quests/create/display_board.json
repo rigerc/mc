@@ -1,0 +1,28 @@
+{
+  "title": "Display Board",
+  "description": "§9Using Display Boards§r\n• Display Boards are a scalable alternative to the sign\n• They require Rotational Force to operate\n• Static text can be applied using written Clipboards\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Electron Tube and Andesite Alloy.§r",
+  "icon": {
+    "item": "create:display_board"
+  },
+  "chapter": "create",
+  "sort_order": 800,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/display_link"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:display_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

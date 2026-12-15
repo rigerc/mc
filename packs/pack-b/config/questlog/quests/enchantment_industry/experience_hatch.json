@@ -1,0 +1,28 @@
+{
+  "title": "Experience Hatch",
+  "description": "toss your exp into storage! easy peasy!",
+  "icon": {
+    "item": "create_enchantment_industry:experience_hatch"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/block_of_experience"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:experience_hatch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

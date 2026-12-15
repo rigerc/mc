@@ -1,0 +1,22 @@
+{
+  "title": "Diamond Grit Sand Paper",
+  "description": "OP sandpaper",
+  "icon": {
+    "item": "createaddition:diamond_grit_sandpaper"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:diamond_grit_sandpaper"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond"
+    }
+  ],
+  "status": "validated"
+}

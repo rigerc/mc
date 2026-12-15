@@ -1,0 +1,40 @@
+{
+  "title": "Cardboard Helmet",
+  "description": "A full set of cardboard armour. It looks silly and protects poorly, but it's fun.\n\n§7Crafted from Cardboard.§r\n\nAlso collect: Cardboard Chestplate, Cardboard Leggings, Cardboard Boots.",
+  "icon": {
+    "item": "create:cardboard_helmet"
+  },
+  "chapter": "create",
+  "sort_order": 250,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cardboard_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

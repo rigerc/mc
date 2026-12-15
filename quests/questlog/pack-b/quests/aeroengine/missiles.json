@@ -1,0 +1,38 @@
+{
+  "title": "Fox Two",
+  "description": "Build missiles at a §6Missile Assembly Station§r, using §6Missile Thrusters§r: glue a missile body below the station, mount a thruster on it and power the station with redstone. Bind the station to an Airborne Radar to fire it.",
+  "icon": {
+    "item": "aeroengineering:missile_assembly_station"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 140,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/airborne_radar"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/afterburner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:missile_assembly_station"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:missile_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

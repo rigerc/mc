@@ -1,0 +1,23 @@
+{
+  "title": "Small Tire",
+  "description": "a small tire",
+  "icon": {
+    "item": "offroad:small_tire"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 340,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:small_tire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:kelp",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

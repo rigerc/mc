@@ -1,0 +1,22 @@
+{
+  "title": "Altitude Sensor",
+  "description": "Outputs a redstone signal baed on altitude. Also shows info about air pressure and altitude when wearing goggles",
+  "icon": {
+    "item": "simulated:altitude_sensor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 300,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:altitude_sensor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_sa:slime_boots"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Speedometer",
+  "description": "§9Monitoring Kinetic information using the Speedometer§r\n• The Speedometer displays the current Speed of attached components\n• When wearing Engineers' Goggles, the player can get more detailed information from the Gauge\n• Comparators can emit analog Redstone Signals relative to the Speedometer's measurements\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Casing and Compass.§r",
+  "icon": {
+    "item": "create:speedometer"
+  },
+  "chapter": "create",
+  "sort_order": 690,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/gearbox"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:speedometer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cogwheel",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

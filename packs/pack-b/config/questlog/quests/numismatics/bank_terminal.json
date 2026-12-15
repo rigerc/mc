@@ -1,0 +1,28 @@
+{
+  "title": "Open an Account",
+  "description": "§6Numismatics§r adds Create-style money for trading between players. Coins come in six sizes, from the Spur up to the Sun. A §6Bank Terminal§r opens your account, and the §6Banking Guide§r explains the rest.",
+  "icon": {
+    "item": "numismatics:bank_terminal"
+  },
+  "chapter": "numismatics",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "numismatics:bank_terminal"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "numismatics:banking_guide"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Fire Control",
+  "description": "Hook a cannon mount up to the radar: a §6Fire Controller§r with §6Auto Yaw§r and §6Auto Pitch Controllers§r aims the cannon at targets by itself.",
+  "icon": {
+    "item": "create_radar:fire_controller"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 720,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/radar_monitor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:fire_controller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:auto_yaw_controller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:auto_pitch_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Smart Chute",
+  "description": "§9Filtering Items using Smart Chutes§r\n• Smart Chutes are vertical chutes with additional control\n• Items in the filter slot specify what to extract or transfer\n• Use the value panel to specify the extracted stack size\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Sheet, Electron Tube and Chute.§r",
+  "icon": {
+    "item": "create:smart_chute"
+  },
+  "chapter": "create",
+  "sort_order": 810,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/chute"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:smart_chute"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

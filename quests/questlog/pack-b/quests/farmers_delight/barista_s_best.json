@@ -1,0 +1,41 @@
+{
+  "title": "Barista's Best",
+  "description": "Combine coffee with milk, syrup, or chocolate to create advanced drinks like §lSyrup Coffee§r or §lChocolate Coffee§r.",
+  "icon": {
+    "item": "rusticdelight:syrup_coffee"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/a_morning_brew_coffee"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/liquid_gold_syrup"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:syrup_coffee"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:chocolate_coffee"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:dark_coffee",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Smithing and Alchemy Upgrades",
+  "description": "The §lSmithing Upgrade§r adds a portable smithing table. The §lAlchemy Upgrade§r adds a brewing stand, perfect for making potions on the go.",
+  "icon": {
+    "item": "sophisticatedbackpacks:smithing_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 470,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:smithing_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:alchemy_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_alchemy_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:smithing_upgrade"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_alchemy_upgrade"
+    }
+  ],
+  "status": "validated"
+}

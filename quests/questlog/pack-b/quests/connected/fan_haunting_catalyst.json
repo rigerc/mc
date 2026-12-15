@@ -1,0 +1,28 @@
+{
+  "title": "Fan Haunting Catalyst",
+  "description": "A soul-fire catalyst for §6haunting§r: a soul campfire you can move.",
+  "icon": {
+    "item": "create_connected:fan_haunting_catalyst"
+  },
+  "chapter": "connected",
+  "sort_order": 260,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:connected/empty_fan_catalyst"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:fan_haunting_catalyst"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:encased_fan"
+    }
+  ],
+  "status": "validated"
+}

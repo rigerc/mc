@@ -1,0 +1,23 @@
+{
+  "title": "Monstrous Tire",
+  "description": "a REALLY big tire",
+  "icon": {
+    "item": "offroad:monstrous_tire"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 510,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:monstrous_tire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:kelp",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "WHO IS THE MUFFIN MAN!?",
+  "description": "Ya cant catch ME!!",
+  "icon": {
+    "item": "create_confectionery:gingerbread_block"
+  },
+  "chapter": "confectionary",
+  "sort_order": 240,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/gingerdough"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:gingerbread_block"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:carved_pumpkin"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:gingerbread_man"
+    }
+  ],
+  "status": "validated"
+}

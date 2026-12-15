@@ -1,0 +1,37 @@
+{
+  "title": "Basin Foundry Lid",
+  "description": "Put the §6Basin Foundry Lid§r on a heated Basin to melt metal for casting. Heat it with a Blaze Burner.\n\n§7Crafted from Andesite Alloy.§r\n\nAlso collect: Basin, Blaze Burner.",
+  "icon": {
+    "item": "createbigcannons:basin_foundry_lid"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 650,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:basin_foundry_lid"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:basin"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:blaze_burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:steel_ingot",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

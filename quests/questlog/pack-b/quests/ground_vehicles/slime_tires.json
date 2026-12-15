@@ -1,0 +1,47 @@
+{
+  "title": "Bouncy Wheels",
+  "description": "§6Slime Tires§r give a bouncy, grippy ride. They come in small, normal, large and monstrous sizes.",
+  "icon": {
+    "item": "create_lnl:slime_tire"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 80,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/contraption_lift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft any slime tire",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_lnl:small_slime_tire"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_lnl:slime_tire"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_lnl:large_slime_tire"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_lnl:monstrous_slime_tire"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

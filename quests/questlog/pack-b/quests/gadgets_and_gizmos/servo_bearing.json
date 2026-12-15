@@ -1,0 +1,22 @@
+{
+  "title": "Servo Bearing",
+  "description": "Turns a mounted assembly to redirect its Thrusters without rebuilding the contraption.\n\n§7Crafted from Swivel Bearing and Precision Mechanism.§r",
+  "icon": {
+    "item": "createthrusters:thruster_bearing"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:thruster_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

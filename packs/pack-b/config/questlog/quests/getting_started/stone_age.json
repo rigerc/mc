@@ -1,0 +1,46 @@
+{
+  "title": "Stone Age Upgrade",
+  "description": "Stone tools and a furnace get you moving. Smelt some ore and gear up - you'll need copper, iron, and zinc soon for Create.",
+  "icon": {
+    "item": "minecraft:furnace"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 1,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/welcome"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:cobblestone",
+      "required_amount": 32,
+      "name": "Gather cobblestone"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:furnace",
+      "required_amount": 1,
+      "name": "Craft a furnace"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

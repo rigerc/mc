@@ -1,0 +1,22 @@
+{
+  "title": "Large Filling Tank",
+  "description": "A big tank for filling your jetpacks and tools with fuel.\n\n§7Crafted from Copper Ingot and Medium Filling Tank.§r",
+  "icon": {
+    "item": "create_sa:large_filling_tank"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:large_filling_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

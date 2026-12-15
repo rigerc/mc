@@ -1,0 +1,22 @@
+{
+  "title": "Create Propulsion",
+  "description": "§lCreate Propulsion§r adds thrusters, burners, wings and platinum tech for flying contraptions. Thrusters burn fuel piped into them, vector thrusters can steer, and wings provide lift.\n\nMine §6platinum§r early: most advanced parts need it.",
+  "icon": {
+    "item": "createpropulsion:thruster"
+  },
+  "chapter": "propulsion",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

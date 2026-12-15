@@ -1,0 +1,28 @@
+{
+  "title": "Symmetric Sail",
+  "description": "Symmetric sails have more drag, good for turning. use regular sails for lift",
+  "icon": {
+    "item": "simulated:white_symmetric_sail"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 220,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:white_symmetric_sail"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:white_sail",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "simulated:white_symmetric_sail",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

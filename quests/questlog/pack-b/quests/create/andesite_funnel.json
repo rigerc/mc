@@ -1,0 +1,33 @@
+{
+  "title": "Andesite Funnel",
+  "description": "§6Funnels§r move items between belts, depots and inventories.\n\n§7Crafted from Andesite Alloy and Rubber Sheet.§r",
+  "icon": {
+    "item": "create:andesite_funnel"
+  },
+  "chapter": "create",
+  "sort_order": 480,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:andesite_funnel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber_sheet",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

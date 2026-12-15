@@ -1,0 +1,28 @@
+{
+  "title": "Blaze Enchanter",
+  "description": "The §6Blaze Enchanter§r enchants items with liquid experience instead of levels. Feed it XP and pick an enchantment target.\n\n§7Upgraded at a Smithing Table (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_enchantment_industry:blaze_enchanter"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/block_of_experience"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:blaze_enchanter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

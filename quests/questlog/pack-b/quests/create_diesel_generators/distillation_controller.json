@@ -1,0 +1,28 @@
+{
+  "title": "Distillation Controller",
+  "description": "P O N D E R",
+  "icon": {
+    "item": "createdieselgenerators:distillation_controller"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/pumpjack_hole"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:distillation_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createdieselgenerators:crude_oil_bucket"
+    }
+  ],
+  "status": "validated"
+}

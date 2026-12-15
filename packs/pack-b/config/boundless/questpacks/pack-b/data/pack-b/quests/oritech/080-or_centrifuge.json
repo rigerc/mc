@@ -1,0 +1,33 @@
+{
+  "id": "or_centrifuge",
+  "name": "Centrifuge",
+  "icon": "oritech:centrifuge_block",
+  "description": "The /wCentrifuge/x separates items and fluids, and with a fluid addon refines liquids.",
+  "category": "oritech",
+  "sub-category": "processing",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:centrifuge_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_fluid_addon",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 72
+}

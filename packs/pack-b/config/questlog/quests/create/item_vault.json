@@ -1,0 +1,28 @@
+{
+  "title": "Item Vault",
+  "description": "§6Item Vaults§r are huge, multiblock item storage that funnels and belts can access.\n\n§7Crafted from Iron Sheet and %s%sBarrel.§r",
+  "icon": {
+    "item": "create:item_vault"
+  },
+  "chapter": "create",
+  "sort_order": 610,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:item_vault"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

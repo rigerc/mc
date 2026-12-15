@@ -1,0 +1,28 @@
+{
+  "title": "Wheat Flour",
+  "description": "crush some wheat in a millstone or crushing wheel! ",
+  "icon": {
+    "item": "create:wheat_flour"
+  },
+  "chapter": "confectionary",
+  "sort_order": 50,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:wheat_flour"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:wheat_flour",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Create Confectionery",
+  "description": "§lCreate Confectionery§r turns your Create factory into a sweet shop: chocolate, marshmallows, caramel, candy canes and gingerbread. Most sweets give short status effects.\n\nYou'll need Mixers, Presses and Spouts, so finish the early Create chapter first.",
+  "icon": {
+    "item": "create_confectionery:bar_of_black_chocolate"
+  },
+  "chapter": "confectionary",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

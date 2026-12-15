@@ -1,0 +1,38 @@
+{
+  "id": "ex_aeternium",
+  "name": "Aeternium",
+  "icon": "betterend:aeternium_ingot",
+  "description": "/wAeternium/x is the End's finest metal, made by infusion. It is the last step of this book.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_terminite",
+    "ex_dragon"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "betterend:aeternium_ingot",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "betterend:aeternium_upgrade_smithing_template",
+        "count": 1
+      },
+      {
+        "item": "betterend:aeternium_ingot",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 3000
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 288
+}

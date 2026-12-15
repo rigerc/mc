@@ -1,0 +1,8 @@
+{
+  "name": "CC:Tweaked",
+  "icon": {
+    "item": "computercraft:computer_advanced"
+  },
+  "order": 50,
+  "status": "validated"
+}

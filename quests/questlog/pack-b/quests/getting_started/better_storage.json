@@ -1,0 +1,51 @@
+{
+  "title": "A Place for Everything",
+  "description": "Sophisticated Storage lets you upgrade chests/barrels by tier and hook them together with a Storage Controller. It's a great mid-game base storage solution before you go digital with Refined Storage.",
+  "icon": {
+    "item": "sophisticatedstorage:controller"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 5,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/first_storage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:basic_tier_upgrade",
+      "required_amount": 1,
+      "name": "Make a Basic Tier Upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:controller",
+      "required_amount": 1,
+      "name": "Craft a Storage Controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:stack_upgrade_tier_1",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:storage_tool",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

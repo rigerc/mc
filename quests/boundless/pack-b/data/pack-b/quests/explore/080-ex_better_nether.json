@@ -1,0 +1,41 @@
+{
+  "id": "ex_better_nether",
+  "name": "Better Nether",
+  "icon": "betternether:nether_ruby",
+  "description": "/oBetter Nether/x adds new biomes, plants and ores. /wCincinnasite/x and /wNether Ruby/x make strong tools and armour.",
+  "category": "explore",
+  "sub-category": "nether",
+  "dependencies": [
+    "ex_nether"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "betternether:cincinnasite_ingot",
+        "count": 8
+      },
+      {
+        "collect": "betternether:nether_ruby",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "betternether:cincinnasite_forge",
+        "count": 1
+      },
+      {
+        "item": "betternether:nether_ruby",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 216
+}

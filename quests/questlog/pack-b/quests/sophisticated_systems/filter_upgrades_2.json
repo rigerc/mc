@@ -1,0 +1,32 @@
+{
+  "title": "Filter Upgrades",
+  "description": "Input/Output Item Control\n\nUse the §lFilter Upgrade§r to define exactly what items can go in (or out) of the backpack. The §lAdvanced§r version increases the filter slots.",
+  "icon": {
+    "item": "sophisticatedbackpacks:filter_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 300,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:filter_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_filter_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:magnet_upgrade"
+    }
+  ],
+  "status": "validated"
+}

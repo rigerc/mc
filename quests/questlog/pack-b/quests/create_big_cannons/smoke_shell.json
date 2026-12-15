@@ -1,0 +1,23 @@
+{
+  "title": "Smoke Shell",
+  "description": "Covers the battlefield with a §6smoke cloud§r that obscures vision.\n\n§7Crafted from Hay Bale, Iron Ingot and Iron Sheet.§r",
+  "icon": {
+    "item": "createbigcannons:smoke_shell"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:smoke_shell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

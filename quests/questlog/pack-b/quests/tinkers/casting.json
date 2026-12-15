@@ -1,0 +1,57 @@
+{
+  "title": "Casting Table and Basin",
+  "description": "The Casting Table makes ingots, casts and tool parts; the Casting Basin makes blocks and the smeltery controller itself. Place them next to a drain and pour molten metal in. The controller is cast from molten copper.",
+  "icon": {
+    "item": "tconstruct:seared_table"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 7,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/smeltery_frame"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_table",
+      "required_amount": 1,
+      "name": "Craft a casting table"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_basin",
+      "required_amount": 1,
+      "name": "Craft a casting basin"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:smeltery_controller",
+      "required_amount": 1,
+      "name": "Cast a smeltery controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_brick",
+      "count": 24
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_table",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_basin",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

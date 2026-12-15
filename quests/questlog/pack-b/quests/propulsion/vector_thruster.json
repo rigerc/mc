@@ -1,0 +1,28 @@
+{
+  "title": "Vector Thruster",
+  "description": "A §6Vector Thruster§r can aim its thrust. Use it to steer and hover.\n\n§7Crafted from Platinum Sheet, Ion Thruster, Sturdy Sheet, Redstone Link and Gyroscopic Mechanism.§r",
+  "icon": {
+    "item": "createpropulsion:vector_thruster"
+  },
+  "chapter": "propulsion",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/ion_thruster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:vector_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:vector_thruster"
+    }
+  ],
+  "status": "validated"
+}

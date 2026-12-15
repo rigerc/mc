@@ -1,0 +1,29 @@
+{
+  "title": "Plunger",
+  "description": "The §6Plunger§r pulls the first fluid out of any block that holds one, which is handy for emptying tanks and machines by hand.",
+  "icon": {
+    "item": "rubberworks:plunger"
+  },
+  "chapter": "create",
+  "sort_order": 273,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rubber_sheet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rubberworks:plunger"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

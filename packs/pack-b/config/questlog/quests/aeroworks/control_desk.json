@@ -1,0 +1,27 @@
+{
+  "title": "Control Desk",
+  "description": "A §6Control Desk§r is a console: it has sockets where you mount §6Control Modules§r (levers, joysticks, buttons, yokes...). Right-click a socket with a module to mount it, then right-click the desk with an empty hand to take control.\n\n§7Crafted from Redstone Link, Brass Casing, Electron Tube, Transmitter and Precision Mechanism.§r\n\nAlso collect: Copycat Control Desk.",
+  "icon": {
+    "item": "aeroworks:control_desk"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:control_desk"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copycat_control_desk"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

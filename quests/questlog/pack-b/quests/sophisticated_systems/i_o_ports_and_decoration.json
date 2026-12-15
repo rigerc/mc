@@ -1,0 +1,30 @@
+{
+  "title": "I/O Ports and Decoration",
+  "description": "The §lStorage I/O§r is a high-performance input/output block for pumping items into or out of the connected network. The §lDecoration Table§r is for coloring and cosmetic customization.",
+  "icon": {
+    "item": "sophisticatedstorage:storage_io"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:storage_io"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:decoration_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:storage_io"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:paintbrush"
+    }
+  ],
+  "status": "validated"
+}

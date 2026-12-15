@@ -1,0 +1,44 @@
+{
+  "title": "Pump and XP Pump",
+  "description": "The §lPump Upgrade§r adds fluid storage and transfer capabilities to the container. The §lAdvanced§r version can filter fluids and the §lXP Pump§r handles experience fluid.\n\n§8These are the Backpack versions: the Sophisticated Storage chest versions have no recipe in this pack.§r",
+  "icon": {
+    "item": "sophisticatedstorage:pump_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 250,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:pump_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_pump_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:xp_pump_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_pump_upgrade"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:xp_pump_upgrade"
+    }
+  ],
+  "status": "validated"
+}

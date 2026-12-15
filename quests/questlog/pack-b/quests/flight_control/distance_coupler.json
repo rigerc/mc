@@ -1,0 +1,28 @@
+{
+  "title": "Distance Coupler",
+  "description": "Uses optical sensor distance to output correction force along the ray. Optical Sensors Select an optic sensor with the Tool Gun, then right-click the coupler. Repeating the same link disconnects that sensor.\n\n§7Crafted from Andesite Casing, Control Unit, Andesite Alloy and Shaft.§r",
+  "icon": {
+    "item": "create_flight_control:distance_coupler"
+  },
+  "chapter": "flight_control",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:distance_coupler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

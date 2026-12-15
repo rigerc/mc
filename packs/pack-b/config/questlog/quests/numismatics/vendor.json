@@ -1,0 +1,29 @@
+{
+  "title": "Open a Shop",
+  "description": "A §6Vendor§r is a player-run shop. Stock it, set a price and other players can buy from it. Right-click to trade, sneak-click to set it up.",
+  "icon": {
+    "item": "numismatics:vendor"
+  },
+  "chapter": "numismatics",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:numismatics/bank_card"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "numismatics:vendor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

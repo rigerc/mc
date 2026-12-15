@@ -1,0 +1,22 @@
+{
+  "title": "Gyroscope",
+  "description": "The §6Gyroscope§r senses your craft's orientation and helps keep it stable. Its tooltip shows the stability status.\n\n§7Crafted from Flywheel and Gimbal Sensor.§r",
+  "icon": {
+    "item": "aeroworks:gyroscope"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:gyroscope"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:gyroscopic_mechanism"
+    }
+  ],
+  "status": "validated"
+}

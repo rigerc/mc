@@ -1,0 +1,41 @@
+{
+  "title": "The Foundry",
+  "description": "The Foundry is the scorched-brick upgrade to the smeltery: it alloys and casts at higher temperatures and is the only way to make manyullyn. Build a controller and a pile of Scorched Bricks to get started.",
+  "icon": {
+    "item": "tconstruct:foundry_controller"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 13,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/slimesteel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:foundry_controller",
+      "required_amount": 1,
+      "name": "Cast a foundry controller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:scorched_brick",
+      "required_amount": 8,
+      "name": "Make 8 scorched bricks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:scorched_brick",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

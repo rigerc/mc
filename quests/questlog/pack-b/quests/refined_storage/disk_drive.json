@@ -1,0 +1,51 @@
+{
+  "title": "Digital Storage",
+  "description": "The Disk Drive holds storage disks. Craft a drive and a small disk so you actually have somewhere to put items. Bigger disks come later.",
+  "icon": {
+    "item": "refinedstorage:disk_drive"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 3,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/controller"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:disk_drive",
+      "required_amount": 1,
+      "name": "Craft a Disk Drive"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:1k_storage_disk",
+      "required_amount": 1,
+      "name": "Craft a 1k Storage Disk"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:1k_storage_disk",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:4k_storage_disk",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:storage_housing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

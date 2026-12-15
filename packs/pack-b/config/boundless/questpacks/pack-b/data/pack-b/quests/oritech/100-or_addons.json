@@ -1,0 +1,44 @@
+{
+  "id": "or_addons",
+  "name": "Machine Addons",
+  "icon": "oritech:machine_speed_addon",
+  "description": "/wAddons/x attach to a machine's sides to make it faster or more efficient, or to give it more capacity or yield. The machine's screen shows where they fit.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_cores",
+    "or_assembler"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:machine_speed_addon",
+        "acceptedItems": [
+          "oritech:machine_speed_addon",
+          "oritech:machine_efficiency_addon",
+          "oritech:machine_capacitor_addon",
+          "oritech:machine_yield_addon"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_speed_addon",
+        "count": 1
+      },
+      {
+        "item": "oritech:machine_efficiency_addon",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 240
+}

@@ -1,0 +1,33 @@
+{
+  "title": "The Perfect Stack (Pancakes)",
+  "description": "Bake a stack of §lPancakes§r! Use §lSyrup§r or fruit for toppings to create a high-saturation breakfast.",
+  "icon": {
+    "item": "rusticdelight:pancakes"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/liquid_gold_syrup"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:pancakes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 45
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:syrup_cheesecake_slice",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

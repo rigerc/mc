@@ -1,0 +1,40 @@
+{
+  "title": "Zinc Helmet",
+  "description": "A full set of zinc armour.\n\n§7Crafted from Zinc Ingot.§r\n\nAlso collect: Zinc Chestplate, Zinc Leggings, Zinc Boots.",
+  "icon": {
+    "item": "create_sa:zinc_helmet"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 110,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/copper_helmet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:zinc_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:zinc_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:zinc_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:zinc_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:zinc_block"
+    }
+  ],
+  "status": "validated"
+}

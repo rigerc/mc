@@ -1,0 +1,29 @@
+{
+  "title": "Accumulator",
+  "description": "Multiblock Battery Can hold 9M FE",
+  "icon": {
+    "item": "createaddition:modular_accumulator"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:modular_accumulator",
+      "required_amount": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createaddition:electrum_spool",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "createaddition:large_connector",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

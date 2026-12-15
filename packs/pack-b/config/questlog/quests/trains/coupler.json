@@ -1,0 +1,33 @@
+{
+  "title": "Train Coupler",
+  "description": "Place a §6Train Coupler§r on the track. Trains that stop on it can be split into two or joined into one, so you can shunt carriages around a yard.",
+  "icon": {
+    "item": "railways:track_coupler"
+  },
+  "chapter": "trains",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/switches"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_station"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:track_coupler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

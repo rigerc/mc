@@ -1,0 +1,45 @@
+{
+  "title": "Spin to Separate",
+  "description": "The Centrifuge separates materials and makes advanced compounds. It's used in several processing chains and is a gateway to higher-tier components.",
+  "icon": {
+    "item": "oritech:centrifuge_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 7,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/assembler"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:centrifuge_block",
+      "required_amount": 1,
+      "name": "Craft a Centrifuge"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:fluxite",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:processing_unit",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:steel_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

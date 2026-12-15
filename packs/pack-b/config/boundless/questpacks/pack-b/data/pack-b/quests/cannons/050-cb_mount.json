@@ -1,0 +1,41 @@
+{
+  "id": "cb_mount",
+  "name": "Cannon Mount",
+  "icon": "createbigcannons:cannon_mount",
+  "description": "Line up a breech, chambers and barrels on a /wCannon Mount/x and assemble it. Rotation on the mount aims the cannon; redstone fires it.",
+  "category": "cannons",
+  "sub-category": "firing",
+  "dependencies": [
+    "cb_drill"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:cannon_mount",
+        "count": 1
+      },
+      {
+        "collect": "createbigcannons:cast_iron_sliding_breech",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:cannon_mount_extension",
+        "count": 1
+      },
+      {
+        "item": "createbigcannons:cast_iron_cannon_end",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 72
+}

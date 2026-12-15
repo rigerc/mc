@@ -1,0 +1,33 @@
+{
+  "title": "Nixie Tube",
+  "description": "§9Using Nixie Tubes§r\n• When powered by Redstone, Nixie Tubes will display the signal strength\n• Using written Clipboards, custom text can be displayed\n• Right-Click with Dye to change their display colour\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Electron Tube.§r",
+  "icon": {
+    "item": "create:nixie_tube"
+  },
+  "chapter": "create",
+  "sort_order": 830,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/display_link"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:nixie_tube"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

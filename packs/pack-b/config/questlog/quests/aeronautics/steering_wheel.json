@@ -1,0 +1,22 @@
+{
+  "title": "Steering Wheel",
+  "description": "Provides precise and adjustable rotational output",
+  "icon": {
+    "item": "simulated:steering_wheel"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 240,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:steering_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:spyglass"
+    }
+  ],
+  "status": "validated"
+}
