@@ -8,6 +8,7 @@
     discover.py items <quest_graph.json> <namespace> [--filter RE] [--all]
     discover.py docs <quest_graph.json> <namespace> [--grep RE] [--page NAME]
     discover.py ids <quest_graph.json> advancements|entities|effects|biomes|dimensions|loot_tables [--ns NS]
+    discover.py adv <quest_graph.json> [namespace] [--filter RE] [--all]
 
 Run `status` first: it reports the pack, the existing book and plan, whether
 the graph can be reused, and the scan command if it cannot. The other commands
@@ -29,6 +30,7 @@ sys.path.insert(0, str(HERE))
 import jei_source as jei  # noqa: E402
 import pack_graph as pg  # noqa: E402
 import packwiz_resolve as pwz  # noqa: E402
+import riven_resolve as rvn  # noqa: E402
 import boundless_book as bb  # noqa: E402
 import boundless_install as binst  # noqa: E402
 from validate import is_junk  # noqa: E402
@@ -38,6 +40,10 @@ from discover_common import (  # noqa: E402,F401  (shared with the other quest s
     load_graph,
     locate,
     graph_state,
+    locate_riven,
+    pack_line,
+    stage_section,
+    stage_outdated,
     mtime,
     cmd_mods,
     cmd_find,
@@ -48,20 +54,6 @@ from discover_common import (  # noqa: E402,F401  (shared with the other quest s
 
 
 # ---------------------------------------------------------------- status
-
-def stage_outdated(work, pack_root):
-    """Reason string when quests/.work/<id>/stage was staged from other metafiles."""
-    if not work or not pack_root:
-        return ""
-    manifest = Path(work) / "stage" / "packwiz_manifest.json"
-    try:
-        staged_sig = json.loads(manifest.read_text(encoding="utf-8")).get("signature")
-    except (OSError, ValueError):
-        return ""
-    if staged_sig and staged_sig != pwz.mods_signature(pack_root):
-        return "the stage predates the pack's current mods"
-    return ""
-
 
 def summarize_book(label, target, only_category):
     book = bb.load_book(target, include_disabled=True)
@@ -126,18 +118,24 @@ def summarize_book(label, target, only_category):
 
 
 def boundless_config(root):
-    common = root / "config" / "boundless-common.toml"
-    if not common.is_file():
+    # a Riven pack keeps its config in overrides/common (or overrides/client|server)
+    cands = [root / "config" / "boundless-common.toml"] + [
+        d / "config" / "boundless-common.toml" for d in rvn.game_dirs(root)]
+    common = next((c for c in cands if c.is_file()), None)
+    if common is None:
         return "no config/boundless-common.toml in the pack (defaults: built-in vanilla questpack ON)"
     text = common.read_text(encoding="utf-8", errors="replace")
     import re
     m = re.search(r"enableBuiltinQuestPack\s*=\s*(true|false)", text)
     on = not (m and m.group(1) == "false")
-    return "config/boundless-common.toml: built-in vanilla questpack %s" % ("ON" if on else "off")
+    where = "config/boundless-common.toml" if common == cands[0] else str(
+        common.relative_to(root).as_posix())
+    return "%s: built-in vanilla questpack %s" % (where, "ON" if on else "off")
 
 
 def cmd_status(args):
     root, pack_root, mods_dir, repo = locate(args.target)
+    riven_root = None if pack_root else locate_riven(root)
     pack_id = root.name
     work = repo / "quests" / ".work" / pack_id if repo else None
     if args.graph:
@@ -146,19 +144,16 @@ def cmd_status(args):
         graph_path = work / "boundless" / "quest_graph.json"
     elif pack_root:
         graph_path = pwz.default_stage_dir(pack_root) / "quest_graph.json"
+    elif riven_root:
+        graph_path = rvn.default_stage_dir(riven_root, "both") / "quest_graph.json"
     else:
         graph_path = pg._default_out(root)
     plan = Path(args.plan) if args.plan else (repo / "quests" / "boundless" / pack_id if repo else None)
 
-    if pack_root:
-        count = len(list(pwz._iter_metafiles(pack_root)))
-        print("pack: %s | packwiz | %d mod metafiles" % (root, count))
-    else:
-        count = len(list(mods_dir.glob("*.jar")))
-        print("pack: %s | instance | %d jars in %s" % (root, count, mods_dir))
+    print(pack_line(root, pack_root, riven_root, mods_dir))
 
     kube = [root / "kubejs", mods_dir.parent / "kubejs"]
-    if pack_root and work:
+    if (pack_root or riven_root) and work:
         kube.append(work / "stage" / "instance" / "kubejs")
     kube = list(dict.fromkeys(kube))
     export_dir = Path(args.jei_export) if args.jei_export else (work / "jei_export" if work else graph_path.parent / "jei_export")
@@ -166,11 +161,11 @@ def cmd_status(args):
     jei_state = jei.freshness(export_dir, staged_mods if staged_mods and staged_mods.is_dir() else mods_dir)
     # the staged jars only stand for the pack if the stage was built from the current
     # metafiles; otherwise FRESH/STALE compares the export with an outdated mod set
-    stage_note = stage_outdated(work, pack_root)
+    stage_note = stage_outdated(work, pack_root, riven_root)
     if stage_note and jei_state["state"] in ("FRESH", "STALE"):
         jei_state["state"] = "UNKNOWN"
         jei_state["reason"] = stage_note + "; rescan (pack_graph.py restages) or run export-recipes --check"
-    state, reasons, graph = graph_state(graph_path, pack_root, mods_dir, kube, export_dir)
+    state, reasons, graph = graph_state(graph_path, pack_root, mods_dir, kube, export_dir, riven_root)
     print("graph: %s | %s%s" % (state.upper(), graph_path,
                               " (%s)" % "; ".join(reasons) if reasons else ""))
     counts = jei_state.get("counts") or {}
@@ -200,10 +195,10 @@ def cmd_status(args):
             print("  boundless section: MISSING (graph built by another scanner) - rescan")
         else:
             print("  boundless mod: %s" % ((b.get("version") or "found") if b.get("jar")
-                                          else "NOT FOUND (packwiz modrinth add boundless-quests)"))
-        unresolved = (graph.get("packwiz") or {}).get("unresolved") or []
+                                          else "NOT FOUND (%s add boundless-quests)" % ("riven" if riven_root else "packwiz modrinth")))
+        unresolved = stage_section(graph).get("unresolved") or []
         if unresolved:
-            print("  PARTIAL: not downloaded: %s" % ", ".join(u["filename"] for u in unresolved[:8]))
+            print("  PARTIAL: not downloaded: %s" % ", ".join(u.get("filename") or u.get("id") or "?" for u in unresolved[:8]))
         if not (graph.get("inputs") or {}).get("vanilla_items"):
             print("  vanilla item IDs: cannot be fully verified (no vanilla lang file scanned)")
 
@@ -219,9 +214,9 @@ def cmd_status(args):
         print("kubejs: scripts are newer than the recipe dump, which may be out of date")
 
     print(boundless_config(root))
-    if pack_root:
-        info = binst.scan(pack_root)
-        mc = pwz.load_pack(pack_root).get("minecraft") or "1.21.1"
+    if pack_root or riven_root:
+        info = binst.scan(pack_root or riven_root)
+        mc = (pwz.load_pack(pack_root) if pack_root else rvn.load_pack(riven_root)).get("minecraft") or "1.21.1"
         for line in binst.install_advice(info, mc, online=not args.offline):
             print("BOUNDLESS: " + line)
         for label, meta in info["others"]:
@@ -236,7 +231,7 @@ def cmd_status(args):
 
     if state != "fresh":
         cmd = ["python3", str(HERE / "pack_graph.py"), str(root), "-o", str(graph_path)]
-        if pack_root and work:
+        if (pack_root or riven_root) and work:
             cmd += ["--stage", str(work / "stage")]
         used = (graph or {}).get("inputs", {}).get("dump_dir")
         found = used or (str(dumps[0].parent) if dumps else None)
@@ -245,7 +240,7 @@ def cmd_status(args):
         vanilla = (graph or {}).get("inputs", {}).get("vanilla_dir")
         if vanilla:
             cmd += ["--vanilla-dir", vanilla]
-        side = ((graph or {}).get("packwiz") or {}).get("side")
+        side = stage_section(graph).get("side")
         if side and side != "both":
             cmd += ["--side", side]
         if jei.read_meta(export_dir) is not None:
@@ -326,7 +321,101 @@ def cmd_ids(args):
     more(len(out), args.limit)
 
 
-GUIDE_DIRS = ("patchouli_books/", "modonomicon/", "/book/", "oracle_index/books/")
+def _adv_tiers(rec, graph):
+    """Tiers of the items an advancement's criteria name (item tags expanded)."""
+    tiers = graph.get("progression_tier") or graph.get("tiers") or {}
+    tags = graph.get("tags") or {}
+    out = []
+    for i in rec.get("items") or ():
+        ids = tags.get("item:" + i[1:], ()) if i.startswith("#") else (i,)
+        found = [tiers[x] for x in ids if x in tiers]
+        if found:
+            out.append(min(found))  # a tag is met by its easiest member
+    return out
+
+
+def _adv_line(aid, rec, graph):
+    bits = [rec.get("title") or aid.split(":", 1)[1]]
+    flags = [f for f in (rec.get("frame"), "hidden" if rec.get("hidden") else "",
+                         "no display" if rec.get("display") is False else "") if f]
+    if flags:
+        bits[0] += " [%s]" % ", ".join(flags)
+    bits.append(aid)
+    ts, via_icon = _adv_tiers(rec, graph), False
+    if not ts and rec.get("icon"):
+        # custom triggers (Create's *_builtin) name no items: the icon is the step's item
+        ts, via_icon = _adv_tiers({"items": [rec["icon"]]}, graph), True
+    if ts:
+        bits.append("tier %s%s" % (ts[0] if min(ts) == max(ts) else "%d-%d" % (min(ts), max(ts)),
+                                    " (icon %s)" % rec["icon"].split(":", 1)[1] if via_icon else ""))
+    if rec.get("triggers"):
+        bits.append(",".join(rec["triggers"]))
+    if rec.get("items"):
+        bits.append(" ".join(i.split(":", 1)[1] if i.startswith(aid.split(":", 1)[0] + ":") else i
+                             for i in rec["items"][:4]) + (" +%d" % (len(rec["items"]) - 4) if len(rec["items"]) > 4 else ""))
+    return " | ".join(bits)
+
+
+def cmd_adv(args):
+    """A mod's advancement tree: its intended order, with the tier of each step's items."""
+    graph = load_graph(args.graph)
+    tree = (graph.get("boundless") or {}).get("advancement_tree")
+    if tree is None:
+        print("graph has no boundless.advancement_tree - rescan with pack_graph.py")
+        return
+    if not args.namespace:
+        by_ns = Counter(a.split(":", 1)[0] for a, r in tree.items() if r.get("display") is not False)
+        print("%d displayed advancements in %d namespaces (pass a namespace for its tree):"
+              % (sum(by_ns.values()), len(by_ns)))
+        print(", ".join("%s %d" % kv for kv in by_ns.most_common()))
+        return
+    ns = args.namespace
+    mine = {a: r for a, r in tree.items() if a.split(":", 1)[0] == ns}
+    if not mine:
+        print("no advancements in namespace %s" % ns)
+        return
+    children = {}
+    for a, r in mine.items():
+        children.setdefault(r.get("parent"), []).append(a)
+    for kids in children.values():
+        kids.sort()
+    roots = sorted(a for a, r in mine.items() if r.get("parent") not in mine)
+    flt = re.compile(args.filter, re.I) if args.filter else None
+    lines, seen, shown = [], set(), {}
+
+    def has_shown(a):
+        """Shown unless display-less (and --all is off) with no shown descendant."""
+        if a not in shown:
+            shown[a] = False  # cycle guard (invalid data, but never loop)
+            shown[a] = (args.all or mine[a].get("display") is not False
+                        or any(has_shown(c) for c in children.get(a, ())))
+        return shown[a]
+
+    def walk(a, depth, chained=False):
+        if a in seen:
+            return
+        seen.add(a)
+        r = mine[a]
+        if has_shown(a) and (not flt or flt.search(a) or flt.search(r.get("title") or "")):
+            lines.append("  " * depth + ("> " if chained else "") + _adv_line(a, r, graph))
+        kids = [c for c in children.get(a, ()) if has_shown(c)]
+        for c in kids:
+            # an only child continues its parent's chain at the same indent
+            walk(c, depth if len(kids) == 1 else depth + 1, len(kids) == 1)
+
+    print("%d advancements in %s | title [frame] | id | item tier | triggers | items" % (len(mine), ns))
+    print("indent = child of the line above; '> ' = the only next step after the line above")
+    for root in roots:
+        parent = mine[root].get("parent")
+        if parent and has_shown(root):
+            pt = (tree.get(parent) or {}).get("title")
+            lines.append("(under %s%s)" % (parent, " %r" % pt if pt else ""))
+        walk(root, 0)
+    print("\n".join(lines[: args.limit]))
+    more(len(lines), args.limit)
+
+
+GUIDE_DIRS = ("patchouli_books/","modonomicon/", "/book/", "oracle_index/books/")
 GUIDE_EXT = (".json", ".md", ".mdx", ".txt")
 _OTHER_LOCALE = re.compile(r"/(?!en_us/)[a-z]{2,3}_[a-z]{2,3}/")
 
@@ -429,7 +518,7 @@ def _front_matter(text):
 def cmd_docs(args):
     """What a mod says about itself: Ponder scenes, tooltips, guidebook pages."""
     graph = load_graph(args.graph)
-    mods_dir = Path(args.mods) if args.mods else Path((graph.get("packwiz") or {}).get("instance", "")) / "mods"
+    mods_dir = Path(args.mods) if args.mods else Path(stage_section(graph).get("instance", "")) / "mods"
     if not mods_dir.is_dir():
         print("no mods dir (graph has no staged instance): pass --mods DIR")
         return
@@ -538,6 +627,14 @@ def main():
     p.add_argument("--recipes", action="store_true", help="advancements: include recipes/ unlock entries")
     p.add_argument("--limit", type=int, default=200)
     p.set_defaults(func=cmd_ids)
+
+    p = sub.add_parser("adv", help="a mod's advancement tree (intended order) with item tiers")
+    p.add_argument("graph")
+    p.add_argument("namespace", nargs="?", help="without it: displayed advancements per namespace")
+    p.add_argument("--filter", help="regex on the ID or title (tree indentation kept)")
+    p.add_argument("--all", action="store_true", help="include advancements without display (technical)")
+    p.add_argument("--limit", type=int, default=150)
+    p.set_defaults(func=cmd_adv)
 
     args = ap.parse_args()
     args.func(args)

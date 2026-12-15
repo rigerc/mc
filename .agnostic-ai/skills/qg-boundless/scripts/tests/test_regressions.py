@@ -29,8 +29,17 @@ class JeiGraphVanillaRegistries(unittest.TestCase):
             root = Path(d)
             (root / "mods").mkdir()
             vanilla = write_jar(root / "client.jar", {
-                "assets/minecraft/lang/en_us.json": {"entity.minecraft.zombie": "Zombie"},
+                "assets/minecraft/lang/en_us.json": {"entity.minecraft.zombie": "Zombie",
+                                                     "advancements.story.mine_stone.title": "Stone Age"},
                 "data/minecraft/advancement/story/root.json": {},
+                "data/minecraft/advancement/story/mine_stone.json": {
+                    "parent": "minecraft:story/root",
+                    "display": {"icon": {"id": "minecraft:wooden_pickaxe"},
+                                "title": {"translate": "advancements.story.mine_stone.title"},
+                                "description": {"translate": "missing.key", "fallback": "Mine Stone"}},
+                    "criteria": {"get_stone": {"trigger": "minecraft:inventory_changed", "conditions": {
+                        "items": [{"items": "#minecraft:stone_tool_materials"}]}}}},
+                "data/minecraft/advancement/recipes/misc/x.json": {"parent": "minecraft:recipes/root"},
                 "data/minecraft/dimension_type/overworld.json": {},
             })
             out = root / "work" / "g.json"
@@ -46,6 +55,32 @@ class JeiGraphVanillaRegistries(unittest.TestCase):
             self.assertTrue(b["vanilla_registries"], proc.stderr)
             self.assertIn("minecraft:story/root", b["registries"]["advancements"])
             self.assertIn("minecraft:zombie", b["registries"]["entities"])
+            tree = b["advancement_tree"]
+            self.assertNotIn("minecraft:recipes/misc/x", tree)
+            self.assertIn("minecraft:recipes/misc/x", b["registries"]["advancements"])
+            self.assertEqual(tree["minecraft:story/root"], {"display": False})
+            self.assertEqual(tree["minecraft:story/mine_stone"], {
+                "parent": "minecraft:story/root", "title": "Stone Age", "description": "Mine Stone",
+                "icon": "minecraft:wooden_pickaxe", "triggers": ["inventory_changed"],
+                "items": ["#minecraft:stone_tool_materials"]})
+
+
+class AdvancementRecord(unittest.TestCase):
+    """Older (1.20) shapes: icon.item, item lists, tag predicates, frames, hidden."""
+
+    def test_old_format_and_criteria_items(self):
+        import pack_graph as pg
+        rec = pg.advancement_record({
+            "parent": "m:root",
+            "display": {"icon": {"item": "m:gear"}, "title": "Gears", "frame": "goal", "hidden": True},
+            "criteria": {
+                "a": {"trigger": "minecraft:inventory_changed",
+                      "conditions": {"items": [{"items": ["m:gear", "m:cog"]}, {"tag": "c:ingots"}]}},
+                "b": {"trigger": "m:custom_builtin"}}})
+        self.assertEqual(rec, {"parent": "m:root", "title": "Gears", "icon": "m:gear", "frame": "goal",
+                               "hidden": True, "triggers": ["inventory_changed", "m:custom_builtin"],
+                               "items": ["#c:ingots", "m:cog", "m:gear"]})
+        self.assertIsNone(pg.advancement_record([]))
 
 
 class StyleCodes(unittest.TestCase):

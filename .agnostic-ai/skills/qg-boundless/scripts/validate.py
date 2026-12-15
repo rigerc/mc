@@ -826,30 +826,62 @@ def reward_audit(book, inv):
             note(where, "only %d item rewards - too few for a reliable interleave audit" % total)
 
 
-def check_packwiz(book, graph, target):
-    pw = graph.get("packwiz") if isinstance(graph, dict) else None
-    if not isinstance(pw, dict) or not pw:
+def _pack_section(graph):
+    """(section, backend) of the graph's `packwiz` or `riven` staging block."""
+    if not isinstance(graph, dict):
+        return None, ""
+    for backend in ("packwiz", "riven"):
+        if isinstance(graph.get(backend), dict) and graph[backend]:
+            return graph[backend], backend
+    return None, ""
+
+
+def _mod_info(m):
+    """The side/optional annotation of a graph mod, whichever backend wrote it."""
+    for key in ("packwiz", "riven"):
+        if isinstance(m.get(key), dict):
+            return m[key]
+    return None
+
+
+def _graph_stale(backend, section, target):
+    """True when the pack's mod set changed since the graph was built."""
+    if not section.get("signature"):
+        return False
+    if backend == "riven":
+        import riven_resolve as rvn
+        root = rvn.find_pack_root(target, search_up=6)
+        return bool(root) and rvn.mods_signature(root) != section["signature"]
+    import packwiz_resolve as pwz
+    root = pwz.find_pack_root(target)
+    return bool(root) and pwz.mods_signature(root) != section["signature"]
+
+
+def check_pack(book, graph, target):
+    """Pack-aware checks (packwiz or Riven): partial graph, stale graph, mod side/optional
+    for the items quests use, and the Boundless install."""
+    pw, backend = _pack_section(graph)
+    if not pw:
         return
     unresolved = pw.get("unresolved") or []
     if unresolved:
-        warn("(packwiz)", "graph is partial: %d mod(s) could not be downloaded (%s) - ID checks for "
-             "their namespaces may false-positive" % (len(unresolved), ", ".join(u["filename"] for u in unresolved)))
+        warn("(pack)", "graph is partial: %d mod(s) could not be downloaded (%s) - ID checks for "
+             "their namespaces may false-positive"
+             % (len(unresolved), ", ".join(str(u.get("filename") or u.get("id")) for u in unresolved)))
     try:
-        import packwiz_resolve as pwz
-        root = pwz.find_pack_root(target)
-        if root and pw.get("signature") and pwz.mods_signature(root) != pw["signature"]:
-            warn("(packwiz)", "the pack's mods changed since the graph was built (staged %s) - rerun pack_graph.py"
+        if _graph_stale(backend, pw, target):
+            warn("(pack)", "the pack's mods changed since the graph was built (staged %s) - rerun pack_graph.py"
                  % pw.get("staged_at", "?"))
     except Exception as e:
-        warn("(packwiz)", "staleness check skipped: %s" % e)
+        warn("(pack)", "staleness check skipped: %s" % e)
     ns_info = {}
     for m in graph.get("mods") or []:
-        if isinstance(m, dict) and isinstance(m.get("packwiz"), dict) and m.get("id"):
+        if isinstance(m, dict) and _mod_info(m) and m.get("id"):
             # a jar that bundles vanilla-namespaced metadata (e.g. Controlify) must not
             # claim the game's own namespaces
             if str(m["id"]).lower() in ("minecraft", "neoforge", "c"):
                 continue
-            ns_info[str(m["id"]).lower()] = (m.get("name") or m["id"], m["packwiz"])
+            ns_info[str(m["id"]).lower()] = (m.get("name") or m["id"], _mod_info(m))
     for rec in book.quest_list():
         ids = [bb.item_base(i)[0] for i in bb.target_items(rec)] + [bb.item_base(i)[0] for i, _ in bb.reward_items(rec)]
         for ns in sorted({i.split(":", 1)[0] for i in ids if ":" in i}):
@@ -868,25 +900,36 @@ def check_packwiz(book, graph, target):
     b = graph.get("boundless") or {}
     try:
         import boundless_install as binst
-        info = binst.scan(pwz.find_pack_root(target))
+        root = None
+        if backend == "riven":
+            import riven_resolve as rvn
+            root = rvn.find_pack_root(target, search_up=6)
+        else:
+            import packwiz_resolve as pwz
+            root = pwz.find_pack_root(target)
+        info = binst.scan(root)
         if info["boundless"] and info["loader"] in ("fabric", "forge"):
-            err("(packwiz)", "Boundless is the %s build (%s) - add the NeoForge one: %s"
-                % (info["loader"], info["boundless"].get("filename"), binst.add_command()))
+            err("(pack)", "Boundless is the %s build (%s) - add the NeoForge one: %s"
+                % (info["loader"], info["boundless"].get("filename"), binst.add_command("<neoforge version id>", backend)))
         for label, meta in info["others"]:
-            warn("(packwiz)", "%s is installed alongside Boundless (%s) - two quest books in one pack"
+            warn("(pack)", "%s is installed alongside Boundless (%s) - two quest books in one pack"
                  % (label, meta))
     except Exception as e:
-        warn("(packwiz)", "install check skipped: %s" % e)
+        warn("(pack)", "install check skipped: %s" % e)
     jar = b.get("jar") or ""
     if jar and binst_loader(jar) in ("fabric", "forge"):
-        err("(packwiz)", "the scanned Boundless jar %s is not a NeoForge build" % jar)
+        err("(pack)", "the scanned Boundless jar %s is not a NeoForge build" % jar)
     for m in graph.get("mods") or []:
         if isinstance(m, dict) and m.get("id") == "boundless":
-            side = (m.get("packwiz") or {}).get("side")
+            info = _mod_info(m) or {}
+            side = info.get("side")
             if side and side != "both":
-                err("(packwiz)", "Boundless is side=%s - it must be installed on client and server" % side)
-            if (m.get("packwiz") or {}).get("optional"):
-                err("(packwiz)", "Boundless is an optional mod - questpacks vanish for players who disable it")
+                err("(pack)", "Boundless is side=%s - it must be installed on client and server" % side)
+            if info.get("optional"):
+                err("(pack)", "Boundless is an optional mod - questpacks vanish for players who disable it")
+
+
+check_packwiz = check_pack  # old name, kept for callers
 
 
 def binst_loader(filename):
@@ -1046,7 +1089,7 @@ def game_dir_of(target, kind):
     p = Path(target).resolve()
     if kind != "instance":
         return None
-    for cand in (p, p / "minecraft", p / ".minecraft"):
+    for cand in [p, p / "minecraft", p / ".minecraft"] + bb.rvn.game_dirs(p):
         if bb.questpacks_root(cand).is_dir():
             return cand
     if p.name == "questpacks":
@@ -1111,7 +1154,7 @@ def main():
         else:
             print("boundless mod: %s (v%s)" % (b["jar"], b.get("version") or "?"))
         reward_audit(book, inv)
-        check_packwiz(book, graph, args.target)
+        check_pack(book, graph, args.target)
     check_game_dir(game_dir)
     check_book(book, inv, game_dir)
 

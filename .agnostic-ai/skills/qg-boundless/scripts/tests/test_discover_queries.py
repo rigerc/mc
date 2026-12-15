@@ -16,7 +16,14 @@ GRAPH = {
     "jar_only_items": ["m:new_widget"],
     "boundless": {"registries": {
         "advancements": ["m:root", "m:recipes/misc/gear", "other:root"],
-        "entities": ["m:robot", "minecraft:zombie"]}},
+        "entities": ["m:robot", "minecraft:zombie"]},
+        "advancement_tree": {
+            "m:root": {"title": "Welcome", "parent": "minecraft:story/root", "icon": "m:gear"},
+            "m:gear": {"parent": "m:root", "title": "Gears", "items": ["m:gear"], "triggers": ["inventory_changed"]},
+            "m:next": {"parent": "m:gear", "title": "Next", "triggers": ["m:next_builtin"]},
+            "m:side": {"parent": "m:gear", "title": "Side", "frame": "goal"},
+            "m:tech": {"parent": "m:root", "display": False},
+            "minecraft:story/root": {"title": "Minecraft"}}},
 }
 
 
@@ -45,6 +52,21 @@ class Queries(unittest.TestCase):
         self.assertNotIn("recipes/", out)
         self.assertIn("m:recipes/misc/gear", run("ids", "advancements", "--ns", "m", "--recipes"))
         self.assertIn("minecraft 1", run("ids", "entities"))
+
+    def test_adv_tree(self):
+        self.assertIn("m 4", run("adv"))  # display-less m:tech not counted
+        lines = run("adv", "m").splitlines()
+        body = lines[lines.index(next(l for l in lines if l.startswith("(under"))):]
+        self.assertEqual(body[0], "(under minecraft:story/root 'Minecraft')")
+        self.assertTrue(body[1].startswith("Welcome | m:root | tier 2 (icon gear)"), body)
+        self.assertTrue(body[2].startswith("> Gears | m:gear | tier 2 | inventory_changed"), body)
+        self.assertEqual(body[3], "  Next | m:next | m:next_builtin")
+        self.assertEqual(body[4], "  Side [goal] | m:side")
+        self.assertNotIn("m:tech", "\n".join(body))
+        self.assertIn("m:tech", run("adv", "m", "--all"))
+        filtered = run("adv", "m", "--filter", "side")
+        self.assertIn("Side", filtered)
+        self.assertNotIn("Gears", filtered)
 
 
 if __name__ == "__main__":

@@ -570,11 +570,20 @@ def find_questlog_dir(target):
     plan dir laid out the same way (quests/questlog/<pack>/).
     """
     p = Path(target)
+    # a Riven pack keeps the live book under overrides/{common,client,server}/config
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import riven_resolve as rvn
+
+        riven_cfgs = [d / "config" for d in rvn.game_dirs(p)]
+    except Exception:  # pragma: no cover
+        riven_cfgs = []
     for cand in (
         p,
         p / "config",
         p / "minecraft" / "config",
         p / ".minecraft" / "config",
+        *riven_cfgs,
     ):
         if (cand / "questlog").is_dir():
             return cand / "questlog"
@@ -910,44 +919,57 @@ def check_reward(qid, r, label, schema=None):
         err(qid, "reward %s (choice) has no choices" % label)
 
 
-def check_packwiz(quests, graph, target):
-    """Packwiz-aware checks; only runs when the graph carries a `packwiz` section."""
-    pw = graph.get("packwiz") if isinstance(graph, dict) else None
-    if not isinstance(pw, dict) or not pw:
+def check_pack(quests, graph, target):
+    """Pack-aware checks for a packwiz or Riven pack; only runs when the graph carries a
+    `packwiz` or `riven` section."""
+    pw, backend = None, ""
+    if isinstance(graph, dict):
+        for name in ("packwiz", "riven"):
+            if isinstance(graph.get(name), dict) and graph[name]:
+                pw, backend = graph[name], name
+                break
+    if not pw:
         return
     unresolved = pw.get("unresolved") or []
     if unresolved:
         warn(
-            "(packwiz)",
+            "(pack)",
             "graph is partial: %d mod(s) could not be downloaded (%s) - item "
             "existence/tier checks for their namespaces may false-positive"
-            % (len(unresolved), ", ".join(u["filename"] for u in unresolved)),
+            % (len(unresolved), ", ".join(str(u.get("filename") or u.get("id")) for u in unresolved)),
         )
     # staleness: has the pack's mod set changed since the graph was built?
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
-        import packwiz_resolve as pwz
+        if backend == "riven":
+            import riven_resolve as rvn
 
-        root = pwz.find_pack_root(target)
-        if root and pw.get("signature") and pwz.mods_signature(root) != pw["signature"]:
+            root = rvn.find_pack_root(target, search_up=6)
+            current = rvn.mods_signature(root) if root else None
+        else:
+            import packwiz_resolve as pwz
+
+            root = pwz.find_pack_root(target)
+            current = pwz.mods_signature(root) if root else None
+        if root and pw.get("signature") and current != pw["signature"]:
             warn(
-                "(packwiz)",
+                "(pack)",
                 "the pack's mods changed since the graph was built "
                 "(staged %s) - rerun pack_graph.py" % pw.get("staged_at", "?"),
             )
         mc = (pw.get("pack") or {}).get("minecraft")
         ql_mc = ((graph.get("questlog_schema") or {}).get("minecraft_version") or "")
         if mc and ql_mc and mc != ql_mc:
-            warn("(packwiz)", "pack targets Minecraft %s but the Questlog schema reports %s" % (mc, ql_mc))
+            warn("(pack)", "pack targets Minecraft %s but the Questlog schema reports %s" % (mc, ql_mc))
     except Exception as e:  # never let a stale-check problem block validation
-        warn("(packwiz)", "staleness check skipped: %s" % e)
+        warn("(pack)", "staleness check skipped: %s" % e)
 
     # namespace -> (side, optional) via the annotated mod entries
     ns_info = {}
     for m in _as_list(graph.get("mods")):
         if not isinstance(m, dict):
             continue
-        info = m.get("packwiz")
+        info = m.get("packwiz") if isinstance(m.get("packwiz"), dict) else m.get("riven")
         # older graphs recorded jars whose mods.toml lists dependencies first
         # (Controlify) as mod id 'minecraft': never let a mod claim the game's namespaces
         if isinstance(info, dict) and m.get("id") and str(m["id"]).lower() not in ("minecraft", "neoforge", "c"):
@@ -970,6 +992,9 @@ def check_packwiz(quests, graph, target):
                 warn(qid, "uses items from client-only mod %s (%s) - not present on a dedicated server" % (name, ns))
             elif info.get("side") == "server":
                 warn(qid, "uses items from server-only mod %s (%s) - not present on clients" % (name, ns))
+
+
+check_packwiz = check_pack  # old name, kept for callers
 
 
 def default_chapter_id(chapters):
@@ -1445,7 +1470,7 @@ def main():
             )
     if graph is not None:
         reward_audit(quests, graph, default_chapter=default_chapter_id(chapters))
-        check_packwiz(quests, graph, args.target)
+        check_pack(quests, graph, args.target)
 
     check_structure(quests, chapters, schema)
 

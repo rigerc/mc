@@ -25,6 +25,7 @@ sys.path.insert(0, str(HERE))
 import jei_source as jei  # noqa: E402
 import pack_graph as pg  # noqa: E402
 import packwiz_resolve as pwz  # noqa: E402
+import riven_resolve as rvn  # noqa: E402
 from validate import (  # noqa: E402
     chapter_id, find_questlog_dir, is_junk, load_book, norm_type,
 )
@@ -34,6 +35,10 @@ from discover_common import (  # noqa: E402,F401  (shared with the other quest s
     load_graph,
     locate,
     graph_state,
+    locate_riven,
+    pack_line,
+    stage_section,
+    stage_outdated,
     mtime,
     cmd_mods,
     cmd_find,
@@ -96,6 +101,7 @@ def summarize_book(label, qdir, only_chapter):
 
 def cmd_status(args):
     root, pack_root, mods_dir, repo = locate(args.target)
+    riven_root = None if pack_root else locate_riven(root)
     pack_id = root.name
     work = repo / "quests" / ".work" / pack_id if repo else None
     if args.graph:
@@ -104,25 +110,22 @@ def cmd_status(args):
         graph_path = work / "quest_graph.json"
     elif pack_root:
         graph_path = pwz.default_stage_dir(pack_root) / "quest_graph.json"
+    elif riven_root:
+        graph_path = rvn.default_stage_dir(riven_root, "both") / "quest_graph.json"
     else:
         graph_path = pg._default_out(root)
     plan = Path(args.plan) if args.plan else (repo / "quests" / "questlog" / pack_id if repo else None)
 
-    if pack_root:
-        count = len(list(pwz._iter_metafiles(pack_root)))
-        print("pack: %s | packwiz | %d mod metafiles" % (root, count))
-    else:
-        count = len(list(mods_dir.glob("*.jar")))
-        print("pack: %s | instance | %d jars in %s" % (root, count, mods_dir))
+    print(pack_line(root, pack_root, riven_root, mods_dir))
 
     kube = [root / "kubejs", mods_dir.parent / "kubejs"]
-    if pack_root and work:
+    if (pack_root or riven_root) and work:
         kube.append(work / "stage" / "instance" / "kubejs")
     kube = list(dict.fromkeys(kube))
     export_dir = Path(args.jei_export) if args.jei_export else (work / "jei_export" if work else graph_path.parent / "jei_export")
     staged_mods = work / "stage" / "instance" / "mods" if work else None
     jei_state = jei.freshness(export_dir, staged_mods if staged_mods and staged_mods.is_dir() else mods_dir)
-    state, reasons, graph = graph_state(graph_path, pack_root, mods_dir, kube, export_dir)
+    state, reasons, graph = graph_state(graph_path, pack_root, mods_dir, kube, export_dir, riven_root)
     print("graph: %s | %s%s" % (state.upper(), graph_path,
                               " (%s)" % "; ".join(reasons) if reasons else ""))
     counts = jei_state.get("counts") or {}
@@ -144,9 +147,9 @@ def cmd_status(args):
         print("  graph source: %s%s" % (src, note))
         schema = graph.get("questlog_schema") or {}
         print("  questlog mod: %s" % (schema.get("version") or "found" if schema.get("jar") else "NOT FOUND"))
-        unresolved = (graph.get("packwiz") or {}).get("unresolved") or []
+        unresolved = stage_section(graph).get("unresolved") or []
         if unresolved:
-            print("  PARTIAL: not downloaded: %s" % ", ".join(u["filename"] for u in unresolved[:8]))
+            print("  PARTIAL: not downloaded: %s" % ", ".join(u.get("filename") or u.get("id") or "?" for u in unresolved[:8]))
         if not (graph.get("inputs") or {}).get("vanilla_items"):
             print("  vanilla item IDs: cannot be fully verified (no vanilla lang file scanned)")
 
@@ -170,7 +173,7 @@ def cmd_status(args):
 
     if state != "fresh":
         cmd = ["python3", str(HERE / "pack_graph.py"), str(root), "-o", str(graph_path)]
-        if pack_root and work:
+        if (pack_root or riven_root) and work:
             cmd += ["--stage", str(work / "stage")]
         used = (graph or {}).get("inputs", {}).get("dump_dir")
         found = used or (str(dumps[0].parent) if dumps else None)
@@ -179,7 +182,7 @@ def cmd_status(args):
         vanilla = (graph or {}).get("inputs", {}).get("vanilla_dir")
         if vanilla:
             cmd += ["--vanilla-dir", vanilla]
-        side = ((graph or {}).get("packwiz") or {}).get("side")
+        side = stage_section(graph).get("side")
         if side and side != "both":
             cmd += ["--side", side]
         if reasons == ["staged jars changed"]:

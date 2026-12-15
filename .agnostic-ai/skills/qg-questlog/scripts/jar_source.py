@@ -974,8 +974,22 @@ PRISM_LIBRARIES = Path.home() / ".local/share/PrismLauncher/libraries"
 
 
 def _pack_versions(pack_root) -> dict:
+    """{"minecraft": ..., "neoforge": ...} pinned by the pack: pack.toml [versions]
+    (packwiz) or riven.json minecraft + loader.version (Riven, loader.type neoforge)."""
     out = {}
     if not pack_root:
+        return out
+    riven_json = Path(pack_root) / "riven.json"
+    if riven_json.is_file():
+        try:
+            data = json.loads(riven_json.read_text("utf-8"))
+        except (OSError, ValueError):
+            data = {}
+        loader = data.get("loader") if isinstance(data, dict) else None
+        if isinstance(data, dict) and data.get("minecraft"):
+            out["minecraft"] = str(data["minecraft"])
+        if isinstance(loader, dict) and str(loader.get("type") or "").lower() == "neoforge" and loader.get("version"):
+            out["neoforge"] = str(loader["version"])
         return out
     toml = Path(pack_root) / "pack.toml"
     if not toml.is_file():
@@ -1006,7 +1020,7 @@ def find_base_jars(pack_root=None, vanilla_jar=None, neoforge_jar=None) -> dict:
             found[name] = None
             notes.append(
                 "no %s jar (%s): that base layer is skipped"
-                % (name, "not found at %s" % path if path else "pass --%s-jar or a pack.toml with [versions]" % name)
+                % (name, "not found at %s" % path if path else "pass --%s-jar or a pack.toml [versions] / riven.json with the version" % name)
             )
     found["notes"] = notes
     return found

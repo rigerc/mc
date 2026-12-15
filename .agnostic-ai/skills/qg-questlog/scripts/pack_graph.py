@@ -64,6 +64,7 @@ from pack_graph_common import (  # noqa: E402,F401  (shared with the other quest
     classify_mod_context_scope,
     render_mod_context,
     annotate_packwiz,
+    annotate_riven,
     _default_context_out,
     _default_out,
 )
@@ -355,13 +356,8 @@ def main():
         annotate_packwiz(data, packwiz_manifest)
         unresolved_names = " ".join(u["filename"].lower() for u in (packwiz_manifest.get("unresolved") or []))
     elif riven_manifest:
-        data["riven"] = {
-            "pack": riven_manifest.get("pack"),
-            "stage": riven_manifest.get("stage"),
-            "instance": riven_manifest.get("instance"),
-            "side": riven_manifest.get("side"),
-            "unresolved": riven_manifest.get("unresolved") or [],
-        }
+        data["riven"] = rvn.graph_section(riven_manifest)
+        annotate_riven(data, riven_manifest)
         unresolved_names = " ".join(str(u.get("filename") or u.get("id") or "").lower() for u in (riven_manifest.get("unresolved") or []))
     if not qs.get("jar"):
         print(
@@ -433,10 +429,10 @@ def main():
             print("  unclassified categories (default production): %s"
                   % ", ".join(c["unclassified_categories"]))
     if c["unresolved_tags"] and data["source"] != "jei":
-        print(
-            "  unresolved tags: %d (the vanilla client jar was not found: pass --vanilla-jar to resolve #minecraft: tags)"
-            % len(c["unresolved_tags"])
-        )
+        hint = ""
+        if not base_jars.get("vanilla"):
+            hint = " (the vanilla client jar was not found: pass --vanilla-jar to resolve #minecraft: tags)"
+        print("  unresolved tags: %d%s" % (len(c["unresolved_tags"]), hint))
 
 
 if __name__ == "__main__":

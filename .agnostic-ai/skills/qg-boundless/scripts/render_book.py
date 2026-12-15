@@ -17,7 +17,7 @@ dependency edges. A plan dir's optional `"status"` key (planned -> written ->
 validated -> tested) shows as a badge on every quest and category.
 
 Default output: a plan dir under quests/boundless/<pack>/ writes
-quests/.work/<pack>/boundless/plan_preview.html, a packwiz pack folder
+quests/.work/<pack>/boundless/plan_preview.html, a packwiz or Riven pack folder
 writes quests/.work/<pack>/boundless/book_preview.html (never inside the
 committed plan or the pack); anything else writes book_preview.html next to
 the target.
@@ -385,7 +385,7 @@ def default_output(target):
         if parts[i] == "quests" and parts[i + 1] == "boundless":
             return Path(*parts[:i]) / "quests" / ".work" / parts[i + 2] / "boundless" / "plan_preview.html"
     for i in range(len(parts) - 1):
-        if parts[i] == "packs" and (Path(*parts[: i + 2]) / "pack.toml").is_file():
+        if parts[i] == "packs" and any((Path(*parts[: i + 2]) / m).is_file() for m in ("pack.toml", "riven.json")):
             return Path(*parts[:i]) / "quests" / ".work" / parts[i + 1] / "boundless" / "book_preview.html"
     return (p if p.is_dir() else p.parent) / "book_preview.html"
 
