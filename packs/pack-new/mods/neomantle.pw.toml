@@ -1,0 +1,13 @@
+name = "Neo Mantle"
+filename = "NeoMantle-1.21.1-1.21.0-v30.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8fc69c8bf3c1284fde6fd5f7c346d4b3ecf5715a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10298224
+project-id = 1809664

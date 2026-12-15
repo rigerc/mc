@@ -4,21 +4,20 @@ This file provides instructions and context for AI coding agents working on this
 
 ## Project Overview
 
-This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packwiz](https://packwiz.infra.link/). It is based on the `1.21.1-NeoForge` branch of [Furglitch/mc-modpack-template](https://github.com/Furglitch/mc-modpack-template).
+This repo is for developing **NeoForge 1.21.1 Minecraft modpacks**. Each pack uses one backend: [packwiz](https://packwiz.infra.link/) (`pack.toml`) or [Riven](https://github.com/BX-Team/Riven) (`riven.json`) — never both manifests in one pack. It is based on the `1.21.1-NeoForge` branch of [Furglitch/mc-modpack-template](https://github.com/Furglitch/mc-modpack-template).
 
-- `packs/<id>/` — every modpack, each its own packwiz root: `pack.toml`, `index.toml`, `.pw.toml` mod metadata, configs. Run packwiz commands from inside the pack folder. Today there is `packs/pack-b/`. Create one with `tools/local/mcdev.sh new-pack <id>`, list with `mcdev packs`. Work on one pack at a time ("the pack" below); with several packs, pass `--pack <id>` to `mcdev`. CI builds, refreshes and updates every pack (`.github/scripts/list-packs.sh` finds them).
+- `packs/<id>/` — every modpack, one backend per folder. packwiz: `pack.toml`, `index.toml`, `.pw.toml` metadata + pack-root configs. Riven: `riven.json` + `overrides/{common,client,server}/` + `local/`. Run the pack's native tool from inside the pack folder. Create one with `tools/local/mcdev.sh new-pack <id> --format packwiz|riven` (ask which backend when it is not specified; no silent default), list with `mcdev packs`. Work on one pack at a time ("the pack" below); with several packs, pass `--pack <id>` to `mcdev`. CI discovers packs via `.github/scripts/list-packs.sh` (packwiz workflows filter to packwiz packs).
 - `server/` — dedicated server startup scripts and Java args, bundled into the server zip by CI. Never add `libraries/`, `world/`, `logs/`, `eula.txt` or ops/whitelist/ban files.
 - `quests/` — quest plans (`questlog/<pack>/`, `boundless/<pack>/`, committed), backups, and the gitignored scratch `.work/<pack>/`.
 - `tools/local/` — this repo's mcdev wrapper and state (`.cache/`, `manual/` jars, personal `local.env`, `defaults/` option overrides); `tools/tests/` — repo-level tests on real pack data; `tools/skills/sync_shared.py` — keeps the two quest skills' shared files identical; `tools/reports/` — builds the pack-report site (below).
-- `.github/` — workflows that build the pack (CurseForge/Modrinth), refresh packwiz, and update mods and the loader.
+- `.github/` — workflows that build/refresh/update packs (currently packwiz-filtered; Riven-aware branching is incremental).
 
-### Packwiz rules
+### Pack rules (by backend)
 
-- Target versions: Minecraft `1.21.1`, NeoForge (version pinned in the pack's `pack.toml`).
-- Prefer packwiz commands (`packwiz modrinth add`, `packwiz curseforge add`, `packwiz update`, `packwiz remove`) over hand-editing `.pw.toml` or `index.toml`. Never invent mod IDs, file IDs, URLs or hashes.
-- After any manual change inside a pack folder, run `packwiz refresh` (CI also does this on push to `packs/`).
+- Target versions: Minecraft `1.21.1`, NeoForge (version pinned in the pack manifest).
+- **packwiz packs**: prefer packwiz commands (`packwiz modrinth add`, `packwiz curseforge add`, `packwiz update`, `packwiz remove`) over hand-editing `.pw.toml` or `index.toml`. Never invent mod IDs, file IDs, URLs or hashes. After manual changes run `packwiz refresh`. Use the `packwiz` skill.
+- **Riven packs**: author with native Riven commands (`riven init/add/remove/update/pin/bump`, `riven check`). Never hand-edit `riven.json`. `riven import packwiz` is scratch audit only, not the authoring path. Use the `riven` skill.
 - Only add mods that support NeoForge 1.21.1. Set correct `side` (client/server/both) and mark optional mods deliberately.
-- Use the `packwiz` skill for pack work.
 
 ### Questlog quests
 
@@ -30,7 +29,7 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
   - `quests/questlog/<pack>/` — **committed**. The approved plan, stored as real Questlog JSON: `chapters/<chapter>.json` plus `quests/<chapter>/<quest>.json` (same schema as the live book; file paths are the IDs, exactly as under `config/questlog/`). Add an extra `"status"` key on each chapter and quest (`planned` → `written` → `validated` → `tested`) for plan progress; the game ignores it, `render_book.py` shows it, `validate.py` only warns on unknown values. This is the source of truth for bulk writes and for resuming work in a later session; promote approved work by copying the files into `<pack>/config/questlog/` unchanged (no schema translation). Update `status` as you go.
   - `quests/.work/<pack>/` — **gitignored**, regenerable. Quest graph and mod-context sidecar (`quest_graph.json`, `.mods.md`), HTML previews, validator reports, and the staged instance (`stage/`). Pass these paths explicitly (`pack_graph.py <pack dir> -o quests/.work/<pack>/quest_graph.json --stage quests/.work/<pack>/stage`); never rely on the script defaults.
   - Do not use `/tmp` or the home cache for quest-skill output.
-- After writing quests, tell the user to run `packwiz refresh` from the pack folder; do not hand-edit `index.toml`.
+- After writing quests, for a **packwiz** pack tell the user to run `packwiz refresh` from the pack folder (do not hand-edit `index.toml`). For a **Riven** pack no refresh is needed; do not hand-edit `riven.json`.
 - Use the `qg-questlog` skill for Questlog quest work.
 
 ### Boundless quests
@@ -39,18 +38,18 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 - Live book: `<pack>/config/boundless/questpacks/<pack>/` (a questpack: `boundless/pack.json` + `data/<ns>/quests/{categories,sub-category,<category>}/...`). Quest IDs are the `"id"` fields and are global; do not rename existing ones. Number file names, because list order is the file path.
 - Plans: `quests/boundless/<pack>/` — **committed**, itself a questpack root with an extra `"status"` key per file (`planned` → `written` → `validated` → `tested`). Promote with `cp -rf quests/boundless/<pack>/. <pack>/config/boundless/questpacks/<pack>/`.
 - Scratch: `quests/.work/<pack>/boundless/` (graph, previews, reports); the staged instance `quests/.work/<pack>/stage/` is shared with qg-questlog. Never ship the runtime folders `config/boundless/{backups,quest_state,pins,exports}`.
-- After writing quests, tell the user to run `packwiz refresh` from the pack folder.
+- After writing quests, for a **packwiz** pack tell the user to run `packwiz refresh` from the pack folder. For a **Riven** pack no refresh is needed.
 
 ### Local testing and launching (mcdev)
 
-- Launch the pack only with `tools/local/mcdev.sh up` (refresh, local packwiz server, sync a dedicated `<pack>-dev` Prism instance, launch; add `--pack <id>` for a pack under `packs/`). Never hand-build instances or import exported zips to test. Other commands: `sync`, `check`, `update-test`, `logs`, `status`, `reset`, `report`, `clean-work`, `export-recipes`, `packs`, `new-pack`.
+- Launch the pack only with `tools/local/mcdev.sh up` (sync a dedicated Prism dev instance and launch; add `--pack <id>` for a pack under `packs/`). Never hand-build instances or import exported zips to test. Other commands: `sync`, `test` (Riven native), `check`, `update-test`, `logs`, `status`, `reset`, `report`, `clean-work`, `export-recipes`, `packs`, `new-pack`.
 - `tools/local/mcdev.sh` is a wrapper: the script lives in the `mcdev` skill (`.agnostic-ai/skills/mcdev/scripts/mcdev.sh`), and the wrapper points its state at `tools/local/` (`MCDEV_HOME`). Personal settings (Prism account, paths, memory) go in `tools/local/local.env` (gitignored; template in the skill's `assets/local.env.example`), never in a committed file.
 - `up` opens the user's real game with their account: run it only when asked. `reset` deletes saves: ask first.
-- **Bridge mod.** Every launched packwiz modpack gets the `mc-mcp` mod (watdafawx/mc-mcp, NeoForge only) plus spark, installed by `mcdev` into the dev instance only, never into a pack folder. It serves the `minecraft` MCP server (registered in `.agnostic-ai/mcps/minecraft.yaml`, `127.0.0.1:47860`) while the game runs. `mcdev` always sets `actions = true` in the dev instance, so the action tools (menus, movement, teleport, `config_set`) are available for testing; `actionsCommands` (`run_command`) stays off unless the user asks. Do not use the `ghost_*` tools.
+- **Bridge mod.** Every launched modpack gets the `mc-mcp` mod (watdafawx/mc-mcp, NeoForge only) plus spark, installed by `mcdev` into the dev instance only, never into a pack folder. It serves the `minecraft` MCP server (registered in `.agnostic-ai/mcps/minecraft.yaml`, `127.0.0.1:47860`) while the game runs. `mcdev` always sets `actions = true` in the dev instance; `actionsCommands` (`run_command`) stays off unless the user asks. Do not use the `ghost_*` tools.
 - Dev-only game options (GUI scale 2, 70 FPS cap, no pause on focus loss) come from the mcdev skill's `assets/defaults/options.txt`, overridable in `tools/local/defaults/` (`options.txt`, `<pack>/options.txt`, personal `local.txt`), and are applied to the dev instance on every `up`/`sync`; never put them in a pack.
-- Riven (`riven` CLI, `riven` skill) is used only to install and launch next to Prism, never as the source of truth: packwiz in `packs/<id>/` stays authoritative. Use `tools/local/mcdev.sh --via riven up|sync` (own Prism instance `<pack>-riven`), `mcdev riven-check` and `mcdev riven-install --dir <dir>`; never commit a `riven.json`. Never run `riven deploy`, `riven publish` or `riven gc`, and never `riven install` into the `<pack>-dev` instance that packwiz-installer manages.
+- **Riven.** A Riven pack is authored natively (`riven init/add/remove/update/bump`; never hand-edit `riven.json`). `mcdev up/sync` for a Riven pack exports+installs into `<id>-riven` (bridge works). `mcdev test [--pull] [--new]` wraps native `riven test` (Riven launcher `_dev-<id>`, Riven account/settings, no bridge; requires a Riven build that has `test`). For a packwiz pack, `--via riven` imports into a scratch Riven project and installs into `<id>-riven` (packwiz stays source of truth); `mcdev riven-check` / `riven-install --dir <dir>` work for both. Never run `riven deploy`/`publish`/`gc`, and never mix installers in one folder.
 - Use the `mcdev` skill for launch, test and MCP details.
-- **Pack-report site.** HTML is generated locally only, never in CI. `tools/reports/publish.sh [<pack id> ...]` builds each pack's report (its own packwiz-installer cache; mods whose authors block third-party downloads are skipped) into a `gh-pages` worktree at `tools/local/.cache/gh-pages`, rewrites the index and commits there. `--push` pushes `gh-pages`: only when the user asks. Pages serves that branch.
+- **Pack-report site.** HTML is generated locally only, never in CI. `tools/reports/publish.sh [<pack id> ...]` builds each pack's report (its own installer cache; mods whose authors block third-party downloads are skipped) into a `gh-pages` worktree at `tools/local/.cache/gh-pages`, rewrites the index and commits there. `--push` pushes `gh-pages`: only when the user asks. Pages serves that branch.
 
 ### Modpack workflows
 

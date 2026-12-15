@@ -1,0 +1,19 @@
+{
+  "players": {
+    "ef893d20-83a7-47cf-add9-26c4f01aef37": {
+      "lastSkinId": "sha256-a10c764ebb2010ef1568569dc67f8d98ef07e7091ef420dd65475ca837423f01",
+      "lastModelType": "auto",
+      "favorites": {}
+    },
+    "5d13da27-4921-400e-afae-8f9dea768e4a": {
+      "lastSkinId": "sha256-4ff8176ebe2cdf92acd2f4ca24cf638d0a235ca5e2487b0314064352bee9d748",
+      "lastModelType": "classic",
+      "favorites": {}
+    },
+    "493eca05-41c1-3f2a-bce8-09b164f41dc4": {
+      "lastSkinId": "sha256-322ca2d9715994da12b912a8f0c224e12ee87ef959f239257102a854fda440d7",
+      "lastModelType": "slim",
+      "favorites": {}
+    }
+  }
+}

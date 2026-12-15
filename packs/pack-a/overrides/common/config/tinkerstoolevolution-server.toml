@@ -1,0 +1,40 @@
+#Play a short chime for the player gaining a level.
+levelSound = true
+
+[xp]
+	#XP per eligible mined block. Zero disables mining XP.
+	# Default: 1
+	# Range: 0 ~ 100
+	miningPerBlock = 1
+	#XP per mature crop harvested. Zero disables crop XP.
+	# Default: 1
+	# Range: 0 ~ 100
+	matureCrop = 1
+	#XP per confirmed block tilled. Zero disables tilling XP.
+	# Default: 1
+	# Range: 0 ~ 100
+	tillingPerBlock = 1
+	#XP multiplier on actual health removed by melee or ranged damage. Zero disables combat XP.
+	combatMultiplier = "1.0"
+	#Maximum XP per eligible combat impact. Zero disables combat XP.
+	# Default: 5
+	# Range: 0 ~ 100
+	combatCap = 5
+
+[defense]
+	#Enable XP from valid hostile hits on worn Neo Tinkers armor.
+	armor = true
+	#Enable XP from valid hostile attacks stopped by a Neo Tinkers shield.
+	shields = true
+	armorMultiplier = "1.0"
+	#Fractional XP variation around the armor base amount. Zero makes gains deterministic.
+	armorVariation = "0.5"
+	shieldMultiplier = "1.0"
+	#Levels between defense slots on new level-ups. Zero disables new slots.
+	# Default: 3
+	# Range: 0 ~ 20
+	slotInterval = 3
+
+[rewards]
+	#Roll one compatible modifier per new level. Existing equipment is never rerolled.
+	randomModifiers = true

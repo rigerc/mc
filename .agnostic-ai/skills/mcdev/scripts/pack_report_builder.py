@@ -1,4 +1,4 @@
-"""Packwiz/installed-instance HTML report builder with Questlog, Boundless and KubeJS support.
+"""Packwiz/Riven/installed-instance HTML report builder with Questlog, Boundless and KubeJS support.
 
 Dependencies:
     pip install tomli; Python 3.11+ uses tomllib from the standard library.
@@ -10,15 +10,16 @@ Otherwise a small fallback categorizer is provided.
 Public API:
     detect_source(path) -> dict
     read_packwiz(root) -> dict
+    read_riven(root) -> dict
     read_installed_instance(root) -> dict
     read_questlog(root) -> dict
     read_boundless(root) -> dict
     read_kubejs(root) -> dict
     build_html(source, output=None) -> str
 
-``source`` may be a Packwiz development directory (pack.toml) or an installed
-Minecraft instance (mods/). Detection is automatic; pass source_type="packwiz"
-or "instance" to override it.
+``source`` may be a Packwiz directory (pack.toml), a Riven project (riven.json),
+or an installed Minecraft instance (mods/). Detection is automatic; pass
+source_type="packwiz", "riven", or "instance" to override it.
 
 Boundless: Quests books (config/boundless/questpacks) are read with the
 qg-boundless skill's loader (found from this file upwards); each category gets
@@ -309,6 +310,82 @@ def read_packwiz(root: Path) -> dict:
     }
 
 
+def read_riven(root: Path) -> dict:
+    """Read a Riven project (riven.json) and normalize its content entries."""
+    root = root.resolve()
+    data = _load_json(root / "riven.json")
+    if not data:
+        raise FileNotFoundError(f"No valid riven.json found in {root}")
+
+    loader = data.get("loader") or {}
+    mc = str(data.get("minecraft", "?"))
+    loader_name = str(loader.get("type") or "Unknown").title()
+    loader_version = str(loader.get("version") or "")
+
+    mods = []
+    other_files = []
+    seen_files = set()
+    for entry in data.get("content") or []:
+        if entry.get("disabled"):
+            continue
+        file_info = entry.get("file") or {}
+        rel = str(file_info.get("path") or "")
+        path = _safe_relative(root, rel)
+        if not path or not rel:
+            # For Riven the jar may not exist locally; keep the record from metadata.
+            path = root / rel if rel else None
+        filename = Path(rel).name if rel else str(entry.get("id") or "file")
+        source = entry.get("source") or {}
+        stype = str(source.get("type") or "")
+        source_name = {"modrinth": "Modrinth", "github": "GitHub", "url": "URL", "local": "Local"}.get(stype, stype or "External")
+        record = {
+            "file": filename,
+            "path": str(path) if path else rel,
+            "name": str(entry.get("name") or Path(filename).stem),
+            "version": str(entry.get("version") or _version_from_filename(filename)),
+            "side": str(entry.get("side") or "both"),
+            "enabled": not bool(entry.get("disabled")),
+            "optional": bool(entry.get("group")),
+            "source": source_name,
+            "modid": "",
+            "description": "",
+            "authors": [],
+            "category": "",
+        }
+        if path and path.is_file():
+            jar = _jar_metadata(path)
+            record.update({
+                "modid": jar.get("modid", ""),
+                "description": jar.get("description", ""),
+                "authors": jar.get("authors", []),
+            })
+            if not record["version"]:
+                record["version"] = str(jar.get("version") or "")
+            if not record["name"] or record["name"] == Path(filename).stem:
+                record["name"] = jar.get("name") or record["name"]
+        if not record["modid"]:
+            record["modid"] = _guess_modid(filename)
+
+        key = filename.lower()
+        if key in seen_files:
+            continue
+        seen_files.add(key)
+        is_mod = str(entry.get("kind") or "") == "mod" or Path(rel).parent.name == "mods" or filename.lower().endswith(".jar")
+        if is_mod:
+            record["category"] = categorize(record["file"], record["name"], record["modid"])
+            mods.append(record)
+        else:
+            other_files.append(record)
+
+    return {
+        "kind": "riven", "root": root, "name": str(data.get("name", root.name)),
+        "version": str(data.get("version", "")), "author": ", ".join(data.get("authors") or []),
+        "description": str(data.get("description") or ""), "mc": mc,
+        "loader": loader_name, "loader_version": loader_version,
+        "mods": mods, "files": other_files,
+    }
+
+
 def read_installed_instance(root: Path) -> dict:
     """Read a normal Minecraft instance with a mods/ directory."""
     root = root.resolve()
@@ -359,12 +436,16 @@ def read_installed_instance(root: Path) -> dict:
 
 def detect_source(path: str | Path, source_type: str = "auto") -> dict:
     root = Path(path).expanduser().resolve()
-    if source_type not in {"auto", "packwiz", "instance"}:
-        raise ValueError("source_type must be auto, packwiz, or instance")
+    if source_type not in {"auto", "packwiz", "riven", "instance"}:
+        raise ValueError("source_type must be auto, packwiz, riven, or instance")
     if source_type in {"auto", "packwiz"} and (root / "pack.toml").is_file():
         return read_packwiz(root)
     if source_type == "packwiz":
         raise FileNotFoundError(f"{root} is not a Packwiz directory")
+    if source_type in {"auto", "riven"} and (root / "riven.json").is_file():
+        return read_riven(root)
+    if source_type == "riven":
+        raise FileNotFoundError(f"{root} is not a Riven project")
     if source_type in {"auto", "instance"}:
         return read_installed_instance(root)
     raise FileNotFoundError(f"Could not identify source at {root}")
@@ -2106,7 +2187,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Build a Packwiz/instance HTML report")
     parser.add_argument("source", type=Path, help="Packwiz root or installed instance")
     parser.add_argument("-o", "--output", type=Path, default=Path("pack-report.html"))
-    parser.add_argument("--source-type", choices=("auto", "packwiz", "instance"), default="auto")
+    parser.add_argument("--source-type", choices=("auto", "packwiz", "riven", "instance"), default="auto")
     parser.add_argument("--no-icons", action="store_true",
                         help="do not read game assets (no item icons or names; ids only)")
     parser.add_argument("--assets", type=Path, action="append", default=[], metavar="PATH",

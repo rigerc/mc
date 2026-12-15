@@ -25,6 +25,7 @@ SHARED = [
     "scripts/jei_source.py",
     "scripts/pack_graph_common.py",
     "scripts/packwiz_resolve.py",
+    "scripts/riven_resolve.py",
     "scripts/palette.py",
     "scripts/zz_recipe_dump.js",
     "scripts/tests/fixtures/jei_export_min/",

@@ -140,31 +140,40 @@ def main():
         help="do not write the mod context Markdown sidecar",
     )
     pw = ap.add_argument_group(
-        "packwiz packs",
-        "a target containing pack.toml is staged into an instance first "
-        "(needs Java + the packwiz CLI; see references/packwiz.md)",
+        "pack sources (packwiz / riven)",
+        "a target containing pack.toml (packwiz) or riven.json (Riven) is staged into an "
+        "instance first (needs the pack's tool; see references/packwiz.md or references/riven.md)",
     )
     pw.add_argument("--side", choices=["both", "client", "server"], default="both",
-                    help="packwiz: which side's mods to install and scan (default: both)")
+                    help="which side's mods to install and scan (default: both)")
     pw.add_argument("--stage", default=None,
-                    help="packwiz: stage dir (default: ~/.cache/questgen/stage/<pack>-<hash>, outside the pack)")
+                    help="stage dir (default: a cache dir outside the pack)")
     pw.add_argument("--installer-jar", default=None, help="packwiz: path to packwiz-installer-bootstrap.jar")
     pw.add_argument("--fetch-installer", action="store_true",
                     help="packwiz: download the pinned installer bootstrap jar if it is missing")
     pw.add_argument("--packwiz", default=None, help="packwiz: path to the packwiz CLI")
+    pw.add_argument("--riven", default=None, help="riven: path to the riven binary")
     pw.add_argument("--reuse-stage", action="store_true",
-                    help="packwiz: skip downloads and rescan the existing stage")
+                    help="skip downloads and rescan the existing stage")
     args = ap.parse_args()
 
     root = Path(args.target)
     packwiz_manifest = None
     pack_root = None
+    riven_manifest = None
+    riven_root = None
     stage_dir = None
-    if root.is_dir() or root.name == "pack.toml":
+    if root.is_dir() or root.name in ("pack.toml", "riven.json"):
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import packwiz_resolve as pwz
+        import riven_resolve as rvn
 
         pack_root = pwz.find_pack_root(root, search_up=0)
+        if not pack_root:
+            riven_root = rvn.find_pack_root(root, search_up=0)
+        if pack_root and riven_root:
+            print("error: target has both pack.toml and riven.json; a pack is one backend or the other", file=sys.stderr)
+            sys.exit(2)
     if pack_root:
         try:
             packwiz_manifest = pwz.stage_pack(
@@ -190,6 +199,30 @@ def main():
                   % (u["filename"], u["reason"], u["url"]), file=sys.stderr)
         mods_dir = Path(packwiz_manifest["instance"]) / "mods"
         game_roots = [pack_root, Path(packwiz_manifest["instance"])]
+    elif riven_root:
+        try:
+            riven_manifest = rvn.stage_pack(
+                riven_root, args.side, args.stage, args.riven, args.reuse_stage,
+            )
+        except rvn.RivenError as e:
+            print("error: %s" % e, file=sys.stderr)
+            sys.exit(2)
+        stage_dir = Path(riven_manifest["stage"])
+        print(
+            "riven pack %r staged at %s (%s)"
+            % (
+                riven_manifest["pack"]["name"],
+                riven_manifest["instance"],
+                ", ".join("%d %s" % (n, k) for k, n in sorted(rvn.summarize(riven_manifest).items())),
+            ),
+            file=sys.stderr,
+        )
+        for u in riven_manifest.get("unresolved") or []:
+            name = u.get("filename") or u.get("id") or u.get("reason") or "entry"
+            print("warning: unresolved entry %s - its recipes/items may be missing from this graph"
+                  % name, file=sys.stderr)
+        mods_dir = Path(riven_manifest["instance"]) / "mods"
+        game_roots = [riven_root, Path(riven_manifest["instance"])]
     else:
         game_roots = [root, root / "minecraft", root / ".minecraft"]
         for cand in (root, root / "minecraft", root / ".minecraft"):
@@ -212,10 +245,11 @@ def main():
         out_path = stage_dir / "quest_graph.json"
     else:
         out_path = _default_out(root)
-    if pack_root and pack_root in out_path.resolve().parents:
+    src_pack = pack_root or riven_root
+    if src_pack and src_pack in out_path.resolve().parents:
         print(
-            "warning: %s is inside the packwiz pack - `packwiz refresh` would index "
-            "and ship it; add it to .packwizignore or write it elsewhere" % out_path,
+            "warning: %s is inside the pack source - the pack tool may index/ship it; "
+            "add it to ignore rules or write it elsewhere" % out_path,
             file=sys.stderr,
         )
     # ---- choose the source
@@ -287,7 +321,7 @@ def main():
             }
             model = jei.load_model(export_dir, jar_tags_out, jar_item_tags)
         else:
-            base = js.find_base_jars(pack_root, args.vanilla_jar, args.neoforge_jar)
+            base = js.find_base_jars(pack_root or riven_root, args.vanilla_jar, args.neoforge_jar)
             for note in base["notes"]:
                 print("warning: %s" % note, file=sys.stderr)
             base_jars = {"vanilla": base["vanilla"], "neoforge": base["neoforge"]}
@@ -315,11 +349,21 @@ def main():
         }
     data["questlog_schema"] = extract_questlog_schema(mods_dir, data.get("mods"))
     qs = data["questlog_schema"]
+    unresolved_names = ""
     if packwiz_manifest:
         data["packwiz"] = pwz.graph_section(packwiz_manifest)
         annotate_packwiz(data, packwiz_manifest)
+        unresolved_names = " ".join(u["filename"].lower() for u in (packwiz_manifest.get("unresolved") or []))
+    elif riven_manifest:
+        data["riven"] = {
+            "pack": riven_manifest.get("pack"),
+            "stage": riven_manifest.get("stage"),
+            "instance": riven_manifest.get("instance"),
+            "side": riven_manifest.get("side"),
+            "unresolved": riven_manifest.get("unresolved") or [],
+        }
+        unresolved_names = " ".join(str(u.get("filename") or u.get("id") or "").lower() for u in (riven_manifest.get("unresolved") or []))
     if not qs.get("jar"):
-        unresolved_names = " ".join(u["filename"].lower() for u in (packwiz_manifest or {}).get("unresolved", []))
         print(
             "warning: the Questlog mod is not among the scanned mods%s - quest "
             "definitions will not load in this pack"
