@@ -17,6 +17,6 @@ Create a new modpack. Arguments (the text after the command name): first word th
 3. **Plan the base list** before adding anything. Use the `mod-scout` agent to research candidates per area (performance and fixes, the core theme, quality of life, worldgen, UI and recipe viewer, the quest mod). Present one table per area: mod, why, Modrinth/CurseForge slug, side, dependencies, known conflicts. Prefer one mod per job; call out overlaps. Wait for the user's approval.
 4. **Track it**: one beads epic for the pack, one issue per area (`bd create ... --parent=<epic>`), with the approved mods in the description.
 5. **Add in batches** with the `/pack-add` workflow (packwiz skill), one area at a time, running `tools/local/mcdev.sh update-test` and `tools/local/mcdev.sh riven-check` after each batch. Close each area's issue when its batch passes.
-6. **Finish** with `tools/local/mcdev.sh check` and `tools/local/mcdev.sh report`. Offer `/pack-test` (it launches the game only if the user says so).
+6. **Finish** with `tools/local/mcdev.sh check` and `tools/local/mcdev.sh report`. Once the initial mod and config choices are in place, run `/pack-docs <id>` to write pack-specific `packs/<id>/AGENTS.md` guidance. Offer `/pack-test` (it launches the game only if the user says so).
 
 Rules: only mods with a NeoForge build for the pack's Minecraft version; never invent project or file IDs; set `side` deliberately; no commits or pushes unless the user asks.

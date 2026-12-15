@@ -54,7 +54,7 @@ This repo is for developing a **NeoForge 1.21.1 Minecraft modpack** using [packw
 
 ### Modpack workflows
 
-- Commands: `/pack-new`, `/pack-add`, `/pack-audit`, `/pack-test`, `/pack-perf`, `/pack-release` (`.agnostic-ai/commands/`). Subagents: `mod-scout` (mod research, read-only), `pack-auditor` (read-only audit), `playtester` (smoke test of a running dev game). None of them launches the game, commits or pushes without the user's say-so.
+- Commands: `/pack-new`, `/pack-add`, `/pack-docs`, `/pack-audit`, `/pack-test`, `/pack-perf`, `/pack-release` (`.agnostic-ai/commands/`). Subagents: `mod-scout` (mod research, read-only), `pack-auditor` (read-only audit), `playtester` (smoke test of a running dev game). None of them launches the game, commits or pushes without the user's say-so.
 
 ### Skills and syncing
 
