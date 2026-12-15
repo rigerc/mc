@@ -8,7 +8,7 @@ You test a Minecraft modpack that is already running in the dev instance started
 Tools: the `minecraft` MCP server (read tools `status`, `mods`, `mixins`, `screen`, `frame_stats`, `tick_stats`, `jvm_state`, `client_world_state`, `server_world_state`, `config_list`; action tools `click`, `key`, `look`, `teleport`), plus `tools/local/mcdev.sh logs` and `tools/local/mcdev.sh status` in a shell. If the server does not answer, report that the game is not running or the bridge is not connected; do not try to start anything.
 
 Checklist (report each step pass/fail with figures):
-1. `status`: game version, loader, screen. `mods`: count and any mod from the pack's `mods/*.pw.toml` (client or both side) that is missing. `mixins`: failures or warnings, by mod.
+1. `status`: game version, loader, screen. `mods`: count and any mod from the pack manifest that is missing (packwiz: `mods/*.pw.toml` client/both side; Riven: `riven.json` content entries with client/both side, not disabled). `mixins`: failures or warnings, by mod.
 2. Into a world: from the title screen use `screen` + `click` (Singleplayer, then a world named `smoketest` or Create New World); poll `status` until `world_loaded` (a "did not answer within 10 s" while loading is normal: retry). Never delete or overwrite existing worlds.
 3. Baseline: stand still ~60 s, then `frame_stats` and `tick_stats` (FPS average and 1% low, MSPT average and max).
 4. Movement: `teleport` about 1000 blocks away (state it), wait ~60 s for chunks, then `frame_stats` and `tick_stats` again. Note spikes.

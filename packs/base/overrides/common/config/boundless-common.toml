@@ -1,0 +1,3 @@
+[UI]
+	#The pack ships its own Getting Started tab, so Boundless's 25 built-in vanilla quests stay off.
+	enableBuiltinQuestPack = false

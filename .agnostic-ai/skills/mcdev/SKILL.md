@@ -1,6 +1,6 @@
 ---
 name: mcdev
-description: Launch, test and debug a packwiz modpack locally in Prism Launcher. Use when asked to run, launch, playtest or smoke-test the pack, check that it installs, test an add/remove/update of mods, read game logs or crash reports, build an HTML pack report, export JEI recipes for quest work, or use the minecraft MCP tools. Bundles scripts/mcdev.sh (dedicated Prism instance + local packwiz server) and works with the minecraft MCP server (mc-mcp bridge mod + spark).
+description: Launch, test and debug a Minecraft modpack (packwiz or Riven) locally in Prism Launcher. Use when asked to run, launch, playtest or smoke-test the pack, check that it installs, test an add/remove/update of mods, read game logs or crash reports, build an HTML pack report, export JEI recipes for quest work, or use the minecraft MCP tools. Bundles scripts/mcdev.sh and works with the minecraft MCP server (mc-mcp bridge mod + spark).
 ---
 
 # mcdev: local launch and testing
@@ -9,7 +9,7 @@ description: Launch, test and debug a packwiz modpack locally in Prism Launcher.
 
 `mcdev` below means `bash <skill>/scripts/mcdev.sh` (`<skill>` = this skill's folder). If the project has its own wrapper script (its `CLAUDE.md`/`AGENTS.md` names it), use that: it sets the project's paths. Needs bash, python3 3.11+, curl, Java and Prism Launcher (Linux; `PRISM_BIN` points at the binary, default the AppImage in `~/Applications`).
 
-**Project layout.** mcdev finds the project root from the current folder (or `MCDEV_ROOT`): either `<root>/packs/<id>/pack.toml` (several packs; with exactly one it is used automatically, otherwise pass `--pack <id>` or set `MCDEV_PACK`) or `<root>/pack.toml` (one pack; its id is the folder name, lowercased). Each pack gets its own Prism instance `<id>-dev`, and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs; `mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]` creates `packs/<id>/` (multi-pack layout only), copying the Minecraft and NeoForge versions from `--from` or the selected pack by default.
+**Project layout.** mcdev finds the project root from the current folder (or `MCDEV_ROOT`): either `<root>/packs/<id>/` (several packs; with exactly one it is used automatically, otherwise pass `--pack <id>` or set `MCDEV_PACK`) or `<root>/` as a single pack (its id is the folder name, lowercased). A pack is **one backend**: `pack.toml` (packwiz) or `riven.json` (Riven), never both. Each pack gets its own Prism instance (`<id>-dev` for packwiz, `<id>-riven` for Riven / `--via riven`), and only one game can run at once because the MCP bridge port is fixed (`up` refuses a second one). `mcdev packs` lists packs and their backend; `mcdev new-pack <id> --format packwiz|riven [--name N] [--mc V] [--neoforge V] [--from <id>]` creates `packs/<id>/` (multi-pack layout only, copies MC/loader from `--from` or the selected pack by default). With no `--format` mcdev asks; in a non-interactive run `--format` is required (no silent default).
 
 **Project state** lives in `MCDEV_HOME` (default `<root>/.mcdev/`; add it to `.gitignore`): `.cache/` (downloads shared by every pack, per-pack logs and check dirs under `.cache/packs/<id>/`), `manual/` (hand-downloaded jars), `local.env` and `defaults/`. Quest-tool scratch (JEI exports, snapshots) goes to `MCDEV_WORK_DIR` (default `<root>/quests/.work`), per pack.
 
@@ -17,22 +17,23 @@ description: Launch, test and debug a packwiz modpack locally in Prism Launcher.
 |---|---|
 | Launch the pack in a real game | `mcdev up` |
 | Install only, no launch | `mcdev sync` |
-| Prove a fresh client and server install matches the index | `mcdev check` |
+| Play a Riven pack via Riven's native test instance (`_dev-<id>`, Riven account/settings; no bridge) | `mcdev test [--pull] [--new]` (Riven packs only) |
+| Prove a fresh client and server install matches the pack | `mcdev check` (packwiz: index; Riven: `riven check` + hash/side verify) |
 | Prove an add/remove/config/version bump applies cleanly (scratch copy) | `mcdev update-test` |
 | Read the last game log and any crash | `mcdev logs` |
 | Instance, versions, ports | `mcdev status` |
 | Wipe the dev instance (deletes saves) | `mcdev reset` |
 | HTML report of mods, quests and KubeJS | `mcdev report [file.html]` |
 | Prune old quest-work snapshots (asks first) | `mcdev clean-work [--keep N] [--stage]` |
-| Same, but installed by Riven into the `<id>-riven` instance | `mcdev --via riven up` / `mcdev --via riven sync` |
-| Riven's dependency/conflict/loader check, no install | `mcdev riven-check` |
+| Install a packwiz pack via Riven into the `<id>-riven` instance | `mcdev --via riven up` / `mcdev --via riven sync` |
+| Riven dependency/conflict/loader check (both backends) | `mcdev riven-check` |
 | Install the pack into any folder with Riven (server, Riven app instance) | `mcdev riven-install --dir <dir> [--side server]` |
 | Export JEI recipes for the quest skills (launches the game) | `mcdev export-recipes` |
 | Is that export still current? (no launch) | `mcdev export-recipes --check` |
 
 Personal settings (Prism account, Prism path, memory, offline name) go in `<MCDEV_HOME>/local.env` (`KEY=value` lines, only `MCDEV_*`, `PRISM_BIN`, `PRISM_DATA`; template `assets/local.env.example`). Environment variables win over it. With no `MCDEV_ACCOUNT`, Prism's default account is used. Never commit an account name.
 
-Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there is no push or export step. Long commands (`up`, `check`, `update-test`) take minutes: run them in the background and poll the log instead of blocking.
+Edit the pack, then re-run `up` (no push or export step). For a **packwiz** pack run `packwiz refresh` in the pack folder after manual changes; for a **Riven** pack use Riven commands (`riven add/remove/update/bump`) and do not hand-edit `riven.json`. Long commands (`up`, `check`, `update-test`) take minutes: run them in the background and poll the log instead of blocking.
 
 ## Rules
 
@@ -40,7 +41,7 @@ Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there
 - `reset` deletes saves. Ask first.
 - Mods CurseForge will not serve through its API are copied from `<MCDEV_HOME>/manual/` automatically. If `mcdev` prints "manual downloads needed", give the user the exact URL and filename it prints; do not look for another source.
 - `check` verifies freshly installed, never-launched directories. Config hashes in the played dev instance legitimately differ because mods rewrite their configs; do not report those as failures.
-- The pack in git can differ from the local one: the local refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows the pack's `index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
+- The pack in git can differ from the local one: a packwiz refresh includes files git ignores (resource-pack and datapack zips, a few generated configs). If `git status` shows a packwiz pack's `index.toml` modified after an `mcdev` run, that is why; say so instead of committing it blindly.
 
 ## JEI recipe export (`export-recipes`)
 
@@ -54,13 +55,14 @@ Edit the pack, run `packwiz refresh` in the pack folder, then re-run `up`; there
 
 `mcdev up` and `mcdev sync` set a few `options.txt` keys in the dev instance (GUI scale 2, 70 FPS cap, windowed, no pause on focus loss, no accessibility onboarding or multiplayer warning) Layers, later wins: `assets/defaults/options.txt` (this skill), then in `<MCDEV_HOME>/defaults/`: `options.txt` (all packs), `<pack-id>/options.txt`, `local.txt` (personal, keep out of git). Files use Minecraft's own `key:value` lines and only the named keys are touched; everything else (keybinds, resource packs) is kept. They are enforced every run, so an in-game change lasts until the next `up`: put lasting changes in `local.txt`, or set `MCDEV_KEEP_OPTIONS=1` to skip for a run. A brand-new instance with no `options.txt` starts from the pack's `config/defaultoptions/options.txt` (what players get) plus these overrides. These never go into a pack; to change what players get, edit the pack's Default Options config instead. While the game runs, the bridge's `video_set` changes video options live.
 
-## Riven next to Prism (`--via riven`, `riven-check`, `riven-install`)
+## Riven (`--via riven`, `riven-check`, `riven-install`, `test`)
 
-packwiz stays the source of truth; Riven (the `riven` CLI, see the `riven` skill) is only another installer. Each run imports the pack into a scratch Riven project (`<MCDEV_HOME>/.cache/packs/<id>/riven/pack/`, never committed), runs `riven check`, exports `<id>.riven` and installs from it. The summary lists entries that became direct CurseForge links, files Riven could not identify, and check findings (`riven check` problems make `riven-check` fail; jars it cannot read are only reported).
+Riven (the `riven` CLI, see the `riven` skill) is either the pack's backend or, for a packwiz pack, an alternate installer. A Riven-backed pack lives in `riven.json` + `overrides/` and is authored with native Riven commands (`riven add/remove/update/bump`), never by hand-editing `riven.json`.
 
-- `mcdev --via riven up|sync|status|logs|reset` work on a separate Prism instance `<id>-riven` (override with `MCDEV_RIVEN_INSTANCE`), with no packwiz pre-launch step. The bridge mod, spark, JEI and the exporter are added as for `<id>-dev`. Riven and packwiz-installer never share a folder: each removes only its own files, so mixing them leaves duplicate jars. `check`, `update-test` and `export-recipes` stay packwiz-only.
-- `mcdev riven-install --dir <dir> [--side client|server] [-y]` installs into any folder (a dedicated server, a Riven app instance). It refuses the `<id>-dev` instance, the pack and the project folder, and a non-empty folder Riven did not install unless `-y`. Servers need the loader installed separately.
-- The CLI cannot launch the game (riven 1.3.x has no `test`), so Prism launches `<id>-riven`; in the Riven app the user launches it themselves.
+- `mcdev up|sync` for a **Riven pack** exports a `.riven` and installs it into the Prism `<id>-riven` instance (so the bridge mod, spark, JEI and exporter still work). `mcdev --via riven up|sync` does the same for a **packwiz** pack by importing it into a scratch Riven project (`<MCDEV_HOME>/.cache/packs/<id>/riven/pack/`, never committed) — packwiz stays the source of truth there. Riven and packwiz-installer never share a folder.
+- `mcdev riven-check` runs `riven check` in a Riven pack, or imports+checks a packwiz pack. Problems fail the command; unreadable jars are reported.
+- `mcdev riven-install --dir <dir> [--side client|server] [-y]` installs into any folder (a dedicated server, a Riven app instance). It refuses the managed dev instances, the pack and the project folder, and a non-empty folder Riven did not install unless `-y`. Servers need the loader installed separately.
+- `mcdev test [--pull] [--new]` is **Riven packs only** and wraps `riven test` (Riven's own launcher instance `_dev-<id>`, Riven account/settings; no mc-mcp bridge/dev options). `--pull` copies config drift back into `overrides/`. `riven test` is on Riven master (not in 1.3.2); mcdev errors clearly if the installed binary lacks it.
 - Never run `riven deploy`, `riven publish` or `riven gc` from here.
 
 ## HTML report (`report`)

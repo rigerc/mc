@@ -1,31 +1,39 @@
 #!/usr/bin/env bash
-# mcdev: launch a packwiz pack locally, in a dedicated Prism instance.
+# mcdev: launch a modpack locally, in a dedicated Prism instance.
 #
 #   mcdev [-p|--pack <id>] <command>   (pack = a folder in packs/; optional when there is only one)
 #
-# Project layouts: <root>/packs/<id>/pack.toml (several packs) or <root>/pack.toml (one pack, id =
-# folder name). The root is MCDEV_ROOT, else the nearest folder up from the current one that has either.
+# Packs are either packwiz (pack.toml) or Riven (riven.json); one backend per pack. Project layouts:
+# <root>/packs/<id>/<marker> (several packs) or <root>/<marker> (one pack, id = folder name). The root
+# is MCDEV_ROOT, else the nearest folder up from the current one that has either.
 #
-#   mcdev packs        list the packs (packs/<id>/)
-#   mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]   create packs/<id>/
-#   mcdev up           refresh index, serve the pack on localhost, sync, launch the game
-#   mcdev sync         refresh index, serve the pack, run the installer only (no launch)
-#   mcdev status       show pack, instance and server info
-#   mcdev reset        delete the pack's dev instance game directory (asks first; -y skips)
-#   mcdev check        fresh client+server installs, verified against index.toml (hashes, sides)
-#   mcdev update-test  add/remove/config/version-bump on a scratch copy; confirm the diff applies
+#   mcdev packs        list the packs, their backend and the detected versions
+#   mcdev new-pack <id> [--format packwiz|riven] [--name N] [--mc V] [--neoforge V] [--from <id>]
+#                      create packs/<id>/; prompts for the backend when --format is omitted (non-
+#                      interactive runs must pass --format)
+#   mcdev up           install/refresh the pack, sync, launch the game
+#   mcdev sync         install/refresh only (no launch)
+#   mcdev status       show backend, pack, instance and server info
+#   mcdev reset        delete the pack's Prism instance game directory (asks first; -y skips)
+#   mcdev check        fresh client+server installs, verified against index.toml (packwiz) or
+#                      riven.json (Riven: `riven check` plus hash/side checks)
+#   mcdev update-test  remove/add/config/version-bump on a scratch copy; confirm the diff applies
+#   mcdev test [--pull] [--new]   Riven packs only: build and play in Riven's own test instance
+#                      (_dev-<id>, Riven account/settings; no bridge); --pull copies configs back
 #   mcdev logs [dir]   summarise latest.log and any recent crash report
 #   mcdev report [file.html]   build an HTML report for the selected pack (default: <MCDEV_HOME>/.cache/packs/<id>/pack-report.html)
 #   mcdev clean-work [--keep N] [--stage] [-y]   prune snapshot dirs in <work>/<pack>/ (keeps the newest N, default 2);
 #                      --stage also deletes the regenerable staged instance. Never touches jei_export/.
-#   mcdev riven-check  import the pack into Riven (scratch copy) and run `riven check`; no install
+#   mcdev riven-check  packwiz: import a scratch copy and run `riven check`; Riven: `riven check` in the pack
 #   mcdev riven-install --dir <game dir> [--side client|server] [-y]   install the pack there with Riven
 #   mcdev export-recipes [--check]   launch the game once with the JEI exporter, copy the result to
 #                      <work>/<pack>/jei_export/ (NeoForge 1.21.1 only); --check: fresh/stale/missing, no launch
 #
-# --via riven (with up, sync, status, logs, reset): install with Riven instead of packwiz-installer,
-#   into its own Prism instance <id>-riven (the two installers never share a folder).
-# Every pack gets the Prism instance <id>-dev. Only one game can run at a time (the MCP bridge port is fixed).
+# packwiz packs install with packwiz-installer into the Prism instance <id>-dev.
+# Riven packs export with `riven export riven` and install with `riven install` into <id>-riven.
+# --via riven (up/sync for a packwiz pack) imports the pack into a scratch Riven project and installs
+#   into <id>-riven instead (the two installers never share a folder).
+# Only one game can run at a time (the MCP bridge port is fixed).
 # Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
 # MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, MCDEV_KEEP_OPTIONS, PRISM_BIN, PRISM_DATA
 # (or put them in <MCDEV_HOME>/local.env; MCDEV_LOCAL_ENV names another file).
@@ -37,17 +45,17 @@ SKILL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # this skill: scr
 TOOL_DIR="$SKILL_DIR/scripts"
 ASSET_DIR="$SKILL_DIR/assets"
 
-find_root() { # nearest folder up from $PWD holding packs/*/pack.toml or pack.toml
+find_root() { # nearest folder up from $PWD holding packs/*/pack.toml|riven.json or pack.toml|riven.json
   local d="$PWD" f
   while :; do
-    for f in "$d"/packs/*/pack.toml; do [ -f "$f" ] && { echo "$d"; return 0; }; done
-    [ -f "$d/pack.toml" ] && { echo "$d"; return 0; }
+    for f in "$d"/packs/*/pack.toml "$d"/packs/*/riven.json; do [ -f "$f" ] && { echo "$d"; return 0; }; done
+    [ -f "$d/pack.toml" ] || [ -f "$d/riven.json" ] && { echo "$d"; return 0; }
     [ "$d" = / ] && return 1
     d="$(dirname "$d")"
   done
 }
 ROOT="${MCDEV_ROOT:-$(find_root || true)}"
-[ -n "$ROOT" ] || { echo "mcdev: no packwiz pack here (no packs/*/pack.toml or pack.toml up from $PWD); set MCDEV_ROOT" >&2; exit 1; }
+[ -n "$ROOT" ] || { echo "mcdev: no pack here (no packs/*/pack.toml|riven.json or pack.toml|riven.json up from $PWD); set MCDEV_ROOT" >&2; exit 1; }
 ROOT="$(cd "$ROOT" && pwd)"
 MCDEV_HOME="${MCDEV_HOME:-$ROOT/.mcdev}"
 SHARED_CACHE="$MCDEV_HOME/.cache"    # downloads shared by every pack (installer, mc-mcp, spark)
@@ -69,13 +77,14 @@ fi
 # -p/--pack may appear anywhere before or after the command.
 PACK="${MCDEV_PACK:-}"
 VIA="${MCDEV_VIA:-packwiz}"   # installer for up/sync: packwiz (default) or riven
+VIA_EXPLICIT=0; [ -n "${MCDEV_VIA:-}" ] && VIA_EXPLICIT=1
 _args=()
 while [ $# -gt 0 ]; do
   case "$1" in
     -p|--pack) [ $# -ge 2 ] || { echo "mcdev: $1 needs a pack id" >&2; exit 2; }; PACK="$2"; shift 2 ;;
     --pack=*)  PACK="${1#*=}"; shift ;;
-    --via)     [ $# -ge 2 ] || { echo "mcdev: --via needs packwiz or riven" >&2; exit 2; }; VIA="$2"; shift 2 ;;
-    --via=*)   VIA="${1#*=}"; shift ;;
+    --via)     [ $# -ge 2 ] || { echo "mcdev: --via needs packwiz or riven" >&2; exit 2; }; VIA="$2"; VIA_EXPLICIT=1; shift 2 ;;
+    --via=*)   VIA="${1#*=}"; VIA_EXPLICIT=1; shift ;;
     *)         _args+=("$1"); shift ;;
   esac
 done
@@ -83,25 +92,88 @@ set -- "${_args[@]+"${_args[@]}"}"
 case "$VIA" in packwiz|riven) ;; *) echo "mcdev: --via must be packwiz or riven, not '$VIA'" >&2; exit 2 ;; esac
 [ -z "$PACK" ] || [[ "$PACK" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "mcdev: invalid pack id '$PACK' (use lowercase letters, digits, - and _)" >&2; exit 2; }
 
-# Single-pack layout: <root>/pack.toml is the pack, its id is the folder name.
+# Single-pack layout: <root>/pack.toml or <root>/riven.json is the pack, its id is the folder name.
 # Multi-pack layout, no --pack: use the only pack in packs/, if there is exactly one. Otherwise
 # PACK stays empty and every command that needs a pack stops in require_pack with the list.
 SINGLE_PACK=""
-if [ -f "$ROOT/pack.toml" ]; then
+if [ -f "$ROOT/pack.toml" ] || [ -f "$ROOT/riven.json" ]; then
   SINGLE_PACK="$(basename "$ROOT" | tr 'A-Z' 'a-z' | tr -c 'a-z0-9_\n-' '-')"
   [ -z "$PACK" ] || [ "$PACK" = "$SINGLE_PACK" ] || { echo "mcdev: $ROOT holds a single pack ($SINGLE_PACK), not '$PACK'" >&2; exit 2; }
   PACK="$SINGLE_PACK"
 elif [ -z "$PACK" ]; then
-  _found=("$ROOT"/packs/*/pack.toml)
-  if [ "${#_found[@]}" = 1 ] && [ -f "${_found[0]}" ]; then PACK="$(basename "$(dirname "${_found[0]}")")"; fi
+  _found=()
+  for _d in "$ROOT"/packs/*/; do
+    [ -f "$_d/pack.toml" ] || [ -f "$_d/riven.json" ] || continue
+    _found+=("$_d")
+  done
+  if [ "${#_found[@]}" = 1 ]; then PACK="$(basename "${_found[0]%/}")"; fi
 fi
 if [ -n "$SINGLE_PACK" ]; then PACK_DIR="$ROOT"; else PACK_DIR="$ROOT/packs/${PACK:-_none_}"; fi
 WORK_ROOT="${MCDEV_WORK_DIR:-$ROOT/quests/.work}"   # quest-tool scratch (jei_export/, snapshots)
 CACHE_DIR="$SHARED_CACHE/packs/${PACK:-_none_}"   # per-pack logs, check and update-test scratch dirs
 
+# ---- backend detection (packwiz: pack.toml, Riven: riven.json; never both) ----
+detect_backend() { # <pack dir>; prints packwiz|riven, or nothing when the folder holds neither
+  local p="$1" pw=0 rv=0
+  [ -f "$p/pack.toml" ] && pw=1
+  [ -f "$p/riven.json" ] && rv=1
+  if [ "$pw" = 1 ] && [ "$rv" = 1 ]; then
+    printf '\033[1;31m[mcdev] %s holds both pack.toml and riven.json; a pack is one backend or the other.\033[0m\n' "$p" >&2
+    exit 2
+  fi
+  if [ "$pw" = 1 ]; then echo packwiz; elif [ "$rv" = 1 ]; then echo riven; fi
+}
+
+pack_meta_of() { # <pack dir> <key>: backend, id, name, version, minecraft, loader, loader_version, config_root, mods_dir
+  python3 -I - "$1" "$2" <<'PY'
+import json, sys, tomllib
+from pathlib import Path
+
+d, key = Path(sys.argv[1]), sys.argv[2]
+if (d / "pack.toml").is_file():
+    p = tomllib.load(open(d / "pack.toml", "rb"))
+    v = p.get("versions", {})
+    loader = next((l for l in ("neoforge", "forge", "fabric", "quilt") if l in v), "")
+    vals = {"backend": "packwiz", "id": d.name, "name": p.get("name", ""),
+            "version": p.get("version", ""), "minecraft": v.get("minecraft", ""),
+            "loader": loader, "loader_version": v.get(loader, ""),
+            "config_root": str(d), "mods_dir": str(d / "mods")}
+elif (d / "riven.json").is_file():
+    p = json.load(open(d / "riven.json", encoding="utf-8"))
+    l = p.get("loader") or {}
+    vals = {"backend": "riven", "id": p.get("id", d.name), "name": p.get("name", ""),
+            "version": p.get("version", ""), "minecraft": p.get("minecraft", ""),
+            "loader": l.get("type", ""), "loader_version": l.get("version", ""),
+            "config_root": str(d / "overrides" / "common"), "mods_dir": str(d / "local")}
+else:
+    sys.exit(1)
+print(vals.get(key, ""))
+PY
+}
+pack_meta() { pack_meta_of "$PACK_DIR" "$1"; }
+
+BACKEND="$(detect_backend "$PACK_DIR")"
+CONFIG_ROOT=""
+[ -n "$BACKEND" ] && CONFIG_ROOT="$(pack_meta config_root)"
+
+uses_packwiz_installer() { [ "$BACKEND" = packwiz ] && [ "$VIA" != riven ]; }
+
+# --via chooses the installer for up/sync. A Riven pack always installs with Riven, and check/
+# update-test/export-recipes pick their backend themselves, so a conflicting explicit --via stops.
+require_via_ok() {
+  if [ "$BACKEND" = riven ] && [ "$VIA_EXPLICIT" = 1 ] && [ "$VIA" = packwiz ]; then
+    die "a Riven pack always installs with Riven; drop --via packwiz"
+  fi
+}
+require_no_via_riven() { # $1: command name
+  if [ "$VIA_EXPLICIT" = 1 ] && [ "$VIA" = riven ]; then
+    die "$1 installs and checks the pack's own backend; --via does not apply (drop --via)"
+  fi
+}
+
 PRISM_BIN="${PRISM_BIN:-$HOME/Applications/PrismLauncher-Linux-x86_64.AppImage}"
 PRISM_DATA="${PRISM_DATA:-$HOME/.local/share/PrismLauncher}"
-if [ "$VIA" = riven ]; then
+if [ "$BACKEND" = riven ] || [ "$VIA" = riven ]; then
   INSTANCE_ID="${MCDEV_RIVEN_INSTANCE:-${PACK:-_none_}-riven}"
 else
   INSTANCE_ID="${MCDEV_INSTANCE:-${PACK:-_none_}-dev}"
@@ -129,28 +201,27 @@ die() { printf '\033[1;31m[mcdev] %s\033[0m\n' "$*" >&2; exit 1; }
 
 need() { command -v "$1" >/dev/null 2>&1 || die "missing required command: $1"; }
 
-pack_get() { # pack_get <section> [key]
-  python3 -I -c '
-import sys, tomllib
-d = tomllib.load(open(sys.argv[1], "rb"))
-v = d[sys.argv[2]]
-if len(sys.argv) > 3:
-    v = v[sys.argv[3]]
-print(v)' "$PACK_DIR/pack.toml" "$@"
+pack_get() { # pack_get versions minecraft | versions neoforge | name | version
+  case "$*" in
+    "versions minecraft") pack_meta minecraft ;;
+    "versions neoforge") pack_meta loader_version ;;
+    "versions forge"|"versions fabric"|"versions quilt") pack_meta loader_version ;;
+    "name") pack_meta name ;;
+    "version") pack_meta version ;;
+    *) die "pack_get: unsupported key '$*'" ;;
+  esac
 }
 
-pack_loader() { # neoforge | fabric | quilt | (empty)
-  local l
-  for l in neoforge fabric quilt; do
-    if python3 -I -c 'import sys,tomllib;sys.exit(0 if sys.argv[2] in tomllib.load(open(sys.argv[1],"rb"))["versions"] else 1)' \
-         "$PACK_DIR/pack.toml" "$l"; then echo "$l"; return; fi
-  done
-}
+pack_loader() { pack_meta loader; }
 
 find_packwiz() {
   if command -v packwiz >/dev/null 2>&1; then command -v packwiz
   elif [ -x "$HOME/.local/bin/packwiz" ]; then echo "$HOME/.local/bin/packwiz"
   else die "packwiz not found (install it or put it on PATH)"; fi
+}
+
+find_riven() {
+  command -v riven >/dev/null 2>&1 || die "riven not found (install the CLI or put it on PATH)"
 }
 
 prism_java() {
@@ -159,6 +230,7 @@ prism_java() {
 }
 
 refresh_pack() {
+  [ "$BACKEND" = packwiz ] || return 0   # Riven packs have no index to refresh
   log "refreshing packwiz index"
   (cd "$PACK_DIR" && "$(find_packwiz)" refresh >/dev/null)
 }
@@ -190,7 +262,7 @@ PY
 ensure_instance() {
   local mc neo java
   mc="$(pack_get versions minecraft)"
-  neo="$(pack_get versions neoforge)" || die "pack.toml has no neoforge version"
+  neo="$(pack_get versions neoforge)" || die "the pack has no $([ "$BACKEND" = riven ] && echo Riven || echo pack.toml) NeoForge version"
   java="$(prism_java)"
   # A running Prism only notices a new instance folder when it appears, so a new one is
   # built in Prism's own .tmp area and moved into place in a single step.
@@ -203,7 +275,7 @@ ensure_instance() {
   fi
   mkdir -p "$target/minecraft"
 
-  # Components follow pack.toml every time, so a loader bump needs no manual step.
+  # Components follow the pack manifest every time, so a loader bump needs no manual step.
   python3 -I - "$target/mmc-pack.json" "$mc" "$neo" <<'PY'
 import json, sys
 path, mc, neo = sys.argv[1:4]
@@ -224,12 +296,12 @@ name=$INSTANCE_ID
 notes=Generated by mcdev. Safe to delete; recreated on next 'mcdev up'.
 EOF
   fi
-  if [ "$VIA" = riven ]; then   # Riven installs before launch; no pre-launch step
-    set_cfg "$cfg" OverrideCommands false
-    set_cfg "$cfg" PreLaunchCommand ""
-  else
+  if uses_packwiz_installer; then
     set_cfg "$cfg" OverrideCommands true
     set_cfg "$cfg" PreLaunchCommand "\"\\\"\$INST_JAVA\\\" -jar packwiz-installer-bootstrap.jar -g -s client $PACK_URL\""
+  else   # Riven installs before launch; no pre-launch step
+    set_cfg "$cfg" OverrideCommands false
+    set_cfg "$cfg" PreLaunchCommand ""
   fi
   set_cfg "$cfg" OverrideMemory true
   set_cfg "$cfg" MaxMemAlloc "$MEM_MAX"
@@ -238,7 +310,7 @@ EOF
   set_cfg "$cfg" JavaPath "$java"
   set_cfg "$cfg" AutomaticJava true
 
-  if [ "$VIA" != riven ]; then
+  if uses_packwiz_installer; then
     ensure_installer
     cp -f "$INSTALLER_JAR" "$target/minecraft/packwiz-installer-bootstrap.jar"
   fi
@@ -343,7 +415,7 @@ apply_options() {
   local d="$MCDEV_HOME/defaults" layers=() f out base="-"
   for f in "$ASSET_DIR/defaults/options.txt" "$d/options.txt" "$d/$PACK/options.txt" "$d/local.txt"; do [ -f "$f" ] && layers+=("$f"); done
   [ "${#layers[@]}" -gt 0 ] || return 0
-  [ -f "$PACK_DIR/config/defaultoptions/options.txt" ] && base="$PACK_DIR/config/defaultoptions/options.txt"
+  [ -f "$CONFIG_ROOT/config/defaultoptions/options.txt" ] && base="$CONFIG_ROOT/config/defaultoptions/options.txt"
   out="$(python3 -I "$TOOL_DIR/apply_options.py" "$MC_DIR/options.txt" "$base" "${layers[@]}")" || die "could not apply dev options"
   if [ -n "$out" ]; then log "dev options applied:"; printf '%s\n' "$out" | sed 's/^/           /'; fi
 }
@@ -366,12 +438,9 @@ enable_bridge_actions() {
 }
 
 ensure_bridge() {
-  local mc loader="" l jar="" spark=""
+  local mc loader jar="" spark=""
   mc="$(pack_get versions minecraft)"
-  for l in neoforge fabric quilt; do
-    if python3 -I -c 'import sys,tomllib;sys.exit(0 if sys.argv[2] in tomllib.load(open(sys.argv[1],"rb"))["versions"] else 1)' \
-         "$PACK_DIR/pack.toml" "$l"; then loader="$l"; break; fi
-  done
+  loader="$(pack_loader)"
   mkdir -p "$MC_DIR/mods" "$SHARED_CACHE"
   # Older bridges (aomarai/minecraft-mcp, DebugBridge) and earlier mc-mcp builds are replaced.
   rm -f "$MC_DIR"/mods/minecraft-mcp-*.jar "$MC_DIR"/mods/debugbridge-*.jar "$MC_DIR"/mods/mcmcp-*.jar
@@ -477,7 +546,12 @@ cmd_export_recipes() {
     return $?
   fi
   bridge_busy_check
-  refresh_pack; ensure_instance; start_server; run_installer; ensure_bridge; ensure_jei_export; apply_options
+  if [ "$BACKEND" = riven ]; then
+    riven_pack_sync
+  else
+    refresh_pack; ensure_instance; start_server; run_installer
+  fi
+  ensure_bridge; ensure_jei_export; apply_options
   ls "$MC_DIR"/mods/questgen-export-*.jar >/dev/null 2>&1 || die "the JEI exporter is not installed (build failed above); cannot export"
   ls "$MC_DIR"/mods/jei-*.jar >/dev/null 2>&1 || die "JEI is not installed in the dev instance; cannot export"
 
@@ -571,13 +645,20 @@ cmd_logs() { python3 -I "$TOOL_DIR/scanlog.py" "${1:-$MC_DIR}"; }
 cmd_report() {
   local output="${1:-$CACHE_DIR/pack-report.html}"
   [ "$#" -le 1 ] || die "usage: mcdev report [file.html]"
-  python3 -I "$TOOL_DIR/pack_report_builder.py" "$PACK_DIR" -o "$output"
+  if [ "$BACKEND" = riven ]; then
+    [ -d "$MC_DIR/mods" ] || die "the Riven pack is not installed yet: run 'mcdev sync --pack $PACK' first"
+    python3 -I "$TOOL_DIR/pack_report_builder.py" "$MC_DIR" --source-type instance --mods-dir "$MC_DIR/mods" -o "$output"
+  else
+    python3 -I "$TOOL_DIR/pack_report_builder.py" "$PACK_DIR" -o "$output"
+  fi
 }
 
-# Fresh, never-launched installs for both sides, verified against index.toml. Hashes can
-# only be trusted on directories the game has not run in (mods rewrite their own configs),
-# so these live under <MCDEV_HOME>/.cache/packs/<id>/check/ and are reused incrementally.
+# Fresh, never-launched installs for both sides, verified against the pack: index.toml for packwiz,
+# riven.json for Riven. Hashes can only be trusted on directories the game has not run in (mods
+# rewrite their own configs), so these live under <MCDEV_HOME>/.cache/packs/<id>/check/ and are
+# reused incrementally.
 cmd_check() {
+  if [ "$BACKEND" = riven ]; then cmd_check_riven; return; fi
   local rc=0
   refresh_pack; start_server
   run_installer "$CACHE_DIR/check/client" client 1
@@ -588,10 +669,59 @@ cmd_check() {
   return "$rc"
 }
 
+# Riven's own test path: build the project, install it into Riven's test instance (_dev-<id>) and
+# launch with Riven's account/settings. No bridge and no mcdev dev options (use `up` for those).
+# --pull copies config drift back into overrides/; --new (with --pull) also takes new files.
+cmd_test() {
+  local pull=0 new=0 a
+  for a in "$@"; do
+    case "$a" in
+      --pull) pull=1 ;;
+      --new) new=1 ;;
+      *) die "usage: mcdev test [--pull] [--new]   (Riven packs only)" ;;
+    esac
+  done
+  if [ "$BACKEND" != riven ]; then
+    die "'mcdev test' is Riven's native test path and needs a Riven pack (riven.json). For this packwiz pack use 'mcdev up' (Prism <id>-dev) or 'mcdev up --via riven'."
+  fi
+  if [ "$new" = 1 ] && [ "$pull" = 0 ]; then
+    die "'--new' only works together with '--pull' (riven test --pull --new)"
+  fi
+  need riven
+  # `test` landed after the latest release; probe the binary instead of failing on a bare subcommand error.
+  if ! (cd "$PACK_DIR" && riven test --help) >/dev/null 2>&1; then
+    die "this riven ($(riven --version 2>/dev/null | awk '{print $2}')) has no 'test' command (it arrived after v1.3.2). Install a master/next build of riven, or use 'mcdev up' (Prism <id>-riven)."
+  fi
+  local args=(test)
+  [ "$pull" = 1 ] && args+=(--pull)
+  [ "$new" = 1 ] && args+=(--new)
+  if [ "$pull" = 1 ]; then
+    log "riven test --pull: copying config changes from Riven's test instance (_dev-$PACK) into overrides/"
+  else
+    log "riven test: Riven builds, installs into its test instance (_dev-$PACK) and launches with Riven's account/settings"
+  fi
+  (cd "$PACK_DIR" && riven "${args[@]}")
+}
+
+# Riven packs: `riven check` plus fresh client/server installs verified against riven.json.
+cmd_check_riven() {
+  local rc=0
+  riven_check_native || rc=1
+  mkdir -p "$CACHE_DIR/check"
+  riven_export "$PACK_DIR"
+  riven_install "$CACHE_DIR/check/client" client || rc=1
+  python3 -I "$TOOL_DIR/verify_riven.py" "$PACK_DIR" "$CACHE_DIR/check/client" client || rc=1
+  riven_install "$CACHE_DIR/check/server" server || rc=1
+  python3 -I "$TOOL_DIR/verify_riven.py" "$PACK_DIR" "$CACHE_DIR/check/server" server || rc=1
+  if [ "$rc" = 0 ]; then log "check PASSED"; else log "check FAILED"; fi
+  return "$rc"
+}
+
 # Exercise the update loop on a scratch COPY of the pack (the repo is never modified):
 # install, then remove a mod, add a mod, change a config and bump the version, and
 # confirm the installer applies exactly that.
 cmd_update_test() {
+  if [ "$BACKEND" = riven ]; then cmd_update_test_riven; return; fi
   local work="$CACHE_DIR/update-test" pass=0 fail=0 pw
   pw="$(find_packwiz)"
   rm -rf "$work"; mkdir -p "$work"
@@ -633,6 +763,7 @@ PYEND
   local added_files
   added_files="$(comm -13 <(echo "$before") <(echo "$after") | grep -v "^$rm_stem" || true)"
   local cfg="config/mcdev-update-test.toml"
+  mkdir -p "$PACK_DIR/$(dirname "$cfg")"
   printf '# mcdev update test\nmarker = "%s"\n' "$$" > "$PACK_DIR/$cfg"
   sed -i -E 's/^version = ".*"/version = "1.0.0-updatetest"/' "$PACK_DIR/pack.toml"
   refresh_pack
@@ -653,13 +784,105 @@ PYEND
   [ "$fail" = 0 ]
 }
 
+# Riven packs: same round trip with Riven's own authoring commands on a scratch copy:
+# baseline export+install, remove a mod, add a mod, add a config file, bump, reinstall.
+cmd_update_test_riven() {
+  need riven
+  local work="$CACHE_DIR/update-test" pass=0 fail=0
+  rm -rf "$work"; mkdir -p "$work"
+  cp -rf "$PACK_DIR" "$work/pack"
+  local pack="$work/pack" client="$work/client"
+  mkdir -p "$client"
+  check() { # check <description> <command...>
+    local d="$1"; shift
+    if "$@"; then pass=$((pass + 1)); log "  PASS  $d"; else fail=$((fail + 1)); printf '\033[1;31m[mcdev]   FAIL  %s\033[0m\n' "$d"; fi
+  }
+  rv() { (cd "$pack" && riven "$@"); }
+  # One stable file path for both installs: Riven only removes stale files when the installed
+  # source path is unchanged (it treats a different .riven path as a different pack).
+  local file="$work/pack.riven"
+  export_install() {
+    log "riven export + install"
+    (cd "$pack" && riven export riven --out "$file" --json) >"$work/export.json" 2>"$work/export.err" \
+      || die "riven export failed; see $work/export.err"
+    riven install "$file" --dir "$client" --side client --headless --json >"$work/install.json" 2>"$work/install.err" \
+      || die "riven install failed; see $work/install.err"
+  }
+
+  export_install
+  check "baseline verifies against riven.json" \
+    python3 -I "$TOOL_DIR/verify_riven.py" "$pack" "$client" client
+
+  local rm_id rm_path
+  read -r rm_id rm_path < <(python3 -I - "$pack/riven.json" <<'PY'
+import json, sys
+p = json.load(open(sys.argv[1], encoding="utf-8"))
+for e in p.get("content", []):
+    if e.get("disabled") or e.get("group"):
+        continue
+    if e.get("side") in ("both", "client"):
+        print(e["id"], e["file"]["path"])
+        break
+PY
+)
+  [ -n "$rm_id" ] || die "no removable client mod found in riven.json"
+
+  log "mutating the scratch pack: remove '$rm_id', add a mod, edit a config, bump version"
+  rv remove "$rm_id" --json >"$work/remove.json" 2>"$work/remove.err" \
+    || die "riven remove failed for $rm_id; see $work/remove.err"
+  local added_id="" cand
+  for cand in dynamic-fps carry-on inventory-sorting; do
+    if rv add "$cand" --side client --json >"$work/add.json" 2>"$work/add.err"; then added_id="$cand"; break; fi
+  done
+  [ -n "$added_id" ] || die "riven add failed for every candidate (see $work/add.err)"
+  local cfg_rel="overrides/common/config/mcdev-update-test.toml"
+  mkdir -p "$pack/$(dirname "$cfg_rel")"
+  printf '# mcdev update test\nmarker = "%s"\n' "$$" > "$pack/$cfg_rel"
+  rv bump 1.0.0-updatetest --json >"$work/bump.json" 2>"$work/bump.err" \
+    || die "riven bump failed; see $work/bump.err"
+
+  export_install
+  check "removed mod file is gone ($rm_path)" test ! -e "$client/$rm_path"
+  local added_path
+  added_path="$(python3 -I - "$pack/riven.json" "$added_id" <<'PY'
+import json, sys
+p = json.load(open(sys.argv[1], encoding="utf-8"))
+hit = next((e for e in p.get("content", []) if e.get("id") == sys.argv[2]), None)
+if hit is None:
+    hit = next((e for e in p.get("content", []) if sys.argv[2] in e.get("id", "")), None)
+print(hit["file"]["path"] if hit else "")
+PY
+)"
+  check "a mod was added ($added_id)" test -n "$added_path"
+  [ -n "$added_path" ] && check "added file is installed ($added_path)" test -e "$client/$added_path"
+  check "new config file was installed" grep -q "marker = \"$$\"" "$client/config/mcdev-update-test.toml"
+  check "installed state verifies against riven.json" \
+    python3 -I "$TOOL_DIR/verify_riven.py" "$pack" "$client" client
+  check "installed version is 1.0.0-updatetest" bash -c \
+    'riven status --dir "$1" --json | python3 -I -c "import json,sys; sys.exit(0 if json.load(sys.stdin).get(\"version\") == \"1.0.0-updatetest\" else 1)"' _ "$client"
+  log "update test: $pass passed, $fail failed (scratch copy kept in $work)"
+  [ "$fail" = 0 ]
+}
+
 cmd_status() {
+  local mods
+  if [ "$BACKEND" = riven ]; then
+    mods="$(python3 -I - "$PACK_DIR" <<'PY'
+import json, sys
+p = json.load(open(sys.argv[1] + "/riven.json", encoding="utf-8"))
+print(sum(1 for e in p.get("content", []) if not e.get("disabled")))
+PY
+)"
+  else
+    mods="$(find "$PACK_DIR/mods" -name '*.pw.toml' 2>/dev/null | wc -l)"
+  fi
   log "pack id:   $PACK ($PACK_DIR)"
+  log "backend:   ${BACKEND:-unknown}$([ -n "$CONFIG_ROOT" ] && echo "   config root: $CONFIG_ROOT")"
   log "pack:      $(pack_get name) $(pack_get version)"
-  log "minecraft: $(pack_get versions minecraft)   neoforge: $(pack_get versions neoforge)"
-  log "mods:      $(find "$PACK_DIR/mods" -name '*.pw.toml' 2>/dev/null | wc -l) in pack, $(find "$MC_DIR/mods" -maxdepth 1 -name '*.jar' 2>/dev/null | wc -l) installed"
+  log "minecraft: $(pack_get versions minecraft)   $(pack_loader): $(pack_get versions neoforge)"
+  log "mods:      $mods in pack, $(find "$MC_DIR/mods" -maxdepth 1 -name '*.jar' 2>/dev/null | wc -l) installed"
   log "instance:  $INSTANCE_DIR $([ -d "$INSTANCE_DIR" ] && echo '(exists)' || echo '(not created yet)')"
-  if [ "$VIA" = riven ]; then
+  if [ "$BACKEND" = riven ] || [ "$VIA" = riven ]; then
     log "installer: riven ($(command -v riven >/dev/null && riven --version | awk '{print $2}' || echo 'not installed'))"
     if [ -d "$MC_DIR/.riven" ] && command -v riven >/dev/null; then
       riven status --dir "$MC_DIR" --json 2>/dev/null | python3 -I -c 'import json,sys; d=json.load(sys.stdin); print("\033[1;34m[mcdev]\033[0m riven:     version %s, %s files, side %s, signed %s" % (d.get("version"), d.get("files"), d.get("side"), d.get("signed")))' || true
@@ -721,13 +944,14 @@ PY
   log "cleaned $work"
 }
 
-# ---- Riven (install and launch next to Prism; packwiz stays the source of truth) ----
-# The pack is imported into a scratch Riven project under the cache on every run (riven.json is
-# never kept or committed), checked, exported as a .riven file and installed from that file.
+# ---- Riven ----
+# A Riven pack is exported (`.riven`) and installed by Riven. A packwiz pack can also be imported
+# into a scratch Riven project under the cache (never keeping riven.json) and installed from an
+# export, which keeps packwiz the source of truth.
 RIVEN_DIR="$CACHE_DIR/riven"
 RIVEN_FILE="$RIVEN_DIR/$PACK.riven"
 
-riven_import() { # import + check into $RIVEN_DIR/pack; returns 1 when riven check reports problems
+riven_import() { # packwiz only: import + check into $RIVEN_DIR/pack; returns 1 when check reports problems
   need riven
   local proj="$RIVEN_DIR/pack" rc=0
   rm -rf "$proj"; mkdir -p "$proj"
@@ -741,9 +965,19 @@ riven_import() { # import + check into $RIVEN_DIR/pack; returns 1 when riven che
   return "$rc"
 }
 
-riven_export() {
+riven_check_native() { # Riven pack: `riven check` in the pack; returns 1 on issues/problems
+  need riven
+  mkdir -p "$RIVEN_DIR"
+  log "riven $(riven --version 2>/dev/null | awk '{print $2}'): checking $PACK_DIR"
+  (cd "$PACK_DIR" && riven check --json) >"$RIVEN_DIR/check.json" 2>"$RIVEN_DIR/check.err" || true
+  python3 -I "$TOOL_DIR/riven_report.py" check "$RIVEN_DIR/check.json"
+}
+
+riven_export() { # [project dir] (default: the scratch import of a packwiz pack)
+  local proj="${1:-$RIVEN_DIR/pack}"
+  mkdir -p "$RIVEN_DIR"
   rm -f "$RIVEN_FILE"
-  (cd "$RIVEN_DIR/pack" && riven export riven --out "$RIVEN_FILE" --json) >"$RIVEN_DIR/export.json" 2>"$RIVEN_DIR/export.err" \
+  (cd "$proj" && riven export riven --out "$RIVEN_FILE" --json) >"$RIVEN_DIR/export.json" 2>"$RIVEN_DIR/export.err" \
     || die "riven export failed; see $RIVEN_DIR/export.err"
   python3 -I "$TOOL_DIR/riven_report.py" export "$RIVEN_DIR/export.json" || die "riven export failed"
 }
@@ -756,7 +990,7 @@ riven_install() { # riven_install <game dir> <side>
   python3 -I "$TOOL_DIR/riven_report.py" install "$RIVEN_DIR/install.json" || die "riven install failed"
 }
 
-riven_sync() { # up/sync --via riven: build the .riven file and install it into the <id>-riven instance
+riven_sync() { # packwiz + --via riven: import, build the .riven file, install into the <id>-riven instance
   mkdir -p "$RIVEN_DIR"
   riven_import || warn "riven check reported problems (above); installing anyway"
   riven_export
@@ -764,10 +998,22 @@ riven_sync() { # up/sync --via riven: build the .riven file and install it into 
   riven_install "$MC_DIR" client
 }
 
-cmd_riven_check() {
+riven_pack_sync() { # up/sync for a Riven pack: export the project and install into <id>-riven
+  need riven
   mkdir -p "$RIVEN_DIR"
-  refresh_pack
-  if riven_import; then log "riven-check PASSED"; else log "riven-check FAILED"; return 1; fi
+  riven_export "$PACK_DIR"
+  ensure_instance
+  riven_install "$MC_DIR" client
+}
+
+cmd_riven_check() {
+  if [ "$BACKEND" = riven ]; then
+    if riven_check_native; then log "riven-check PASSED"; else log "riven-check FAILED"; return 1; fi
+  else
+    mkdir -p "$RIVEN_DIR"
+    refresh_pack
+    if riven_import; then log "riven-check PASSED"; else log "riven-check FAILED"; return 1; fi
+  fi
 }
 
 # riven-install --dir <game dir> [--side client|server] [-y]
@@ -786,16 +1032,21 @@ cmd_riven_install() {
   case "$side" in client|server) ;; *) die "--side must be client or server" ;; esac
   mkdir -p "$dir"; dir="$(cd "$dir" && pwd)"
   case "$dir/" in
-    "$PRISM_DATA/instances/$DEV_INSTANCE_ID/"*) die "refusing: $dir belongs to the packwiz-managed instance '$DEV_INSTANCE_ID'; use another folder or 'mcdev up --via riven'" ;;
+    "$PRISM_DATA/instances/$DEV_INSTANCE_ID/"*) die "refusing: $dir belongs to the packwiz-managed instance '$DEV_INSTANCE_ID'; use another folder or 'mcdev up'" ;;
+    "$PRISM_DATA/instances/$INSTANCE_ID/"*) die "refusing: $dir belongs to mcdev's '$INSTANCE_ID' instance; use 'mcdev up'/'sync' for it" ;;
     "$PACK_DIR/"*|"$ROOT/") die "refusing to install into the pack or project folder: $dir" ;;
   esac
   if [ -z "$yes" ] && [ -n "$(ls -A "$dir" 2>/dev/null)" ] && [ ! -d "$dir/.riven" ]; then
     die "$dir is not empty and was not installed by Riven; pass -y to install there anyway (Riven replaces only its own files; worlds stay)"
   fi
   mkdir -p "$RIVEN_DIR"
-  refresh_pack
-  riven_import || warn "riven check reported problems (above); installing anyway"
-  riven_export
+  if [ "$BACKEND" = riven ]; then
+    riven_export "$PACK_DIR"
+  else
+    refresh_pack
+    riven_import || warn "riven check reported problems (above); installing anyway"
+    riven_export
+  fi
   riven_install "$dir" "$side"
   if [ "$side" = server ]; then
     log "Riven installs mods and files, not the loader: install NeoForge $(pack_get versions neoforge) for Minecraft $(pack_get versions minecraft) in $dir yourself"
@@ -805,11 +1056,11 @@ cmd_riven_install() {
 }
 
 require_pack() {
-  [ -n "$PACK" ] && [ -f "$PACK_DIR/pack.toml" ] && return 0
+  [ -n "$PACK" ] && [ -n "$BACKEND" ] && return 0
   if [ -z "$PACK" ]; then
     printf '\033[1;31m[mcdev] more than one pack (or none) in packs/: choose one with --pack <id> or MCDEV_PACK.\033[0m\n' >&2
   else
-    printf '\033[1;31m[mcdev] no pack "%s": %s/pack.toml does not exist.\033[0m\n' "$PACK" "$PACK_DIR" >&2
+    printf '\033[1;31m[mcdev] no pack "%s": %s has no pack.toml or riven.json.\033[0m\n' "$PACK" "$PACK_DIR" >&2
   fi
   cmd_packs >&2 || true
   exit 1
@@ -823,33 +1074,64 @@ bridge_busy_check() {
 }
 
 cmd_packs() {
-  local d id
-  printf '%-14s %-22s %-8s %-8s %-10s %5s  %s\n' PACK NAME VERSION MC NEOFORGE MODS INSTANCE
-  if [ -n "$SINGLE_PACK" ]; then set -- "$ROOT/"; else set -- "$ROOT"/packs/*/; fi
-  for d in "$@"; do
-    [ -f "$d/pack.toml" ] || continue
-    d="${d%/}"; id="${SINGLE_PACK:-$(basename "$d")}"
-    python3 -I -c '
-import sys, pathlib, tomllib
-d = tomllib.load(open(sys.argv[1] + "/pack.toml", "rb")); v = d.get("versions", {})
-mods = len(list(pathlib.Path(sys.argv[1], "mods").glob("*.pw.toml")))
-print("%-14s %-22s %-8s %-8s %-10s %5d  %s" % (sys.argv[2] + ("*" if sys.argv[2] == sys.argv[3] else ""), d.get("name", "?")[:22],
-      d.get("version", "?"), v.get("minecraft", "?"), v.get("neoforge", v.get("fabric", v.get("quilt", "?"))), mods, sys.argv[2] + "-dev"))
-' "$d" "$id" "$PACK"
-  done
-  echo "(* = selected pack; choose another with: mcdev --pack <id> <command>)"
+  local dirs=() d
+  if [ -n "$SINGLE_PACK" ]; then
+    dirs=("$ROOT")
+  else
+    for d in "$ROOT"/packs/*/; do
+      [ -f "$d/pack.toml" ] || [ -f "$d/riven.json" ] || continue
+      dirs+=("${d%/}")
+    done
+  fi
+  python3 -I - "$PACK" "${dirs[@]+"${dirs[@]}"}" <<'PY'
+import json, sys, tomllib
+from pathlib import Path
+
+selected, dirs = sys.argv[1], sys.argv[2:]
+print("%-14s %-8s %-22s %-8s %-8s %-10s %5s  %s" % (
+    "PACK", "BACKEND", "NAME", "VERSION", "MC", "LOADER", "MODS", "INSTANCE"))
+for raw in dirs:
+    d = Path(raw)
+    bid = d.name + ("*" if d.name == selected else "")
+    if (d / "riven.json").is_file():
+        p = json.load(open(d / "riven.json", encoding="utf-8"))
+        load = p.get("loader") or {}
+        mods = sum(1 for e in p.get("content", []) if not e.get("disabled"))
+        print("%-14s %-8s %-22s %-8s %-8s %-10s %5d  %s" % (
+            bid, "riven", str(p.get("name", "?"))[:22], p.get("version", "?"),
+            p.get("minecraft", "?"), load.get("type", "?"), mods, d.name + "-riven"))
+        continue
+    if (d / "pack.toml").is_file():
+        try:
+            p = tomllib.load(open(d / "pack.toml", "rb"))
+        except Exception:
+            print("%-14s %s" % (bid, "invalid pack.toml"))
+            continue
+        v = p.get("versions", {})
+        loader = next((l for l in ("neoforge", "forge", "fabric", "quilt") if l in v), "?")
+        mods = len(list((d / "mods").glob("*.pw.toml")))
+        print("%-14s %-8s %-22s %-8s %-8s %-10s %5d  %s" % (
+            bid, "packwiz", str(p.get("name", "?"))[:22], p.get("version", "?"),
+            v.get("minecraft", "?"), loader, mods, d.name + "-dev"))
+        continue
+    print("%-14s %s" % (bid, "no pack.toml or riven.json"))
+print("(* = selected pack; choose another with: mcdev --pack <id> <command>)")
+PY
 }
 
-# Create packs/<id>/ with packwiz init. Minecraft and NeoForge default to those of --from <id>,
-# or of the selected/only pack.
+# Create packs/<id>/ with the chosen backend. Minecraft and NeoForge default to those of
+# --from <id>, or of the selected/only pack. Without --format the backend is asked for (and is
+# required when not interactive: no silent default).
 cmd_new_pack() {
-  local id="${1:-}" name="" mc="" nf="" from="$PACK"
-  [ -n "$id" ] || die "usage: mcdev new-pack <id> [--name N] [--mc V] [--neoforge V] [--from <id>]"
+  local id="${1:-}" name="" mc="" nf="" from="$PACK" format=""
+  [ -n "$id" ] || die "usage: mcdev new-pack <id> [--format packwiz|riven] [--name N] [--mc V] [--neoforge V] [--from <id>]"
   [ -z "$SINGLE_PACK" ] || die "new-pack needs the packs/<id>/ layout; $ROOT is a single pack"
   [[ "$id" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || die "invalid pack id '$id' (lowercase letters, digits, - and _)"
   shift
   while [ $# -gt 0 ]; do
     case "$1" in
+      --format) format="${2:?--format needs packwiz or riven}"; shift 2 ;;
+      --format=*) format="${1#*=}"; shift ;;
       --name) name="${2:?--name needs a value}"; shift 2 ;;
       --mc) mc="${2:?--mc needs a value}"; shift 2 ;;
       --neoforge) nf="${2:?--neoforge needs a value}"; shift 2 ;;
@@ -857,20 +1139,46 @@ cmd_new_pack() {
       *) die "unknown option: $1" ;;
     esac
   done
+  if [ -z "$format" ]; then
+    if [ -t 0 ] && [ -t 1 ]; then
+      printf 'Backend for packs/%s: [packwiz/riven] ' "$id"
+      read -r format
+    else
+      die "choose the backend with --format packwiz|riven (there is no default)"
+    fi
+  fi
+  case "$format" in packwiz|riven) ;; *) die "--format must be packwiz or riven, not '$format'" ;; esac
+
   local dest="$ROOT/packs/$id"
   [ ! -e "$dest" ] || die "$dest already exists"
-  local base="$ROOT/packs/$from/pack.toml"; [ -n "$from" ] || base=/nonexistent
-  if [ -z "$mc" ] && [ -f "$base" ]; then mc="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"]["minecraft"])' "$base")"; fi
-  if [ -z "$nf" ] && [ -f "$base" ]; then nf="$(python3 -I -c 'import sys,tomllib;print(tomllib.load(open(sys.argv[1],"rb"))["versions"].get("neoforge",""))' "$base")"; fi
+  if [ -n "$from" ] && [ -z "$(detect_backend "$ROOT/packs/$from")" ]; then
+    die "--from '$from' is not a pack (no pack.toml or riven.json)"
+  fi
+  if [ -z "$mc" ] && [ -n "$from" ]; then mc="$(pack_meta_of "$ROOT/packs/$from" minecraft)"; fi
+  if [ -z "$nf" ] && [ -n "$from" ]; then nf="$(pack_meta_of "$ROOT/packs/$from" loader_version)"; fi
   [ -n "$mc" ] && [ -n "$nf" ] || die "give --mc and --neoforge (or --from <id> to copy them from a pack)"
+
   mkdir -p "$dest"
+  if [ "$format" = riven ]; then
+    need riven
+    [ -z "$name" ] || warn "Riven takes the pack name from the folder; '$name' is not applied (rename it in the launcher)"
+    mkdir -p "$CACHE_DIR"
+    if ! (cd "$dest" && riven init --mc "$mc" --loader "neoforge@$nf" --json) >"$CACHE_DIR/new-pack.json" 2>"$CACHE_DIR/new-pack.err"; then
+      rm -rf "$dest"; die "riven init failed; see $CACHE_DIR/new-pack.err"
+    fi
+    printf 'dist/\nexports/\n.riven/\n' > "$dest/.gitignore"
+    log "created $dest (Riven, Minecraft $mc, NeoForge $nf)"
+    log "next: cd packs/$id && riven add <mod>;  then: mcdev --pack $id up"
+    return 0
+  fi
+
   (cd "$dest" && "$(find_packwiz)" init --name "${name:-$id}" --version 1.0.0 \
       --mc-version "$mc" --modloader neoforge --neoforge-version "$nf" -y >/dev/null) \
     || { rm -rf "$dest"; die "packwiz init failed"; }
   # Exports land in the pack root; ignore only those, never resource-pack or datapack zips in subfolders.
   printf '# Exported archives (packwiz curseforge/modrinth export)\n/*.zip\n*.mrpack\n' > "$dest/.gitignore"
   (cd "$dest" && "$(find_packwiz)" refresh >/dev/null)
-  log "created $dest (Minecraft $mc, NeoForge $nf)"
+  log "created $dest (packwiz, Minecraft $mc, NeoForge $nf)"
   log "next: cd packs/$id && packwiz modrinth add <mod>;  then: mcdev --pack $id up"
 }
 
@@ -880,19 +1188,24 @@ main() {
   case "$cmd" in
     packs)  cmd_packs ;;
     new-pack) cmd_new_pack "$@" ;;
-    up)     require_pack; bridge_busy_check; refresh_pack
-            if [ "$VIA" = riven ]; then riven_sync; else ensure_instance; start_server; run_installer; fi
+    up)     require_pack; require_via_ok; bridge_busy_check
+            if [ "$BACKEND" = riven ]; then riven_pack_sync
+            elif [ "$VIA" = riven ]; then riven_sync
+            else refresh_pack; ensure_instance; start_server; run_installer; fi
             ensure_bridge; ensure_jei_export; apply_options; launch_game ;;
-    sync)   require_pack; refresh_pack
-            if [ "$VIA" = riven ]; then riven_sync; else ensure_instance; start_server; run_installer; fi
+    sync)   require_pack; require_via_ok
+            if [ "$BACKEND" = riven ]; then riven_pack_sync
+            elif [ "$VIA" = riven ]; then riven_sync
+            else refresh_pack; ensure_instance; start_server; run_installer; fi
             ensure_bridge; ensure_jei_export; apply_options ;;
+    test)   require_pack; cmd_test "$@" ;;
     riven-check) require_pack; cmd_riven_check ;;
     riven-install) require_pack; [ "$VIA" = packwiz ] || die "riven-install takes --dir, not --via"; cmd_riven_install "$@" ;;
-    check)  require_pack; [ "$VIA" = packwiz ] || die "check works on the packwiz instance only (drop --via riven)"; cmd_check ;;
-    update-test) require_pack; [ "$VIA" = packwiz ] || die "update-test works on the packwiz instance only (drop --via riven)"; cmd_update_test ;;
+    check)  require_pack; require_no_via_riven check; cmd_check ;;
+    update-test) require_pack; require_no_via_riven update-test; cmd_update_test ;;
     logs)   cmd_logs "$@" ;;
     report) require_pack; cmd_report "$@" ;;
-    export-recipes) require_pack; [ "$VIA" = packwiz ] || die "export-recipes works on the packwiz instance only (drop --via riven)"; cmd_export_recipes "$@" ;;
+    export-recipes) require_pack; require_no_via_riven export-recipes; cmd_export_recipes "$@" ;;
     status) require_pack; cmd_status ;;
     reset)  cmd_reset "$@" ;;
     clean-work) require_pack; cmd_clean_work "$@" ;;

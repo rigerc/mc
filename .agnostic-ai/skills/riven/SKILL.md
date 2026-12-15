@@ -5,12 +5,12 @@ description: Work with Riven, the Minecraft launcher and modpack toolkit, throug
 
 # Riven
 
-One binary, `riven`, is both a GUI launcher and a CLI. A pack is described by `riven.json` (pinned versions and hashes) plus `overrides/`. Written against **riven 1.3.2**: run `riven --version` first, and if it differs, trust `riven <command> --help` over this file.
+One binary, `riven`, is both a GUI launcher and a CLI. A pack is described by `riven.json` (pinned versions and hashes) plus `overrides/`. Written against **riven 1.3.2** (latest release): run `riven --version` first, and if it differs, trust `riven <command> --help` over this file.
 
 ## Rules for running it
 
 - **Never run bare `riven`.** Without a subcommand it opens the graphical launcher.
-- **The CLI cannot launch the game.** There is no `riven test` or `riven launch`. To play a pack, either open it in the Riven app (the user does this), or install it into another launcher's instance folder with `riven install --dir` and start that launcher.
+- **Launching the game.** The 1.3.2 CLI cannot launch the game. Riven **master** adds `riven test` (builds the project, installs into Riven's test instance `_dev-<id>`, launches with Riven's account/settings) and `riven test --pull [--new]` (copies config drift back into `overrides/`). If the installed binary lacks `test`, tell the user to use a master/next build, or install into another launcher's instance folder with `riven install --dir` and start that launcher. `mcdev test` wraps native `riven test` for Riven packs in this repo.
 - **Never hand-edit `riven.json`.** The CLI rewrites it deterministically and keeps hashes consistent. If no command covers a change, tell the user.
 - **Use `--json`** when you need to parse results. It works on every subcommand and turns off prompts. Errors then arrive on stdout as `{"error": "..."}`.
 - **Do not count on a prompt to stop you.** `riven install` applies without asking when stdin is not a terminal, or with `--json`, `--yes` or `--headless`. Confirm the target `--dir` yourself first.

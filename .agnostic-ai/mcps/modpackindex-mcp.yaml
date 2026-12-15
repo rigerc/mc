@@ -1,0 +1,6 @@
+name: modpackindex-mcp
+description: Query the Modpack Index API — modpacks, mods, authors, categories, launchers, builds, and file-hash lookups.
+type: stdio
+command: node
+args:
+  - ../minecraft/modpackindex-mcp/build/index.js

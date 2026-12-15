@@ -1,0 +1,510 @@
+[reputation]
+	#Score threshold at or below which a villager blacklists the player
+	# Default: -100
+	# Range: -10000 ~ 0
+	blacklistThreshold = -100
+	#Score threshold at or below which status becomes Hostile
+	# Default: -30
+	# Range: -10000 ~ 0
+	hostileThreshold = -30
+	#Minimum score required for Neutral status (scores below this and above Hostile are Wary)
+	# Default: 0
+	# Range: -1000 ~ 1000
+	neutralThreshold = 0
+	#Score threshold at or above which status becomes Respected
+	# Default: 20
+	# Range: 1 ~ 1000
+	respectedThreshold = 20
+	#Reputation score threshold at or above which a player is treated as a village Hero
+	# Default: 50
+	# Range: 1 ~ 1000
+	heroReputationThreshold = 50
+	#Radius in blocks for witnesses to notice offenses
+	# Default: 16
+	# Range: 1 ~ 128
+	witnessRadius = 16
+	#Maximum discount factor (0.35 = 35%)
+	# Default: 0.35
+	# Range: 0.0 ~ 0.9
+	maxDiscount = 0.35
+	#Maximum price penalty factor (1.80 = +180%)
+	# Default: 1.8
+	# Range: 0.0 ~ 10.0
+	maxPenalty = 1.8
+	#Discount factor gained per positive reputation point before reaching maxDiscount
+	# Default: 0.005
+	# Range: 0.0 ~ 0.25
+	discountPerScore = 0.005
+	#Price penalty factor added per negative reputation point before reaching maxPenalty
+	# Default: 0.025
+	# Range: 0.0 ~ 1.0
+	penaltyPerScore = 0.025
+	#Duration in ticks before offenses and blacklisting expire completely (720000 = 30 Minecraft days)
+	# Default: 720000
+	# Range: 1200 ~ 4800000
+	memoryDurationTicks = 720000
+	#Interval in ticks for natural gradual offense cooldown (18000 = 15 real minutes, 0 = disabled)
+	# Default: 18000
+	# Range: 0 ~ 720000
+	penaltyDecayIntervalTicks = 18000
+	#Base reputation score gained per completed trade before diminishing returns
+	# Default: 2
+	# Range: 0 ~ 50
+	tradeReputationBonus = 2
+	#Maximum cumulative reputation points earnable per villager through trading (new trades stop adding rep above cap; legacy higher totals are softly preserved)
+	# Default: 20
+	# Range: 0 ~ 500
+	tradeScoreCap = 20
+	#Completed trades threshold per villager after which trade reputation bonus reduces to +1 until reaching tradeScoreCap
+	# Default: 6
+	# Range: 1 ~ 100
+	tradeRepDiminishThreshold = 6
+	#Reputation points deducted per minor offense
+	# Default: 8
+	# Range: 1 ~ 500
+	minorOffensePenalty = 8
+	#Reputation points deducted per major offense
+	# Default: 32
+	# Range: 1 ~ 1000
+	majorOffensePenalty = 32
+	#Maximum non-lethal damage treated as an accidental light hit (Minor Offense instead of Major Offense unless repeated quickly; 0 = disabled)
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	accidentalHitDamageThreshold = 2.5
+	#Window in ticks within which a repeated light hit escalates to a Major Offense
+	# Default: 100
+	# Range: 0 ~ 1200
+	accidentalHitEscalationTicks = 100
+	#Base score gained when giving an emerald to a villager
+	# Default: 7
+	# Range: 0 ~ 500
+	giftEmeraldScore = 7
+	#Maximum positive reputation points stored from gifts per villager (bribes still help recover from negative reputation)
+	# Default: 25
+	# Range: 0 ~ 500
+	giftScoreCap = 25
+	#Number of gifts a villager accepts from a player before going on cooldown
+	# Default: 3
+	# Range: 1 ~ 64
+	giftMaxBeforeCooldown = 3
+	#Diminishing multiplier applied when repeating the same gift item consecutively (0.60 = 60% per repeat)
+	# Default: 0.6
+	# Range: 0.1 ~ 1.0
+	giftRepeatPenaltyFactor = 0.6
+	#Cooldown in ticks after reaching the gift limit (24000 = 1 Minecraft day)
+	# Default: 24000
+	# Range: 20 ~ 720000
+	giftCooldownTicks = 24000
+	#Retention factor (0.0 - 1.0) when villagers gossip about gift/trade reputation vs heroic/crisis deeds
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	tradeAndGiftGossipShareFactor = 0.35
+	#Maximum trade price modifier (+/- fraction) from matching profession faction reputation
+	# Default: 0.06
+	# Range: 0.0 ~ 0.25
+	factionPriceInfluence = 0.06
+	#Multiplier applied to gift score when giving a profession-favorite item
+	# Default: 1.25
+	# Range: 1.0 ~ 5.0
+	giftProfessionMultiplier = 1.25
+	#Extra gift/contract multiplier for Armorer, Toolsmith, and Weaponsmith on iron/diamond items
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	smithMetalGiftMultiplier = 1.5
+	#Offense multiplier applied by smith professions when witnessing harm to an iron golem
+	# Default: 2.0
+	# Range: 1.0 ~ 5.0
+	smithGolemHitMultiplier = 2.0
+	#Bonus multiplier for Farmer, Fisherman, Butcher, and Shepherd on night safety and protection
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	ruralProtectionMultiplier = 1.5
+	#Bonus multiplier for Cleric when defending against undead or curing zombie villagers
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	clericUndeadMultiplier = 1.5
+	#Base reputation score bonus for curing a zombie villager
+	# Default: 25
+	# Range: 0 ~ 500
+	zombieCureBonus = 25
+	#Whether iron golems attack blacklisted players near villagers
+	golemAggroEnabled = true
+	#Radius in blocks around iron golem to check for nearby villagers and players
+	# Default: 16.0
+	# Range: 2.0 ~ 64.0
+	golemAggroRadius = 16.0
+	#Whether villagers spread reputation rumors to nearby villagers
+	gossipEnabled = true
+	#Radius in blocks within which villagers share rumors with each other
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	gossipRadius = 6.0
+	#Interval in ticks between rumor sharing attempts per villager
+	# Default: 200
+	# Range: 20 ~ 12000
+	gossipIntervalTicks = 200
+	#Rumor spread multiplier for authoritative professions (Cleric, Armorer)
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	gossipAuthorityMultiplier = 1.5
+	#Rumor spread multiplier for scholar professions (Librarian, Cartographer)
+	# Default: 1.75
+	# Range: 1.0 ~ 5.0
+	gossipScholarMultiplier = 1.75
+	#Whether killing hostile mobs or raiders near villagers grants reputation
+	defenseEnabled = true
+	#Radius in blocks around a slain hostile mob to check for nearby villagers
+	# Default: 28.0
+	# Range: 4.0 ~ 96.0
+	defenseRadius = 28.0
+	#Reputation score bonus for slaying a hostile mob near villagers
+	# Default: 5
+	# Range: 0 ~ 200
+	defenseMobBonus = 5
+	#Reputation score bonus for slaying a raider near villagers
+	# Default: 12
+	# Range: 0 ~ 500
+	defenseRaiderBonus = 12
+	#Minimum cooldown in ticks per player between defense reputation bonuses
+	# Default: 100
+	# Range: 0 ~ 12000
+	defenseCooldownTicks = 100
+	#Reputation score bonus granted to participating players when a raid is won near villagers
+	# Default: 25
+	# Range: 0 ~ 1000
+	defenseRaidVictoryBonus = 25
+	#Whether placing needed beds or workstations near villagers grants reputation
+	developmentEnabled = true
+	#Reputation score bonus for placing a needed bed in a village
+	# Default: 5
+	# Range: 0 ~ 200
+	developmentBedBonus = 5
+	#Reputation score bonus for placing a needed workstation near unemployed villagers
+	# Default: 7
+	# Range: 0 ~ 200
+	developmentWorkstationBonus = 7
+	#Minimum cooldown in ticks per player between village development bonuses
+	# Default: 200
+	# Range: 0 ~ 12000
+	developmentCooldownTicks = 200
+	#Whether lighting, closing doors, or opening doors near threats at night affects villager reputation
+	nightSafetyEnabled = true
+	#Reputation bonus for securing doors or lighting near villagers during night/threats
+	# Default: 4
+	# Range: 0 ~ 200
+	nightSafetyBonus = 4
+	#Minor offense count when opening doors near villagers while threats are nearby at night
+	# Default: 1
+	# Range: 0 ~ 10
+	nightSafetyPenalty = 1
+	#Cooldown in ticks per player between night safety reactions
+	# Default: 200
+	# Range: 0 ~ 12000
+	nightSafetyCooldownTicks = 200
+	#Radius in blocks to check for hostile mobs or raiders when evaluating night safety
+	# Default: 24.0
+	# Range: 4.0 ~ 96.0
+	nightThreatRadius = 24.0
+	#Whether villagers react to player weapons/armor and hero reputation status
+	appearanceReactionEnabled = true
+	#Cooldown in ticks per player between appearance and hero status reactions
+	# Default: 400
+	# Range: 20 ~ 24000
+	appearanceCooldownTicks = 400
+	#Radius in blocks around a player to check villagers for appearance/hero reactions
+	# Default: 10.0
+	# Range: 2.0 ~ 32.0
+	appearanceRadius = 10.0
+	#Cooldown in ticks per player between extreme status (Hostile/Hero) crosshair reaction overlays
+	# Default: 160
+	# Range: 20 ~ 6000
+	reactionOverlayCooldownTicks = 160
+	#Chance (0.0 - 1.0) for a Hero-status player to receive a bonus emerald gift on trade completion
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	heroTradeBonusChance = 0.15
+	#Minimum reputation score required to accept villager contracts
+	# Default: 15
+	# Range: -100 ~ 1000
+	contractMinReputation = 15
+	#Time limit in ticks to fulfill an accepted villager contract (36000 = 30 minutes)
+	# Default: 36000
+	# Range: 1200 ~ 720000
+	contractDurationTicks = 36000
+	#Cooldown in ticks after completing or failing a contract (24000 = 1 Minecraft day)
+	# Default: 24000
+	# Range: 20 ~ 720000
+	contractCooldownTicks = 24000
+	#Reputation score deducted when an active contract expires unfulfilled
+	# Default: 8
+	# Range: 0 ~ 200
+	contractFailurePenalty = 8
+	#Reputation score deducted when cancelling an active contract early
+	# Default: 5
+	# Range: 0 ~ 200
+	contractCancelPenalty = 5
+	#Reputation score granted to nearby adults when giving a treat to a baby villager
+	# Default: 8
+	# Range: 0 ~ 200
+	babyTreatBonus = 8
+	#Additional negative offset below blacklistThreshold applied when harming a baby villager
+	# Default: 50
+	# Range: 0 ~ 1000
+	babyHarmExtraPenalty = 50
+
+[villageDynamics]
+	#Minimum reputation spread across villagers to consider a village internally divided
+	# Default: 30
+	# Range: 5 ~ 500
+	villageDividedSpreadThreshold = 30
+	#Base chance (0.0 - 1.0) for a wary villager to refuse trading when approached
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	waryTradeRefusalChance = 0.3
+	#Whether low reputation or fearful/hostile village mood restricts rare or high-tier trade offers
+	lowRepRareOfferRestriction = true
+	#Score at or below which villagers temporarily withhold rare/high-tier offers during trade
+	# Default: -15
+	# Range: -500 ~ 0
+	rareOfferLockThreshold = -15
+	#Whether villagers in fearful, divided, or hostile moods huddle together and gossip faster near a wary player
+	villageHuddleEnabled = true
+	#Additional trade discount factor granted in Cohesive or Friendly villages (capped by maxDiscount)
+	# Default: 0.05
+	# Range: 0.0 ~ 0.3
+	cohesiveExtraDiscount = 0.05
+	#Contract emerald/reputation reward multiplier in Friendly or Cohesive villages
+	# Default: 1.25
+	# Range: 1.0 ~ 3.0
+	cohesiveContractRewardMultiplier = 1.25
+	#Cooldown in ticks per player between appearance/status reaction lines when interacting with villagers
+	# Default: 240
+	# Range: 20 ~ 12000
+	appearanceInteractCooldownTicks = 240
+
+[interVillageRumors]
+	#Whether resonant actions propagate weakened echoes to neighboring villages in the same dimension
+	interVillageRumorsEnabled = true
+	#Maximum block distance for rumors to travel between villages in the same dimension
+	# Default: 512.0
+	# Range: 64.0 ~ 4096.0
+	interVillageRumorRadius = 512.0
+	#Maximum number of village-to-village hops a single rumor chain can travel
+	# Default: 2
+	# Range: 1 ~ 5
+	interVillageMaxHops = 2
+	#Retention factor at max radius (higher = stronger echoes across distance)
+	# Default: 0.55
+	# Range: 0.1 ~ 1.0
+	interVillageDistanceDecay = 0.55
+	#Retention factor per inter-village hop to prevent infinite echo
+	# Default: 0.6
+	# Range: 0.1 ~ 1.0
+	interVillageHopDecay = 0.6
+	#Minimum absolute reputation magnitude required to trigger an inter-village rumor
+	# Default: 15
+	# Range: 5 ~ 500
+	interVillageMinScoreThreshold = 15
+	#Minimum cooldown in ticks between inter-village rumors for the same source-target village pair and player
+	# Default: 24000
+	# Range: 200 ~ 720000
+	interVillageCooldownTicks = 24000
+
+[redemption]
+	#Whether active good deeds (contracts, defense, crises, curing) accelerate offense forgiveness and penalty cooling
+	redemptionEnabled = true
+	#Amount of negative non-offense score penalty cooled per decay interval after last incident
+	# Default: 6
+	# Range: 0 ~ 100
+	negativePenaltyDecayStep = 6
+	#Reputation bonus multiplier for completing contracts while recovering from negative standing
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	redemptionContractMultiplier = 1.5
+	#Reputation bonus multiplier for defending the village while recovering from negative standing
+	# Default: 1.5
+	# Range: 1.0 ~ 5.0
+	redemptionDefenseMultiplier = 1.5
+	#Reputation bonus multiplier for resolving a village crisis while recovering from negative standing
+	# Default: 1.75
+	# Range: 1.0 ~ 5.0
+	redemptionCrisisMultiplier = 1.75
+
+[villageEvents]
+	#Whether dynamic local village events/crises (shortages, night threats, repair requests) can occur
+	villageEventsEnabled = true
+	#Interval in ticks between checking active village events and potential new triggers
+	# Default: 400
+	# Range: 40 ~ 12000
+	villageEventCheckIntervalTicks = 400
+	#Cooldown in ticks between village events in the same settlement (36000 = 30 minutes)
+	# Default: 36000
+	# Range: 1200 ~ 720000
+	villageEventCooldownTicks = 36000
+	#Default time limit in ticks to resolve an active village event (12000 = 10 minutes)
+	# Default: 12000
+	# Range: 1200 ~ 240000
+	villageEventDurationTicks = 12000
+	#Probability (0.0 - 1.0) of starting a new village event when an eligible settlement is checked
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	villageEventTriggerChance = 0.25
+	#Minimum alive villagers required in a settlement for a village event to trigger
+	# Default: 3
+	# Range: 1 ~ 32
+	villageEventMinVillagers = 3
+	#Base reputation bonus granted across the village when a village event is resolved
+	# Default: 14
+	# Range: 1 ~ 200
+	villageEventSuccessReputation = 14
+	#Reputation penalty applied when a village crisis expires unresolved near an active player
+	# Default: 6
+	# Range: 0 ~ 100
+	villageEventFailurePenalty = 6
+
+[uiAndAudio]
+	#Whether subtle page-turn, tab, button, and scroll sounds play in the Village Journal UI
+	enableUiSounds = true
+	#Volume multiplier for Village Journal UI sounds (0.0 - 2.0)
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	uiSoundVolume = 1.0
+	#Whether differentiated audio cues play for village crisis start, progress, completion, and failure
+	enableEventSounds = true
+	#Volume multiplier for village event audio cues (0.0 - 2.0)
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	eventSoundVolume = 1.0
+	#Enable smooth fade/slide/scrollbar animations in the Village Journal and Dialogue screens
+	enableUiAnimations = true
+	#Enable smooth fade/slide animations for HUD reaction banners and hover plates
+	enableHudAnimations = true
+
+[compatibility]
+	#Optional preset applied automatically when set to BALANCED, VANILLA_PLUS, HARDCORE, or MODPACK_COMPAT. Keep CUSTOM to preserve manual edits.
+	#Allowed Values: CUSTOM, BALANCED, VANILLA_PLUS, HARDCORE, MODPACK_COMPAT
+	configPreset = "CUSTOM"
+	#Allow SmartVillagers to modify villager trade prices based on reputation (disable for full compatibility with overhaul economy mods)
+	enableTradePriceModification = true
+	#Allow villagers to temporarily mark rare/high-tier offers out-of-stock at low reputation
+	enableRareOfferLocking = true
+	#Penalize opening/taking items from villager-owned containers nearby
+	enableContainerProtection = true
+	#Maximum number of villagers processed per settlement scan to protect server TPS in dense modpack trading halls
+	# Default: 48
+	# Range: 8 ~ 256
+	maxClusterScanVillagers = 48
+	#List of VillagerProfession IDs (e.g. 'modid:custom_prof') ignored by SmartVillagers mechanics
+	ignoredProfessions = []
+	#List of entity type IDs (e.g. 'modid:custom_merchant') excluded from SmartVillagers hooks
+	ignoredEntityTypes = []
+	#List of dimension IDs (e.g. 'minecraft:the_end', 'twilightforest:twilight_forest') where village scanning and crises are disabled
+	ignoredDimensions = []
+	#Explicit faction overrides for modded professions: 'modid:profession=craftsmen|rural|scholars|townsfolk'
+	customProfessionFactions = []
+
+[townHallAndLeader]
+	#Enable Town Hall residence + 3-block Notice Board worldgen injection into vanilla village Jigsaw house pools
+	enableTownHallStructurePlacement = true
+	#Relative Jigsaw weight of the Town Hall residence inside village house template pools (0 disables injection, capped at 1 per village)
+	# Default: 8
+	# Range: 0 ~ 50
+	townHallWorldgenWeight = 8
+	#Allow safe non-destructive fallback placement of a Town Hall and 1-3 spaced Notice Boards in legacy or unspawned settlements
+	enableMissingCivicFallback = true
+	#Minimum living villagers needed for a settlement to elect a Village Leader and establish a Town Hall
+	# Default: 3
+	# Range: 1 ~ 32
+	townHallMinVillagers = 3
+	#Enable Village Leader (Elder) appointment, amplified gossip authority, and atonement audiences
+	enableVillageLeader = true
+	#Delay in ticks before electing a successor after the Village Leader dies (6000 = 5 minutes)
+	# Default: 6000
+	# Range: 100 ~ 720000
+	leaderElectionDelayTicks = 6000
+	#Rumor spread and witness resonance multiplier for the Village Leader
+	# Default: 2.0
+	# Range: 1.0 ~ 5.0
+	leaderGossipMultiplier = 2.0
+	#Emerald tribute required by the Village Leader during an Atonement Audience to clear blacklist status
+	# Default: 16
+	# Range: 1 ~ 256
+	audienceRedemptionEmeraldCost = 16
+	#Target count multiplier for the Village Elder's exclusive high-stakes quests
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	elderQuestDifficultyMultiplier = 1.0
+	#Emerald and reputation reward multiplier for completing the Village Elder's quests
+	# Default: 1.0
+	# Range: 0.5 ~ 4.0
+	elderQuestRewardMultiplier = 1.0
+
+[noticeBoard]
+	#Enable interactive Notice Board village quests and living village chronicle
+	enableNoticeBoard = true
+	#Relative Jigsaw weight of standalone Notice Boards inside village decor template pools (0 disables worldgen injection)
+	# Default: 4
+	# Range: 0 ~ 50
+	noticeBoardWorldgenWeight = 4
+	#Minimum number of standalone Notice Boards aimed for each village
+	# Default: 1
+	# Range: 1 ~ 3
+	noticeBoardMinPerVillage = 1
+	#Maximum number of standalone Notice Boards generated or placed across a single settlement
+	# Default: 3
+	# Range: 1 ~ 5
+	noticeBoardMaxPerVillage = 3
+	#Minimum distance in blocks required between Notice Boards within the same settlement
+	# Default: 24
+	# Range: 12 ~ 64
+	noticeBoardMinSpacing = 24
+	#Interval in ticks between automatic refreshes of a village's Notice Board postings (24000 = 1 Minecraft day)
+	# Default: 24000
+	# Range: 1200 ~ 720000
+	noticeBoardRefreshTicks = 24000
+	#Number of active quest postings shown simultaneously per Notice Board
+	# Default: 3
+	# Range: 1 ~ 5
+	noticeBoardQuestCount = 3
+	#Maximum active Notice Board quests a player can hold concurrently across all villages
+	# Default: 2
+	# Range: 1 ~ 5
+	noticeBoardMaxActiveQuests = 2
+	#Default time limit in ticks to complete an accepted Notice Board quest (36000 = 30 minutes)
+	# Default: 36000
+	# Range: 1200 ~ 720000
+	noticeBoardQuestDurationTicks = 36000
+	#Reward multiplier applied to emeralds and reputation earned from Notice Board quests
+	# Default: 1.0
+	# Range: 0.25 ~ 5.0
+	noticeBoardRewardMultiplier = 1.0
+	#Reputation penalty when abandoning or expiring an active Notice Board quest
+	# Default: 6
+	# Range: 0 ~ 100
+	noticeBoardFailurePenalty = 6
+
+[villagerAi]
+	#Enable interval-throttled contextual villager AI behaviors near loaded players
+	enableSmartVillagerAi = true
+	#Interval in ticks per villager between contextual AI updates (80 = 4 seconds)
+	# Default: 80
+	# Range: 20 ~ 400
+	villagerAiIntervalTicks = 80
+	#Allow villagers and leaders to periodically visit their Notice Board and Town Hall in calm villages
+	enableAiBoardAndHallVisits = true
+	#Encourage villagers to retreat toward beds or the Town Hall earlier during Fearful/Hostile moods or night crises
+	enableAiCrisisShelterAndAvoidance = true
+	#Allow villagers near a player to react subtly to the player's latest memorable positive or negative trigger
+	enableAiTriggerMemoryReactions = true
+
+[worldgen]
+	#Dynamically increase Overworld village density by overriding minecraft:villages spacing and separation (disable to keep vanilla 34/8)
+	enableDenseVillages = true
+	#Average spacing in chunks between village placement grid cells (vanilla = 34; must be strictly greater than villageSeparationChunks)
+	# Default: 24
+	# Range: 4 ~ 128
+	villageSpacingChunks = 24
+	#Minimum separation in chunks between two villages (vanilla = 8; must be > 0 and < villageSpacingChunks)
+	# Default: 7
+	# Range: 1 ~ 64
+	villageSeparationChunks = 7

@@ -1,0 +1,12 @@
+name = "Tech Progression"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a0263287cb5805e9a91c917a604273f2287c357e39c132ebddffa02955245a47"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

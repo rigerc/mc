@@ -1,0 +1,13 @@
+name = "NeoPoculus"
+filename = "neoculus-mc1.21.1-2.2.8.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5sAYA91R/versions/hHPEUxnl/neoculus-mc1.21.1-2.2.8.jar"
+hash-format = "sha512"
+hash = "4b0b4bdbae583ff6b698f2fe9e637372e0b98c36ee1a4c8604039e422f7ee334054c1628ecd384585fd129efe9b4ca83a4f7a0c4e549cd0d07c65b9513835bec"
+
+[update]
+[update.modrinth]
+mod-id = "5sAYA91R"
+version = "hHPEUxnl"

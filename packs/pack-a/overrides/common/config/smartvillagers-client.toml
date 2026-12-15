@@ -1,0 +1,36 @@
+[spatialNavigation]
+	#Enable compact in-world navigation markers and block highlights for active spatial settlement quests
+	enableSpatialNavigationMarkers = true
+	#Allow compact navigation waypoint icons and distances to render gently through village walls and buildings
+	renderNavigationMarkersThroughWalls = true
+	#Maximum number of nearest active spatial quest waypoints displayed simultaneously in the world (1-5)
+	# Default: 3
+	# Range: 1 ~ 5
+	maxVisibleNavigationMarkers = 3
+	#Overall opacity multiplier for in-world quest navigation markers and block highlights (0.15 - 1.0)
+	# Default: 0.78
+	# Range: 0.15 ~ 1.0
+	navigationMarkerOpacity = 0.78
+	#Render a subtle, low-height vertical light accent and rare ambient particles above active spatial targets
+	enableSoftLocalBeacon = true
+
+[mapLayersAndOffhandHud]
+	#Show unlit dark zones on the settlement map by default
+	mapLayerDarkZones = true
+	#Show active spatial quest markers on the settlement map by default
+	mapLayerQuests = true
+	#Show key civic landmarks (Bell, Town Hall, Notice Boards) on the settlement map by default
+	mapLayerLandmarks = true
+	#Show the settlement perimeter circle on the map by default
+	mapLayerBoundary = true
+	#Highlight nearest unlit village zones in the world even without an active lighting quest
+	trackDarkZones = false
+	#Display a compact vanilla-style settlement minimap HUD when holding the Reputation Journal in your off-hand
+	enableOffHandMapHud = true
+	#Screen corner where the Off-Hand Journal map HUD renders (BOTTOM_LEFT, TOP_LEFT, TOP_RIGHT, BOTTOM_RIGHT)
+	#Allowed Values: BOTTOM_LEFT, TOP_LEFT, TOP_RIGHT, BOTTOM_RIGHT
+	offHandMapHudPosition = "BOTTOM_LEFT"
+	#Scale multiplier for the Off-Hand Journal map HUD (0.55 - 1.50)
+	# Default: 0.9
+	# Range: 0.55 ~ 1.5
+	offHandMapHudScale = 0.9

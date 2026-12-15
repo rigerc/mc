@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@v7
       - name: List packs (packs/*/)
         id: list
-        run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
+        run: echo "packs=$(.github/scripts/list-packs.sh --backend packwiz)" >> "$GITHUB_OUTPUT"
 
   update:
     name: Refresh & Update Mods (${{ matrix.pack }})

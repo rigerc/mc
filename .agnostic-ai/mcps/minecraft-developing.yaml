@@ -1,0 +1,12 @@
+name: minecraft-developing
+description: Minecraft development evidence gateway — one `mc_develop` tool covering crash/log triage, mod jar and JarJar owner lookup, KubeJS/ProbeJS types, Gradle and Java diagnostics, datapack/resource-pack validation, vanilla source, and version docs.
+type: stdio
+command: npx
+args:
+  - -y
+  - --package
+  - minecraft-developing-mcp@0.1.15
+  - mc-developing-mcp
+env:
+  # Java/Gradle/JDTLS routes need JDK 21+; the shell default here is 17.
+  JAVA_HOME: !literal /home/bond/.local/share/PrismLauncher/java/java-runtime-delta
