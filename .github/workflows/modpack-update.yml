@@ -24,7 +24,7 @@ jobs:
       packs: ${{ steps.list.outputs.packs }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
@@ -39,7 +39,7 @@ jobs:
         pack: ${{ fromJson(needs.discover.outputs.packs) }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ env.origin-branch }}
           fetch-depth: 0
@@ -145,7 +145,7 @@ jobs:
       - name: Check for existing PR and fetch body
         if: steps.update_parse.outputs.has_updates == 'true'
         id: pr_check
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
@@ -180,7 +180,7 @@ jobs:
 
       - name: Comment on existing PR with new updates
         if: steps.update_parse.outputs.has_updates == 'true' && steps.pr_check.outputs.exists == 'true' && steps.pr_create.outputs.pull-request-operation == 'updated'
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           PR_NUMBER: ${{ steps.pr_create.outputs['pull-request-number'] }}
           PR_BODY: ${{ steps.update_parse.outputs.body }}

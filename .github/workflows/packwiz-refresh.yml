@@ -28,7 +28,7 @@ jobs:
       packs: ${{ steps.list.outputs.packs }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
@@ -39,12 +39,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
           java-version: '21'

@@ -27,7 +27,7 @@ jobs:
       packs: ${{ steps.list.outputs.packs }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: List packs (packs/*/)
         id: list
         run: echo "packs=$(.github/scripts/list-packs.sh)" >> "$GITHUB_OUTPUT"
@@ -44,7 +44,7 @@ jobs:
       pack_file: ${{ matrix.pack }}/pack.toml
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: true
