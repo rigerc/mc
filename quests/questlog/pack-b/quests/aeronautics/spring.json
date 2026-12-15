@@ -1,0 +1,23 @@
+{
+  "title": "Spring",
+  "description": "connect two blocks together with a spring! use a wrench to change its strength",
+  "icon": {
+    "item": "simulated:spring"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 260,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:spring"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:spring",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

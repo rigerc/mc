@@ -1,0 +1,28 @@
+{
+  "title": "Camera",
+  "description": "A camera you can look through remotely.\n\n§7Crafted from Glass, Brass Sheet, Amethyst Shard, Threshold Switch and Smart Observer and more.§r",
+  "icon": {
+    "item": "synaxis:camera"
+  },
+  "chapter": "synaxis",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/synaxis_basics"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:camera"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

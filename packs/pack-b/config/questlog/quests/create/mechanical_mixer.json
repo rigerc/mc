@@ -1,0 +1,33 @@
+{
+  "title": "Mechanical Mixer",
+  "description": "§9Processing Items with the Mechanical Mixer§r\n• With a Mixer and Basin, some Crafting Recipes can be automated\n• Available recipes include any Shapeless Crafting Recipe, plus a couple extra ones\n• Some of those recipes may require the heat of a Blaze Burner\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Casing, Whisk and Cogwheel.§r",
+  "icon": {
+    "item": "create:mechanical_mixer"
+  },
+  "chapter": "create",
+  "sort_order": 540,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_mixer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:basin",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

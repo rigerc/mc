@@ -1,0 +1,9 @@
+{
+  "id": "processing",
+  "category": "create",
+  "name": "Processing",
+  "icon": "create:mechanical_press",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

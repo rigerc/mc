@@ -1,0 +1,23 @@
+{
+  "title": "Submarine Propeller",
+  "description": "Excellent in water, but useless outside. Place 4 of them in a 2x2 square facing the same way and they merge into one big propeller.\n\n§7Crafted from Propeller, Block of Industrial Iron and Shaft.§r",
+  "icon": {
+    "item": "create_submarine:submarine_propeller"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 140,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:submarine_propeller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_submarine:submarine_propeller",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

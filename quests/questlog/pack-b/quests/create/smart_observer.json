@@ -1,0 +1,33 @@
+{
+  "title": "Smart Observer",
+  "description": "The §6Smart Observer§r emits redstone when an inventory, belt or fluid tank contains items that match its filter.\n\n§7Crafted from Brass Casing, Observer and Electron Tube.§r",
+  "icon": {
+    "item": "create:content_observer"
+  },
+  "chapter": "create",
+  "sort_order": 420,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:content_observer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:content_observer",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

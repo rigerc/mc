@@ -1,0 +1,28 @@
+{
+  "title": "Pumpjack Head",
+  "description": "OIL ",
+  "icon": {
+    "item": "createdieselgenerators:pumpjack_head"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/pumpjack_crank"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:pumpjack_head"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:zinc_block"
+    }
+  ],
+  "status": "validated"
+}

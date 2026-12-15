@@ -1,0 +1,33 @@
+{
+  "title": "Windmill Sail",
+  "description": "Attach sails to a §6Windmill Bearing§r to generate rotation from the wind. More sails means more stress capacity.\n\n§7Crafted from Andesite Alloy, any wooden rods and any Black Wool.§r",
+  "icon": {
+    "item": "create:white_sail"
+  },
+  "chapter": "create",
+  "sort_order": 320,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rotational_power"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:white_sail"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:white_sail",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

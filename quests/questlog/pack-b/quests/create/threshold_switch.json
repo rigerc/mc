@@ -1,0 +1,33 @@
+{
+  "title": "Threshold Switch",
+  "description": "The §6Threshold Switch§r emits redstone based on how full an attached inventory is, with adjustable upper and lower limits.\n\n§7Crafted from Brass Casing, Redstone Comparator and Electron Tube.§r",
+  "icon": {
+    "item": "create:stockpile_switch"
+  },
+  "chapter": "create",
+  "sort_order": 430,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:stockpile_switch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

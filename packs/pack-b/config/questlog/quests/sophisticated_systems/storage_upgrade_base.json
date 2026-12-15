@@ -1,0 +1,28 @@
+{
+  "title": "Storage Upgrade Base",
+  "description": "For Barrels, Chests, and Shulkers\n\nThe basic §lStorage Upgrade Base§r (Wood texture) is used to craft upgrades for Barrels, Chests, and Shulker Boxes.",
+  "icon": {
+    "item": "sophisticatedstorage:upgrade_base"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/sophisticated_chests_and_barrels"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:upgrade_base"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:barrel"
+    }
+  ],
+  "status": "validated"
+}

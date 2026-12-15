@@ -1,0 +1,29 @@
+{
+  "title": "Coral Generator",
+  "description": "§9Coral Generator§r\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Platinum Sheet, Cable Relay, Sturdy Sheet and Platinum Fluid Tank.§r",
+  "icon": {
+    "item": "createpropulsion:coral_generator"
+  },
+  "chapter": "propulsion",
+  "sort_order": 170,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/platinum_ingot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:coral_generator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:platinum_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

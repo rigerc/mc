@@ -1,0 +1,22 @@
+{
+  "title": "Create Flight Control",
+  "description": "§lFlight Control§r adds autopilot electronics for physics craft. The §6Flight Control Computer§r collects demands from controllers (stabilizers, couplers, terminals) and spreads force and torque across your thrusters and control surfaces.\n\nLink parts with the §6Tool Gun§r. Plan routes with Navigation Profiles and fly them from the Navigation Terminal.",
+  "icon": {
+    "item": "create_flight_control:flight_control_computer"
+  },
+  "chapter": "flight_control",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

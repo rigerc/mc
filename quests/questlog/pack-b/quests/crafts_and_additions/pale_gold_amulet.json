@@ -1,0 +1,22 @@
+{
+  "title": "Pale Gold Amulet",
+  "description": "Increase your luck!",
+  "icon": {
+    "item": "createaddition:electrum_amulet"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:electrum_amulet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald"
+    }
+  ],
+  "status": "validated"
+}

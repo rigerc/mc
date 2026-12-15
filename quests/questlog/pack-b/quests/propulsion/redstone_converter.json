@@ -1,0 +1,29 @@
+{
+  "title": "Redstone Converter",
+  "description": "Converts redstone signals into Propulsion control signals.\n\n§7Crafted from Redstone Torch, Platinum Sheet, Redstone Dust and Redstone Accumulator.§r",
+  "icon": {
+    "item": "createpropulsion:redstone_converter"
+  },
+  "chapter": "propulsion",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/platinum_ingot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:redstone_converter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:platinum_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "rs_disks",
+  "name": "Disk Drive",
+  "icon": "refinedstorage:disk_drive",
+  "description": "Storage lives on /wDisks/x in a /wDisk Drive/x. Each disk holds a number of items regardless of type. Start with 1k and 4k.",
+  "category": "storage",
+  "sub-category": "refined",
+  "dependencies": [
+    "rs_controller"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:disk_drive",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:1k_storage_disk",
+        "acceptedItems": [
+          "refinedstorage:1k_storage_disk",
+          "refinedstorage:4k_storage_disk"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:4k_storage_disk",
+        "count": 2
+      },
+      {
+        "item": "refinedstorage:storage_housing",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 192
+}

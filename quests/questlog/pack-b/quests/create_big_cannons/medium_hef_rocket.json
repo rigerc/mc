@@ -1,0 +1,28 @@
+{
+  "title": "Medium HEF Rocket",
+  "description": "A medium high-explosive fragmentation rocket.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "cbc_at:medium_hef_rocket_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 440,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:medium_hef_rocket_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 1,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

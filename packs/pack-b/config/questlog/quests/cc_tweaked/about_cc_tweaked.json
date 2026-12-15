@@ -1,0 +1,22 @@
+{
+  "title": "CC:Tweaked: Computers",
+  "description": "§lCC:Tweaked§r adds programmable computers, monitors, turtles and modems that you script in §6Lua§r. Start with a Computer, then branch out into networking, displays and robots.\n\nDocs and examples: tweaked.cc",
+  "icon": {
+    "item": "computercraft:computer_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

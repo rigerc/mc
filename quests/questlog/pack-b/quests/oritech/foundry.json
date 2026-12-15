@@ -1,0 +1,40 @@
+{
+  "title": "Foundry Fundamentals",
+  "description": "The Foundry smelts and alloys materials, including steel. Steel and other alloys are key to moving up Oritech's tech tiers.",
+  "icon": {
+    "item": "oritech:foundry_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 4,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/pulverizer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:foundry_block",
+      "required_amount": 1,
+      "name": "Craft a Foundry"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:coal_dust",
+      "count": 32
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

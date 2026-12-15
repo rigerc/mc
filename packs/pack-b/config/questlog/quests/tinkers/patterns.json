@@ -1,0 +1,40 @@
+{
+  "title": "Patterns and Stations",
+  "description": "Patterns are the templates for every tool part. Craft a batch, then build the three stations: the Part Builder shapes parts, the Tinker Station assembles them into tools, and the Crafting Station is a portable crafting table.",
+  "icon": {
+    "item": "tconstruct:pattern"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 1,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/materials_and_you"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:pattern",
+      "required_amount": 4,
+      "name": "Craft 4 patterns"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:pattern",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:crafting_station",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Printed Page",
+  "description": "Print a page with the Printer: load it with paper and dye, then send the text to it from a computer. Several pages can be stitched into a printed book.",
+  "icon": {
+    "item": "computercraft:printed_page"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/printer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:printed_page"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:string",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:leather"
+    }
+  ],
+  "status": "validated"
+}

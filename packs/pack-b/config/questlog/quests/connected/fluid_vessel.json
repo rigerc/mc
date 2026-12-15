@@ -1,0 +1,23 @@
+{
+  "title": "Fluid Vessel",
+  "description": "§6Fluid Vessels§r are horizontal fluid tanks. They fit under floors and inside low machines.",
+  "icon": {
+    "item": "create_connected:fluid_vessel"
+  },
+  "chapter": "connected",
+  "sort_order": 140,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:fluid_vessel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:fluid_vessel",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Inception Upgrade",
+  "description": "Backpacks within Backpacks.\n\nThe §lInception Upgrade§r is a unique, high-tier upgrade that allows you to put a backpack *inside* another backpack.",
+  "icon": {
+    "item": "sophisticatedbackpacks:inception_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 380,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:inception_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

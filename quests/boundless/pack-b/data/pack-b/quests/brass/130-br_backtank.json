@@ -1,0 +1,41 @@
+{
+  "id": "br_backtank",
+  "name": "Diving Gear",
+  "icon": "create:copper_backtank",
+  "description": "The /wCopper Backtank/x stores pressurised air for the diving helmet underwater. It also powers Create's air tools, such as the Extendo Grip's reach.",
+  "category": "brass",
+  "sub-category": "logistics",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:copper_backtank",
+        "count": 1
+      },
+      {
+        "collect": "create:copper_diving_helmet",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:copper_diving_boots",
+        "count": 1
+      },
+      {
+        "item": "create:extendo_grip",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 264
+}

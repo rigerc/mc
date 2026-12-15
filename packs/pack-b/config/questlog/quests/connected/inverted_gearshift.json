@@ -1,0 +1,22 @@
+{
+  "title": "Inverted Gearshift",
+  "description": "An §6Inverted Gearshift§r reverses rotation when unpowered and passes it straight through when powered, the opposite of a normal gearshift.",
+  "icon": {
+    "item": "create_connected:inverted_gearshift"
+  },
+  "chapter": "connected",
+  "sort_order": 170,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:inverted_gearshift"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft"
+    }
+  ],
+  "status": "validated"
+}

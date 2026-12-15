@@ -1,0 +1,30 @@
+{
+  "title": "Salt of the Earth",
+  "description": "Mine §6Salt Ore§r underground for §6Salt§r. Many Expanded Delight recipes season with it.",
+  "icon": {
+    "item": "expandeddelight:salt"
+  },
+  "chapter": "kitchen",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/new_crops"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "expandeddelight:salt",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

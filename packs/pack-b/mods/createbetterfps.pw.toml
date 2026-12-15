@@ -1,6 +1,7 @@
 name = "CreateBetterFps"
 filename = "createbetterfps-1.21.1-1.1.5.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar"

@@ -1,0 +1,23 @@
+{
+  "title": "Rope Coupling",
+  "description": "Zipline by right clicking with a wrench! Use shears to cut it.",
+  "icon": {
+    "item": "simulated:rope_coupling"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 280,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:rope_coupling"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:string",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Freewheel Clutch",
+  "description": "A §6Freewheel Clutch§r only connects when the input spins in one direction, so a machine can't be driven backwards.",
+  "icon": {
+    "item": "create_connected:freewheel_clutch"
+  },
+  "chapter": "connected",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:freewheel_clutch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:clutch",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

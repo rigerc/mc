@@ -1,0 +1,9 @@
+{
+  "id": "tools",
+  "category": "tinkers",
+  "name": "Tool Building",
+  "icon": "tconstruct:tinker_station",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

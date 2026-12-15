@@ -1,0 +1,23 @@
+{
+  "title": "Hot Air Burner",
+  "description": "A redstone powered burner for generating hot air",
+  "icon": {
+    "item": "aeronautics:adjustable_burner"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 420,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:adjustable_burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeronautics:adjustable_burner",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

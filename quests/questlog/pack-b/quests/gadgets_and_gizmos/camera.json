@@ -1,0 +1,28 @@
+{
+  "title": "Camera",
+  "description": "Aim and ray-cast through a camera, or view its feed on an ACC Display.\n\n§7Crafted from any Connecting Black Stained Glass Pane, Computation Mechanism, Spyglass and Blackstone Alloy.§r",
+  "icon": {
+    "item": "createthrusters:camera"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 450,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:camera"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:spyglass"
+    }
+  ],
+  "status": "validated"
+}

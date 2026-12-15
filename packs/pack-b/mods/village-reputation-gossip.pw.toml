@@ -1,6 +1,7 @@
 name = "Village Reputation & Gossip"
 filename = "smartvillagers-1.0.0.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

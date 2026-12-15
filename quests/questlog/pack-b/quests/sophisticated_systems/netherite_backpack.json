@@ -1,0 +1,29 @@
+{
+  "title": "Netherite Backpack",
+  "description": "The ultimate in portable storage. The Netherite Backpack is fire-resistant and offers the most upgrade slots and storage space.",
+  "icon": {
+    "item": "sophisticatedbackpacks:netherite_backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 530,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/diamond_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:netherite_backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 3,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

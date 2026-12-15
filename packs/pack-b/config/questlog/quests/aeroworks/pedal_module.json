@@ -1,0 +1,27 @@
+{
+  "title": "Pedal Module",
+  "description": "§6Pedals§r usually drive the rudder (yaw). Their input can be bound like any other module.\n\n§7Crafted from Stone Pressure Plate, Brass Casing and Transmitter.§r\n\nAlso collect: Copper Pedal Module.",
+  "icon": {
+    "item": "aeroworks:pedal_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 140,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:pedal_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_pedal_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "minecraft:anvil",
+ "recipes": [
+  {
+   "id": "minecraft:anvil/book",
+   "source_ids": [
+    "minecraft:anvil/book"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:book",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:enchanted_book",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 0
+  }
+ ]
+}

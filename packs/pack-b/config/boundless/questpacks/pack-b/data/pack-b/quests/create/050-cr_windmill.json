@@ -1,0 +1,41 @@
+{
+  "id": "cr_windmill",
+  "name": "Catch the Wind",
+  "icon": "create:windmill_bearing",
+  "description": "A /wWindmill Bearing/x turns the blocks glued to it into a windmill. More sails mean more stress capacity. Build big, then right-click the bearing to start it.\n\nCollect a bearing and 8 sail frames.",
+  "category": "create",
+  "sub-category": "power",
+  "dependencies": [
+    "cr_water_wheel"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:windmill_bearing",
+        "count": 1
+      },
+      {
+        "collect": "create:sail_frame",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:white_sail",
+        "count": 24
+      },
+      {
+        "item": "create:mechanical_bearing",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 250
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

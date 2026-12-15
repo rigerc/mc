@@ -1,0 +1,32 @@
+{
+  "title": "Alchemy Upgrades",
+  "description": "The §lAlchemy Upgrade§r allows brewing potions directly from ingredients within the storage block, useful for automated potion production.",
+  "icon": {
+    "item": "sophisticatedstorage:alchemy_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 260,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:alchemy_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:advanced_alchemy_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:advanced_alchemy_upgrade"
+    }
+  ],
+  "status": "validated"
+}

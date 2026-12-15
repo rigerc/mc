@@ -1,0 +1,23 @@
+{
+  "title": "Caseless Smoke Shell",
+  "description": "A caseless smoke shell.\n\n§7Made by combining the normal smoke shell, a Powder Charge and 3 Nitropowder in a crafting grid.§r",
+  "icon": {
+    "item": "cbc_at:smoke_caseless"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 230,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:smoke_caseless"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:shot_balls",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

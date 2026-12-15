@@ -1,0 +1,30 @@
+{
+  "title": "Alloy Sheets",
+  "description": "Press Aviation Alloy into §6Aviation Alloy Sheets§r for engine parts.",
+  "icon": {
+    "item": "aeroengineering:aviation_alloy_sheet"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/aviation_alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:aviation_alloy_sheet",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

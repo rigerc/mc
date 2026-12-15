@@ -1,0 +1,65 @@
+{
+  "title": "Twin Auto Cannon",
+  "description": "A twin-barrelled autocannon for twice the rate of fire. It is cast from its own set of moulds.\n\n§7Cut with a Mechanical Saw from any Acacia Log.§r\n\nAlso collect: Twin Autocannon Barrel Cast Mould, Twin Autocannon Suppressor Cast Mould, Twin Autocannon Recoil Spring Cast Mould and more.",
+  "icon": {
+    "item": "cbc_at:twin_autocannon_muzzle_brake_mould"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 620,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:twin_autocannon_muzzle_brake_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:twin_autocannon_barrel_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:twin_autocannon_silencer_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:twin_autocannon_recoil_spring_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:twin_autocannon_breech_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:vert_twin_autocannon_muzzle_brake_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:vert_twin_autocannon_barrel_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:vert_twin_autocannon_silencer_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:vert_twin_autocannon_recoil_spring_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:vert_twin_autocannon_breech_mould"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

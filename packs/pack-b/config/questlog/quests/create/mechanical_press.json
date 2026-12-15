@@ -1,0 +1,28 @@
+{
+  "title": "Mechanical Press",
+  "description": "§9Processing Items with the Mechanical Press§r\n• The Mechanical Press can process items provided beneath it\n• The Input items can be dropped or placed on a Depot under the Press\n• When items are provided on a belt...\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Casing, any Block of Iron and Shaft.§r",
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "chapter": "create",
+  "sort_order": 270,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/andesite_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_press"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

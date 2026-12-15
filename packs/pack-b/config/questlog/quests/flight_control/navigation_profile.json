@@ -1,0 +1,28 @@
+{
+  "title": "Navigation Profile",
+  "description": "A §6Navigation Profile§r stores a planned route. Build one on the Navigation Profile Builder, then load it into a Navigation Terminal.\n\n§7Crafted from Control Unit, Sturdy Sheet and Paper.§r",
+  "icon": {
+    "item": "create_flight_control:navigation_profile"
+  },
+  "chapter": "flight_control",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/navigation_profile_builder"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:navigation_profile"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

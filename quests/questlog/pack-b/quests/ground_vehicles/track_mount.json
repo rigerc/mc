@@ -1,0 +1,33 @@
+{
+  "title": "Tank Treads",
+  "description": "§6Create Tracks+§r adds suspension tracks for physics vehicles. Put a §6Track Mount§r on your vehicle and attach §6Suspension Tracks§r to it, the same way tires go on a wheel mount. See [Wheel Mount](quest:aeronautics/wheel_mount).\n\n§7Only the small variants are craftable in this pack: Small Suspension Track from a Mechanical Belt and Andesite Alloy.§r",
+  "icon": {
+    "item": "tracks:track_mount"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:track_mount"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:small_suspension_track"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tracks:small_suspension_track",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

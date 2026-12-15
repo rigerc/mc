@@ -1,0 +1,29 @@
+{
+  "title": "Physic Welder",
+  "description": "The §6Physic Welder§r joins physics structures together, so you can build vehicles in parts and attach them.",
+  "icon": {
+    "item": "create_lnl:physic_welder"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/contraption_lift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_lnl:physic_welder"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

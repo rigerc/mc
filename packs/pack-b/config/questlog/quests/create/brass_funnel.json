@@ -1,0 +1,33 @@
+{
+  "title": "Brass Funnel",
+  "description": "§9The Brass Funnel§r\n• Andesite Funnels can only ever extract single items.\n• Brass Funnels can extract up to a full stack.\n• The value panel allows for precise control over the extracted stack size.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Ingot, Electron Tube and Rubber Sheet.§r",
+  "icon": {
+    "item": "create:brass_funnel"
+  },
+  "chapter": "create",
+  "sort_order": 750,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/andesite_funnel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:brass_funnel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

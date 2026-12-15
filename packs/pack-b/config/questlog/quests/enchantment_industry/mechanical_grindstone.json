@@ -1,0 +1,29 @@
+{
+  "title": "Mechanical Grindstone",
+  "description": "aTurn your solid experience into liquid form!",
+  "icon": {
+    "item": "create_enchantment_industry:mechanical_grindstone"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/item_drain"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:mechanical_grindstone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

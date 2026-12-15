@@ -1,0 +1,23 @@
+{
+  "title": "Platinum Ingot",
+  "description": "§6Platinum§r is Propulsion's key metal. Mine platinum ore underground and process it like any other ore.\n\n§7Smelted from Crushed Raw Platinum.§r",
+  "icon": {
+    "item": "createpropulsion:platinum_ingot"
+  },
+  "chapter": "propulsion",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:platinum_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:raw_platinum",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

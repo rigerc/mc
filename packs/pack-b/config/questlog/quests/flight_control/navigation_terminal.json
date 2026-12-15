@@ -1,0 +1,28 @@
+{
+  "title": "Navigation Terminal",
+  "description": "The §6Navigation Terminal§r flies your craft along a Navigation Profile and can share its planned path with nearby players.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_flight_control:navigation_terminal"
+  },
+  "chapter": "flight_control",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:navigation_terminal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

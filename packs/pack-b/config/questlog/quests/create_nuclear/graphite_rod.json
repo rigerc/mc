@@ -1,0 +1,35 @@
+{
+  "title": "Moderator Rods",
+  "description": "§6Graphite Rods§r slow the reaction down and keep it controllable. Press Coal Dust into §6Graphene§r, then build the rods on Mechanical Crafters.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "createnuclear:graphite_rod"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/steel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:graphite_rod",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:graphene",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

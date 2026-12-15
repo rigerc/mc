@@ -1,0 +1,22 @@
+{
+  "title": "Redstone Magnet",
+  "description": "Its not magic its SCIENCE",
+  "icon": {
+    "item": "simulated:redstone_magnet"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:redstone_magnet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:redstone_magnet"
+    }
+  ],
+  "status": "validated"
+}

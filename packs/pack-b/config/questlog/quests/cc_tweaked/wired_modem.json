@@ -1,0 +1,29 @@
+{
+  "title": "Wired Modem",
+  "description": "§6Wired Modems§r connect computers and peripherals over §6Networking Cable§r. Right-click a modem to attach the peripheral next to it to the network.\n\n§7Crafted from Stone and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:wired_modem"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:wired_modem"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "computercraft:cable",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

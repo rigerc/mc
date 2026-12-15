@@ -1,0 +1,23 @@
+{
+  "title": "Belt Wheel",
+  "description": "Transfers rotation between two endpoints, including endpoints on moving physics assemblies.\n\n§7Crafted from Cogwheel and Mechanical Belt.§r",
+  "icon": {
+    "item": "createthrusters:physics_gantry_belt_wheel"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 190,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:physics_gantry_belt_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:belt_connector",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

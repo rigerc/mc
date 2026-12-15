@@ -1,0 +1,22 @@
+{
+  "title": "Aerodynamic Trail Creator",
+  "description": "Leaves visible trails off your wingtips. Purely for style.\n\n§7Crafted from any Black Concrete and Control Unit.§r",
+  "icon": {
+    "item": "create_flight_control:aerodynamic_trail_creator"
+  },
+  "chapter": "flight_control",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:aerodynamic_trail_creator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

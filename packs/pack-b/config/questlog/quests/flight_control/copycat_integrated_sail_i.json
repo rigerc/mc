@@ -1,0 +1,28 @@
+{
+  "title": "Copycat Integrated Sail I",
+  "description": "A copycat sail that the flight computer can drive as a control surface. It takes the look of any block.\n\n§7Crafted from Brass Sheet, any Black Wool and Control Unit.§r",
+  "icon": {
+    "item": "create_flight_control:copycat_integrated_sail_i"
+  },
+  "chapter": "flight_control",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:copycat_integrated_sail_i"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

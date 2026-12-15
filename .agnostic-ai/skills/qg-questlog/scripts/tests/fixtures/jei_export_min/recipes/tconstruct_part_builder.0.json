@@ -1,0 +1,41 @@
+{
+ "category": "tconstruct:part_builder",
+ "recipes": [
+  {
+   "index": 0,
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "other",
+       "id": "tconstruct:pick_head",
+       "string": "Pattern"
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "tconstruct:pick_head",
+       "count": 1,
+       "components": "{Material:wood}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

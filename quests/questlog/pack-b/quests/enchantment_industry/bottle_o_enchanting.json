@@ -1,0 +1,23 @@
+{
+  "title": "Bottle o' Enchanting",
+  "description": "Stealing the precious liquid xp\n\nTo get the liquid xp from the §6bottle o' enchanting§r you need the item drain, it will give you back the bottle after it has drained the xp",
+  "icon": {
+    "item": "minecraft:experience_bottle"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:experience_bottle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 5
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gs_backpack",
+  "name": "Pack Your Bags",
+  "icon": "sophisticatedbackpacks:backpack",
+  "description": "A /oSophisticated Backpacks/x /wBackpack/x carries a chest's worth of items and takes upgrades: pickup, magnet, feeding, crafting and more. The Storage tab covers upgrades and bigger backpacks.\n\nCraft a basic backpack. Place it with sneak and right-click, or wear it on your back.",
+  "category": "gs",
+  "dependencies": [
+    "gs_wood"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedbackpacks:backpack",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedbackpacks:upgrade_base",
+        "count": 2
+      },
+      {
+        "item": "minecraft:leather",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 144
+}

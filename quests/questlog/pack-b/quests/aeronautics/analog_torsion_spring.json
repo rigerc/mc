@@ -1,0 +1,29 @@
+{
+  "title": "Analog Torsion Spring",
+  "description": "The §6Analog Torsion Spring§r turns only as far as the redstone signal strength allows, which gives finer control surfaces.",
+  "icon": {
+    "item": "hotstuff:analog_torsion_spring"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 530,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeronautics/redstone_levitite"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "hotstuff:analog_torsion_spring"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

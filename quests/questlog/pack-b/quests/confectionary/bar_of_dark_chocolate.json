@@ -1,0 +1,33 @@
+{
+  "title": "Bar of Dark Chocolate",
+  "description": "§9Stimulation (0:06)\n\n§7Compacted in a Basin under a Mechanical Press (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_confectionery:bar_of_black_chocolate"
+  },
+  "chapter": "confectionary",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/cocoa_butter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:bar_of_black_chocolate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:cocoa_butter",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Aviator's Goggles",
+  "description": "Engeneer's goggles for MAVRICS",
+  "icon": {
+    "item": "aeronautics:aviators_goggles"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 400,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:aviators_goggles"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:crafting_upgrade"
+    }
+  ],
+  "status": "validated"
+}

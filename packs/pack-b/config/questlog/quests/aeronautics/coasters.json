@@ -1,0 +1,38 @@
+{
+  "title": "Roller Coasters",
+  "description": "§6Coasters Simulated§r builds roller coasters from physics: lay §6Coaster Track§r, put a §6Coaster Cart§r on it, and add §6Linear Motors§r (Coasters: Engineered) to launch it.",
+  "icon": {
+    "item": "simulatedcoasters:coaster_cart"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 560,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulatedcoasters:coaster_track",
+      "required_amount": 16
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulatedcoasters:coaster_cart"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "coastersengineered:linear_motor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulatedcoasters:coaster_track",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

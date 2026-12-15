@@ -1,0 +1,28 @@
+{
+  "title": "Ender Modem",
+  "description": "The §6Ender Modem§r is a wireless modem with unlimited range, even across dimensions.\n\n§7Crafted from any gold ingots and Eye of Ender.§r",
+  "icon": {
+    "item": "computercraft:wireless_modem_advanced"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/wireless_modem"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:wireless_modem_advanced"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Fan Washing Catalyst",
+  "description": "Fill a fan catalyst with water for §6washing§r, so no water floods the factory floor.",
+  "icon": {
+    "item": "create_connected:fan_splashing_catalyst"
+  },
+  "chapter": "connected",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:connected/empty_fan_catalyst"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:fan_splashing_catalyst"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:encased_fan"
+    }
+  ],
+  "status": "validated"
+}

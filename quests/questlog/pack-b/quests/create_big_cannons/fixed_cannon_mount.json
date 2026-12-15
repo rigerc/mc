@@ -1,0 +1,23 @@
+{
+  "title": "Fixed Cannon Mount",
+  "description": "A §6Fixed Cannon Mount§r holds a cannon at a set angle. It's ideal for cannons built into ships and vehicles.\n\n§7Crafted from Andesite Casing, any gunpowder and Iron Sheet.§r",
+  "icon": {
+    "item": "createbigcannons:fixed_cannon_mount"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 560,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:fixed_cannon_mount"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

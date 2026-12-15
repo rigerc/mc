@@ -1,0 +1,27 @@
+{
+  "title": "Craft Electric Motor and Alternator",
+  "description": "The Electric motor generates kinetic energy from §cFE§r. The Alternator generates electricity from §9Rotational Force.§r",
+  "icon": {
+    "item": "createaddition:electric_motor"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:electric_motor"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:alternator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createaddition:electric_motor",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

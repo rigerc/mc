@@ -1,0 +1,22 @@
+{
+  "title": "Parallel Gearbox",
+  "description": "The §6Parallel Gearbox§r passes rotation between parallel shafts next to each other. It makes compact side-by-side drives without cogwheels.",
+  "icon": {
+    "item": "create_connected:parallel_gearbox"
+  },
+  "chapter": "connected",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:parallel_gearbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:parallel_gearbox"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Pack Animal",
+  "description": "§6Supplementaries§r has handy carry items: a §6Sack§r is a wearable bag that holds more than a shulker's worth, and a §6Quiver§r holds your arrows and lets you choose which to shoot.",
+  "icon": {
+    "item": "supplementaries:sack"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 370,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a sack or a quiver",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "supplementaries:sack"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "supplementaries:quiver"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Shrapnel Shell",
+  "description": "Peppers the battlefield with §6shrapnel bullets§r when detonated.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "createbigcannons:shrapnel_shell"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:shrapnel_shell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

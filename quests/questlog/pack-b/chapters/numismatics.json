@@ -1,0 +1,8 @@
+{
+  "name": "Numismatics",
+  "icon": {
+    "item": "numismatics:bank_terminal"
+  },
+  "order": 125,
+  "status": "validated"
+}

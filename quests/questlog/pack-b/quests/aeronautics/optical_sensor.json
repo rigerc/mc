@@ -1,0 +1,22 @@
+{
+  "title": "Optical Sensor",
+  "description": "Detects blocks that obstruct its laser pointer, can be filtered for specific blocks",
+  "icon": {
+    "item": "simulated:optical_sensor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 110,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:optical_sensor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube"
+    }
+  ],
+  "status": "validated"
+}

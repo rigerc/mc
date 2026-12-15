@@ -1,0 +1,29 @@
+{
+  "title": "Cooking for Blockheads",
+  "description": "The §6Cooking for Blockheads§r book lists only the recipes you can make with what you carry. That's a big help with Farmer's Delight's long recipe list.",
+  "icon": {
+    "item": "cookingforblockheads:recipe_book"
+  },
+  "chapter": "kitchen",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:recipe_book"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "cookingforblockheads:recipe_book",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Copper Backtank",
+  "description": "A §6Wearable§r §6Tank§r for carrying Pressurized Air.\n\n§7Crafted from Andesite Alloy, any Block of Copper, Shaft and Copper Ingot.§r",
+  "icon": {
+    "item": "create:copper_backtank"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:copper_backtank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

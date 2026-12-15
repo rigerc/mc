@@ -1,0 +1,33 @@
+{
+  "title": "Redstone Requester",
+  "description": "§9Automated orders with Redstone Requesters§r\n• Right-click a Stock link before placement to connect to its network\n• Just like Stock tickers, Redstone requesters can order items from the logistics network\n• Right-click the requester to open its configuration UI\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Stock Link, Iron Ingot and any redstone dusts.§r",
+  "icon": {
+    "item": "create:redstone_requester"
+  },
+  "chapter": "create",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:redstone_requester"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

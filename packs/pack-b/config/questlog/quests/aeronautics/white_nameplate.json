@@ -1,0 +1,27 @@
+{
+  "title": "White Nameplate",
+  "description": "Name your simulated contraption in any color!",
+  "icon": {
+    "item": "simulated:white_nameplate"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:white_nameplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:spring",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

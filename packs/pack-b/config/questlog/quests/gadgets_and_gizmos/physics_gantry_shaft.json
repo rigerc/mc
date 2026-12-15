@@ -1,0 +1,23 @@
+{
+  "title": "Physics Gantry Shaft",
+  "description": "Forms a powered straight track for a Physics Gantry Carriage.\n\n§7Crafted from Brass Ingot and Redstone Dust.§r",
+  "icon": {
+    "item": "createthrusters:physics_gantry_shaft"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 170,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:physics_gantry_shaft"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

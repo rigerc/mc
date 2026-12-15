@@ -1,0 +1,8 @@
+{
+  "name": "Create",
+  "icon": {
+    "item": "create_hypertube:hypertube_entrance"
+  },
+  "order": 100,
+  "status": "validated"
+}

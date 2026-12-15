@@ -1,0 +1,40 @@
+{
+  "title": "Brass Helmet",
+  "description": "A full set of brass armour.\n\n§7Crafted from Brass Ingot.§r\n\nAlso collect: Brass Chestplate, Brass Leggings, Brass Boots.",
+  "icon": {
+    "item": "create_sa:brass_helmet"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/zinc_helmet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_block"
+    }
+  ],
+  "status": "validated"
+}

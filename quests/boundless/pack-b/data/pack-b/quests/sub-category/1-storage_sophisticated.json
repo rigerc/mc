@@ -1,0 +1,9 @@
+{
+  "id": "sophisticated",
+  "category": "storage",
+  "name": "Sophisticated Storage",
+  "icon": "sophisticatedstorage:chest",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

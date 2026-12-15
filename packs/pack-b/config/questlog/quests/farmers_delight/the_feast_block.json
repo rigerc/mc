@@ -1,0 +1,46 @@
+{
+  "title": "The Feast Block",
+  "description": "Prepare a decorative block meal like §lStuffed Pumpkin§r or a §lRoast Chicken Block§r. These grant substantial bonuses and can feed multiple people.",
+  "icon": {
+    "item": "farmersdelight:stuffed_pumpkin_block"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:or",
+      "name": "Complete any one of the previous quests",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:farmers_delight/basic_sustenance"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:farmers_delight/a_quick_fry"
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:stuffed_pumpkin_block"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:roast_chicken_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:shepherds_pie_block"
+    }
+  ],
+  "status": "validated"
+}

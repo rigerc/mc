@@ -1,0 +1,27 @@
+{
+  "title": "Auger Shaft",
+  "description": "Auger shafts transport Items. An easy way to move items upwards.",
+  "icon": {
+    "item": "simulated:auger_shaft"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:auger_shaft"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:auger_cog"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_funnel",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

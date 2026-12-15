@@ -1,0 +1,10 @@
+{
+  "name": "Getting Started",
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "order": 5,
+  "default_chapter": false,
+  "hidden": false,
+  "status": "validated"
+}

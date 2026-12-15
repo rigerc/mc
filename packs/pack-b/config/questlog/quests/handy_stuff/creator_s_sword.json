@@ -1,0 +1,30 @@
+{
+  "title": "Creator's Sword",
+  "description": "A sword thats also a WRENCH!?",
+  "icon": {
+    "item": "creatorsword:creator_sword"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 180,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "creatorsword:creator_sword"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "creatorsword:netherite_creator_sword"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "creatorsword:trial_creator_sword"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "status": "validated"
+}

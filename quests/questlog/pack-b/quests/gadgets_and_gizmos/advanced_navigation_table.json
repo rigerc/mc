@@ -1,0 +1,32 @@
+{
+  "title": "Advanced Navigation Table",
+  "description": "Stores multiple navigation maps, lets you choose the active target, and exposes the maps to normal item automation.\n\n§7Crafted from Precision Mechanism, Electron Tube, Navigation Table and Brass Casing.§r",
+  "icon": {
+    "item": "createthrusters:advanced_navigation_table"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 480,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/advanced_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:advanced_navigation_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:map"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:compass"
+    }
+  ],
+  "status": "validated"
+}

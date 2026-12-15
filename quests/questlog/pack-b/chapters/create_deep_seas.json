@@ -1,0 +1,8 @@
+{
+  "name": "Deep Seas",
+  "icon": {
+    "item": "create_submarine:oxygene_diffuser"
+  },
+  "order": 260,
+  "status": "validated"
+}

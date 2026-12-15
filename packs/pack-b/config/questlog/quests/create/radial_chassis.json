@@ -1,0 +1,33 @@
+{
+  "title": "Radial Chassis",
+  "description": "§9Attaching blocks using Radial Chassis§r\n• Radial Chassis connect to identical Chassis blocks in a row\n• When one is moved by a Contraption, the others are dragged with it\n• The side faces of a Radial Chassis can be made Sticky\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any Acacia Log and Andesite Alloy.§r",
+  "icon": {
+    "item": "create:radial_chassis"
+  },
+  "chapter": "create",
+  "sort_order": 910,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:radial_chassis"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:linear_chassis",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

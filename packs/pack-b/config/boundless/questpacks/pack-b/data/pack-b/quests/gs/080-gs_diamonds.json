@@ -1,0 +1,36 @@
+{
+  "id": "gs_diamonds",
+  "name": "Diamonds!",
+  "icon": "minecraft:diamond",
+  "description": "Diamonds mean an iron-free pickaxe for obsidian, and obsidian means the Nether. The Nether holds the blazes you need for Create's /wBlaze Burner/x and the cobalt for Tinkers' tools.\n\nCollect 5 diamonds. The reward is a ready-made portal kit.",
+  "category": "gs",
+  "dependencies": [
+    "gs_iron"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "#c:gems/diamond",
+        "count": 5
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:obsidian",
+        "count": 10
+      },
+      {
+        "item": "minecraft:flint_and_steel",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 250
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

@@ -1,0 +1,22 @@
+{
+  "title": "§ePortable Drill",
+  "description": "works on wood!",
+  "icon": {
+    "item": "create_sa:portable_drill"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:portable_drill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

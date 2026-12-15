@@ -1,0 +1,32 @@
+{
+  "title": "Stack Downgrades",
+  "description": "§lStack Downgrades§r reduce the stack size limit in a slot. This is useful for regulating automation inputs or ensuring certain item types don't fill up a large storage slot.",
+  "icon": {
+    "item": "sophisticatedbackpacks:stack_downgrade_tier_1"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 490,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:stack_downgrade_tier_1"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:stack_downgrade_tier_2"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:stack_downgrade_tier_1"
+    }
+  ],
+  "status": "validated"
+}

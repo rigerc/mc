@@ -1,0 +1,24 @@
+{
+  "title": "Shuffle Filter",
+  "description": "Put a §6Shuffle Filter§r in a Deployer and it places a random block from the list. That's handy for natural-looking floors and walls. The weighted version lets you set how often each block appears.",
+  "icon": {
+    "item": "createshufflefilter:shuffle_filter"
+  },
+  "chapter": "create_extras",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createshufflefilter:shuffle_filter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

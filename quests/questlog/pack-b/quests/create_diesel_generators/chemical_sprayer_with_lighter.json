@@ -1,0 +1,28 @@
+{
+  "title": "Chemical Sprayer With Lighter",
+  "description": "Fill with any §6fluid§r using a §6spout§r to spray your §6friends§r or §6enemies§r with it!\n\n§7Made with a Deployer from Chemical Sprayer and Lighter.§r",
+  "icon": {
+    "item": "createdieselgenerators:chemical_sprayer_lighter"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/lighter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:chemical_sprayer_lighter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

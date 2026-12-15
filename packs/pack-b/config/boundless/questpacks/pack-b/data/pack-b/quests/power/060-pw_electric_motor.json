@@ -1,0 +1,37 @@
+{
+  "id": "pw_electric_motor",
+  "name": "Electric Motor",
+  "icon": "createaddition:electric_motor",
+  "description": "The reverse of the alternator: an /wElectric Motor/x turns FE into rotation at a set speed. Power remote machines through wires instead of long shafts.",
+  "category": "power",
+  "sub-category": "electric",
+  "dependencies": [
+    "pw_alternator"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createaddition:electric_motor",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createaddition:electrum_sheet",
+        "count": 8
+      },
+      {
+        "item": "createaddition:electrum_wire",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

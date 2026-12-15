@@ -1,0 +1,29 @@
+{
+  "title": "Ship Coupler",
+  "description": "Couples two independent ship carriages together, locking pitch and roll while leaving yaw free like a train coupler.\n\n§7Crafted from Andesite Alloy, Chain, Iron Ingot and Redstone Dust.§r",
+  "icon": {
+    "item": "createthrusters:ship_coupler"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 510,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/ship_control_module"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:ship_coupler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:chain",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

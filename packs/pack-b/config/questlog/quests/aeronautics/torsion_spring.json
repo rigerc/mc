@@ -1,0 +1,22 @@
+{
+  "title": "Torsion Spring",
+  "description": "Limits the rotation to a configurable angle",
+  "icon": {
+    "item": "simulated:torsion_spring"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 190,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:torsion_spring"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:torsion_spring"
+    }
+  ],
+  "status": "validated"
+}

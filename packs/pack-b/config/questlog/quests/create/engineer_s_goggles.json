@@ -1,0 +1,28 @@
+{
+  "title": "Engineer's Goggles",
+  "description": "Augments your HUD with §6miscellaneous information§r about placed components.\n\n§7Crafted from any Connecting Glass, Golden Sheet and any strings.§r",
+  "icon": {
+    "item": "create:goggles"
+  },
+  "chapter": "create",
+  "sort_order": 490,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:goggles"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 16
+    }
+  ],
+  "status": "validated"
+}

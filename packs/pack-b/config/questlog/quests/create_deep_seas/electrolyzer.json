@@ -1,0 +1,29 @@
+{
+  "title": "Electrolyzer",
+  "description": "§9Electrolyzer Usage§r\n• The Electrolyzer requires water to produce oxygen.\n• It must be powered by Forge Energy (FE).\n• Water is converted into Oxygen for your submarine!\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Glass, Spring, Block of Copper and Electron Tube.§r",
+  "icon": {
+    "item": "create_submarine:electrolyzer"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_deep_seas/oxygen_diffuser"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:electrolyzer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

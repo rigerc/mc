@@ -1,0 +1,35 @@
+{
+  "title": "New Ore on the Block",
+  "description": "Oritech is a tech mod built around processing chains and machines. It adds Nickel ore - mine some, because nickel is used in early Oritech machine parts like magnetic coils and motors.",
+  "icon": {
+    "item": "oritech:nickel_ingot"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 0,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:nickel_ingot",
+      "required_amount": 8,
+      "name": "Smelt 8 Nickel Ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:nickel_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:iron_dust",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

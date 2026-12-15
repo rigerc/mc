@@ -1,0 +1,37 @@
+{
+  "id": "rs_wireless",
+  "name": "Wireless Grid",
+  "icon": "refinedstorage:wireless_grid",
+  "description": "A /wWireless Transmitter/x plus a /wWireless Grid/x lets you reach your storage from anywhere in range. Range upgrades extend it.",
+  "category": "storage",
+  "sub-category": "refined",
+  "dependencies": [
+    "rs_controller"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:wireless_transmitter",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:wireless_grid",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:range_upgrade",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 288
+}

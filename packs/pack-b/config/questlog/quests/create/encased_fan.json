@@ -1,0 +1,33 @@
+{
+  "title": "Encased Fan",
+  "description": "§6Encased Fans§r push and pull air. Blow through lava, fire, water or soul fire to bulk-smelt, smoke, wash or haunt items in front of them.\n\n§7Crafted from Andesite Casing, Propeller and Shaft.§r",
+  "icon": {
+    "item": "create:encased_fan"
+  },
+  "chapter": "create",
+  "sort_order": 460,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:encased_fan"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:encased_fan",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

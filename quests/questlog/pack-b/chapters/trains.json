@@ -1,0 +1,8 @@
+{
+  "name": "Steam 'n' Rails",
+  "icon": {
+    "item": "railways:handcar"
+  },
+  "order": 105,
+  "status": "validated"
+}

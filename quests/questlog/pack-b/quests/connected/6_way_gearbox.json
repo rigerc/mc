@@ -1,0 +1,22 @@
+{
+  "title": "6-way Gearbox",
+  "description": "The §66-way Gearbox§r outputs on all six sides, where a normal gearbox only uses four.",
+  "icon": {
+    "item": "create_connected:six_way_gearbox"
+  },
+  "chapter": "connected",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:six_way_gearbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:six_way_gearbox"
+    }
+  ],
+  "status": "validated"
+}

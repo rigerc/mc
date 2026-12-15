@@ -1,0 +1,90 @@
+{
+  "title": "Wheel Module",
+  "description": "A steering-wheel module for ground vehicles and boats. It comes in several styles. Right-click a mounted module with a style material to restyle it.\n\n§7Crafted from any Black Valve Handle, Brass Casing and Transmitter.§r\n\nAlso collect: Copper Wheel Module, White Wheel Module, Orange Wheel Module and more.",
+  "icon": {
+    "item": "aeroworks:wheel_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 150,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:white_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:orange_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:magenta_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:light_blue_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:yellow_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:lime_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:pink_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:gray_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:light_gray_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:cyan_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:purple_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:blue_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:brown_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:green_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:red_wheel_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:black_wheel_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:netherite_block"
+    }
+  ],
+  "status": "validated"
+}

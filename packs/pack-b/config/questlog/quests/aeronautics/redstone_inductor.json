@@ -1,0 +1,23 @@
+{
+  "title": "Redstone Inductor",
+  "description": "Outputs an analog signal that changes over time to match its input. ",
+  "icon": {
+    "item": "simulated:redstone_inductor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:redstone_inductor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_sheet",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

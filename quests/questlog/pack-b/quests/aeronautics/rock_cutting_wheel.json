@@ -1,0 +1,23 @@
+{
+  "title": "Rock Cutting Wheel",
+  "description": "For cutting through rock in a simulated contraption",
+  "icon": {
+    "item": "offroad:rockcutting_wheel"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 350,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:rockcutting_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:crushing_wheel",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

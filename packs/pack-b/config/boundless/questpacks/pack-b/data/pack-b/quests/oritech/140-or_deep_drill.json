@@ -1,0 +1,37 @@
+{
+  "id": "or_deep_drill",
+  "name": "Deep Drill",
+  "icon": "oritech:deep_drill_block",
+  "description": "Rare /wResource Nodes/x sit deep underground. A /wDeep Drill/x on top of one mines it forever.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_atomic_forge"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:deep_drill_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_core_6",
+        "count": 4
+      },
+      {
+        "item": "oritech:advanced_battery",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 3000
+  },
+  "status": "validated",
+  "tree_x": 512,
+  "tree_y": 192
+}

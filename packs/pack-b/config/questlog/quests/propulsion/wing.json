@@ -1,0 +1,32 @@
+{
+  "title": "Wings",
+  "description": "§6Wings§r generate lift as your craft moves forward. Place a §6Copycat Wing§r, then apply another block to copy its material. A symmetric version is made from it with a single craft.\n\n§7Cut a Zinc Ingot in a Stonecutter for 4 Copycat Wings.§r\n\n§8The plain and tempered wings have no recipe in this pack.§r",
+  "icon": {
+    "item": "createpropulsion:copycat_wing"
+  },
+  "chapter": "propulsion",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:copycat_wing"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:symmetric_copycat_wing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:copycat_wing",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:symmetric_copycat_wing",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

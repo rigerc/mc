@@ -1,0 +1,33 @@
+{
+  "title": "Diamond Backpack",
+  "description": "The diamond tier. Only Netherite is bigger.\n\n§7Made via backpack upgrade (see JEI for the recipe).§r",
+  "icon": {
+    "item": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 520,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/gold_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:diamond_backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

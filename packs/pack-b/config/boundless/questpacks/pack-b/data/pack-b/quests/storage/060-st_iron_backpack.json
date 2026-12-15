@@ -1,0 +1,41 @@
+{
+  "id": "st_iron_backpack",
+  "name": "Bigger Backpack",
+  "icon": "sophisticatedbackpacks:iron_backpack",
+  "description": "Upgrade your backpack in a crafting grid with iron (then gold, diamond and netherite): more rows and more upgrade slots, and the contents are kept.",
+  "category": "storage",
+  "sub-category": "backpacks",
+  "dependencies": [
+    "st_bp_upgrades"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedbackpacks:iron_backpack",
+        "acceptedItems": [
+          "sophisticatedbackpacks:iron_backpack",
+          "sophisticatedbackpacks:gold_backpack"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedbackpacks:stack_upgrade_tier_2",
+        "count": 1
+      },
+      {
+        "item": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 120
+}

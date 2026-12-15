@@ -1,0 +1,28 @@
+{
+  "title": "Lava Bucket",
+  "description": "An Encased Fan blowing through lava bulk-§6smelts§r items.",
+  "icon": {
+    "item": "minecraft:lava_bucket"
+  },
+  "chapter": "create",
+  "sort_order": 740,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/encased_fan"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:lava_bucket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

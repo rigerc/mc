@@ -1,0 +1,28 @@
+{
+  "title": "Redstone Dust",
+  "description": "Redstone opens up Create's logic components: links, latches, pulse timers and observers.\n\n§7Smelted from Deepslate Redstone Ore.§r",
+  "icon": {
+    "item": "minecraft:redstone"
+  },
+  "chapter": "create",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:redstone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Tape Measure",
+  "description": "How many blocks long is that?",
+  "icon": {
+    "item": "measurements:tape_measure"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "measurements:tape_measure"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

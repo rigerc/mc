@@ -1,0 +1,39 @@
+{
+  "title": "Manyullyn",
+  "description": "Manyullyn is the top-tier alloy, and the best general tool material in the mod. Make a pick head or blade from it and you are set for the rest of the pack.",
+  "icon": {
+    "item": "tconstruct:manyullyn_ingot"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 12,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/cobalt"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/slimesteel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:manyullyn_ingot",
+      "required_amount": 8,
+      "name": "Cast 8 manyullyn ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:manyullyn_ingot",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

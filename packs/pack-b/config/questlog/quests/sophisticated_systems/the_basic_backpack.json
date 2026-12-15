@@ -1,0 +1,28 @@
+{
+  "title": "The Basic Backpack",
+  "description": "The basic §lBackpack§r offers portable storage with upgrade slots. Crafting higher tiers later will preserve all contents and upgrades.",
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/sophisticated_systems_introduction"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Fuel Oxidizer",
+  "description": "Oxidizes supported fuels so Thrusters keep their full thrust regardless of atmospheric pressure.\n\n§7Crafted from Fluid Pipe, Brass Sheet, Encased Fan and Andesite Alloy.§r",
+  "icon": {
+    "item": "createthrusters:fuel_oxidizer"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 310,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/thruster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:fuel_oxidizer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

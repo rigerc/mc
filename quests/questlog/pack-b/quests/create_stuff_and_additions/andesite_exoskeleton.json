@@ -1,0 +1,28 @@
+{
+  "title": "Andesite Exoskeleton",
+  "description": "Second-tier exoskeleton. It's sturdier and stronger.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_sa:andesite_exoskeleton_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/copper_exoskeleton"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:andesite_exoskeleton_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Throwables",
+  "description": "Fire blocks and items with a §6Slingshot§r, or throw a §6Bomb§r to blast through rock (and anything else nearby).",
+  "icon": {
+    "item": "supplementaries:slingshot"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 390,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/pack_animal"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a slingshot or a bomb",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "supplementaries:slingshot"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "supplementaries:bomb"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

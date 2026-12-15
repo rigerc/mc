@@ -1,0 +1,22 @@
+{
+  "title": "Redstone Transmission",
+  "description": "The §6Redstone Transmission§r sets rotation speed from a redstone signal, either directly or incrementally. Watch its Ponder scenes.\n\n§7Crafted from Redstone Dust, Redstone Comparator, Electron Tube and any Barred Platinum Casing.§r",
+  "icon": {
+    "item": "createpropulsion:redstone_transmission"
+  },
+  "chapter": "propulsion",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:redstone_transmission"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing"
+    }
+  ],
+  "status": "validated"
+}

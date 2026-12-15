@@ -1,0 +1,22 @@
+{
+  "title": "Huge Diesel Engine",
+  "description": "A BIG Diesel engine!",
+  "icon": {
+    "item": "createdieselgenerators:huge_diesel_engine"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 130,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:huge_diesel_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_block"
+    }
+  ],
+  "status": "validated"
+}

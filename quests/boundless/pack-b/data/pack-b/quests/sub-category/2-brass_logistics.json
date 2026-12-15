@@ -1,0 +1,9 @@
+{
+  "id": "logistics",
+  "category": "brass",
+  "name": "Logistics",
+  "icon": "create:packager",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

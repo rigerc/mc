@@ -1,0 +1,40 @@
+{
+  "title": "Frame It",
+  "description": "Machine Frames are the casing for basic Oritech machines. Craft one to start building your tech line.",
+  "icon": {
+    "item": "oritech:machine_frame_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 1,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/nickel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:machine_frame_block",
+      "required_amount": 1,
+      "name": "Craft a Machine Frame"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:machine_frame_block",
+      "count": 3
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

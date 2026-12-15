@@ -1,0 +1,33 @@
+{
+  "id": "br_numismatics",
+  "name": "Coins and Shops",
+  "icon": "numismatics:vendor",
+  "description": "/oNumismatics/x adds Create-themed currency, bank accounts and /wVendors/x to sell items to other players, even unattended.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "numismatics:vendor",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "numismatics:bank_terminal",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 432
+}

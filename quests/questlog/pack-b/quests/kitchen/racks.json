@@ -1,0 +1,33 @@
+{
+  "title": "Tools on Hand",
+  "description": "Hang your knives and pots on a §6Tool Rack§r and keep spices on a §6Spice Rack§r. The kitchen can use tools and ingredients stored on them.",
+  "icon": {
+    "item": "cookingforblockheads:tool_rack"
+  },
+  "chapter": "kitchen",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/cooking_table"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:tool_rack"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:spice_rack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

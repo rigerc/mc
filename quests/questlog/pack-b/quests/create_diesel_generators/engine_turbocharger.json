@@ -1,0 +1,29 @@
+{
+  "title": "Engine Turbocharger",
+  "description": "Use on a §6Diesel Engine§r make it §6faster§r.\n\n§7Crafted from Andesite Alloy, Iron Sheet, Zinc Ingot, Propeller and Fluid Pipe.§r",
+  "icon": {
+    "item": "createdieselgenerators:engine_turbocharger"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/modular_diesel_engine"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:engine_turbocharger"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:zinc_ingot",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

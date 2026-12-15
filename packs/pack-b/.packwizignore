@@ -3,3 +3,9 @@
 
 # Exclude README
 /README.md
+# Boundless runtime folders (never ship)
+config/boundless/backups/
+config/boundless/quest_state/
+config/boundless/pins/
+config/boundless/exports/
+config/boundless/questpacks/boundless/

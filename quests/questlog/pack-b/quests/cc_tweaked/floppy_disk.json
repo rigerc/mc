@@ -1,0 +1,28 @@
+{
+  "title": "Floppy Disk",
+  "description": "§6Floppy Disks§r store files. Put one in a Disk Drive and it shows up as the §7disk/§r folder.\n\n§7Crafted from any redstone dusts, Paper and Black Dye.§r",
+  "icon": {
+    "item": "computercraft:disk"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/disk_drive"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:disk"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Tire",
+  "description": "a medium tire",
+  "icon": {
+    "item": "offroad:tire"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 380,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroad:tire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:kelp",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

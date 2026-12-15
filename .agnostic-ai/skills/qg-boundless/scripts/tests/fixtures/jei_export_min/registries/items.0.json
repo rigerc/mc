@@ -1,0 +1,750 @@
+{
+ "items": [
+  {
+   "id": "minecraft:oak_log",
+   "name": "Oak Log",
+   "mod": "minecraft",
+   "tags": [
+    "minecraft:logs"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:oak_planks",
+   "name": "Oak Planks",
+   "mod": "minecraft",
+   "tags": [
+    "minecraft:planks"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:birch_planks",
+   "name": "Birch Planks",
+   "mod": "minecraft",
+   "tags": [
+    "minecraft:planks"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:spruce_planks",
+   "name": "Spruce Planks",
+   "mod": "minecraft",
+   "tags": [
+    "minecraft:planks"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:stick",
+   "name": "Stick",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:crafting_table",
+   "name": "Crafting Table",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:chest",
+   "name": "Chest",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:barrel",
+   "name": "Barrel",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:iron_ingot",
+   "name": "Iron Ingot",
+   "mod": "minecraft",
+   "tags": [
+    "c:ingots/iron",
+    "c:ingots"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:gold_ingot",
+   "name": "Gold Ingot",
+   "mod": "minecraft",
+   "tags": [
+    "c:ingots"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:iron_nugget",
+   "name": "Iron Nugget",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:raw_iron",
+   "name": "Raw Iron",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:iron_ore",
+   "name": "Iron Ore",
+   "mod": "minecraft",
+   "tags": [
+    "c:ores/iron"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_iron_ore",
+   "name": "Deepslate Iron Ore",
+   "mod": "minecraft",
+   "tags": [
+    "c:ores/iron"
+   ],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:cobblestone",
+   "name": "Cobblestone",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:stone",
+   "name": "Stone",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:rotten_flesh",
+   "name": "Rotten Flesh",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:zombie_spawn_egg",
+   "name": "Zombie Spawn Egg",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:book",
+   "name": "Book",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "name": "Enchanted Book",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "name": "Iron Sword",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:unobtainium",
+   "name": "Unobtainium",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:unobtainium_block",
+   "name": "Unobtainium Block",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": []
+  },
+  {
+   "id": "create:brass_ingot",
+   "name": "Brass Ingot",
+   "mod": "create",
+   "tags": [
+    "c:ingots"
+   ],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:blaze_burner",
+   "name": "Blaze Burner",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:blaze_cake",
+   "name": "Blaze Cake",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:blaze_cake_base",
+   "name": "Blaze Cake Base",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:andesite_alloy",
+   "name": "Andesite Alloy",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:cogwheel",
+   "name": "Cogwheel",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:precision_mechanism",
+   "name": "Precision Mechanism",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:mechanical_mixer",
+   "name": "Mechanical Mixer",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:basin",
+   "name": "Basin",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "create:mechanical_crafter",
+   "name": "Mechanical Crafter",
+   "mod": "create",
+   "tags": [],
+   "creative_tabs": [
+    "create:main"
+   ]
+  },
+  {
+   "id": "createnuclear:reactor_casing",
+   "name": "Reactor Casing",
+   "mod": "createnuclear",
+   "tags": [],
+   "creative_tabs": [
+    "createnuclear:main"
+   ]
+  },
+  {
+   "id": "createnuclear:reactor_controller",
+   "name": "Reactor Controller",
+   "mod": "createnuclear",
+   "tags": [],
+   "creative_tabs": [
+    "createnuclear:main"
+   ]
+  },
+  {
+   "id": "tconstruct:pick_head",
+   "name": "Pick Head",
+   "mod": "tconstruct",
+   "tags": [],
+   "creative_tabs": [
+    "tconstruct:main"
+   ]
+  },
+  {
+   "id": "tconstruct:pick_head_cast",
+   "name": "Pick Head Cast",
+   "mod": "tconstruct",
+   "tags": [],
+   "creative_tabs": [
+    "tconstruct:main"
+   ]
+  },
+  {
+   "id": "tconstruct:seared_table",
+   "name": "Seared Table",
+   "mod": "tconstruct",
+   "tags": [],
+   "creative_tabs": [
+    "tconstruct:main"
+   ]
+  },
+  {
+   "id": "tconstruct:smeltery_controller",
+   "name": "Smeltery Controller",
+   "mod": "tconstruct",
+   "tags": [],
+   "creative_tabs": [
+    "tconstruct:main"
+   ]
+  },
+  {
+   "id": "somemod:widget",
+   "name": "Widget",
+   "mod": "somemod",
+   "tags": [],
+   "creative_tabs": [
+    "somemod:main"
+   ]
+  },
+  {
+   "id": "somemod:widget_press",
+   "name": "Widget Press",
+   "mod": "somemod",
+   "tags": [],
+   "creative_tabs": [
+    "somemod:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_0",
+   "name": "Planks Variant 0",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_1",
+   "name": "Planks Variant 1",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_2",
+   "name": "Planks Variant 2",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_3",
+   "name": "Planks Variant 3",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_4",
+   "name": "Planks Variant 4",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_5",
+   "name": "Planks Variant 5",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_6",
+   "name": "Planks Variant 6",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_7",
+   "name": "Planks Variant 7",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_8",
+   "name": "Planks Variant 8",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_9",
+   "name": "Planks Variant 9",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_10",
+   "name": "Planks Variant 10",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_11",
+   "name": "Planks Variant 11",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_12",
+   "name": "Planks Variant 12",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_13",
+   "name": "Planks Variant 13",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_14",
+   "name": "Planks Variant 14",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_15",
+   "name": "Planks Variant 15",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_16",
+   "name": "Planks Variant 16",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_17",
+   "name": "Planks Variant 17",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_18",
+   "name": "Planks Variant 18",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_19",
+   "name": "Planks Variant 19",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_20",
+   "name": "Planks Variant 20",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_21",
+   "name": "Planks Variant 21",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_22",
+   "name": "Planks Variant 22",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_23",
+   "name": "Planks Variant 23",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_24",
+   "name": "Planks Variant 24",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_25",
+   "name": "Planks Variant 25",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_26",
+   "name": "Planks Variant 26",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_27",
+   "name": "Planks Variant 27",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_28",
+   "name": "Planks Variant 28",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_29",
+   "name": "Planks Variant 29",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_30",
+   "name": "Planks Variant 30",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_31",
+   "name": "Planks Variant 31",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_32",
+   "name": "Planks Variant 32",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_33",
+   "name": "Planks Variant 33",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_34",
+   "name": "Planks Variant 34",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_35",
+   "name": "Planks Variant 35",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_36",
+   "name": "Planks Variant 36",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_37",
+   "name": "Planks Variant 37",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_38",
+   "name": "Planks Variant 38",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  },
+  {
+   "id": "minecraft:planks_variant_39",
+   "name": "Planks Variant 39",
+   "mod": "minecraft",
+   "tags": [],
+   "creative_tabs": [
+    "minecraft:main"
+   ]
+  }
+ ]
+}

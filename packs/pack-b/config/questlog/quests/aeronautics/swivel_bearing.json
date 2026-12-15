@@ -1,0 +1,23 @@
+{
+  "title": "Swivel Bearing",
+  "description": "A mechanical bearing for simulated contraptions, can be loosened with a redstone signal",
+  "icon": {
+    "item": "simulated:swivel_bearing"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 210,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:swivel_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:metal_girder",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

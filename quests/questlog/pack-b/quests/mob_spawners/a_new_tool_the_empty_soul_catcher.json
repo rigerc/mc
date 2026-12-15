@@ -1,0 +1,31 @@
+{
+  "title": "A New Tool: The Empty Soul Catcher",
+  "description": "Utilizes the power of condensed souls to capture mobs. Right-clicking a mob that has a §6weakness§r potion effect will §6capture§r its soul and store it inside. It can later be §6released§r by right-clicking the desired position.\n\n§7Crafted from Brass Sheet, Shulker Shell, Brass Casing, Nether Star and Cogwheel.§r",
+  "icon": {
+    "item": "create_mob_spawners:empty_soul_catcher"
+  },
+  "chapter": "mob_spawners",
+  "sort_order": 10,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_mob_spawners:empty_soul_catcher"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "count": 2,
+      "item": {
+        "id": "minecraft:splash_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:weakness"
+          }
+        }
+      }
+    }
+  ],
+  "status": "validated"
+}

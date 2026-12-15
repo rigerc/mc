@@ -1,0 +1,27 @@
+{
+  "title": "Inventory Access Port",
+  "description": "The §6Inventory Access Port§r lets funnels and pipes reach the inventory behind it, so a machine can be fed through a wall. The §6Inventory Bridge§r joins two inventories so they act as one.",
+  "icon": {
+    "item": "create_connected:inventory_access_port"
+  },
+  "chapter": "connected",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:inventory_access_port"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:inventory_bridge"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:item_vault",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

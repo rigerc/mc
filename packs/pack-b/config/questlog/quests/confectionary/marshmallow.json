@@ -1,0 +1,27 @@
+{
+  "title": "Marshmallow",
+  "description": "Marshmallows are mixed in a Basin. Roast them on a stick, or glaze them in chocolate for stronger effects.",
+  "icon": {
+    "item": "create_confectionery:marshmallow"
+  },
+  "chapter": "confectionary",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:marshmallow"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:marshmallow",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

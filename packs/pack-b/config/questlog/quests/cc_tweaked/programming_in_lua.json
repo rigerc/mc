@@ -1,0 +1,28 @@
+{
+  "title": "Programming in Lua",
+  "description": "CC:Tweaked computers run §6Lua§r programs. Type §7help§r in a computer for the built-in manual, §7edit <name>§r to write a program and §7<name>§r to run it.\n\nName a program §7startup.lua§r and it runs every time the computer boots. Full API docs are at tweaked.cc.",
+  "icon": {
+    "item": "computercraft:computer_advanced"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/advanced_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

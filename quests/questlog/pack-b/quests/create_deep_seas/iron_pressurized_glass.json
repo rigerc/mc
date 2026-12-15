@@ -1,0 +1,32 @@
+{
+  "title": "Iron Pressurized Glass",
+  "description": "Pressurizers reinforce glass so it can take the water pressure at depth. Build your viewports from it.\n\n§7Crafted from Glass and Block of Industrial Iron.§r\n\nAlso collect: Copper Pressurized Glass.",
+  "icon": {
+    "item": "create_submarine:iron_pressurizer"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:iron_pressurizer"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:copper_pressurizer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_submarine:iron_pressurizer",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_submarine:copper_pressurizer",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

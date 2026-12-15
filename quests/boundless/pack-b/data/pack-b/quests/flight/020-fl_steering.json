@@ -1,0 +1,41 @@
+{
+  "id": "fl_steering",
+  "name": "Take the Wheel",
+  "icon": "simulated:steering_wheel",
+  "description": "A /wSteering Wheel/x and /wThrottle Lever/x steer and power your vehicle while you ride it. Sensors (altitude, velocity, gimbal) feed redstone back into the controls.",
+  "category": "flight",
+  "sub-category": "physics",
+  "dependencies": [
+    "fl_assembler"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "simulated:steering_wheel",
+        "count": 1
+      },
+      {
+        "collect": "simulated:throttle_lever",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "simulated:swivel_bearing",
+        "count": 2
+      },
+      {
+        "item": "simulated:altitude_sensor",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

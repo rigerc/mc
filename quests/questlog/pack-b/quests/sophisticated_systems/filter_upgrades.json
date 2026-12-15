@@ -1,0 +1,32 @@
+{
+  "title": "Filter Upgrades",
+  "description": "The §lFilter Upgrade§r provides fine-grained control over which items can be inserted or extracted from the storage block.",
+  "icon": {
+    "item": "sophisticatedstorage:filter_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:filter_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:advanced_filter_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:advanced_filter_upgrade"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Dashboard",
+  "description": "A §6Dashboard§r is a small 4-line display. Sit on a seat in front of it and it shows your contraption's readouts while you drive.",
+  "icon": {
+    "item": "create_connected:dashboard"
+  },
+  "chapter": "connected",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:dashboard"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:display_board",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

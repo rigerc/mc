@@ -1,0 +1,43 @@
+{
+  "title": "Shaft Power",
+  "description": "Engines don't have to push air. A §6Turboshaft Gearbox§r turns the engine into variable-speed shaft power, and a §6Gas Turbine Gearbox§r gives constant-speed rotation. Either way the fan makes no thrust; use it to run machines or propellers.",
+  "icon": {
+    "item": "aeroengineering:turboshaft_gearbox"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/combustor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft an engine gearbox",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:turboshaft_gearbox"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:gas_turbine_gearbox"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:engine_gearbox"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

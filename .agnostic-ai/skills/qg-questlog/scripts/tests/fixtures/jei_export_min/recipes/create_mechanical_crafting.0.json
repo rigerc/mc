@@ -1,0 +1,141 @@
+{
+ "category": "create:mechanical_crafting",
+ "recipes": [
+  {
+   "id": "createnuclear:mechanical_crafting/reactor_controller",
+   "source_ids": [
+    "createnuclear:mechanical_crafting/reactor_controller"
+   ],
+   "slots": [
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_controller",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "c:ingots/iron"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 0
+  },
+  {
+   "id": "createnuclear:mechanical_crafting/reactor_casing",
+   "source_ids": [
+    "createnuclear:mechanical_crafting/reactor_casing"
+   ],
+   "slots": [
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "createnuclear:reactor_casing",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "c:ingots/iron"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "create:andesite_alloy",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 1
+  }
+ ]
+}

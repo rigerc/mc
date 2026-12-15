@@ -1,0 +1,23 @@
+{
+  "title": "Crank Wheel",
+  "description": "A §6Crank Wheel§r is a cogwheel you can turn by hand. It works as a hand crank that also meshes with other cogs.",
+  "icon": {
+    "item": "create_connected:crank_wheel"
+  },
+  "chapter": "connected",
+  "sort_order": 90,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:crank_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

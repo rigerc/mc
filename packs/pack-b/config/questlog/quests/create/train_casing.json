@@ -1,0 +1,33 @@
+{
+  "title": "Train Casing",
+  "description": "Press the §6Open Bogey Menu§r key (default §6ALT§r) to select the §6bogey style§r to place.\n\n§7Made by using one item on another: Brass Casing and Sturdy Sheet.§r",
+  "icon": {
+    "item": "create:railway_casing"
+  },
+  "chapter": "create",
+  "sort_order": 960,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/deployer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:railway_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:railway_casing",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

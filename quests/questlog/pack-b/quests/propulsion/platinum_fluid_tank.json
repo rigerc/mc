@@ -1,0 +1,29 @@
+{
+  "title": "Platinum Fluid Tank",
+  "description": "A fuel tank made to feed thrusters.\n\n§7Crafted from Platinum Sheet and Fluid Tank.§r",
+  "icon": {
+    "item": "createpropulsion:platinum_fluid_tank"
+  },
+  "chapter": "propulsion",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/platinum_ingot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:platinum_fluid_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:platinum_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

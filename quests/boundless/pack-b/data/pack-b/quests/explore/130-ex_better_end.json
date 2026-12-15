@@ -1,0 +1,41 @@
+{
+  "id": "ex_better_end",
+  "name": "Better End",
+  "icon": "betterend:thallasium_ingot",
+  "description": "/oBetter End/x fills the outer islands with biomes and ores. /wThallasium/x is the first End metal, smelted in an End Stone Smelter.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_end"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "betterend:thallasium_ingot",
+        "count": 8
+      },
+      {
+        "collect": "betterend:ender_shard",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "betterend:end_stone_smelter",
+        "count": 1
+      },
+      {
+        "item": "betterend:thallasium_ingot",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 800
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 336
+}

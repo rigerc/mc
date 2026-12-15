@@ -1,0 +1,55 @@
+{
+ "loot": [
+  {
+   "id": "minecraft:chests/simple_dungeon",
+   "type": "minecraft:chest",
+   "items": [
+    "minecraft:iron_ingot",
+    "minecraft:cobblestone"
+   ],
+   "tags": [],
+   "tables": []
+  },
+  {
+   "id": "minecraft:blocks/stone",
+   "type": "minecraft:block",
+   "items": [
+    "minecraft:cobblestone",
+    "minecraft:stone"
+   ],
+   "tags": [],
+   "tables": []
+  },
+  {
+   "id": "minecraft:blocks/oak_planks",
+   "type": "minecraft:block",
+   "items": [
+    "minecraft:oak_planks"
+   ],
+   "tags": [],
+   "tables": []
+  },
+  {
+   "id": "minecraft:entities/zombie",
+   "type": "minecraft:entity",
+   "items": [
+    "minecraft:rotten_flesh"
+   ],
+   "tags": [],
+   "tables": [
+    "minecraft:entities/zombie_extra"
+   ]
+  },
+  {
+   "id": "minecraft:entities/zombie_extra",
+   "type": "minecraft:entity",
+   "items": [
+    "minecraft:iron_nugget"
+   ],
+   "tags": [
+    "c:ingots/iron"
+   ],
+   "tables": []
+  }
+ ]
+}

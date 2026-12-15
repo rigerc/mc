@@ -1,0 +1,29 @@
+{
+  "title": "Tiny Redstone",
+  "description": "§6Tiny Redstone§r fits a whole circuit on one block: place a §6Redstone Panel§r, then place tiny components on its grid.",
+  "icon": {
+    "item": "tinyredstone:redstone_panel"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 410,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tinyredstone:redstone_panel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tinyredstone:tiny_redstone",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Glazed Marshmallows",
+  "description": "Dip marshmallows in melted chocolate with a Spout. Milk, dark, white and ruby chocolate each give a different glaze. Any one counts.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "create_confectionery:chocolate_glazed_marshmallow"
+  },
+  "chapter": "confectionary",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/marshmallow"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Make any glazed marshmallow",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:chocolate_glazed_marshmallow"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:black_chocolate_glazed_marshmallow"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:white_chocolate_glazed_marshmallow"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:ruby_chocolate_glazed_marshmallow"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:marshmallow",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

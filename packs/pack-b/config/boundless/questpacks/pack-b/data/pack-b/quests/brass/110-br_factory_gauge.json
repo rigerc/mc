@@ -1,0 +1,40 @@
+{
+  "id": "br_factory_gauge",
+  "name": "Factory Gauges",
+  "icon": "create:factory_gauge",
+  "description": "/wFactory Gauges/x keep a target amount of an item in stock. Connect gauges to show what each step needs, and they request ingredients and production automatically.",
+  "category": "brass",
+  "sub-category": "logistics",
+  "dependencies": [
+    "br_stock"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:factory_gauge",
+        "count": 4
+      },
+      {
+        "achieve": "create:factory_gauge"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:factory_gauge",
+        "count": 4
+      },
+      {
+        "item": "create:precision_mechanism",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 168
+}

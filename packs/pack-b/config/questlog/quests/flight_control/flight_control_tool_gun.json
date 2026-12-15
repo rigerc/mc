@@ -1,0 +1,22 @@
+{
+  "title": "Flight Control Tool Gun",
+  "description": "Creates links between flight-control devices. Linking Right-click a thruster or controller to select or deselect it. Right-click a computer after selecting to link or unlink.\n\n§7Crafted from Iron Ingot, Brass Ingot and any Acacia Planks.§r",
+  "icon": {
+    "item": "create_flight_control:flight_control_tool_gun"
+  },
+  "chapter": "flight_control",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:flight_control_tool_gun"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

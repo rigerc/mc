@@ -1,0 +1,28 @@
+{
+  "title": "Advanced Data Link",
+  "description": "Takes orientation data from one source and makes it available to compatible blocks wherever the Link is connected.\n\n§7Crafted from Display Link and Computation Mechanism.§r",
+  "icon": {
+    "item": "createthrusters:gyroscope_link"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 440,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:gyroscope_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:display_link"
+    }
+  ],
+  "status": "validated"
+}

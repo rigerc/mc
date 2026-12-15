@@ -1,0 +1,46 @@
+{
+  "title": "Gold Casts",
+  "description": "A gold cast is reusable: pour molten gold over a part on the casting table, let it set, and you have a mould. Cast a Pickaxe Head and a Tool Handle so you can turn any metal into those parts later.",
+  "icon": {
+    "item": "tconstruct:pick_head_cast"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 8,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/casting"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:pick_head_cast",
+      "required_amount": 1,
+      "name": "Make a pickaxe head cast"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:tool_handle_cast",
+      "required_amount": 1,
+      "name": "Make a tool handle cast"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:pick_head_cast",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:tool_handle_cast",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350
+    }
+  ],
+  "status": "validated"
+}

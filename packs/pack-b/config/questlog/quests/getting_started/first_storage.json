@@ -1,0 +1,45 @@
+{
+  "title": "Pack Rat",
+  "description": "Vanilla chests fill up fast. Sophisticated Backpacks gives you an upgradeable backpack you can carry with you - and Sophisticated Storage upgrades your chests and barrels later.",
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 4,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/stone_age"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:backpack",
+      "required_amount": 1,
+      "name": "Craft a Backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:pickup_upgrade",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:crafting_upgrade",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

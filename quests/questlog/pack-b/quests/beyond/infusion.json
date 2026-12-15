@@ -1,0 +1,34 @@
+{
+  "title": "Infusion Ritual",
+  "description": "The §6Infusion Pedestal§r runs BetterEnd's rituals. Put it in the middle, place ordinary pedestals around it, and set the recipe's items on them. Look up the recipe in JEI to see what goes where.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "betterend:infusion_pedestal"
+  },
+  "chapter": "beyond",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/terminite"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:infusion_pedestal"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:quartz_pedestal",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

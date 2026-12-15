@@ -1,0 +1,23 @@
+{
+  "title": "Laser Sensor",
+  "description": "Outputs a redstone signal when observing a laser pointers light",
+  "icon": {
+    "item": "simulated:laser_sensor"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 200,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:laser_sensor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:amethyst_cluster",
+      "count": 6
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Gantry Carriage",
+  "description": "§9Using Gantry Carriages§r\n• Gantry Carriages can mount to and slide along a Gantry Shaft.\n• Gantry setups can move attached Blocks.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any Acacia Slab, Andesite Casing and Cogwheel.§r",
+  "icon": {
+    "item": "create:gantry_carriage"
+  },
+  "chapter": "create",
+  "sort_order": 900,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:gantry_carriage"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:gantry_shaft",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

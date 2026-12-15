@@ -1,0 +1,43 @@
+{
+ "fluids": [
+  {
+   "id": "minecraft:water",
+   "name": "Water",
+   "mod": "minecraft",
+   "source": true,
+   "tags": []
+  },
+  {
+   "id": "minecraft:flowing_water",
+   "name": "Water",
+   "mod": "minecraft",
+   "source": false,
+   "tags": []
+  },
+  {
+   "id": "minecraft:lava",
+   "name": "Lava",
+   "mod": "minecraft",
+   "source": true,
+   "tags": []
+  },
+  {
+   "id": "tconstruct:molten_iron",
+   "name": "Molten Iron",
+   "mod": "tconstruct",
+   "source": true,
+   "tags": [
+    "tconstruct:molten"
+   ]
+  },
+  {
+   "id": "tconstruct:molten_gold",
+   "name": "Molten Gold",
+   "mod": "tconstruct",
+   "source": true,
+   "tags": [
+    "tconstruct:molten"
+   ]
+  }
+ ]
+}

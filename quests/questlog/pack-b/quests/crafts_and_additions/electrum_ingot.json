@@ -1,0 +1,22 @@
+{
+  "title": "Electrum Ingot",
+  "description": "Highly Conductive Metal",
+  "icon": {
+    "item": "createaddition:electrum_ingot"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:electrum_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createaddition:electrum_block"
+    }
+  ],
+  "status": "validated"
+}

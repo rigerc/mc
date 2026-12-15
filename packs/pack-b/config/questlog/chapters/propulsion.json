@@ -1,0 +1,8 @@
+{
+  "name": "Propulsion",
+  "icon": {
+    "item": "createpropulsion:thruster"
+  },
+  "order": 250,
+  "status": "validated"
+}

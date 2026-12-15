@@ -1,0 +1,29 @@
+{
+  "title": "Advanced Monitor",
+  "description": "Advanced monitors display colours and respond to touch (monitor_touch events).\n\n§7Crafted from any gold ingots and any Connecting Black Stained Glass Pane.§r",
+  "icon": {
+    "item": "computercraft:monitor_advanced"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 110,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/monitor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:monitor_advanced"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "computercraft:monitor_advanced",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

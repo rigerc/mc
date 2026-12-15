@@ -1,0 +1,33 @@
+{
+  "title": "RCS Thruster",
+  "description": "A compact fuel-less reaction-control Thruster with four nozzles that can all be controlled independently.\n\n§7Crafted from Iron Sheet, Blackstone Alloy and Shaft.§r",
+  "icon": {
+    "item": "createthrusters:rcs_thruster"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 260,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/thruster"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:rcs_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:iron_sheet",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

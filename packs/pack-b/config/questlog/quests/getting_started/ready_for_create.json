@@ -1,0 +1,45 @@
+{
+  "title": "Ready to Engineer",
+  "description": "You've got the basics down. The Create chapter teaches you how to turn rotational power into real automation. Grab some andesite and let's build machines.",
+  "icon": {
+    "item": "create:wrench"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 9,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/copper_zinc"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:andesite_alloy",
+      "required_amount": 16,
+      "name": "Make 16 Andesite Alloy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 32
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:goggles",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:wrench",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

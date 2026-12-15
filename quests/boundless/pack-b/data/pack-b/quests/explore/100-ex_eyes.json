@@ -1,0 +1,33 @@
+{
+  "id": "ex_eyes",
+  "name": "Eyes of Ender",
+  "icon": "minecraft:ender_eye",
+  "description": "Throw /wEyes of Ender/x to find a stronghold, remade by /oYUNG's Better Strongholds/x. You need up to 12 to fill the portal.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_blaze"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:ender_eye",
+        "count": 12
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 288
+}

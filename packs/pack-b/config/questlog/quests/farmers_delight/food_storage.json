@@ -1,0 +1,32 @@
+{
+  "title": "Food Storage",
+  "description": "Craft an §lAcacia Cabinet§r (or any wood type) for a dedicated food storage block on your farm or in your kitchen.",
+  "icon": {
+    "item": "farmersdelight:acacia_cabinet"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/new_harvests"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:acacia_cabinet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 30
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:onion_crate"
+    }
+  ],
+  "status": "validated"
+}

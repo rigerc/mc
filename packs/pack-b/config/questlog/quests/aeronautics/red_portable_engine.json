@@ -1,0 +1,23 @@
+{
+  "title": "Red Portable Engine",
+  "description": "Generates rotational force when fed with §8coal§r or §4blaze cakes§r",
+  "icon": {
+    "item": "simulated:red_portable_engine"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 290,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:red_portable_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

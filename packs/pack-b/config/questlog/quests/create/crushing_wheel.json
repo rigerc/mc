@@ -1,0 +1,33 @@
+{
+  "title": "Crushing Wheel",
+  "description": "Two §6Crushing Wheels§r spinning toward each other crush ores into crushed ore, which gives extra ingots once washed and smelted.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create:crushing_wheel"
+  },
+  "chapter": "create",
+  "sort_order": 980,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_crafter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:crushing_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:crushing_wheel",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

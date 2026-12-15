@@ -1,0 +1,28 @@
+{
+  "title": "Brass Drone",
+  "description": "DRONE INNIT!",
+  "icon": {
+    "item": "create_sa:brass_drone_item"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/drone_controller"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:brass_drone_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

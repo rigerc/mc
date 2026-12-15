@@ -1,0 +1,51 @@
+{
+  "title": "Chocolate Candy",
+  "description": "Shape chocolate into §6candies§r: milk, dark, white or ruby. Any one counts.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "create_confectionery:chocolate_candy"
+  },
+  "chapter": "confectionary",
+  "sort_order": 260,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/bar_of_dark_chocolate"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Make any chocolate candy",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:chocolate_candy"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:black_chocolate_candy"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:white_chocolate_candy"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:ruby_chocolate_candy_3"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:bar_of_black_chocolate",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

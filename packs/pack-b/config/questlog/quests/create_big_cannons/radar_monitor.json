@@ -1,0 +1,33 @@
+{
+  "title": "Radar Monitor",
+  "description": "A §6Monitor§r shows what the radar sees, and a §6Data Link§r sends that data to other blocks. Filters decide which entities show up.",
+  "icon": {
+    "item": "create_radar:monitor"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 710,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/radar"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:monitor"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:data_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tc_anvil",
+  "name": "Modifiers",
+  "icon": "tconstruct:tinkers_anvil",
+  "description": "Modifiers add abilities to tools: haste, luck, reinforced and dozens more. Apply them at a /wTinker's Anvil/x (or station), and use the Modifier Worktable for special ones.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_alloys"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:tinkers_anvil",
+        "acceptedItems": [
+          "tconstruct:tinkers_anvil",
+          "tconstruct:scorched_anvil"
+        ],
+        "count": 1
+      },
+      {
+        "achieve": "tconstruct:tools/modified"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:redstone_block",
+        "count": 4
+      },
+      {
+        "item": "minecraft:lapis_block",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 144
+}

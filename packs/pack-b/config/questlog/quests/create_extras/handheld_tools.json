@@ -1,0 +1,39 @@
+{
+  "title": "Power Tools",
+  "description": "The §6Handheld Drill§r and §6Handheld Saw§r bring Create's drill and saw to your hands.",
+  "icon": {
+    "item": "dndesires:handheld_drill"
+  },
+  "chapter": "create_extras",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_extras/gear_upgrades"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a handheld drill or saw",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:handheld_drill"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:handheld_saw"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

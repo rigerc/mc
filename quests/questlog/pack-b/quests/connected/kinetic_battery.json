@@ -1,0 +1,33 @@
+{
+  "title": "Kinetic Battery",
+  "description": "§9Storing kinetic stress with Kinetic Battery§r\n• The Kinetic Battery stores stress units for future use\n• When unpowered, it consumes kinetic stress from the front to charge up\n• When powered by redstone, it discharges by generating a set amount of stress capacity at a fixed speed\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Casing, Iron Sheet, Precision Mechanism and Redstone Dust.§r",
+  "icon": {
+    "item": "create_connected:kinetic_battery"
+  },
+  "chapter": "connected",
+  "sort_order": 240,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:connected/kinetic_bridge"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:kinetic_battery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Craft Connectors",
+  "description": "Click\n\n- §6Small Connectors§r connect §bForge Energy Compatible§r blocks with §dwires§r to transfer §9FE§r.\n\n- §6Copper Spool§r can be connected to §alow current connectors§r.",
+  "icon": {
+    "item": "createaddition:copper_spool"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:copper_spool"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:connector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createaddition:copper_spool",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

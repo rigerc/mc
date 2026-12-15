@@ -1,0 +1,27 @@
+{
+  "title": "Blackstone Alloy",
+  "description": "§6Blackstone Alloy§r is the base material of Gadgets & Gizmos thrusters and casings.\n\n§7Mixed in a Basin under a Mechanical Mixer from Blackstone and Copper Nugget.§r",
+  "icon": {
+    "item": "createthrusters:blackstone_alloy"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:blackstone_alloy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:blackstone",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

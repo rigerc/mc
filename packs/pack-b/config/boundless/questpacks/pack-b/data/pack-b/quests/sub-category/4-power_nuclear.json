@@ -1,0 +1,9 @@
+{
+  "id": "nuclear",
+  "category": "power",
+  "name": "Nuclear",
+  "icon": "createnuclear:reactor_controller",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

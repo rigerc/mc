@@ -1,0 +1,29 @@
+{
+  "title": "Juicer",
+  "description": "The §6Juicer§r presses fruit and berries into juice.",
+  "icon": {
+    "item": "expandeddelight:juicer"
+  },
+  "chapter": "kitchen",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/new_crops"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "expandeddelight:juicer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Jukebox and Anvil Upgrades",
+  "description": "Entertainment and maintenance.\n\nThe §lJukebox Upgrade§r lets you play records right from your backpack. The §lAnvil Upgrade§r provides portable repair and naming functionality.",
+  "icon": {
+    "item": "sophisticatedbackpacks:jukebox_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 460,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:jukebox_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:anvil_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:anvil_upgrade"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_jukebox_upgrade"
+    }
+  ],
+  "status": "validated"
+}

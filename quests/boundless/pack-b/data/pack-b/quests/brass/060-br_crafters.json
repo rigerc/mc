@@ -1,0 +1,37 @@
+{
+  "id": "br_crafters",
+  "name": "Mechanical Crafting",
+  "icon": "create:mechanical_crafter",
+  "description": "/wMechanical Crafters/x arranged in a grid craft automatically, including big recipes that do not fit a crafting table. Connect neighbours with a wrench so items flow towards one output crafter.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_precision"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_crafter",
+        "count": 9
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:crafter_slot_cover",
+        "count": 8
+      },
+      {
+        "item": "create:mechanical_crafter",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 48
+}

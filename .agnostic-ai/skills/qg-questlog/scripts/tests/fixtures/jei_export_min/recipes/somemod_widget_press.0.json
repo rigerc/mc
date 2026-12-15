@@ -1,0 +1,34 @@
+{
+ "category": "somemod:widget_press",
+ "recipes": [
+  {
+   "id": "somemod:widget",
+   "source_ids": [
+    "somemod:widget"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "somemod:widget",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 0
+  }
+ ]
+}

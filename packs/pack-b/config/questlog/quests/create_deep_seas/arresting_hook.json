@@ -1,0 +1,34 @@
+{
+  "title": "Arresting Hook",
+  "description": "A hook that grabs a Steel Cable stretched across the ship's path and brings the ship to a stop.\n\n§9Catching a Steel Cable§r\n• The Arresting Hook goes under a ship, like the hook of a plane landing on a carrier.\n• Give it a redstone signal to lower its arm.\n• When the arm passes within 2 blocks of a Steel Cable, it grabs it and brakes the ship until it stops.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Iron Sheet, Andesite Casing, Chain and Tripwire Hook.§r\n\nAlso collect: Steel Cable, Arresting Cable Anchor.",
+  "icon": {
+    "item": "create_submarine:arresting_hook"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 200,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:arresting_hook"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:steel_cable"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:arrester_wire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "simulated:rope_connector"
+    },
+    {
+      "type": "questlog:item",
+      "item": "simulated:rope_winch"
+    }
+  ],
+  "status": "validated"
+}

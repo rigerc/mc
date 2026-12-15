@@ -1,0 +1,13 @@
+name = "OverQuartz"
+filename = "overquartz-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yxwbblzI/versions/uHRCd26b/overquartz-1.0.0.jar"
+hash-format = "sha512"
+hash = "47beb49c91bf5187b51944117ac62d55a2e4df4616697718488133c36516bb2fda1d5d171ca148cb43bf387f80a8d871ae4f775efebdd48a4ffba4103a26b74c"
+
+[update]
+[update.modrinth]
+mod-id = "yxwbblzI"
+version = "uHRCd26b"

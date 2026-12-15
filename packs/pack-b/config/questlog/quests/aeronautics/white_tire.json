@@ -1,0 +1,105 @@
+{
+  "title": "Dyed Tires",
+  "description": "colorful tires! ",
+  "icon": {
+    "item": "aeronautics_dyeable_components:white_tire"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 480,
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a dyed tire (any colour)",
+      "objectives": [
+        {
+          "type": "questlog:or",
+          "name": "Craft a dyed tire (any colour)",
+          "objectives": [
+            {
+              "type": "questlog:or",
+              "name": "Craft a dyed tire (any colour)",
+              "objectives": [
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:white_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:light_gray_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:gray_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:black_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:brown_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:red_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:orange_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:yellow_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:lime_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:green_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:cyan_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:light_blue_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:blue_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:purple_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:magenta_tire"
+                },
+                {
+                  "type": "questlog:item_obtain",
+                  "item": "aeronautics_dyeable_components:pink_tire"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "offroad:tire",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

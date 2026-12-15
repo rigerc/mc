@@ -1,0 +1,28 @@
+{
+  "title": "Advanced Turtle",
+  "description": "The advanced turtle has a colour screen and mouse support, and it keeps its fuel and inventory when broken.\n\n§7Crafted from any gold ingots, Advanced Computer and any wooden chests.§r",
+  "icon": {
+    "item": "computercraft:turtle_advanced"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/turtle"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:turtle_advanced"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:gold_block"
+    }
+  ],
+  "status": "validated"
+}

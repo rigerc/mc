@@ -1,0 +1,27 @@
+{
+  "title": "Small Smart Vector Thruster",
+  "description": "Compact fuel-powered vector thruster with pan and tilt drive visuals. Installation and Supply The nozzle is permanently installed and rendered after placement. Built-in fuel tank: 1000 mB. Maximum thrust: 2000 pN.\n\n§7Made by Sequenced Assembly, starting from Train Casing.§r\n\nAlso collect: Small Smart Vector Ion Thruster.",
+  "icon": {
+    "item": "create_flight_control:smart_vector_thruster_small"
+  },
+  "chapter": "flight_control",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:smart_vector_thruster_small"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:smart_vector_ion_thruster_small"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

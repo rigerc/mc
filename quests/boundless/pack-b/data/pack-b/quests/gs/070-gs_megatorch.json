@@ -1,0 +1,36 @@
+{
+  "id": "gs_megatorch",
+  "name": "No More Monsters",
+  "icon": "torchmaster:megatorch",
+  "description": "/oTorchmaster/x's /wMega Torch/x stops hostile mobs from spawning in a large radius. Place one in the middle of your base and stop worrying about creepers in your factory.",
+  "category": "gs",
+  "dependencies": [
+    "gs_iron"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "torchmaster:megatorch",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:gold_ingot",
+        "count": 8
+      },
+      {
+        "item": "minecraft:torch",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 48
+}

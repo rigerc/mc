@@ -1,0 +1,41 @@
+{
+  "id": "ki_stove",
+  "name": "Stove and Skillet",
+  "icon": "farmersdelight:stove",
+  "description": "A /wStove/x grills six items on top and heats a pot. The /wSkillet/x cooks on a stove, or in your hand as a weapon.",
+  "category": "kitchen",
+  "sub-category": "cooking",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "farmersdelight:stove",
+        "count": 1
+      },
+      {
+        "collect": "farmersdelight:skillet",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:beef_stew",
+        "count": 8
+      },
+      {
+        "item": "farmersdelight:fried_rice",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

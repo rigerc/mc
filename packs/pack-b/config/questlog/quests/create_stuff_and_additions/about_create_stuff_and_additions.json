@@ -1,0 +1,22 @@
+{
+  "title": "Create Stuff 'N Additions",
+  "description": "§lCreate Stuff 'N Additions§r adds gear powered by Create: jetpacks, exoskeletons, drones, portable drills, grappling hooks, flamethrowers and armour sets.\n\nJetpacks and fuel-powered tools are refilled from the filling and fueling tanks.",
+  "icon": {
+    "item": "create_sa:copper_jetpack_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

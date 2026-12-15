@@ -1,0 +1,13 @@
+name = "Large Ore Deposits"
+filename = "AdLods-1.21.1-9.1.7.1-NeoForge-build.1480.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Y3a9lWnU/versions/7lChYQyN/AdLods-1.21.1-9.1.7.1-NeoForge-build.1480.jar"
+hash-format = "sha512"
+hash = "c92793a012fe1b30b051b57efb07724e5adcc6bf3f409d63716439ba98b5d9cbe32fbaee6697b48e01133ce91580a9fcb8d378d6f6d7f3c0adf6fb403ec4ba6b"
+
+[update]
+[update.modrinth]
+mod-id = "Y3a9lWnU"
+version = "7lChYQyN"

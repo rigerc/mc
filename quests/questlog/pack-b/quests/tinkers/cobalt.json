@@ -1,0 +1,44 @@
+{
+  "title": "Cobalt from the Nether",
+  "description": "Cobalt ore only spawns in the Nether. Smelt raw cobalt into ingots - cobalt parts mine faster than iron and are the base for the pack's best alloys. Bring a fire resistance potion.",
+  "icon": {
+    "item": "tconstruct:cobalt_ingot"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 9,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/first_tool"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/nether"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:cobalt_ingot",
+      "required_amount": 8,
+      "name": "Smelt 8 cobalt ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:cobalt_ingot",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:cobalt_nugget",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

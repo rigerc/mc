@@ -1,0 +1,23 @@
+{
+  "title": "Sequenced Pulse Generator",
+  "description": "A §6Sequenced Pulse Generator§r plays a programmed redstone sequence each time it is powered, much like a Sequenced Gearshift does for rotation.",
+  "icon": {
+    "item": "create_connected:sequenced_pulse_generator"
+  },
+  "chapter": "connected",
+  "sort_order": 200,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:sequenced_pulse_generator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

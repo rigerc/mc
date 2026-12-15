@@ -1,0 +1,28 @@
+{
+  "title": "Industrial Motor",
+  "description": "Consumes FE to produce shaft rotation, essentially doing the opposite of the Industrial Alternator.\n\n§7Crafted from Block of Industrial Iron, Brass Casing, Andesite Alloy, Andesite Cable and Shaft.§r",
+  "icon": {
+    "item": "createthrusters:industrial_motor"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 400,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/andesite_cable"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:industrial_motor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

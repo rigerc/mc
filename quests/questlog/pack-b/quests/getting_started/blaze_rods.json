@@ -1,0 +1,40 @@
+{
+  "title": "Too Hot to Handle",
+  "description": "Blaze rods let you make Blaze Burners, which are how Create heats basins for mixing and steam engines. Grab a handful while you're in a fortress.",
+  "icon": {
+    "item": "minecraft:blaze_rod"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 8,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/nether"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:blaze_rod",
+      "required_amount": 4,
+      "name": "Collect 4 blaze rods"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:blaze_rod",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:empty_blaze_burner",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

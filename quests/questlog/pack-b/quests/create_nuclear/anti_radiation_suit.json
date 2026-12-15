@@ -1,0 +1,46 @@
+{
+  "title": "Dress for the Job",
+  "description": "Raw uranium, uranium products and a running reactor all give off radiation. A full §6Anti Radiation§r suit (lead, brass and reinforced glass) keeps you safe while you work on the reactor.",
+  "icon": {
+    "item": "createnuclear:default_anti_radiation_helmet"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/lead"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:default_anti_radiation_helmet"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:default_anti_radiation_chestplate"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:default_anti_radiation_leggings"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:default_anti_radiation_boots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:reinforced_glass",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

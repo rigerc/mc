@@ -1,0 +1,22 @@
+{
+  "title": "Inverted Clutch",
+  "description": "An §6Inverted Clutch§r is the opposite of a clutch: it disconnects when unpowered and connects when it gets a redstone signal.",
+  "icon": {
+    "item": "create_connected:inverted_clutch"
+  },
+  "chapter": "connected",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:inverted_clutch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cogwheel"
+    }
+  ],
+  "status": "validated"
+}

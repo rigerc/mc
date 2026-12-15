@@ -1,0 +1,8 @@
+{
+  "name": "Diesel Generators",
+  "icon": {
+    "item": "createdieselgenerators:diesel_engine"
+  },
+  "order": 160,
+  "status": "validated"
+}

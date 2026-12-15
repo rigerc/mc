@@ -1,0 +1,23 @@
+{
+  "title": "Flak Shell",
+  "description": "Flak bursts in the air near its target. It's made for shooting down aircraft.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "cbcatfix:flak_shell"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbcatfix:flak_shell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

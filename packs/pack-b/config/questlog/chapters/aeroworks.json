@@ -1,0 +1,8 @@
+{
+  "name": "Aeroworks",
+  "icon": {
+    "item": "aeroworks:gyroscope"
+  },
+  "order": 210,
+  "status": "validated"
+}

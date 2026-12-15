@@ -1,0 +1,22 @@
+{
+  "title": "Onboard Computer",
+  "description": "The §6Onboard Computer§r steers the dive for you: set a target depth and speed on its screen and it runs the Pump Controllers on its own.\n\n§7Crafted from Crafter Slot Cover, any Acacia Planks and Transmitter.§r",
+  "icon": {
+    "item": "create_submarine:command_sub"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:command_sub"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:transmitter"
+    }
+  ],
+  "status": "validated"
+}

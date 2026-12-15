@@ -1,0 +1,30 @@
+{
+  "title": "Monorail",
+  "description": "§6Monorail Track§r is a single beam that trains hang from or ride on, with matching monorail bogeys. It fits tight spaces and looks great in the air.",
+  "icon": {
+    "item": "railways:track_monorail"
+  },
+  "chapter": "trains",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:track_monorail",
+      "required_amount": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Diamonds!",
+  "description": "Diamonds unlock better tools and a few key recipes. Bring a bucket of water - lava is rude.",
+  "icon": {
+    "item": "minecraft:diamond"
+  },
+  "chapter": "questlog:getting_started",
+  "sort_order": 6,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:getting_started/iron_tools"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:diamond",
+      "required_amount": 5,
+      "name": "Mine 5 diamonds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:gold_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Depot",
+  "description": "§9Using Depots§r\n• Depots can serve as 'stationary' belt elements\n• Right-Click to manually place or remove Items from it\n• Just like Mechanical Belts, it can provide items to processing\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy and Andesite Casing.§r",
+  "icon": {
+    "item": "create:depot"
+  },
+  "chapter": "create",
+  "sort_order": 520,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_belt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:depot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:depot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Create Deep Seas",
+  "description": "§lCreate Deep Seas§r adds submarines. §6Ballast Tanks§r and §6Vents§r control buoyancy, an §6Onboard Computer§r holds your depth, pressurized glass survives the deep, and an §6Electrolyzer§r with an §6Oxygen Diffuser§r keeps the crew alive.\n\nDiving gear and sonar round it out.",
+  "icon": {
+    "item": "create_submarine:ballast_tank"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the chapter introduction"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

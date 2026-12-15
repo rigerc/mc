@@ -1,0 +1,23 @@
+{
+  "title": "Centrifugal Clutch",
+  "description": "A §6Centrifugal Clutch§r only connects once the input is faster than a set speed, so heavy machines start only when there's enough speed.",
+  "icon": {
+    "item": "create_connected:centrifugal_clutch"
+  },
+  "chapter": "connected",
+  "sort_order": 190,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:centrifugal_clutch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:clutch",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

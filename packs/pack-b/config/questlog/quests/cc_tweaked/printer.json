@@ -1,0 +1,34 @@
+{
+  "title": "Printer",
+  "description": "The §6Printer§r prints text onto paper using ink (dye). Printed pages can be bound into books.\n\n§7Crafted from Stone, any dyes and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:printer"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:printer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:paper",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:ink_sac",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Pulley",
+  "description": "§9Pulley§r\n• Pinch the cable between two Pulleys facing each other to attach a sublevel to it.\n• The sublevel will then follow the cable wherever it goes.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Iron Sheet, Iron Ingot and Gyroscopic Mechanism.§r",
+  "icon": {
+    "item": "create_submarine:pulley"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:pulley"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Printer",
+  "description": "Enchanted Book Duplication kind of\n\nThe §6printer§r will take any enchanted book by right clicking on it to save the enchantments you want to print onto new books.\n\nAs long as the printer is given enough liquid xp it will make a duplicate of the book you have given it\n\nYou can also duplicate books you have written in by giving it the written book, then giving the §6printer§r liquid ink §a(made in the mixer)§r",
+  "icon": {
+    "item": "create_enchantment_industry:printer"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/item_drain"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:printer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 5
+    }
+  ],
+  "status": "validated"
+}

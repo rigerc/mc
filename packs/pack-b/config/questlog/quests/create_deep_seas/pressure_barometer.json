@@ -1,0 +1,28 @@
+{
+  "title": "Pressure Barometer",
+  "description": "§9Barometer§r\n• The Barometer indicates the pressure applied on the submarine.\n• It compares it to the maximum pressure the hull can sustain based on its weakest block.\n• You can also name the fish inside with a Name Tag to have a companion in the abyss!\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Iron Pressurized Glass, Water Bucket and Block of Industrial Iron.§r",
+  "icon": {
+    "item": "create_submarine:barometer"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:barometer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_submarine:iron_pressurizer",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_submarine:copper_pressurizer",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

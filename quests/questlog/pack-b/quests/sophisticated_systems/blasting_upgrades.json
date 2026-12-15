@@ -1,0 +1,32 @@
+{
+  "title": "Blasting Upgrades",
+  "description": "Blasting ores and metal stuff in an upgrade tab\n\n§7Crafted from Upgrade Base, Blast Furnace, Iron Ingot and any redstone dusts.§r\n\nAlso collect: Auto-blasting Upgrade.",
+  "icon": {
+    "item": "sophisticatedstorage:blasting_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:blasting_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:auto_blasting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:auto_blasting_upgrade"
+    }
+  ],
+  "status": "validated"
+}

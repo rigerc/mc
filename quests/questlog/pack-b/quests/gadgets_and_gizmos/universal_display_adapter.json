@@ -1,0 +1,29 @@
+{
+  "title": "Universal Display Adapter",
+  "description": "Makes an adjacent computer or monitor, or a connected Display Link, available as a source for ACC Displays.\n\n§7Crafted from any redstone dusts, Blackstone Alloy and Display Link.§r",
+  "icon": {
+    "item": "createthrusters:universal_display_adapter"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/blackstone_alloy"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:universal_display_adapter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:redstone",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

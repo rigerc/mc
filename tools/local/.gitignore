@@ -1,3 +1,4 @@
 .cache/
 manual/
 defaults/local.txt
+local.env

@@ -1,0 +1,42 @@
+{
+  "title": "Better Gearboxes",
+  "description": "More drivetrain options: the §6Omni Gearbox§r, the §6Omni Speed Controller§r, the §6Inverse Gearshift§r and the §6Cog Crank§r.",
+  "icon": {
+    "item": "dndesires:omni_gearbox"
+  },
+  "chapter": "create_extras",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a drivetrain upgrade",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:omni_gearbox"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:omni_speed_controller"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:inverse_gearshift"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "dndesires:cog_crank"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

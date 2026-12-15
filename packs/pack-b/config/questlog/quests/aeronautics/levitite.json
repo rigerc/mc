@@ -1,0 +1,23 @@
+{
+  "title": "Levitite",
+  "description": "Antigravity blocks. They keep ships afloat but do not increase altitude.\n\nMade by crystallizing §6Levitite Blend§r with heat: mix End Stone Powder, Zinc Nuggets and water in a heated Basin, then let the blend crystallize next to a heat source (see the Ponder on the blend bucket).",
+  "icon": {
+    "item": "aeronautics:levitite"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 410,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:levitite"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeronautics:end_stone_powder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

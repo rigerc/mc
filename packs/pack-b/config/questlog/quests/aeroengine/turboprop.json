@@ -1,0 +1,33 @@
+{
+  "title": "Turboprop",
+  "description": "Put an §6Engine Propeller§r on a shaft-power engine and control it with a §6Propeller Pitch Controller§r.",
+  "icon": {
+    "item": "aeroengineering:engine_propeller"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 100,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/gearboxes"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_propeller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:propeller_pitch_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Heat Source",
+  "description": "The Campfire is your basic and most reliable heat source for cooking small ingredients and raw meats.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/welcome_to_the_farm"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "farmersdelight:main/place_campfire",
+      "name": "Advancement: Bonfire Lit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_bacon",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

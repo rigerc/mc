@@ -1,0 +1,37 @@
+{
+  "id": "or_reactor",
+  "name": "Oritech Reactor",
+  "icon": "oritech:reactor_controller",
+  "description": "Oritech's modular /wReactor/x turns uranium into enormous amounts of energy. Mind the heat.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_atomic_forge"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:reactor_controller",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:reactor_reflector",
+        "count": 4
+      },
+      {
+        "item": "oritech:reactor_vent",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 2000
+  },
+  "status": "validated",
+  "tree_x": 512,
+  "tree_y": 240
+}

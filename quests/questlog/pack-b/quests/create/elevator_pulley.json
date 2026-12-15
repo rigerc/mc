@@ -1,0 +1,33 @@
+{
+  "title": "Elevator Pulley",
+  "description": "§9Using the Elevator Pulley§r\n• Elevator Pulleys can move structures vertically between marked locations\n• Start by constructing a cabin\n• Place a pair of Redstone Contacts facing each other...\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Casing, Rubber Block and Iron Sheet.§r",
+  "icon": {
+    "item": "create:elevator_pulley"
+  },
+  "chapter": "create",
+  "sort_order": 880,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/super_glue"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:elevator_pulley"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber_block",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

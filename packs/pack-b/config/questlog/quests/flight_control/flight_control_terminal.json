@@ -1,0 +1,32 @@
+{
+  "title": "Flight Control Terminal",
+  "description": "Mouse-driven flight controller. Tracks the view target with pitch, yaw, and automatic bank control. Supply kinetic stress through the bottom shaft. Link it to a Flight Control Computer with the Tool Gun.\n\n§7Crafted from Iron Ingot, Compass, Brass Ingot, Control Unit and Brass Casing and more.§r",
+  "icon": {
+    "item": "create_flight_control:mouse_flight_controller"
+  },
+  "chapter": "flight_control",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:mouse_flight_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:black_seat"
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

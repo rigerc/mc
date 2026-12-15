@@ -1,0 +1,30 @@
+{
+  "title": "Thallasium",
+  "description": "§6Thallasium§r is a pale metal from the End islands, and BetterEnd's first metal tier.",
+  "icon": {
+    "item": "betterend:thallasium_ingot"
+  },
+  "chapter": "beyond",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/the_end"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:thallasium_ingot",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "br_computers",
+  "name": "Programmable Computers",
+  "icon": "computercraft:computer_normal",
+  "description": "/oCC: Tweaked/x adds programmable /wComputers/x and /wTurtles/x in Lua. Peripherals from Create add-ons let computers read gauges, run trains and fly airships.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "computercraft:computer_normal",
+        "acceptedItems": [
+          "computercraft:computer_normal",
+          "computercraft:computer_advanced"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "computercraft:turtle_normal",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 384
+}

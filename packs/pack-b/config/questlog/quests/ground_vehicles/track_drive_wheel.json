@@ -1,0 +1,29 @@
+{
+  "title": "Drive Wheels",
+  "description": "Plain tracks only roll. A §6Track Drive Wheel§r, powered with rotation, drives the track and moves the vehicle.\n\n§7Craft the Small Track Drive Wheel from a Cogwheel and Andesite Alloy.§r",
+  "icon": {
+    "item": "tracks:track_drive_wheel"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/track_mount"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:small_track_drive_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Crafts and Additions",
+  "icon": {
+    "item": "createaddition:electric_motor"
+  },
+  "order": 120,
+  "status": "validated"
+}

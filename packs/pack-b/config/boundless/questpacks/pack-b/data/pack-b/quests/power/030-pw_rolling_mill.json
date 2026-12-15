@@ -1,0 +1,39 @@
+{
+  "id": "pw_rolling_mill",
+  "name": "Rods and Wires",
+  "icon": "createaddition:rolling_mill",
+  "description": "/oCreate Crafts and Additions/x connects Create to electricity (FE). The /wRolling Mill/x turns ingots into rods and wires; spools of wire connect electric blocks.",
+  "category": "power",
+  "sub-category": "electric",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createaddition:rolling_mill",
+        "count": 1
+      },
+      {
+        "collect": "createaddition:copper_wire",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createaddition:copper_spool",
+        "count": 2
+      },
+      {
+        "item": "createaddition:copper_wire",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 72
+}

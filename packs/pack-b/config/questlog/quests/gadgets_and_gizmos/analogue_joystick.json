@@ -1,0 +1,23 @@
+{
+  "title": "Analogue Joystick",
+  "description": "Turns analogue stick movement into four independent redstone signals from 0 to 15.\n\n§7Crafted from Brass Sheet, Precision Mechanism and any stripped logs.§r",
+  "icon": {
+    "item": "createthrusters:analogue_joystick"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 150,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:analogue_joystick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_sheet",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

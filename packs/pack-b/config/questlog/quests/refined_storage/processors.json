@@ -1,0 +1,51 @@
+{
+  "title": "Processors",
+  "description": "RS processors are made by crafting raw processor parts and smelting them (or using an Assembler). You'll need Basic, Improved, and Advanced processors for different machines.",
+  "icon": {
+    "item": "refinedstorage:basic_processor"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 1,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/quartz_enriched_iron"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:basic_processor",
+      "required_amount": 8,
+      "name": "Make 8 Basic Processors"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:improved_processor",
+      "required_amount": 4,
+      "name": "Make 4 Improved Processors"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:basic_processor",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:improved_processor",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:advanced_processor",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

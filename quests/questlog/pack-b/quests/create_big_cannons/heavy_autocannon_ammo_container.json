@@ -1,0 +1,23 @@
+{
+  "title": "Heavy Autocannon Ammo Container",
+  "description": "Feeds rounds into a heavy autocannon so you don't need to hand-load.\n\n§7Crafted from any ingot brass and any sheet iron.§r",
+  "icon": {
+    "item": "cbc_at:heavy_autocannon_ammo_box"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 400,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_ammo_box"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:impact_fuze",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

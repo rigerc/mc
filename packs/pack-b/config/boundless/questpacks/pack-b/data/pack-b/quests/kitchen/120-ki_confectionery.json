@@ -1,0 +1,42 @@
+{
+  "id": "ki_confectionery",
+  "name": "Sweet Tooth",
+  "icon": "create_confectionery:bar_of_caramel",
+  "description": "/oCreate Confectionery/x makes sweets with Create machines: caramel, marshmallows and candy canes.",
+  "category": "kitchen",
+  "sub-category": "addons",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_confectionery:bar_of_caramel",
+        "acceptedItems": [
+          "create_confectionery:bar_of_caramel",
+          "create_confectionery:marshmallow",
+          "create_confectionery:candy_cane"
+        ],
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_confectionery:caramel_glazed_berries",
+        "count": 4
+      },
+      {
+        "item": "create_confectionery:marshmallow_on_a_stick",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 384
+}

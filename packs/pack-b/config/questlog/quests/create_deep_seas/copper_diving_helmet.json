@@ -1,0 +1,22 @@
+{
+  "title": "Copper Diving Helmet",
+  "description": "Together with a §6Backtank§r, allows the wielder to §6breathe§r §6underwater§r for an extended amount of time.\n\n§7Crafted from any Connecting Glass and Copper Ingot.§r",
+  "icon": {
+    "item": "create:copper_diving_helmet"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:copper_diving_helmet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "status": "validated"
+}

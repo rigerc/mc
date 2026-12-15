@@ -1,0 +1,28 @@
+{
+  "title": "White Table Cloth",
+  "description": "A decorative cloth for tables. It can also show item displays, so you can build shop counters.\n\n§7Crafted from White Wool and Andesite Alloy.§r",
+  "icon": {
+    "item": "create:white_table_cloth"
+  },
+  "chapter": "create",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:white_table_cloth"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

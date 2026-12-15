@@ -1,0 +1,22 @@
+{
+  "title": "Calculator",
+  "description": "A handheld tool for flight control. Right-click a block on an assembled craft to record its position, then press TAB to open the Calculator and work out relative coordinates between recorded crafts (A - B = C).\n\n§8Playtest note: no recipe was found for this item, so it may not be obtainable in survival.§r",
+  "icon": {
+    "item": "create_flight_control:calculator"
+  },
+  "chapter": "flight_control",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:calculator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

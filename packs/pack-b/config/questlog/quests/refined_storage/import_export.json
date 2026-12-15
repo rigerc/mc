@@ -1,0 +1,56 @@
+{
+  "title": "In and Out",
+  "description": "Importers pull items into the network, Exporters push them out. Use them to automate feeding machines and collecting outputs. External Storage connects existing chests to the network.",
+  "icon": {
+    "item": "refinedstorage:importer"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 5,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/grid"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:importer",
+      "required_amount": 1,
+      "name": "Craft an Importer"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:exporter",
+      "required_amount": 1,
+      "name": "Craft an Exporter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:importer",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:exporter",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:external_storage",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:speed_upgrade",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

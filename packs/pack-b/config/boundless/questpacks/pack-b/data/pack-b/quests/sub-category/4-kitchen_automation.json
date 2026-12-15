@@ -1,0 +1,9 @@
+{
+  "id": "automation",
+  "category": "kitchen",
+  "name": "Kitchen Automation",
+  "icon": "sliceanddice:slicer",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

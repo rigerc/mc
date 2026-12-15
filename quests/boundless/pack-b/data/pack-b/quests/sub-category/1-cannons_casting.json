@@ -1,0 +1,9 @@
+{
+  "id": "casting",
+  "category": "cannons",
+  "name": "Casting",
+  "icon": "createbigcannons:cast_iron_ingot",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

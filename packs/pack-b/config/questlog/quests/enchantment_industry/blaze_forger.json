@@ -1,0 +1,28 @@
+{
+  "title": "Blaze Forger",
+  "description": "Like an anvil but no repair costs! ",
+  "icon": {
+    "item": "create_enchantment_industry:blaze_forger"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/blaze_enchanter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:blaze_forger"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

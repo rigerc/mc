@@ -1,0 +1,45 @@
+{
+  "title": "Pulverized",
+  "description": "The Pulverizer grinds ores and materials into dusts, often doubling ore output. It's one of the most important early Oritech machines.",
+  "icon": {
+    "item": "oritech:pulverizer_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 3,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/generator"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:pulverizer_block",
+      "required_amount": 1,
+      "name": "Craft a Pulverizer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:raw_nickel",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:raw_platinum",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:raw_iron",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

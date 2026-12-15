@@ -1,0 +1,10 @@
+{
+  "name": "Tinkers' Construct",
+  "icon": {
+    "item": "tconstruct:smeltery_controller"
+  },
+  "order": 45,
+  "default_chapter": false,
+  "hidden": false,
+  "status": "validated"
+}

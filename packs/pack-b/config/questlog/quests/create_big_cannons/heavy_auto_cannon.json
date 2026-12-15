@@ -1,0 +1,49 @@
+{
+  "title": "Heavy Auto Cannon",
+  "description": "The heavy autocannon fires larger rounds with more punch. It has its own barrel, muzzle brake, silencer and recoil spring moulds.\n\n§7Cut with a Mechanical Saw from any Acacia Log.§r\n\nAlso collect: Heavy Autocannon Barrel Cast Mould, Heavy Autocannon Suppressor Cast Mould, Heavy Autocannon Recoil Spring Cast Mould and more.",
+  "icon": {
+    "item": "cbc_at:heavy_autocannon_muzzle_brake_mould"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 640,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/casting_sand"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_muzzle_brake_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_barrel_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_silencer_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_recoil_spring_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_breech_mould"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:heavy_autocannon_qfbreech_mould"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:casting_sand",
+      "count": 64
+    }
+  ],
+  "status": "validated"
+}

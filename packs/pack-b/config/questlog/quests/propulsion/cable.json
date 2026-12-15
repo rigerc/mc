@@ -1,0 +1,29 @@
+{
+  "title": "Cable",
+  "description": "Platinum §6Cable§r carries power and signals between Propulsion devices.\n\n§7Crafted from Platinum Sheet, Redstone Dust, Black Dye and Platinum Nugget.§r",
+  "icon": {
+    "item": "createpropulsion:cable"
+  },
+  "chapter": "propulsion",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/platinum_ingot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:cable"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:platinum_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

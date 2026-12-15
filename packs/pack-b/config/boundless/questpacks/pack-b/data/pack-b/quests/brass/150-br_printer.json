@@ -1,0 +1,33 @@
+{
+  "id": "br_printer",
+  "name": "Printing Press",
+  "icon": "create_enchantment_industry:printer",
+  "description": "The /wPrinter/x copies written books, enchanted books, schedules and more, paid for in liquid experience.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_enchanting"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_enchantment_industry:printer",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_enchantment_industry:experience_bucket",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 480
+}

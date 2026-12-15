@@ -1,0 +1,33 @@
+{
+  "title": "Rotation Speed Controller",
+  "description": "§9Using the Rotational Speed Controller§r\n• Rot. Speed Controllers relay rotation from their axis to a Large Cogwheel above them\n• Using the value panel on its side, the conveyed speed can be configured\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Precision Mechanism and Brass Casing.§r",
+  "icon": {
+    "item": "create:rotation_speed_controller"
+  },
+  "chapter": "create",
+  "sort_order": 640,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/gearbox"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:rotation_speed_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_casing",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 16
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Say Cheese",
+  "description": "Fill a §6Cask§r with milk and wait: the milk ages into a §6Cheese Wheel§r. Cut it into slices with a knife.",
+  "icon": {
+    "item": "expandeddelight:cheese_wheel"
+  },
+  "chapter": "kitchen",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/salt"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "expandeddelight:cask"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "expandeddelight:cheese_wheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "expandeddelight:cheese_sandwich",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

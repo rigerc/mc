@@ -1,0 +1,26 @@
+{
+  "title": "Flight Control Computer",
+  "description": "Collects controller demands and allocates force and torque. Linking Tool-gun right-click a controller or thruster to select it. Then tool-gun right-click this block to link or unlink it.\n\n§7Made by Sequenced Assembly, starting from Brass Casing.§r",
+  "icon": {
+    "item": "create_flight_control:flight_control_computer"
+  },
+  "chapter": "flight_control",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:flight_control_computer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:flight_control_tool_gun"
+    }
+  ],
+  "status": "validated"
+}

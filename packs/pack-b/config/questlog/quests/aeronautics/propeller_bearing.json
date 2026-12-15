@@ -1,0 +1,23 @@
+{
+  "title": "Propeller Bearing",
+  "description": "A bearing for creating propellers that produce thrust",
+  "icon": {
+    "item": "aeronautics:propeller_bearing"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 430,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:propeller_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:white_sail",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

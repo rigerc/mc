@@ -1,0 +1,45 @@
+{
+  "id": "tr_station",
+  "name": "Station and Controls",
+  "icon": "create:track_station",
+  "description": "Place a /wTrain Station/x on the track, then build a train on it: /wBogeys/x (railway casing on a track), a body glued to them, and /wTrain Controls/x. Right-click the station to assemble it, then sit behind the controls to drive.",
+  "category": "trains",
+  "sub-category": "first",
+  "dependencies": [
+    "tr_track"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:track_station",
+        "count": 1
+      },
+      {
+        "collect": "create:controls",
+        "count": 1
+      },
+      {
+        "collect": "create:railway_casing",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:railway_casing",
+        "count": 16
+      },
+      {
+        "item": "create:track_station",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

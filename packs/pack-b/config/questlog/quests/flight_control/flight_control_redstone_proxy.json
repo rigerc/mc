@@ -1,0 +1,28 @@
+{
+  "title": "Flight Control Redstone Proxy",
+  "description": "Routes redstone inputs to actions on linked devices. Linking Select a proxy-capable device using the Flight Control Tool Gun. Then tool-gun right-click this block to link or unlink it.\n\n§7Crafted from Brass Casing, Cyan Dye, Purple Dye, Blue Dye and Green Dye and more.§r",
+  "icon": {
+    "item": "create_flight_control:flight_control_redstone_proxy"
+  },
+  "chapter": "flight_control",
+  "sort_order": 170,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:flight_control_redstone_proxy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

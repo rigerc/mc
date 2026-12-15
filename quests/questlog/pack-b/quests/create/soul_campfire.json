@@ -1,0 +1,28 @@
+{
+  "title": "Soul Campfire",
+  "description": "An Encased Fan blowing through soul fire bulk-§6haunts§r items, turning them into their soul variants.\n\n§7Crafted from any Soul Sand, any Acacia Log and Stick.§r",
+  "icon": {
+    "item": "minecraft:soul_campfire"
+  },
+  "chapter": "create",
+  "sort_order": 730,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/encased_fan"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:soul_campfire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

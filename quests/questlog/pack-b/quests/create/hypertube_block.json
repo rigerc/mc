@@ -1,0 +1,56 @@
+{
+  "title": "Hypertube Block",
+  "description": "Lay §6Hypertube§r blocks from an Entrance to wherever you want to go. Tubes can climb, turn and run for long distances.\n\n§7Crafted from Brass Sheet and any Connecting Black Stained Glass Pane.§r",
+  "icon": {
+    "item": "create_hypertube:hypertube"
+  },
+  "chapter": "create",
+  "sort_order": 40,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/hypertube_entrance_block"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_hypertube:hypertube"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "create:steam_engine"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:mechanical_pump"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:spout"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:item_drain"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:rotation_speed_controller"
+        },
+        {
+          "type": "questlog:item",
+          "item": "create:fluid_tank",
+          "count": 4
+        }
+      ],
+      "name": "Pick one Create component"
+    }
+  ],
+  "status": "validated"
+}

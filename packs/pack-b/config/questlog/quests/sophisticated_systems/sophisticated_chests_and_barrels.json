@@ -1,0 +1,30 @@
+{
+  "title": "Sophisticated Chests and Barrels",
+  "description": "Sophisticated Storage blocks offer immense, modular capacity. Craft a basic Chest or Barrel. Right-click with a §lPacking Tape§r to pick it up fully loaded.",
+  "icon": {
+    "item": "sophisticatedstorage:barrel"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:barrel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:chest"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:packing_tape"
+    }
+  ],
+  "status": "validated"
+}

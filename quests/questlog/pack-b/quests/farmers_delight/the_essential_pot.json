@@ -1,0 +1,33 @@
+{
+  "title": "The Essential Pot",
+  "description": "The §lCooking Pot§r is vital for making complex meals, like stews and soups, which offer high saturation and beneficial effects.",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/heat_source"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cooking_pot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:raw_pasta",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

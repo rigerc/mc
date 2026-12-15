@@ -1,0 +1,28 @@
+{
+  "title": "Everlasting Upgrade",
+  "description": "Keep inventory, permanently.\n\nThe §lEverlasting Upgrade§r ensures that even if you die, the backpack and its contents remain in your inventory.",
+  "icon": {
+    "item": "sophisticatedbackpacks:everlasting_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 390,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:everlasting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75
+    }
+  ],
+  "status": "validated"
+}

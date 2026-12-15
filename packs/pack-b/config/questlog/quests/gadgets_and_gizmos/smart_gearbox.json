@@ -1,0 +1,22 @@
+{
+  "title": "Smart Gearbox",
+  "description": "Carries two independent kinetic lanes through one block, or controls face-mounted Servo Bearings using orientation data.\n\n§7Crafted from Brass Ingot, Precision Mechanism, Shaft, Gearbox and Redstone Dust.§r",
+  "icon": {
+    "item": "createthrusters:bidirectional_gearbox"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 100,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:bidirectional_gearbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:gearbox"
+    }
+  ],
+  "status": "validated"
+}

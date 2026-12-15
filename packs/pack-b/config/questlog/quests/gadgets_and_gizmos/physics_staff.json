@@ -1,0 +1,32 @@
+{
+  "title": "Physics Staff",
+  "description": "Lets you grab, drag, and pin physics assemblies using pressure from an equipped Backtank.\n\n§7Crafted from Wrench, Honey Glue and Slimeball.§r",
+  "icon": {
+    "item": "createthrusters:physics_staff"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 250,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/copper_backtank"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/pressurized_air_upgrade"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:physics_staff"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:wrench"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,431 @@
+{
+ "category": "minecraft:crafting",
+ "recipes": [
+  {
+   "id": "minecraft:oak_planks",
+   "source_ids": [
+    "minecraft:oak_planks"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "minecraft:logs"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_log",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "index": 0
+  },
+  {
+   "id": "minecraft:stick",
+   "source_ids": [
+    "minecraft:stick"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:stick",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "index": 1
+  },
+  {
+   "id": "minecraft:crafting_table",
+   "source_ids": [
+    "minecraft:crafting_table"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:crafting_table",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 2
+  },
+  {
+   "id": "minecraft:chest",
+   "source_ids": [
+    "minecraft:chest"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:birch_planks",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:spruce_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:chest",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 3
+  },
+  {
+   "id": "minecraft:barrel",
+   "source_ids": [
+    "minecraft:barrel"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_0",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_1",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_2",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_3",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_4",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_5",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_6",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_7",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_8",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_9",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_10",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_11",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_12",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_13",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_14",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_15",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_16",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_17",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_18",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_19",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_20",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_21",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_22",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_23",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_24",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_25",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_26",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_27",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_28",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_29",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_30",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_31",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_32",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_33",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_34",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_35",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_36",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_37",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_38",
+       "count": 1
+      },
+      {
+       "type": "item_stack",
+       "id": "minecraft:planks_variant_39",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:barrel",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 4
+  },
+  {
+   "id": "minecraft:unobtainium_block",
+   "source_ids": [
+    "minecraft:unobtainium_block"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:unobtainium",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:unobtainium_block",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 5
+  },
+  {
+   "id": "minecraft:iron_nugget",
+   "source_ids": [
+    "minecraft:iron_nugget"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "tag": {
+      "registry": "minecraft:item",
+      "id": "c:ingots/iron"
+     },
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_nugget",
+       "count": 9
+      }
+     ]
+    }
+   ],
+   "index": 6
+  }
+ ]
+}

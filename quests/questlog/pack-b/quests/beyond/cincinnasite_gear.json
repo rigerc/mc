@@ -1,0 +1,43 @@
+{
+  "title": "Cincinnasite Gear",
+  "description": "Cincinnasite tools and armour are an easy upgrade early in the Nether.",
+  "icon": {
+    "item": "betternether:cincinnasite_pickaxe"
+  },
+  "chapter": "beyond",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/cincinnasite"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a Cincinnasite tool or armour piece",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:cincinnasite_pickaxe"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:cincinnasite_sword"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:cincinnasite_chestplate"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Computer",
+  "description": "A §6Computer§r runs Lua programs and can read and emit redstone on every side. Right-click it to open the terminal.\n\n§7Crafted from Stone, any Connecting Black Stained Glass Pane and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:computer_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:computer_normal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

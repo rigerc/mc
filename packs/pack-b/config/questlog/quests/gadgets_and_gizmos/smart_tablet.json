@@ -1,0 +1,29 @@
+{
+  "title": "Smart Tablet",
+  "description": "A handheld diagnostic tablet that reads out data from your contraptions.\n\n§7Crafted from ACC Display (Panel), any Connecting Glass, Computation Mechanism and Blackstone Sheet.§r",
+  "icon": {
+    "item": "createthrusters:diagnostic_tablet"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 430,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:diagnostic_tablet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:blackstone_sheet",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

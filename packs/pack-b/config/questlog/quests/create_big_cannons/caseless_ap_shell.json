@@ -1,0 +1,23 @@
+{
+  "title": "Caseless AP Shell",
+  "description": "A caseless armour-piercing shell: lighter, with no spent casing to clear.\n\n§7Made by combining the normal armour-piercing shell, a Powder Charge and 3 Nitropowder in a crafting grid.§r",
+  "icon": {
+    "item": "cbc_at:armor_piercing_shell_caseless"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:armor_piercing_shell_caseless"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

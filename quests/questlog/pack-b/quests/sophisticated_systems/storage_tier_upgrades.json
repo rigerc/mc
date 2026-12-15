@@ -1,0 +1,30 @@
+{
+  "title": "Storage Tier Upgrades",
+  "description": "Right-click on your storage block to upgrade it.\n\nSophisticated Storage blocks can be instantly upgraded to higher tiers in the world using Tier Upgrades. Start with the §lBasic to Copper§r to unlock mid-game capacity.",
+  "icon": {
+    "item": "sophisticatedstorage:basic_to_copper_tier_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:basic_to_copper_tier_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:diamond_chest"
+    }
+  ],
+  "status": "validated"
+}

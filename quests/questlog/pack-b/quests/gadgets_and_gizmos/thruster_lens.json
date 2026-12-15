@@ -1,0 +1,28 @@
+{
+  "title": "Thruster Lens",
+  "description": "Enables Focused Mode, replacing fuel and exhaust with FE and an energy beam.\n\n§7Crafted from Glass Pane, Redstone Dust and Amethyst Shard.§r",
+  "icon": {
+    "item": "createthrusters:thruster_lense"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 300,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/thruster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:thruster_lense"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

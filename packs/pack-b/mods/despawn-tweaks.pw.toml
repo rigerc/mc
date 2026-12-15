@@ -1,13 +1,13 @@
 name = "Despawn Tweaks"
-filename = "despawntweaks-neoforge-1.0.0-1.21.1.jar"
+filename = "despawntweaks-2.0.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ahQrpeXp/versions/tKu2fTKc/despawntweaks-neoforge-1.0.0-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ahQrpeXp/versions/J7diBFQ6/despawntweaks-2.0.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "152a7077c14ae4d823c7404895a83c08a26b9f1e58b0248051d51151cd4164648512800892ff09ba6e643c2ecd535f48d02688cadb770e05b695ebee1d1ea58b"
+hash = "56e8fa6fa0cf9dd88dec215a1c81135483ab3de1d489b2c232719087f1ac65e1b8252eb78a049ede900c626f426c11a57f6e1c697cd56f86c08950e9a28dda54"
 
 [update]
 [update.modrinth]
 mod-id = "ahQrpeXp"
-version = "tKu2fTKc"
+version = "J7diBFQ6"

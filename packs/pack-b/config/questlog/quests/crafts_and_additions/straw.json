@@ -1,0 +1,22 @@
+{
+  "title": "Straw",
+  "description": "Blaze burners can drink LAVA",
+  "icon": {
+    "item": "createaddition:straw"
+  },
+  "chapter": "crafts_and_additions",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:straw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:blaze_burner"
+    }
+  ],
+  "status": "validated"
+}

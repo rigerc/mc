@@ -1,0 +1,32 @@
+{
+  "title": "Refill Upgrades",
+  "description": "Keep your current stack full.\n\nThe §lRefill§r upgrade automatically pulls items from your backpack to refill the stack you are currently holding when it drops below a set amount.",
+  "icon": {
+    "item": "sophisticatedbackpacks:refill_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 370,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:refill_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_refill_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_refill_upgrade"
+    }
+  ],
+  "status": "validated"
+}

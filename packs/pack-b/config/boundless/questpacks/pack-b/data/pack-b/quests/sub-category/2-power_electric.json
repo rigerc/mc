@@ -1,0 +1,9 @@
+{
+  "id": "electric",
+  "category": "power",
+  "name": "Electricity",
+  "icon": "createaddition:alternator",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

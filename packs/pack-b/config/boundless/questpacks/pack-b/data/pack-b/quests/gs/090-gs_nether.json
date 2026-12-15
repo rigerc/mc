@@ -1,0 +1,35 @@
+{
+  "id": "gs_nether",
+  "name": "Into the Nether",
+  "icon": "minecraft:netherrack",
+  "description": "Build a 4 by 5 obsidian frame, light it and step through. The Nether is reshaped by /oBetter Nether/x and /oYUNG's Better Nether Fortresses/x.\n\nWear at least one piece of gold armour so piglins leave you alone. Continue in the Exploration tab.",
+  "category": "gs",
+  "dependencies": [
+    "gs_diamonds"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "dimension": "minecraft:the_nether"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:golden_apple",
+        "count": 2
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 0
+}

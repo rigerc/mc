@@ -1,0 +1,28 @@
+{
+  "title": "Navigation Profile Builder",
+  "description": "The §6Navigation Profile Builder§r sets up routes: waypoints, takeoff, cruise altitude and approach/landing.\n\n§7Crafted from Brass Casing, Control Unit, Depot and Brass Sheet.§r",
+  "icon": {
+    "item": "create_flight_control:navigation_profile_builder"
+  },
+  "chapter": "flight_control",
+  "sort_order": 190,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:navigation_profile_builder"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Hopper Upgrades",
+  "description": "The §lHopper Upgrade§r acts as a powerful integrated hopper for automated insertion or extraction. The §lAdvanced§r version allows filtering and other complex routing logic.",
+  "icon": {
+    "item": "sophisticatedstorage:hopper_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 240,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:hopper_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:advanced_hopper_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:advanced_hopper_upgrade"
+    }
+  ],
+  "status": "validated"
+}

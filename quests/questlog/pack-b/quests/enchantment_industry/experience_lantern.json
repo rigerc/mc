@@ -1,0 +1,28 @@
+{
+  "title": "Experience Lantern",
+  "description": "absorbs exp orbs!",
+  "icon": {
+    "item": "create_enchantment_industry:experience_lantern"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/block_of_experience"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:experience_lantern"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

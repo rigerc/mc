@@ -1,0 +1,44 @@
+{
+  "title": "Track Switches",
+  "description": "A §6Track Switch§r sits on a junction and decides where a train goes. Flip it with redstone, or let train schedules set it automatically.",
+  "icon": {
+    "item": "railways:track_switch_brass"
+  },
+  "chapter": "trains",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a track switch",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_switch_andesite"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "railways:track_switch_brass"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

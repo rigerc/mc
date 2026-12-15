@@ -1,0 +1,33 @@
+{
+  "title": "Cow in a Jar",
+  "description": "An old trick: place a §6Milk Jar§r, lure a cow on top of it and drop an anvil on the cow. You get a §6Cow in a Jar§r, which makes milk forever.",
+  "icon": {
+    "item": "cookingforblockheads:cow_jar"
+  },
+  "chapter": "kitchen",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/appliances"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:milk_jar"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "cookingforblockheads:cow_jar"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

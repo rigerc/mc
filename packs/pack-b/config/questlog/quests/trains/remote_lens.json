@@ -1,0 +1,29 @@
+{
+  "title": "Remote Lens",
+  "description": "The §6Remote Lens§r lets you look through a conductor's eyes, which helps when you control a train from far away.",
+  "icon": {
+    "item": "railways:remote_lens"
+  },
+  "chapter": "trains",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/conductor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:remote_lens"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Drive-By-Sable",
+  "description": "§6Drive-By-Sable§r carries redstone signals over §6Cable§r. A §6Cable Hub§r links any number of inputs to outputs across your vehicle, so you don't need a long line of redstone.",
+  "icon": {
+    "item": "drivebysable:cable_hub"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 120,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "drivebysable:cable_hub"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "drivebysable:cable",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

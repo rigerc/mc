@@ -1,0 +1,30 @@
+{
+  "title": "Keeping It Cool",
+  "description": "A reactor without coolant overheats. Pipe in large amounts of §6Water§r, or better, §6Liquid Nitrogen§r: refine Nitrate into Nitrogen Concentrate, cool it, and process it into nitrogen.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "createnuclear:cooled_nitrogen_concentrate"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 140,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/reactor_io"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:cooled_nitrogen_concentrate",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

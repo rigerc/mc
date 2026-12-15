@@ -1,0 +1,28 @@
+{
+  "title": "Pilot Cap",
+  "description": "A pilot's cap with built-in Smart Glasses that protects like a leather helmet.\n\n§7Crafted from Leather Cap and Smart Glasses.§r",
+  "icon": {
+    "item": "createthrusters:pilot_cap"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 370,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/smart_glasses"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:pilot_cap"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

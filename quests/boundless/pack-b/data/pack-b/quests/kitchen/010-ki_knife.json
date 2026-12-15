@@ -1,0 +1,43 @@
+{
+  "id": "ki_knife",
+  "name": "Kitchen Knife",
+  "icon": "farmersdelight:flint_knife",
+  "description": "/oFarmer's Delight/x expands farming and cooking. A /wKnife/x harvests straw from grass and wheat, and cuts food on a Cutting Board.",
+  "category": "kitchen",
+  "sub-category": "farming",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "farmersdelight:flint_knife",
+        "acceptedItems": [
+          "farmersdelight:flint_knife",
+          "farmersdelight:iron_knife",
+          "farmersdelight:golden_knife",
+          "farmersdelight:diamond_knife",
+          "farmersdelight:netherite_knife"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:canvas",
+        "count": 8
+      },
+      {
+        "item": "farmersdelight:straw",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 100
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

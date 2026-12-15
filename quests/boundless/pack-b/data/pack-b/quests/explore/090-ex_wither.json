@@ -1,0 +1,37 @@
+{
+  "id": "ex_wither",
+  "name": "The Wither",
+  "icon": "minecraft:nether_star",
+  "description": "Summon the /wWither/x with soul sand and three wither skeleton skulls, and defeat it. Build the arena somewhere you don't mind losing.",
+  "category": "explore",
+  "sub-category": "nether",
+  "dependencies": [
+    "ex_blaze"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "kill": "minecraft:wither",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:diamond_block",
+        "count": 2
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 32
+      }
+    ],
+    "exp": "points",
+    "count": 2000
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 168
+}

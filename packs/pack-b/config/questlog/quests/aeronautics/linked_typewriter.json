@@ -1,0 +1,23 @@
+{
+  "title": "Linked Typewriter",
+  "description": "Its a linked controller for your whole keyboard",
+  "icon": {
+    "item": "simulated:linked_typewriter"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 60,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:linked_typewriter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:redstone_link",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

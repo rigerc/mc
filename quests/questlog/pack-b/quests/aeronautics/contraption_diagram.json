@@ -1,0 +1,22 @@
+{
+  "title": "Contraption Diagram",
+  "description": "A visual diagram with detailed information about a simulated contraption",
+  "icon": {
+    "item": "simulated:contraption_diagram"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 310,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:contraption_diagram"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:cotton_seeds"
+    }
+  ],
+  "status": "validated"
+}

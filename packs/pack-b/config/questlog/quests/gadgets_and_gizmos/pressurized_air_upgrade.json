@@ -1,0 +1,22 @@
+{
+  "title": "Pressurized Air Upgrade",
+  "description": "Replaces part of backpack's inventory with pressurized air storage. Place the backpack and connect a rotating vertical shaft above it to refill air. Note that backpack's most functionality is disabled during air refilling.\n\n§7Crafted from Copper Backtank and Tank Upgrade.§r",
+  "icon": {
+    "item": "sophisticatedairtank:pressurized_air_upgrade"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedairtank:pressurized_air_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

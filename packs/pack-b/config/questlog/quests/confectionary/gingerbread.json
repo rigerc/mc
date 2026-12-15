@@ -1,0 +1,33 @@
+{
+  "title": "§eGingerbread",
+  "description": "§9Resistance (0:20)\n\n§7Smelted from Gingerdough.§r",
+  "icon": {
+    "item": "create_confectionery:gingerbread"
+  },
+  "chapter": "confectionary",
+  "sort_order": 230,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/gingerdough"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:gingerbread"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:gingerbread",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

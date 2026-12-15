@@ -1,0 +1,8 @@
+{
+  "name": "Create: Nuclear",
+  "icon": {
+    "item": "createnuclear:reactor_controller"
+  },
+  "order": 270,
+  "status": "validated"
+}

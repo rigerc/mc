@@ -1,0 +1,28 @@
+{
+  "title": "Better Horses",
+  "description": "§6Icy's Better Horses§r makes horses long-term companions. An §6Upgraded Saddle§r unlocks gear slots and shows your horse's stats, and §6Horseshoes§r let it walk on powder snow and take less fall damage.",
+  "icon": {
+    "item": "icys-better-horses:upgraded_saddle"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 350,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "icys-better-horses:upgraded_saddle"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "icys-better-horses:horse_hooves_gear"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

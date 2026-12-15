@@ -1,0 +1,23 @@
+{
+  "title": "Submarine Ballast Tank",
+  "description": "§6Ballast Tanks§r take on water to dive and empty to surface.\n\n§7Crafted from Andesite Alloy, Iron Sheet and Fluid Tank.§r",
+  "icon": {
+    "item": "create_submarine:ballast_tank"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:ballast_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:copper_block",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

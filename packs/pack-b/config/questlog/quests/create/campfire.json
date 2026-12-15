@@ -1,0 +1,28 @@
+{
+  "title": "Campfire",
+  "description": "An Encased Fan blowing through a campfire bulk-§6smokes§r food.\n\n§7Crafted from any Charcoal, any Acacia Log and Stick.§r",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "chapter": "create",
+  "sort_order": 710,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/encased_fan"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:campfire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

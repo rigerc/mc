@@ -1,0 +1,13 @@
+name = "Starter Kit"
+filename = "starterkit-1.21.1-9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6L3ydNi8/versions/nM1GKpoB/starterkit-1.21.1-9.2.jar"
+hash-format = "sha512"
+hash = "58a99e96a7eb979e465525a0509a2348edc12acf9efd483e365ae971369c51704e5d43c736003524e7a9976d0b039b721daa8e435d85e4581fa9d66ff380fbc4"
+
+[update]
+[update.modrinth]
+mod-id = "6L3ydNi8"
+version = "nM1GKpoB"

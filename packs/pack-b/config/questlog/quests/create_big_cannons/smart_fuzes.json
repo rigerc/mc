@@ -1,0 +1,39 @@
+{
+  "title": "Smart Fuzes",
+  "description": "Radar-era ammunition: a §6Guided Fuze§r steers the shell toward its target, and an §6Advanced Proximity Fuze§r detonates it close to the target.",
+  "icon": {
+    "item": "create_radar:guided_fuze"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 740,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/fire_control"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a guided or advanced proximity fuze",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_radar:guided_fuze"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_radar:advanced_proxy_fuze"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

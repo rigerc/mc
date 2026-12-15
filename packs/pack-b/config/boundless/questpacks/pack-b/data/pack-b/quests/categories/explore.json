@@ -1,0 +1,32 @@
+{
+  "id": "explore",
+  "name": "Exploration",
+  "icon": "explorerscompass:explorerscompass",
+  "order": 110,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Overworld",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "The Nether",
+      "x": -16,
+      "y": 138,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "The End",
+      "x": 176,
+      "y": 258,
+      "scale": 1.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Compacting Upgrades",
+  "description": "Maximize block storage density.\n\nThe §lCompacting Upgrade§r automatically converts items into their block form (e.g., nine iron ingots into an iron block) saving huge amounts of space.",
+  "icon": {
+    "item": "sophisticatedbackpacks:compacting_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 330,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:compacting_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:advanced_compacting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:advanced_compacting_upgrade"
+    }
+  ],
+  "status": "validated"
+}

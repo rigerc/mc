@@ -1,0 +1,23 @@
+{
+  "title": "Caseless HE Shell",
+  "description": "A caseless high-explosive shell.\n\n§7Made by combining the normal high-explosive shell, a Powder Charge and 3 Nitropowder in a crafting grid.§r",
+  "icon": {
+    "item": "cbc_at:high_explosive_caseless"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 200,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:high_explosive_caseless"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:shot_balls",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

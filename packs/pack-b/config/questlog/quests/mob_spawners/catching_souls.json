@@ -1,0 +1,28 @@
+{
+  "title": "Catching Souls",
+  "description": "Capture a mob's soul for spawning\n\nThe §lSoul Catcher§r is used to capture a mob's soul.\nTo work, the target mob must have an active §lWeakness effect§r, often applied with a throwable potion.\nThe time it takes to capture a mob depends on its hitbox volume, with smaller mobs being quicker.\nBosses cannot be captured.",
+  "icon": {
+    "item": "create_mob_spawners:soul_catcher"
+  },
+  "chapter": "mob_spawners",
+  "sort_order": 20,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mob_spawners/a_new_tool_the_empty_soul_catcher"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_mob_spawners:soul_catcher"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

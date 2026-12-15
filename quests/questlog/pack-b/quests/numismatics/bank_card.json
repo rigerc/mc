@@ -1,0 +1,31 @@
+{
+  "title": "Bank Card",
+  "description": "A §6Bank Card§r is bound to your account, so you can pay from it without carrying coins. Authorized cards let trusted friends use a shared account.",
+  "icon": {
+    "item": "numismatics:white_card"
+  },
+  "chapter": "numismatics",
+  "sort_order": 20,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:numismatics/bank_terminal"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "#numismatics:cards",
+      "required_amount": 1,
+      "name": "Obtain any Bank Card"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

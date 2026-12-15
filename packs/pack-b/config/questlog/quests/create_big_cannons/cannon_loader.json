@@ -1,0 +1,23 @@
+{
+  "title": "Cannon Loader",
+  "description": "A §6Cannon Loader§r works like a Mechanical Piston that loads shells and charges into a cannon. It needs a Ram Head (or a Worm Head to clear jams).\n\n§7Crafted from Andesite Casing, any gunpowder and Piston Extension Pole.§r",
+  "icon": {
+    "item": "createbigcannons:cannon_loader"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 580,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:cannon_loader"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

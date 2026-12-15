@@ -18,7 +18,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "bc33559adbd81c6814c4dd704623f79443bad99b4eaa78c8cb35ffd7ce4fffd8"
+hash = "ab7c8c8209c2b0f6e604a5eb9a4ee788c615bff5af7e8e703fb621924b8d64f6"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -91,6 +91,10 @@ hash = "0510d990fdac82c113adff0055c3a3a5bb318a1a0d70d637dbbbe2f955261600"
 [[files]]
 file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
+
+[[files]]
+file = "config/almostunified/debug.json"
+hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -299,6 +303,922 @@ hash = "857fb8885d78aaa6d06d15eefd7038fad3c383e9bcdc77b0dd8fb7f976fded41"
 [[files]]
 file = "config/bl_accessories_layer.json"
 hash = "bbf3216efd58f14f268d0b30ad1c50fdcac9a194c6ee6f82282b63f1d8515c7b"
+
+[[files]]
+file = "config/boundless-common.toml"
+hash = "3509a7ca7a68b1586e445a7e1135f4b205996d99c0850528720ca30407c7e17a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/boundless/pack.json"
+hash = "a5843a101de3d4eaeab6a8d95269e1d4d27c4228c09d5f42828649ccd5a2de84"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/010-br_blaze_burner.json"
+hash = "1ccb31ee116d464a25323b5d0dd2a12a527811db223f7508e9b8dc936250c528"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/020-br_brass.json"
+hash = "97f8b17d6797a05cfbf0fae67917e0f3b62aa4c793afbb53f3af33d65cefd56a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/030-br_precision.json"
+hash = "2e764ed6ac75342a9e9961555b633f7c297968b5d8f901e4f3060fd0f8586ab2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/040-br_smart_logistics.json"
+hash = "23b4d8f4d069fbe9cfb61b49dd4e4b145420c6157b74e32b9f75297c80de1aff"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/050-br_arm.json"
+hash = "7aea6bbb4025345b9b0ad27dc7222d962443222056f62285c150e6a4de173687"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/060-br_crafters.json"
+hash = "9d84b961a9b23f525f651f0b7fd061be437cafd4c06461318713a1a5df2ff1c9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/070-br_speed_controller.json"
+hash = "6b4201d3b2db61c14d925d0bca42a78cf4da0d02e0fc39dae313c0361fdba052"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/080-br_display.json"
+hash = "e72bc4b4eaaacd2dc0af310a15adb7b1ca79bab654feb01af76548b3edcf9232"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/090-br_packages.json"
+hash = "ab32a2aa4e2934f3677c3d70ae6dfc78824427c263c2e08da611c08c8b45252f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/100-br_stock.json"
+hash = "87dc7b3fc18d5054aeae5b89dd3dd218bd409db374d291528dde36597de02d8b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/110-br_factory_gauge.json"
+hash = "e63e5e74ae32948ff484db48b3648dc95948065a1f0b9f8cad129a2a360e60a0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/120-br_schematics.json"
+hash = "3b70dcbde372ed285fc37cae7a72bd2be08653517f2c54bb292db1d9661e9b7c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/130-br_backtank.json"
+hash = "f704ebef9fead4730d572798fa7513b54caa475625dd170fd6a70827f3df3835"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/140-br_enchanting.json"
+hash = "93f76ed3ea8fec619a68f666a5a9ae92cb7917c0141a7eff6c2432df2f18a4ae"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/150-br_printer.json"
+hash = "07f00b2bc2031c0085939a24069da3fdefe5f93bdad5d4ef4198ae0380cfee09"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/160-br_connected.json"
+hash = "7dd515e3e290a89561ee95e5d818652509dc1c82f9de3c19200f3bbe687037e6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/170-br_desires.json"
+hash = "b78689f4333fc80e6d876bfe21f46361eeb19d17214263a6f100e29a945b57ab"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/180-br_jetpack.json"
+hash = "c5107137ab149faae6b5c9cc90d57d7e19f6202f056b331ad6d59d4705da93b6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/190-br_cobblegen.json"
+hash = "97384bf2f7d3d9374fa239583ffc28c4246f1a5c4a66bcf24836ddbe6c0d77a2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/200-br_computers.json"
+hash = "84c8f1c0f28b6f06527a8b1ca9c79036c6472fe4bb39fc2b409bbd95470faa5c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/brass/210-br_numismatics.json"
+hash = "07aec010803fe7a908c82e2bf42a68cb7f2c973ef26bcad84b61977c93357a6b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/010-cb_cast_iron.json"
+hash = "43d1c81dafbd4e46458346cd4d682f634ef518523855796a5a472be1faa4d852"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/020-cb_foundry.json"
+hash = "15bbfbeb289985b3ce7a318199dea2888dfea7c1fd3cd5e8737fa642942460f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/030-cb_casting.json"
+hash = "0bf15f64b95d9a346218a5b3238b15252985999a5a81095c9e105def036dc531"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/040-cb_drill.json"
+hash = "c35a7d0251c81233e62a8529a6f4f06aec6d2298d98688df81270b2ef4adeb21"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/050-cb_mount.json"
+hash = "b9fbe8a6e5ee8ac67e7936b93db4b411197b7559d595969ea81ed3c4098eb5d2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/060-cb_ammo.json"
+hash = "83aa0d4f04440a62ad01d8cda2443b631a64679309a9ba52918b96ef8b9aa645"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/070-cb_fuzes.json"
+hash = "642cce35b9305a0571ee36cb80c6b3ec938470085c8086d3626afd61326f8705"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/080-cb_loader.json"
+hash = "70c72b87d6949e786aa5118b7efc51159e17e07b7a443dee1183470e54e8fd38"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/090-cb_autocannon.json"
+hash = "567fb0a1ea4db03403117700f8f272435526965a3666f5b01dca81ba5dee72b2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/100-cb_steel.json"
+hash = "b560264ecd8ad1c0f7b2279d0f48914f3905fe6a55eb3e08440fc34c02a0a99e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/110-cb_nethersteel.json"
+hash = "2077e848ebdf0424b4fdb9abf90848d8493f905c6bae07d3b1774a6ef28b0e1b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/cannons/120-cb_rockets.json"
+hash = "b8bac78538177c1025bf140a8a38b3a4b62db019e9cb658059a0fb3d920659df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/brass.json"
+hash = "4b16e966f8b4ab2fcb1205aaa4b18616e9e51ed7ffdfa4f86bb3104b5a750eca"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/cannons.json"
+hash = "f1f21abcb9433ebc3729fa0243aab190b3b93db30beaf6c8b5db5cc68525fa14"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/create.json"
+hash = "a2b01244a27bcb077595cdb1ddef4ef29214c1cf120a84dc1f48b027a2510513"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/explore.json"
+hash = "e8b6230635a3f881cfaf443e9cea336cc0fca32e80a40fb0cd9cc6935ddb7b9e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/flight.json"
+hash = "a88a5aeb7d18cdae93696f5fc67896176b1a812cc5696f7caa7c06a8ea2e785c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/gs.json"
+hash = "7d70b1db22d68cad49c684407c0a006a980e5e9123f0327faad345aeb0b7a8da"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/kitchen.json"
+hash = "0a315d3303e3405fcdbd53f2dc77fb4ac1b245a748749d4b1100317c293f8d67"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/oritech.json"
+hash = "f17717a16b15b08ee4f279a9fed505f64b603b5b4204324226375e89bee2a42a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/power.json"
+hash = "f7bb086bec18e00d761b4a4f6ce916302fbc56314fb23c19908992ca87427cfb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/storage.json"
+hash = "0b6ed4f09552cefca940ef13ac5a0418b2e459d33502d3d12932a1cdd8f81032"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/tinkers.json"
+hash = "13991aa5dfda562a001f2e569208bd03befa8a112e372cf2567aa49b6ae060dc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/categories/trains.json"
+hash = "3d401ad820b407c3f21f5eef43d38a3fb4259a9ea770c381562a156ed830a728"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/010-cr_andesite_alloy.json"
+hash = "913b9cf290b524be43a413b941c09ad8b880c03d59c7861f3d602acba208fc40"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/020-cr_wrench_goggles.json"
+hash = "44965eb1721a4dd613cb12853e052ced07deda9d1f6b3ea1e2b2b139d69cab26"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/030-cr_water_wheel.json"
+hash = "998f6531f37248dceae2b36e06098d8cde5477813ece54637880f0dad332e7e8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/040-cr_stress.json"
+hash = "d45c147e0de392f1b8738e6b32c2b2ece1e38dad79bc2856cf31438eea2a1136"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/050-cr_windmill.json"
+hash = "50687c3414d5d494b0d1d5561512452cca79246f49df27d6f5c3070e23fa0e7b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/060-cr_millstone.json"
+hash = "1ffbcb9ff1c60deb62007ff67ba91fd4e8e32458d657d82ca52c51116953164a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/070-cr_zinc.json"
+hash = "61dce0d92ca556998384dd5edb1bb8a31c6621211f1bad04203ebae1c3ed6f31"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/080-cr_press.json"
+hash = "b2e22d7f2fcba64fa98bcae7c5592066000eb7e81840af5791f143ce45932731"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/090-cr_mixer.json"
+hash = "e732b0aa96bb1d81ff25ae0c5a537cc57115b7ced4b2c0975a4709298dff1f52"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/100-cr_fan.json"
+hash = "423e2c6df757adbc8a7b77d2540b7d0dd8e90e02c5feae51cd039e2e496e55a8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/110-cr_crushing.json"
+hash = "6354884a17191c960b1de054d83013a10808a2fdfd28eeb18bc1b640881befcc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/120-cr_deployer.json"
+hash = "21ce8344923f16967ffdadbd90d57f97e2aaa8b8bed9b7462dc32be9bf3066f5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/130-cr_belts.json"
+hash = "8b70280895ab480ec5d9891664774763aa6eea4cace29cadfbbab2e12cfd34d9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/140-cr_funnels.json"
+hash = "da983eddb0340b0c4de406f32636f05b8672e4912b5b75440de70e69e82cfce9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/150-cr_fluids.json"
+hash = "e86d30250d2682a6d0147c573efb986e3273413b2d20960b1a9bca3a91f93279"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/160-cr_spout.json"
+hash = "c9962b15debe7bae6aa289232a1e4995936737d366b84ece354d4465553bec07"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/170-cr_contraption.json"
+hash = "eee740db94e23ca9e6ac994f96dde445f9fcb5b0b239291d06752d0bc4761d01"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/180-cr_piston.json"
+hash = "691744bc535630e582c0d009099e66a0c6ae56a699b2ead3816765a1f7ac1d15"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/create/190-cr_drill_saw.json"
+hash = "28921fd981b58a78dba77dbc9e032c1b65dc3ad14cbb5daf3d0dd5963e41feea"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/010-ex_compasses.json"
+hash = "2c5e72019e2e67a7feaadb1584bc789b66cc948cea295a9841979f176ef56e52"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/020-ex_trade.json"
+hash = "000241569b5962f4f19dbff9155a68897c225746800e577dbf19f4af8a567a8c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/030-ex_wildlife.json"
+hash = "1987f510eb7010015f9ab0bcb33e065aad1a416800bd47ce63cc45c0e7aa4069"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/040-ex_weather.json"
+hash = "de0f36a57695933423678e909f409ec3a047bcfa46c90523fbc0924f2fd124af"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/050-ex_nether.json"
+hash = "05c1923a6c60ea74844492332ccb460f6db297620e9f1ac12f009a357fce5a42"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/060-ex_fortress.json"
+hash = "24ebc9f815091145eaadc34ae3e4b8f1130ded7ec790a11d3cfc94fc68c5db10"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/070-ex_blaze.json"
+hash = "7f0df81e93d92d330d50113558fd2369fb8af062640f07143dd14694a83f2298"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/080-ex_better_nether.json"
+hash = "b26b9f5f370f0d271dd6984ae26c1a51e948ebcc31cc93ff328255e5743092f3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/090-ex_wither.json"
+hash = "083aacb08f22525a030db5760574614a9ba65397bea665c56cc26549ddf079e0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/100-ex_eyes.json"
+hash = "f015b61c503eac4f377f11f3af10199f0c3f7b3c282076fa0feba09249982cb6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/110-ex_end.json"
+hash = "40d7f486be4a3b6eff219f17f55fc7f9727cec234b1c8d0606f53c2c4c9c87cf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/120-ex_dragon.json"
+hash = "8a5bd80fa8dc03408644c5c08fdc51fd303fee93a78938db83f2e73ff5385959"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/130-ex_better_end.json"
+hash = "25f50fea256b1602a47b764b76922b22734490a8bc6ef800da980dbf3b20e5ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/140-ex_terminite.json"
+hash = "4aea53c7b13db75ca2c86e0da7b756d0613b9f35702df5fefc6e1231fc63a92b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/150-ex_aeternium.json"
+hash = "7387fa66a1071c1ec23ce36ee177205417aedbf38031af47f3a944fb1e1cfcb3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/explore/160-ex_elytra.json"
+hash = "8adc91981f0e71633bad69c4de5a5fe31e1eadd6e5ca4a651f1cbfb605b47668"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/010-fl_assembler.json"
+hash = "d1f0643f582077c3c2f6799a9ca6af3e944b31a958499643ecd7c02dec0e40a8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/020-fl_steering.json"
+hash = "0d0b2870a90e88b302f4e44cfccb6d1b672492d4d570fbcb6bf6e46bbba8583f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/030-fl_propeller.json"
+hash = "d3c4ab7392b6902913a2026a803158b0941511c7b2b54bf4b658ea080add6e95"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/040-fl_hot_air.json"
+hash = "366391097993a1702ef06672f0547caf46e414ad91803881836420cd1505fe24"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/050-fl_levitite.json"
+hash = "c580ff0e69148ac2b7ebbac91c205ab1ad1a7846baa7ddfb34dd20dd337e426a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/060-fl_smart_prop.json"
+hash = "8772808992e17c950f1e104a1e67f4ad32929779748dcb4b20f686208f09c088"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/070-fl_flight_control.json"
+hash = "3cfa267aaf18336d5f1a436cee19c6e359de6b33ae46c7edbba4698dd5f6cee0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/080-fl_wheels.json"
+hash = "15e9d59350321db10ff6b22c68a275f1ceab32f857cf886c66c5b7a322127c77"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/090-fl_walker.json"
+hash = "eba244a45edfa096a28d4ee0dc22947c40d94f22fbc7ac960c1902a544a8101d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/100-fl_submarine.json"
+hash = "a17f3c2fcce7add22d5d6a03d5f3f4b6e27968c89263e25af525b6ffbd7b28bf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/110-fl_abyss.json"
+hash = "89b428099f0a2246e32c467ae206dfec90a2f4b92d4359f33c357436f654d56b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/120-fl_platinum.json"
+hash = "e11527b60f3521bea557b8ce089edb49bc14882d50b9aa90b4d882450c4be7e4"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/130-fl_thruster.json"
+hash = "966ad71447a8a730be439d316204a86add21a8ad4f29cba0689c4b1ef81627a9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/flight/140-fl_jet.json"
+hash = "abb330631ac794cf2d595f9320e5677cd5a60e61d7d46cb5fcf06f515faf007b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/010-gs_welcome.json"
+hash = "ed553cc5ee4c34825d7ba2212567ead9896cf95a250ff2ad8fb0ed4dddcbe5fc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/020-gs_wood.json"
+hash = "e4d1c2bac0311b1173054b38cd372f833aeafa219bfc125f7f5ffbe56a2b7f92"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/030-gs_paxel.json"
+hash = "f07af43d584f66dceafbff141925ca9993bd04642059b306807e0e334b1edb63"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/040-gs_iron.json"
+hash = "41cd9e82771de8740d9ba4cd083508ced052036a974d22484ce3a3832406ad85"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/050-gs_sleep.json"
+hash = "e4973eb76765df07f96a3052a2365b1077b3aa5654f0dc4e5487e24ebe545026"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/060-gs_backpack.json"
+hash = "fd8bad5bf22c291ff1f9922fbd26f3172468c2e7f78b367664e9cba76ea9afe5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/070-gs_megatorch.json"
+hash = "ff48501376228ed9b06cec13368ebbfc1c24869ce6f6147af950c6a223811049"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/080-gs_diamonds.json"
+hash = "35566d030dc6b23f24e21ed698e32ad99ee7521e3ecf92690aeebd083f7389df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/gs/090-gs_nether.json"
+hash = "c838fed6f0a4cbeb89d6ab6592088ef1218fb990d04dea01c879a5502d11b25e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/010-ki_knife.json"
+hash = "48a5d7049ef36cbb23c9267dfde4b874f2d18363cb3aec7cb30344882ba18a41"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/020-ki_cutting_board.json"
+hash = "1503708f83d47e71f68f912545db51175cf47d61c91f8f119fefd4180217f5fa"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/030-ki_crops.json"
+hash = "9a7706c3fdff5569d81c613b8d52c49c5677b10cd85054586b567f5e869c2837"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/040-ki_rich_soil.json"
+hash = "cbb09d03e4a442720367d6197b092c3ef2ded3b026d719da539456b81471f215"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/050-ki_cooking_pot.json"
+hash = "af0e0858ccd82819627f02b8129a1111f4bac5d08bdc949c085abaa19ded6e5a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/060-ki_stove.json"
+hash = "38cb002e42d890efbe0c1be7483a8d37c79f8938eb45de1417e5ca7699c0c127"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/070-ki_feast.json"
+hash = "08f2b9fe465dc21f25504c63c0e91bbed8581fb323f54893e72aba971b87df1f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/080-ki_cfb.json"
+hash = "11c267d7ff301b7ad7a821b375479b5a4dafeee89e866bdb86d928e8c6b5ccec"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/090-ki_kitchen.json"
+hash = "569965bed7c131a9c5d9f97f0d809164830669bae652b0f4c8e0919b9a81c0fc"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/100-ki_rustic.json"
+hash = "9b2e2f7d633a09487594f0888f4db99cbcb59d66f21f625d26475b0fb931e953"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/110-ki_expanded.json"
+hash = "ca8e760956a9c7156e0da911e7e25a9f10f017f508ff4526fe2e0333f410165a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/120-ki_confectionery.json"
+hash = "8a6bd695474b4308c09c2914397616e176a5e88aeef426d630635e3f9cda76cd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/130-ki_slicer.json"
+hash = "b73c1b509f2715363d777af59bf380b406ca022c205c455343b7331760538203"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/kitchen/140-ki_cutter.json"
+hash = "e0a3bfb62384c6208fd8f05b970f19294cf920c618486f6cb8cece5646f61bf0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/010-or_nickel.json"
+hash = "7677524ef12fbc35e547de3bc1fb431b888487e70e4ce1583c9f6024671124d1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/020-or_generator.json"
+hash = "017f79d4a9e131cb8cb777eec37c0389933da240f2064b6a9006d46746f2e562"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/030-or_cores.json"
+hash = "05cb6c613e54f8eaaef9bca8eb9d6088cf698af3897c27e100e2e8b5c38a8b9b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/040-or_pulverizer.json"
+hash = "6f749e049e4f175215c131f3231c7f147ea5d4dc4bc1990b88af8cb020629411"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/050-or_furnace.json"
+hash = "ab3c87992343de126387facc337b66f3057a8d9b04d258fb61e4194336a556ab"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/060-or_assembler.json"
+hash = "12e768c288aab82cf53ac96863b3dfe767f5c3a21c8d3ff89d85c398405b555e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/070-or_foundry.json"
+hash = "42e02d92ccb0762c612685d1109183b88aefcf001bbd923829db3ec4085fc679"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/080-or_centrifuge.json"
+hash = "92029d2b591018104168b24dae47ab1a3ba8d6d71abb205efec25e94a5d6d3a0"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/090-or_power.json"
+hash = "4c97ecf211885aeb66a90862e24991ea2d4ac670f80298077d1a8fdeaf62dd21"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/100-or_addons.json"
+hash = "e86d7c7a40de83b502d80a4204fcafefdfa8fb1a44c1a7b97c0efb83b286831e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/110-or_laser.json"
+hash = "c8d9046aafc3e2456fd3c776e37338f3f388db05da19c3b71369f958982ca17e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/120-or_exosuit.json"
+hash = "36fe2e68303bcafd8d6c79aa0df5888b19b4f07e9195b56fc20568c220f7a5e3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/130-or_atomic_forge.json"
+hash = "0ccdb9e2beef050d1a1f37e6f1015259a22d78db48c7301fdb936419f4ac5885"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/140-or_deep_drill.json"
+hash = "f9b19c6d6f559180f6013f93e53d0b3804513d1372c760b2bbcae4bc3193d978"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/oritech/150-or_reactor.json"
+hash = "2d067336201e55267b1bc1ba0a5193f0cbbb9a4404abddc7d59a05edb6a26e42"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/010-pw_steam_engine.json"
+hash = "19793bb6ea2400b196705cb0f46f440f906d0571dd72af3e8db6b89121fdb0ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/020-pw_full_steam.json"
+hash = "b89e23c77377a587583d5d051022d7c19a64ffed7fd5a54fca948f4cc1043b75"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/030-pw_rolling_mill.json"
+hash = "e22f8b7b9082576c7b613325f185c31f4ecf9a78f5a645e739d95c706568234e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/040-pw_alternator.json"
+hash = "34c7f5f59e8da070e6d769538ccaab27fa2ea0702479227c23a7bfef5d93c14f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/050-pw_accumulator.json"
+hash = "c1c6b071dafc200fdab9f800eceadee7e9b28c2d066f92d119813eceb51fa1ff"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/060-pw_electric_motor.json"
+hash = "cd49080a43a9ff4e99b4722fd19659acc2040af5b30866073f4fa0dd8abab100"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/070-pw_tesla.json"
+hash = "77d139d0954033396637734a805446c8f9e79a2eb120fb0543605fcc036b49c7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/080-pw_oil_scanner.json"
+hash = "bdca9b81b74b3a6c00ab54ed2aa721a1e1df9729d6705ac24e3d68cfb4b16ad6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/090-pw_pumpjack.json"
+hash = "8625dd016a486fd7244b92fd7e870a1357b37f5a2d18d3804e0edd598fa3d275"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/100-pw_distillation.json"
+hash = "2bb0be41e49f226329d407c6e4de2a53ef8b93a7da7862e2ddc25df9e3cf5ba1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/110-pw_diesel_engine.json"
+hash = "ea64aa077c301522b51def4e13af4cfd027d9dacf33d40bbd1241848ac5d118b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/120-pw_biofuel.json"
+hash = "32a04c0ed17d46ff310ecf364baeb183f3e229e806be0dcbd4812eeffdb79ed6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/130-pw_uranium.json"
+hash = "8582be8784b4bcfe79450643615b51016e06a4658462a10df90eed99c0d954d8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/140-pw_steel.json"
+hash = "ba3388348c47c4e52c265b18c71c751b22b8c141790674d256172b2245d6a587"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/150-pw_hazmat.json"
+hash = "b407277f629b065898f50626917b8ad1c5dabc86d4792647917d93d9b6ee6aeb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/160-pw_fuel_rod.json"
+hash = "54025ad355b739b80f69d0c4a1d6fcb1266dce5b4dc16e407d84cafe0d76aa9c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/power/170-pw_reactor.json"
+hash = "3a77f095fa651c98fd2fa1b22b5ac428e24c965f1a5293ed12bd06d72b596ae6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/010-st_chest.json"
+hash = "0a04040129fa96c89d685e1afd0953f21da9e4dba1d12c02ece44c45acdc5d30"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/020-st_tier.json"
+hash = "8bcbf31274e5e2e2ece87bd652998f352170c6207df497821156ece15009b51c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/030-st_controller.json"
+hash = "4181d31ed825e9cb3d7bff26bf9ce7abf7b7051041577da6241d330b8814a5a9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/040-st_compacting.json"
+hash = "e5fa04da23f7a3be2c7ebbcc9d144d3f88306e7382a1727c627574d52271586d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/050-st_bp_upgrades.json"
+hash = "f7d4d26829befb855f30a854754f3ecf8041956f16a026c7feaa99de6fa16adb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/060-st_iron_backpack.json"
+hash = "ee9fe3f116d7379a440437e0d981f1ecaff8f4e895d3eb6e82d6ef5d04466d22"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/070-st_diamond_backpack.json"
+hash = "ce55129e6cbbbc71054394a69eda9a871190c69e6ef93dc78100e5553939dbcd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/080-rs_silicon.json"
+hash = "7523f1b00a989b9fa16a72ee27172ef0623f6476c19351250c37853f813a4313"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/090-rs_processors.json"
+hash = "52a16ce3cc32646464bf9e58b14a149b8f6db2d219c200a967698c5877d7dcbb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/100-rs_controller.json"
+hash = "8b2abca03d498b94d70cb895d7108ef55c32a72ad3fc924385259533eacd812f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/110-rs_disks.json"
+hash = "38a02395ea00cc61c5632e21975cb35cd07c23f310b96f676d25df5301b3a5c6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/120-rs_io.json"
+hash = "55f580f91038ac63999f17760dc394118f50420e323b564e4f1fabadf2c9cda3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/130-rs_autocrafting.json"
+hash = "7cc29a52739b30d36edef5260b75771979c05eb1e07f7b27f057341a65a5fc0b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/140-rs_wireless.json"
+hash = "da99e07b0926e79ae44e82103a719120db34c59241f5d5ddb42aa0170fd25515"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/150-rs_64k.json"
+hash = "0e21f5652fb7b73d9a6fcda0c7c24a873017191c31bbfe08cb9376e670fee89d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/storage/160-rs_kitchen.json"
+hash = "dd5c0237471f640edae4cb40b5405ddae6bb83d296c547251230cbb9cf8f8e35"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-brass_brass.json"
+hash = "24bc3a49a7241f496bd3696987b6b816a97daf986a31eb87fe344fb4249dbf43"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-cannons_casting.json"
+hash = "cd522d99f0c8e991587dc99719a0e1ab02f353a71d3770d0b81d5a72f34bfa9e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-create_power.json"
+hash = "c4e842c8fba75377debb4e7689345d3509c8b0b527a8392ad58024eb5e95508b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-explore_overworld.json"
+hash = "0a95f97dcc1684330e9e1a323b43c7a627fc478dbfc012941cbe609ccda6192c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-flight_physics.json"
+hash = "e0dca47677c03362726f26e0d1ea608fa005a887c997d9dde173242c8a8abd0d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-kitchen_farming.json"
+hash = "72bac674718c2efef370da1cb76cfdbe96ebbbeacf89e46037fec626e49416f7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-oritech_basics.json"
+hash = "b8c068cb316e6c98c70d6780a01a971fad7d8de792f58df30c464793ca96babf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-power_steam.json"
+hash = "b7f915fe2ccfbdbad0996c021065cd7067e3064f69630b6ee1efbc9c578b45b9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-storage_sophisticated.json"
+hash = "ed682b56cb560f9e1edfefa13ef0286409a35ad250e4a5578b82c1e70f687693"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-tinkers_tools.json"
+hash = "4773bfe0a49d551c570a4ed1f01f88b3c19fab323082e79149b3ecde2cb1e69c"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/1-trains_first.json"
+hash = "1e75a5eced813f16359e9f9e97ae41d4ec6b67d41705bac777926619d5b23718"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-brass_logistics.json"
+hash = "bdb07dc1d2a43374dd26757c3ceb2fc270115792918a9d12e9758a0ab6bdb07b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-cannons_firing.json"
+hash = "886bf56d08bc7c0dd9d06c7d9752d1c5233d9748d669d034edb0cf321ea57aa2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-create_processing.json"
+hash = "30cca1a2245435afee868a220c3beafc933fc28c2ba42e5e5e3cc68617c236d1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-explore_nether.json"
+hash = "23874c4cc0937c8959f9a9ddd126c25b1024e106ef8e240e2fa8344a1c3517b4"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-flight_air.json"
+hash = "197a602263bee0a0ac11870cd3c38b0a89ce44cf10e506e2f5988daf9720c82b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-kitchen_cooking.json"
+hash = "807387eab403de24ee4e0a4b488a4163b9dc0a7d4544c64aa2ff4485b9168b1d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-oritech_processing.json"
+hash = "075c277a605ce84032a73e3ed3538191e0458f7e71a04429572be88fc31a3992"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-power_electric.json"
+hash = "2550aac0004b5d8fef047d1ff845cf018de16f012cc67c7388f1b26485121845"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-storage_backpacks.json"
+hash = "68a064bfad750669f49e121c385a67bd5be54be28641a35b49986b136d5867f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-tinkers_smeltery.json"
+hash = "d14e438672ac8612fdec5197e4db63436b9a42bcecec4cd686b428cfe6174b4f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/2-trains_network.json"
+hash = "815c88680bd51e80f640cef6fbfe14de6aa785a87b7a291974b8bf31fce4cd7a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-brass_addons.json"
+hash = "9d21e90437754bdc2fcfb66a9af429f37b5d6ea2e4469917e31426f3a7eca6cd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-cannons_advanced.json"
+hash = "a2a769e34ad70eb7c3e82667222be1351b34b94db2a515c41599b296994c7fb1"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-create_moving.json"
+hash = "2b2c1985f339578e7b0740b9952b5c49050ec2583507e8461d892491a7fb6e8d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-explore_end.json"
+hash = "234c83a73471020599a01704f3ba815eb0775a3599b6d4718fc1b6994b8056eb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-flight_ground.json"
+hash = "79be96f379c48164ae4fd6dc5ec7fac0bbd5b47457fc395d24697dab0b0d21b2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-kitchen_addons.json"
+hash = "ab7fd854e1b29dc946e19d900c03712c843e613e5235ffee748b28422041c9ec"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-oritech_advanced.json"
+hash = "005b762623b75709d0877897384edf45a92aee69224c14cbf68d05490454742a"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-power_oil.json"
+hash = "bf4de1d99d7a0ef90ebc565307aa7ed0237d0ccb227e8b9d67f611e39f40157b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-storage_refined.json"
+hash = "656505c17cb347d6d0f25f88079ff2c8b3bc6301681b1fdcbdce686a8df77484"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-tinkers_metals.json"
+hash = "920c038cf1c8589b66c7c6b42dfa27ff8950c31a90808469342ec46f7418444b"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/3-trains_railways.json"
+hash = "690b7b9b5558037b40761352e0ea9aabd317c878fc27ccc5c256885bfa21b461"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-create_contraptions.json"
+hash = "a22e6bb8522a7c320f241b04f3ee47da91c4e04991012684d3dec6f48da5a3f7"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-flight_advanced.json"
+hash = "0eabc725bc5bc1bd46ec863efef5a4b0ab4b7b505157e53f0080e8220d1f7bfd"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-kitchen_automation.json"
+hash = "44a2fd4e74ac0b45e500455a55613f8110278baa156142bed311722a3e4acebf"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-power_nuclear.json"
+hash = "7a28909f06a5a30e175dd45adf07aed75b0bbb2330ecb5896c4aab74d34e8754"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/sub-category/4-trains_transit.json"
+hash = "401c43738f66f1a04270812e283143a363194db58dbf7b33d4ada4e2a93223d5"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/010-tc_book.json"
+hash = "f9732eafd0b935af068f1846de4c7e5d59b2c1ece9b0d36e91563178823c55ee"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/020-tc_stations.json"
+hash = "3aa5be32c3724e853ee6f19ce7ee106f933ca09ae552d9ad46499944f4f45626"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/030-tc_tool.json"
+hash = "23aeda26b465b8d0a21d5fd6ee128bf97569eb93723bfd944332dffcee134eb9"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/040-tc_grout.json"
+hash = "6c04c57d3bb20d4193d37a6ee83ba16e4ccf88a7cc7af58a499baa307d07af6d"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/050-tc_smeltery.json"
+hash = "0ce1537194591af6800a649d25289069f80b8b9127c03b3f3b60a5088dfef26f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/060-tc_casting.json"
+hash = "2ef8c9a5c4f1e22cb7006033fc0569139bf032fdeb114ec952ddcf6d0f06d4f2"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/070-tc_slime.json"
+hash = "92ef94aa3a5216550adc7ca5bddf8ffe87197d3798b8130dce411d8cf1eee365"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/080-tc_alloys.json"
+hash = "112e64074ad981d83255a82e281a4e29885281c7d1ebe50bad96a4ac43d8e9df"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/090-tc_anvil.json"
+hash = "0a545709f4f3553b5ff019314157e00ec956f12c4ec19e410ab25ecb5df96fe3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/100-tc_cobalt.json"
+hash = "90c0de64db3aef27b80c3b810f31a835f09f52ca695f09cfb8911e5b090a073f"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/110-tc_manyullyn.json"
+hash = "c48a5f9829aa9b8c4b3276051f19000a45890498d447a4378f1a25b0e1137819"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/120-tc_foundry.json"
+hash = "d34aac56cc15edc4c35d09d8b2fd86cf935e4a3de01095c9fbf72b2b126a7bb3"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/tinkers/130-tc_queens_slime.json"
+hash = "fad53d38408af78e02d7705e569074c2804d13e0e01490a08e5f79fb98e66fe8"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/010-tr_track.json"
+hash = "97fefdaae5b9e6b912e91b9f6c579ee3f2dcd35f5aeeba2c05c1a90fcd6d65bb"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/020-tr_station.json"
+hash = "18a11eccaf0ee5a36560a0f32285a456792c5cfc81937c7754022b7252910447"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/030-tr_conductor.json"
+hash = "2f5ec8246e630e79a86fd9f8f3832174da0ca2a2c18d0cc77701886aa0c385d6"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/040-tr_signals.json"
+hash = "11956a0933a1f73b6941bdfd5364839b8464b1a7dcb483799e9a92c4340f417e"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/050-tr_long_train.json"
+hash = "97f63d83bb81d2ba45444c972e0e119fe895f750afaec8c0f7441cffb964ec51"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/060-tr_conductor_whistle.json"
+hash = "b439972af89ee321a243bd4d7d1baf32b872089389a4e3f87a42bb7c7cf6f330"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/070-tr_semaphore.json"
+hash = "66d16dd81e53c5a55a305c1659855a86cd277e06dabbe4346c12dac2fe0505de"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/080-tr_switch.json"
+hash = "796da6772b87f60983bfdfe9d66f6091ec26c6b250e532148e42a12a21e06cac"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/090-tr_handcar.json"
+hash = "e9d70156e5115571874a50754d7537e445c7170898ad112adff4c3a29d4fb458"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/100-tr_fuel.json"
+hash = "128651c40ea4c239a4de819a0fc1160bec0f33f4326876eb6d1cb11ed8e68259"
+
+[[files]]
+file = "config/boundless/questpacks/pack-b/data/pack-b/quests/trains/110-tr_hypertube.json"
+hash = "b4cd11ca43bc3678ffa5cdf8f9f79b99fa9f2ffd60d9e486111b167f7af5a425"
 
 [[files]]
 file = "config/buildinggadgets2-common.toml"
@@ -1141,6 +2061,10 @@ file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 
 [[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "d6f723aad7cff009c647d7cf3defa6e9128f7bd8c519153fd6afd7632e796038"
+
+[[files]]
 file = "config/fancytabsections-client.toml"
 hash = "ea131dd5dfb9b2853dec9332f6bae7c3d5550cc89989996ac19a6c016b751423"
 
@@ -1290,7 +2214,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3565b62b931ac939bb559ba6cdbd8981c9beb6fc1a822acd26d2cf9d3f3a541d"
+hash = "763bae587433b1c7c90875bebb7f160420b0ba8f878f496adbb7d1bc03e15d80"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -1917,6 +2841,3282 @@ file = "config/questlog-client.toml"
 hash = "41e602ec8bb78f7b2192d24d0af8d95ca7223d2598624b0fe8a5320b7542bec3"
 
 [[files]]
+file = "config/questlog/chapters/aeroengine.json"
+hash = "52c1f598c36835428f49d548639f3e508733bd5f226846d4fb9371d9fb835d29"
+
+[[files]]
+file = "config/questlog/chapters/aeronautics.json"
+hash = "6b07a158126f660cbe6054f071f270e91477248c7cadd6253ea34d51a09c9d6a"
+
+[[files]]
+file = "config/questlog/chapters/aeroworks.json"
+hash = "86c91737f7e4c62c52393e6dd06e7b160702a52b5f4a19f4feffa537863d1223"
+
+[[files]]
+file = "config/questlog/chapters/beyond.json"
+hash = "ad7527c661abb07111969613cb5a352361537b26b5644082b6ae824fb50a14b6"
+
+[[files]]
+file = "config/questlog/chapters/cc_tweaked.json"
+hash = "b23d3a389ff0b85dfdf60d2f2f96fe495e8ed37342a9eef1c3ff614e1a2de5a5"
+
+[[files]]
+file = "config/questlog/chapters/confectionary.json"
+hash = "5f950bb0a066115f2a606896d9ac5818ad59ac7a86b4255953b5643b48575f41"
+
+[[files]]
+file = "config/questlog/chapters/connected.json"
+hash = "dac1f05bbd507c478127cb671e0c4c1290381c001317bc13eefa68ed5917b094"
+
+[[files]]
+file = "config/questlog/chapters/crafts_and_additions.json"
+hash = "2cb82f1085eec693182ca662fdb8877d2f5c283f2d3ef4842eccf0414dfa07d4"
+
+[[files]]
+file = "config/questlog/chapters/create.json"
+hash = "d787120a6535ee45cf53d6fa46406afe717012a7c66e8bd495f944121345eb84"
+
+[[files]]
+file = "config/questlog/chapters/create_big_cannons.json"
+hash = "2777fb6adf5fcfe51e59e2160b35b6b021d20024425787cb32ff4e81e75733f2"
+
+[[files]]
+file = "config/questlog/chapters/create_deep_seas.json"
+hash = "73ca0afb43ecf225a07f225c0601a1b8b70ade470d91b4e3495bc9b542d99031"
+
+[[files]]
+file = "config/questlog/chapters/create_diesel_generators.json"
+hash = "e40f0a784fe6eea9ffb002798c762cd3b7bcb0c8c08824dd9f6f15261f430f6b"
+
+[[files]]
+file = "config/questlog/chapters/create_extras.json"
+hash = "65a1c96d2e111ef6679501d5a5527d4a220729332baff900a80a03558cdf04b6"
+
+[[files]]
+file = "config/questlog/chapters/create_nuclear.json"
+hash = "b79d6b06620c653eba56d522e48c9f93d8a395fb8f5891d7d8864b8b3b5c9bf5"
+
+[[files]]
+file = "config/questlog/chapters/create_stuff_and_additions.json"
+hash = "a73a06b394cc25c54771c25fdd3a58c54d145088e27be3c4e5f2e01dfa207a35"
+
+[[files]]
+file = "config/questlog/chapters/enchantment_industry.json"
+hash = "85a0edc572d6404d9e1bc481ac3671e2b2a0041ccd5c1e9d2f328370d2c96a6f"
+
+[[files]]
+file = "config/questlog/chapters/farmers_delight.json"
+hash = "87646c5599fd44acbb74f81b34e8c6faa5501e5f1c3817d171ae30a1b3a242ec"
+
+[[files]]
+file = "config/questlog/chapters/flight_control.json"
+hash = "83ed86f0b3db4c877a76c4e20e3156895b1f3ead2425601643143bf6503a7676"
+
+[[files]]
+file = "config/questlog/chapters/gadgets_and_gizmos.json"
+hash = "1e80532df294db94b5f4789bb2b2fd48ca1bc44bbb8cc0fde7f6e1029fa4f67b"
+
+[[files]]
+file = "config/questlog/chapters/getting_started.json"
+hash = "135f32dd4b103b50980604898169004e80af5731e3791ef38c67b82ce8b84b2b"
+
+[[files]]
+file = "config/questlog/chapters/ground_vehicles.json"
+hash = "8836e268075198c628d4e2076d7934617a9fae545cb522052f6b491ec7def111"
+
+[[files]]
+file = "config/questlog/chapters/handy_stuff.json"
+hash = "86b77948b73f0241727ed87808dabda87dae6d429f6b5779c5588dc32f2a72fb"
+
+[[files]]
+file = "config/questlog/chapters/kitchen.json"
+hash = "d882f86a843b5a379c8b98c3512312fbc797fa0f83420af1035e2a08dff1d1ad"
+
+[[files]]
+file = "config/questlog/chapters/main.json"
+hash = "bbcfb017300ce99dcc83da2943ba7fa71fb99efcb1a30f38365c7bd27c4158f6"
+
+[[files]]
+file = "config/questlog/chapters/mob_spawners.json"
+hash = "eca4111d2e2d3da54c562c7f271e02e6c856e4589e8cce282b392d23434457d3"
+
+[[files]]
+file = "config/questlog/chapters/numismatics.json"
+hash = "f8acb6640fd293a7f1893b16b18b15bc6abb7735d85141f326e2d4993fe12c0e"
+
+[[files]]
+file = "config/questlog/chapters/oritech.json"
+hash = "0f701cfa435e5ab63de3a6e0b91b4da673d26ef23bd1088e80c9688c7f3e1499"
+
+[[files]]
+file = "config/questlog/chapters/propulsion.json"
+hash = "ddeb530b6a1f4c6ca2941dcb5dafc8976a8d6461b4119bac3e0bcce52ae5ba2e"
+
+[[files]]
+file = "config/questlog/chapters/refined_storage.json"
+hash = "5042a869b9c9b864eec4df12afbe8294fef1f07209ec2b15ee7acbd838820ffa"
+
+[[files]]
+file = "config/questlog/chapters/sophisticated_systems.json"
+hash = "12cb9b416d884ec96d69f764255137444296993915950e464fd1483b83ca04cc"
+
+[[files]]
+file = "config/questlog/chapters/synaxis.json"
+hash = "1fe457eceeaf86ebb86252dd66c9beeb41ee5015f63b4c384df2fd66c14cfb19"
+
+[[files]]
+file = "config/questlog/chapters/tinkers.json"
+hash = "3ed89c1a60c5fd495c0ac729ebeb34b2a4ef0feee744e2266066c5a3a7e713a1"
+
+[[files]]
+file = "config/questlog/chapters/trains.json"
+hash = "613852a5c143eff39f197d1fe8a800a44b60df03f12297eb794beaca45a02c97"
+
+[[files]]
+file = "config/questlog/chapters/weather.json"
+hash = "1f6383e67c32e25df1e40ab4e0ece4b29694ba9e75af4c33dcc3c538904910a0"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/afterburner.json"
+hash = "90be9b610d8037248c7be2e1502a1a8b4a81514ba78a27ef31310a54ca8711db"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/airborne_radar.json"
+hash = "eedc1f27af52b696638da6d6102adca50735819b8de8a630015858758fd0a809"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/alloy_sheet.json"
+hash = "23411bcdc90d774a814ac627be31e735a80c1d93d466afc792c194b0a8fe8d70"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/aviation_alloy.json"
+hash = "7081b2184b6f691bbcddbf7a6fda01ecd2425ec9967b8952dc61324328b9ae33"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/combustor.json"
+hash = "d94e4eb6032bdf85dd5953c4aeed0facf54b656ec00c2d9a7843e641cd061429"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/core_components.json"
+hash = "fead9d228e1a505eb5d5e80002ae98f1e1e7d1efc994e8ed36b23eead5134e8f"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/engine_casing.json"
+hash = "1c5f5ab8a5206f55b88a8b304f6b56cbc511217db1687d17717f340c982f66e8"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/gearboxes.json"
+hash = "366673d0e9c7b446578c98afa856d33f4a83f67e61969dbfda5fd23aa2b06da8"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/jet_engine.json"
+hash = "d853ae3ef574176c3831ab9232de489a081cf4b940104cd2f0473c747032b02e"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/missiles.json"
+hash = "aa756cd74dfa1532a1b9cc9fa81250d5effc4fa86318ca9d7919b479560f2617"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/monitor_helmet.json"
+hash = "81bbe1ea8bd245d2c09362e9f6849ba9293937a0a905678a4c6f8cd50e343360"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/nozzles.json"
+hash = "0a4e54378bba2f4578b93fed126ec157a11b398b5d13050b95d4d2353e9edc41"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/turboprop.json"
+hash = "de338b2a0d37ba0846f776b21ff0f15a1b4361edff5eb0d81b6f801f9808024e"
+
+[[files]]
+file = "config/questlog/quests/aeroengine/vectoring.json"
+hash = "1f4e276c810462549ddf3a4e5536ffd3a83d06ce050111181df3cf0e90e07de0"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/airship_station.json"
+hash = "ab9bcc63e8ff23251819a8d6cb48c5e2cdd9154123b51db490c6e21de4640fef"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/altitude_sensor.json"
+hash = "9ba6b8126fa6c957ee271404ed15d4093b458bb880dd98100ca8263e96023dc4"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/analog_torsion_spring.json"
+hash = "79bc7b363e48797fb9f13be489005b6c976afa4ce11b156cc22f1146c76f32f0"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/analog_transmission.json"
+hash = "30dec4b3d838a224359811384b98213c2c621b9b9499cdf34b001f9553ccee4c"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/andesite_propeller.json"
+hash = "cc6bf642bdaa883485a799a49db0851b0c7d95c36350dcde031f6a7d645525b3"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/auger_shaft.json"
+hash = "d4225199e790f12cf0234e5cb59f1a7293af2a99a6c4bcba1a99039a28fa151e"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/aviator_s_goggles.json"
+hash = "b4efc95c1f0aba8f109ca1f8602b38dc3693f815d5cc2f871cbc222b2e1630ff"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/borehead_bearing.json"
+hash = "cb25fe619401e20dc35b7248132ef77138f1cabb91863cadbf777b5d23cf7937"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/coasters.json"
+hash = "ae8f48e60126e80670f47bc2391e6abeb186a8e666a3001e36ce38301923673d"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/contraption_diagram.json"
+hash = "4e00fffa0286774bee1895c4946170cb2fc4120bffb1682be85780768246324a"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/directional_gearshift.json"
+hash = "05603e826e8fe8b872eeba6d5db5cfac1637ff002c03888200429cb23651c876"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/directional_linked_receiver.json"
+hash = "58494bb99e9c2f853d0faaba71629947ba6853432a8d192f74fdbad313d24f1c"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/encased_fan.json"
+hash = "88a28afc2ecafaf397b9e35d428a23f79860b47c43fffff4948efbed4386e9ce"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/gimbal_sensor.json"
+hash = "c84d20042133700f5adf30ed7ddd4d9232adc4176314559e74365a5d62c8784e"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/gyroscopic_propeller_bearing.json"
+hash = "7482851ace617ab63c18c2c9817bac24fedeba16afe5d1eef9852a933568227f"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/hot_air_burner.json"
+hash = "ab18235539e52e0adfa2055751c49615532396e428a2559d718fba8ec7e6873b"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/hot_air_envelope.json"
+hash = "6614a28dbc64a77ccba9ba0de334986cdd334b6da00a4c5a758d09267eabc20a"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/iron_handle.json"
+hash = "f698d74c6fe3f347024ba7c76988e442b880fa561bf8e1676e22b7b04e6ff97c"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/joints_and_hydraulics.json"
+hash = "58a64cf6e1b5b0867612bfae9e12fca5d123e91f9fa7da5bcbeaefa5d63c1a5e"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/large_tire.json"
+hash = "5a38dec8eae8af2060a932e8b378beb6f3006ab8128881f572377ae593e3ee9a"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/laser_pointer.json"
+hash = "15ef6e01cbe3781c4da2c736e723f515263df98aad029181cee860601cc1dc94"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/laser_sensor.json"
+hash = "405abfd4542f39b3eb52b5a18f6cc8c5cdb14e4af810ff9ab698e746abef7f48"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/levitite.json"
+hash = "dc465acbc9337f2823934f0ed40a5031242c268083311e7d30fc55d4dc1fe9cc"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/link_relay.json"
+hash = "da2e166174b19ac8090f71bf0fcf3b6e5ddaa4013e5020a4b67a4049177f5cbb"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/linked_typewriter.json"
+hash = "f21779ebbf244be04cb8790903ebf2b8b45d2dec635e7778858c8026ffd8b911"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/modulating_linked_receiver.json"
+hash = "a82826cd0dc127876dfcab1efb992dfdefada34deb23cb6b53f1a9015997c8b5"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/monstrous_tire.json"
+hash = "312850e61bcae869a0b10f577066358e166016a53f86e686cd0de5afca55d2f2"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/navigation_table.json"
+hash = "c421926e7d2d523e0ee487d55119ff81f9e4e6fe4f8afabc554a738624bb937f"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/optical_sensor.json"
+hash = "ceee21df71864f3667c43a18b24d698d6ec06669a9c4c813f676487e07ce959c"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/physics_assembler.json"
+hash = "eeddb4444b05a9b96476cbd950bb1417873144a95f9a1d31653e6d42bb515670"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/plunger_launcher.json"
+hash = "602b3e21536babd58ab28ed80c0a7684c29408453788f36a8640ef6e16e5cec4"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/propeller_bearing.json"
+hash = "f10a1fbf70a7f9cc059f15f04dfba99c5cf4240750b5983b8cd5650964f40b6e"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/red_portable_engine.json"
+hash = "24b3fe82b6abfae6f4cdaed0befa7db87417c6fd3053ff65bd94efcb94f46c1d"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/redstone_accumulator.json"
+hash = "d1970941aba5a6030c94acf9732ef09be4bf2e88829f59bf1759de043a543c74"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/redstone_inductor.json"
+hash = "8fdaca6cb8c2311a7bdc2e9242b237c1844dc72eaa9243cf999529ae1b7a75d6"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/redstone_levitite.json"
+hash = "7ebc6e607a5db88f42e59f687a487ea69e05376c3b88ab3adbb4a3a75a9a1602"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/redstone_magnet.json"
+hash = "88542c995ccf8ad7d371e7c7049390a1539ec66fa10fa0053e09192bdf399d85"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/rock_cutting_wheel.json"
+hash = "1bc4eb0c917f0255f04edc0ea8c62b750eeb4c9492da5afe6140507d513d34ae"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/rope_connector.json"
+hash = "f65574777e3d8ad0bcbdef0a079c8145a8831d0309d905faba49e5a444a0a7fc"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/rope_coupling.json"
+hash = "2909e3f421fe54ef65a12f943afa77fd6e39b4366ce31f39c2b0bc2f68b70eb1"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/rope_winch.json"
+hash = "0429058d8fc0c9c045ef453585fa9bedaff44ccaefa8c6e967ed9f69438c0d59"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/slimeball.json"
+hash = "6af140ece71580fd9bf0031f30508c085a8cd5352476c120851b1af696f14e60"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/small_tire.json"
+hash = "06f4639904b45980427bf83a96f8f8af17137b37d6045ee08c1c20521cde3b16"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/smart_propeller.json"
+hash = "648cd66d1a4d7629bdf742bd595bc964f3395934b9edf7c53bc20339af789fa0"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/spring.json"
+hash = "fed0db6fdf44d9b8883af3b7370bb46375debb80f4dc0a4cd323df035b672671"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/steam_vent.json"
+hash = "8998ebcf6d41251be3970c728847e694673cfa183cbbd418ef6cf25a14f120f5"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/steering_wheel.json"
+hash = "d2386fb8e5588fc42cd3bcddbb9d703a89fee48eb96747fc5989368497a733a9"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/swivel_bearing.json"
+hash = "3d691c0b90e5d5c753d7e3b977e9d13f26634de6500e0cb4fc6e9f01b09d4285"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/symmetric_sail.json"
+hash = "a27044ee0e09dbfef6017afd6174e3a813dd8badfc6b620f7ab56ed33b610f6b"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/throttle_lever.json"
+hash = "5a5f072d3b3dd09bdfcef2f8ff1d4458e4b4a3344cb37d8dede68f13fbb1023a"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/tire.json"
+hash = "9caa2d76ba54a2f67f1461e6fc04f0661c01f66abbc3d0dc9302e3fa5e7b5306"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/torsion_spring.json"
+hash = "acd70667dcc497794297f7053414eba1869af9cc540a696e642bd4c68c3c5154"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/velocity_sensor.json"
+hash = "764079cb1cf6a83be596b7d991f3139c1a153a9a8da87454447ff5320049fc72"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/wheel_mount.json"
+hash = "959c9205c09f061df30ff18e910aab320be66d560347c059956c36311fa71cb9"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/white_nameplate.json"
+hash = "d335d411ecb86be443e7d3f1f28a602e215119e8e995eafb2299b8b32b79f539"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/white_tire.json"
+hash = "363c70ca595690de768ed8c887a3534812a7262e8239ff8d1c32f4b70c77c0cd"
+
+[[files]]
+file = "config/questlog/quests/aeronautics/wooden_propeller.json"
+hash = "7aa14b97fee6cb3212ca49547ab2a9d7a604fd2ac885c3816778f36f77a9d1ec"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/about_aeroworks.json"
+hash = "4fa4a107c633e9cecc9790e212435e2f1f3e0501ff70661ae4ae7cdc0cd00487"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/button_keypad.json"
+hash = "19f24fdeb8b0bdbc5fc3676e832e9c34cc39b13a3881d068aca39c77a6799535"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/button_module.json"
+hash = "479d8c713911e075c9f055a24d2eeaefc59872c8b08bbe8b21a793ad7aa5efc2"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/button_panel_module.json"
+hash = "c0f1478885e1bb356d7e105bd16424666c12d662e38db4f3c6a35bafdd68b8dd"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/control_desk.json"
+hash = "e535e732d171171043477084ea9f21248360316cce2885742ad94830f17f8215"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/control_stand.json"
+hash = "48ef9283f8754a4cfae81936a4e0881e49c99c52c2e95103700542c5fc6d29b5"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/gyroscope.json"
+hash = "af812aba220478a456473ba150c14e013b8e50a1ea7b112560a2de165d581f34"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/joystick.json"
+hash = "10581fcf4ac5d58c983dd7b829125fcd525c85937802bd0dd3d21018054f75ef"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/joystick_module.json"
+hash = "161fe6445845130a9086a3fc686839152606cecb7b3a451669593c733be33900"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/lever_module.json"
+hash = "4952b7ce56968f49fcc9b00cf20283df25fa99d12e181ecc7ea7668971c7dc47"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/mechanical_servo.json"
+hash = "a3408330e823a973aa1f18e0b3c1b4feace9e488ea9f173eca1542752b368bb1"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/pedal_module.json"
+hash = "3d2db93a6b723da5f67c7511cbd342c0c841a4c8f3c293114a71295666994158"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/stepper_servo.json"
+hash = "fdb9ce9232374376b126c7f49239ca2c96b83e35ca43602a21a6692a0ffffc60"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/throttle_quadrant.json"
+hash = "f76a590d51ce270d46af9a7cb37feed04044f425afce0fe3dfa0da850d821213"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/wheel_module.json"
+hash = "95fc3d866b7cf2787116ee0d80a5ece03f53847ef2fb716263c575dead848027"
+
+[[files]]
+file = "config/questlog/quests/aeroworks/yoke_module.json"
+hash = "9f3cd143072e2da354621ac991d35d313c9cdf926c9a17d9e3dc9256971e00ac"
+
+[[files]]
+file = "config/questlog/quests/beyond/aeternium.json"
+hash = "73e477cd31c70cc00741d852933d5a109225b39c7a14424a34aff10b68c94d3b"
+
+[[files]]
+file = "config/questlog/quests/beyond/aeternium_gear.json"
+hash = "22953d01d854837201e3f8cef815dc21a33c46da04f9683b20a2e63cb3258e86"
+
+[[files]]
+file = "config/questlog/quests/beyond/cincinnasite.json"
+hash = "bca0831492dd8a22df8b8b2c0d1b8d1e5ff4ef09d2ac0638c09a099b1592509d"
+
+[[files]]
+file = "config/questlog/quests/beyond/cincinnasite_forge.json"
+hash = "a888164627ef13a96a50309df29a6abb0913c8c4a3365b45b63db2476b8ccd02"
+
+[[files]]
+file = "config/questlog/quests/beyond/cincinnasite_gear.json"
+hash = "036e0343dae01d622761ea16500752c6bbaba4d50a7157ee863181f0e0b46dec"
+
+[[files]]
+file = "config/questlog/quests/beyond/end_stone_smelter.json"
+hash = "c81761168b37a5a1bf89d75b67de858c1ebf3dde835c7f9d481ce554841918a8"
+
+[[files]]
+file = "config/questlog/quests/beyond/eternal_portal.json"
+hash = "0ac5d60f77bfd7e15bf3d47990746260904cce172d5fe9a9d5e7326f50385962"
+
+[[files]]
+file = "config/questlog/quests/beyond/hammers.json"
+hash = "9e4fa50817bac51f2cf75be44f593f797a9f7a45e8a4fae7d3c615b8ce688f11"
+
+[[files]]
+file = "config/questlog/quests/beyond/infusion.json"
+hash = "be968e43432761501d08a124cc7beff0ac2d8c17a507c9ade8e5e70fce1b887e"
+
+[[files]]
+file = "config/questlog/quests/beyond/nether_ruby.json"
+hash = "0eaf801991ba160827dc5b26d65da6e34cb470e99e670c98aa00b71327c6d516"
+
+[[files]]
+file = "config/questlog/quests/beyond/ruby_gear.json"
+hash = "95fe271c0edbc18e355258d21d1379751fadd0068f5ad9770ec182b9215b6144"
+
+[[files]]
+file = "config/questlog/quests/beyond/terminite.json"
+hash = "00ea62d3d0efb6db0fd838a246e9184209a0c67192113d7839af57f5278db599"
+
+[[files]]
+file = "config/questlog/quests/beyond/thallasium.json"
+hash = "23d90c6668cce3ab187e1537a9951cdc7c190eef561e75c52bb41d0a6af7314e"
+
+[[files]]
+file = "config/questlog/quests/beyond/the_end.json"
+hash = "ba8128d5a58891874db0389fd9bc4ac47b6c79e592d59543b607d88991958367"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/about_cc_tweaked.json"
+hash = "a22127e38297dce29493a4e3c4c19c9ef5f3d707b70fcbb474b712f19692a721"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/advanced_computer.json"
+hash = "ceb72ac951bdef69e480ec10f96fb693a05c709930617adbc51828f2d6d41bee"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/advanced_monitor.json"
+hash = "b369a4293f1e231f21661eed40cbe029e922a7cbe6d411b4a25339a5a41dd32b"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/advanced_pocket_computer.json"
+hash = "6990ecc9da6302a00ab7f2a6abca91f8373a3f1bbde73fea7a84e49ff1f31e44"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/advanced_turtle.json"
+hash = "8ad8f15c1c1cd1ea9b15435200e94163b062bb2242004bf85564e1e1bd551abe"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/computer.json"
+hash = "9db59f127190fc74a756183dad9bf2e6731ffb2fead6f52c33a1373e7e816513"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/disk_drive.json"
+hash = "befd9e851e0a2af731f0bbc3b940f3fe67135dd544a23a129b2fedd1750ef8e0"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/ender_modem.json"
+hash = "2e1496d603a0454b379f8d3b20da9894aca9f0f8a38a2cb5255136937f689aa2"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/floppy_disk.json"
+hash = "9930e366bc226b0ed3bb3f22cfb40d820a6026ae5bf97d9f11e97303e6131623"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/monitor.json"
+hash = "11faece3de13a26a226b5dae4355a27cd8b188bba84674b5dfafe1253aaeee7d"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/pocket_computer.json"
+hash = "f6e8261440a7ef9a23b031b1d809bbeffa37499183eadaf5a38a952d24a9ae33"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/printed_page.json"
+hash = "2a6627e66f370e0081f82fa2e7f5d41ad9f3abe898ed72aa8dacff3e5fb69106"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/printer.json"
+hash = "274a2c71a17a3ab0ec01e7a13b97d768cf380700253f813f101eae7f36b12c0a"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/programming_in_lua.json"
+hash = "7711b7cd4749ba2a634fefb3a9b951fb9497f7ad9e6526d4458b9572082fb527"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/speaker.json"
+hash = "afe4828dc733b8c5ff41c5129b96a441cfb49ec6bea376e87ae54ee5ec09aa43"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/speaker_2.json"
+hash = "3624d2f30337a3e3b9f23ed168881e1fa9e34cb3f75205da1947d15a918ca787"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/turtle.json"
+hash = "0fed427d9cafaa212bb8209ac0db4eee447790e30063ab0a6bef7bdd41782381"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/wired_modem.json"
+hash = "1ec55b2d1741d371dc3e9dac2e03258436753dafc8b9a753803e666be8246484"
+
+[[files]]
+file = "config/questlog/quests/cc_tweaked/wireless_modem.json"
+hash = "2126e4b87b48b8a2c89387f713881a963bac38016c4bba11546162e36f62ed68"
+
+[[files]]
+file = "config/questlog/quests/confectionary/about_confectionary.json"
+hash = "0d3eac6b3b47f2d89fca7a7fb710ba5a66a23bfa42adc068843dd6de69efa937"
+
+[[files]]
+file = "config/questlog/quests/confectionary/bar_of_dark_chocolate.json"
+hash = "acf9ab1a2644e74b6363299d730b9f8d4967f5f42be851e3cce9352971cc90af"
+
+[[files]]
+file = "config/questlog/quests/confectionary/candy_cane.json"
+hash = "3b65106e30a28b8f2b52c02b388a72890315e4962dcdc27e876f1fd8152cfda7"
+
+[[files]]
+file = "config/questlog/quests/confectionary/candy_cane_pickaxe.json"
+hash = "415c48eaa34c1d336db4a44992c4e3485638ebab188edcfa2899a87c692d1c20"
+
+[[files]]
+file = "config/questlog/quests/confectionary/caramelized_marshmallows_on_a_stick.json"
+hash = "0851745c06569497f174f31e7b182f171805f064e28cfa6aac6f8bd7b7253def"
+
+[[files]]
+file = "config/questlog/quests/confectionary/chocolate_candy.json"
+hash = "5081eb08222927fb501016347c0a7820f2f85e61ae0fc43fc132143d2d623b9f"
+
+[[files]]
+file = "config/questlog/quests/confectionary/chocolate_glazed_marshmallow.json"
+hash = "86a07f9d6e8b17d08668e67899d53f80e7db0af89966ab68c424df1403309965"
+
+[[files]]
+file = "config/questlog/quests/confectionary/cocoa_butter.json"
+hash = "0f723eb77689f5d69a0af4f5cb6f47841e0b284f5442614f691b915356a804d5"
+
+[[files]]
+file = "config/questlog/quests/confectionary/gingerbread.json"
+hash = "d842d1d69cc7155c313654df5a6466f64069c7d3f6fc17082d55b0e8a546f5eb"
+
+[[files]]
+file = "config/questlog/quests/confectionary/gingerbread_man.json"
+hash = "30742f2ceaa23b3dd1f481cf80ee27d643fb227f30b719e9a0f44cbc16c018df"
+
+[[files]]
+file = "config/questlog/quests/confectionary/gingerdough.json"
+hash = "1c7846e7453a831829abb659023ef0df823a0fb7c83a38f06c08fd0a135ac21f"
+
+[[files]]
+file = "config/questlog/quests/confectionary/marshmallow.json"
+hash = "1fdd2e64a8ac284af26b4d8007b1eaab8c49355ceb7f183f7d111fe17a51800d"
+
+[[files]]
+file = "config/questlog/quests/confectionary/marshmallows_on_a_stick.json"
+hash = "55943e2d2584c2a558526ac50943d3545b003a015cae4b25d9e56fdf1bc1527f"
+
+[[files]]
+file = "config/questlog/quests/confectionary/wheat_flour.json"
+hash = "f6193548c1e98deeebc0a3600f3b4df4b7ab6b9eccbdd0470708ecc99da9fa0b"
+
+[[files]]
+file = "config/questlog/quests/confectionary/who_is_the_muffin_man.json"
+hash = "00b50e770d2f532315f4d042bdc884b0cccb23512fb7aea8e3828f5e337ca6a2"
+
+[[files]]
+file = "config/questlog/quests/connected/6_way_gearbox.json"
+hash = "81b365c3dce70d78b574b02df279e71798d7e177980a6b3b98ba7bae1eea854d"
+
+[[files]]
+file = "config/questlog/quests/connected/brake.json"
+hash = "e0e29ee1b08bdacad568ba33c1bf734829a956688408041bea7c1ff19cfacd2e"
+
+[[files]]
+file = "config/questlog/quests/connected/brass_chute.json"
+hash = "5688a8ad8d15f7772499cdae31ab8bf509b87931f0b7aebee5e9416bcc108696"
+
+[[files]]
+file = "config/questlog/quests/connected/brass_gearbox.json"
+hash = "5d72a68a774d5f590859b654246e765dea5f1e8f65bc2f6db12df866cd673ce5"
+
+[[files]]
+file = "config/questlog/quests/connected/centrifugal_clutch.json"
+hash = "42c590a74a4bcef907d4c8e3ccbce70935ee8b628d5d9e45087d6143f9f5b054"
+
+[[files]]
+file = "config/questlog/quests/connected/crank_wheel.json"
+hash = "145bf1b75e30cd59d9113749c3bb0ee779133f20ed5c50c5a2f07d0b4a8737d8"
+
+[[files]]
+file = "config/questlog/quests/connected/cross_connector.json"
+hash = "6bf58996e5d87f9870790729f1d6f4836b47df3e167769440ce783afa46d5834"
+
+[[files]]
+file = "config/questlog/quests/connected/dashboard.json"
+hash = "2071e694107806a1d184c002f836b9e5a19757ffe5f7c0b93ce34bed46f0a2bd"
+
+[[files]]
+file = "config/questlog/quests/connected/empty_fan_catalyst.json"
+hash = "667bd803aa88518c66e974ef7e87d980a3667a29445172048da19c93202918d5"
+
+[[files]]
+file = "config/questlog/quests/connected/fan_blasting_catalyst.json"
+hash = "6336fbd4dabeedb1ac8661b96e9bbcd321bde2c57f09f022b3e6a58ee7eb7a04"
+
+[[files]]
+file = "config/questlog/quests/connected/fan_haunting_catalyst.json"
+hash = "c1662beab5b579a97fbed84351abbbf40ccff3716890f4323a9924c14d1e524c"
+
+[[files]]
+file = "config/questlog/quests/connected/fan_smoking_catalyst.json"
+hash = "39140dfa93bdd6376b2fddf9b29e813b7d46ef326dc24130f697f0abf7d1af25"
+
+[[files]]
+file = "config/questlog/quests/connected/fan_washing_catalyst.json"
+hash = "f506e053d84639f05d40eeee77b017305f4b93df034c8261504883720ea745b8"
+
+[[files]]
+file = "config/questlog/quests/connected/fluid_vessel.json"
+hash = "53796bee5bb077fb68de20fde2aa7035f3968070ddb57d489c3b5d9195c67fe4"
+
+[[files]]
+file = "config/questlog/quests/connected/freewheel_clutch.json"
+hash = "805799f3de31f5217ad72242e6bdf8f0e59ba14b8137625542c348154e339a18"
+
+[[files]]
+file = "config/questlog/quests/connected/inventory_access_port.json"
+hash = "d457745904d2afbc549161a16e8a462ea874538336a75eb24b4abd47b0f8bf0b"
+
+[[files]]
+file = "config/questlog/quests/connected/inverted_clutch.json"
+hash = "d2191e32ca9a9b5065b6097ccaafff3ec38bde40c143e72886046fdf1b249009"
+
+[[files]]
+file = "config/questlog/quests/connected/inverted_gearshift.json"
+hash = "50b5b2622927dc4f60af9f1910aed6780112abeb88cd50b02fda9f5b1017fc37"
+
+[[files]]
+file = "config/questlog/quests/connected/item_silo.json"
+hash = "371aadad38dbacb2322935ae858b291b1fbff334085c2e49220a60ebcd15282f"
+
+[[files]]
+file = "config/questlog/quests/connected/kinetic_battery.json"
+hash = "1793d13bba10bc0937c6be725a5cae357f053af19ee1ad7780468a2dc86e8a40"
+
+[[files]]
+file = "config/questlog/quests/connected/kinetic_bridge.json"
+hash = "1afdf04cc01a369768f07ea5fe84e8b6647ecd723fa9dcd4ffa923b9e1153e78"
+
+[[files]]
+file = "config/questlog/quests/connected/large_crank_wheel.json"
+hash = "69e6fafa6246803d2ac3bc6d2fa75ef3c63c5ad9b8fdb41474f923053d83dae2"
+
+[[files]]
+file = "config/questlog/quests/connected/linked_transmitter.json"
+hash = "33e69cf3de6509b309532583ad13b04822c95a0cc74ea16f7ce18abfcad3e5c6"
+
+[[files]]
+file = "config/questlog/quests/connected/parallel_gearbox.json"
+hash = "58acd09b9cceb45f8847dd125bc35b9e8b9905c0cb126ec69d0552ced5e7a7e2"
+
+[[files]]
+file = "config/questlog/quests/connected/sequenced_pulse_generator.json"
+hash = "47577304aca669a293a0ae09ff28efa6ea76d92941d4ce66520f2d97fc73bad1"
+
+[[files]]
+file = "config/questlog/quests/connected/shear_pin.json"
+hash = "d7efb365add4946084ee3a7ff355f333b85f7f9d06a74da2c1798dbfb36db2ba"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/accumulator.json"
+hash = "ab4343a92c1b759bace1588d6708fa1d1862f7e59671453a137078a1e5e7aa6e"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/craft_connectors.json"
+hash = "6d86ad199d8fa65d56642aece263cbd4cab1a2527ec7d48a412a76994b79c323"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/craft_electric_motor_and_alternator.json"
+hash = "3b43927da35d8c9ce9fc08b141af1bb8670ce44cbed6feeb198f6c262644d426"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/craft_tesla_coil.json"
+hash = "deef24acc46777ff6e1cecb581983dde53b3b71cf2c784aa90284638602f6d89"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/diamond_grit_sand_paper.json"
+hash = "1d51757f4d3cf6854a289dc27af26dce91b86c04adafb0100375154e22ff3ba9"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/electrum_ingot.json"
+hash = "8dd3995bb739acf298181b82b35e784ba9c979ebedb0159c35562c6af48a71d7"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/pale_gold_amulet.json"
+hash = "3eb3b3fa9122f2c880eef6222dd7f3b5db06623f5740cc42183a20cb712443ba"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/rolling_mill.json"
+hash = "796686e04eac8a23af9117996fff613027a0e310d82d809d8d9400513e27edc0"
+
+[[files]]
+file = "config/questlog/quests/crafts_and_additions/straw.json"
+hash = "ec0fd943a89825d4f7fc754f860814c05a9a8a01b2fcf830c15994463ba7ba5e"
+
+[[files]]
+file = "config/questlog/quests/create/adjustable_chain_gearshift.json"
+hash = "2ce3d046d010bb32ccea3e8093a288d8a99bcc72a8db2e87c5a425635fdea65f"
+
+[[files]]
+file = "config/questlog/quests/create/analog_lever.json"
+hash = "0786aab50bebf3be4d390e123b3a85ae978d162e3ba9a598570c33296e1513f0"
+
+[[files]]
+file = "config/questlog/quests/create/andesite_casing.json"
+hash = "cfbe76e418bda07cc95bfec4e7cf7e3d58cca916d960c6b37f8ce942f52cd6a9"
+
+[[files]]
+file = "config/questlog/quests/create/andesite_funnel.json"
+hash = "79484be35e185322561479be2c63a14bbbc9599ea9b17d536a509f76210c8708"
+
+[[files]]
+file = "config/questlog/quests/create/andesite_tunnel.json"
+hash = "11c7adb82ade0ac931976189219e5cccb3d5d965b2707a02f7c28e9c54b4e691"
+
+[[files]]
+file = "config/questlog/quests/create/attribute_filter.json"
+hash = "075433599c6192fe3817bda1e29aeb504c7a541788a61e87054d4abcffc8cf02"
+
+[[files]]
+file = "config/questlog/quests/create/blaze_burner.json"
+hash = "c3ca4f5dfb69fbca95b8cf9eb9fc138251a7d326ea607aefd3c99cb2c108d69b"
+
+[[files]]
+file = "config/questlog/quests/create/block_of_cardboard.json"
+hash = "e16a3e76b8eb66ea233c59e8625ef4ef0ea84601a52183b1d1bf74803336275c"
+
+[[files]]
+file = "config/questlog/quests/create/brass_casing.json"
+hash = "70d9e27bba405ef7c8f8305e98486d99c36448e5cdb42adda92ecea5f01ebef5"
+
+[[files]]
+file = "config/questlog/quests/create/brass_funnel.json"
+hash = "e4ec0e7dff96adf2367f301d3c71a4d7dc8f5ff75e4c3a7a8f05971afcad4786"
+
+[[files]]
+file = "config/questlog/quests/create/brass_tunnel.json"
+hash = "baebca271d7c046e3643c64c4b959f2992dff0fadecf241554e6d7237ac3ab77"
+
+[[files]]
+file = "config/questlog/quests/create/campfire.json"
+hash = "5cd4488b717f1abc516a18631f2827bed019472f115c46e12d9c01decd4248d2"
+
+[[files]]
+file = "config/questlog/quests/create/cardboard_helmet.json"
+hash = "42aa8aabe40665f1cc5b9c4b8f387328bdc3b39867be4a262db0ca606971a00d"
+
+[[files]]
+file = "config/questlog/quests/create/cardboard_sword.json"
+hash = "125aaabd704b0ead2b039d3fa27cb431af7e5331af9f7c2c2c505761a773005e"
+
+[[files]]
+file = "config/questlog/quests/create/cart_assembler.json"
+hash = "50f3c9011b8525eee0da6315f31060ef4e47bba5db93366fe5b0a4d210ff253f"
+
+[[files]]
+file = "config/questlog/quests/create/chain_conveyor.json"
+hash = "a1947d33de81f970944871e5a55df3b18dea0e69c5899451c2c32b3ba9fc2875"
+
+[[files]]
+file = "config/questlog/quests/create/chute.json"
+hash = "647dc21e63f9ac92b6f3237e99b42ef922c9d3c2d18b7d413c83af829680fd59"
+
+[[files]]
+file = "config/questlog/quests/create/clockwork_bearing.json"
+hash = "1314f9aae684e2c12e0908747aeefa2cad7e2ed56708e91a5b6809922caaad03"
+
+[[files]]
+file = "config/questlog/quests/create/clutch.json"
+hash = "4397f22e8118faaca30071ce00c054555cc3ba28a683f757f3b4f102ade9c489"
+
+[[files]]
+file = "config/questlog/quests/create/cogwheel.json"
+hash = "a72ce954fdea23b6b0e7546a866d17f18edd5458017b1fec1e926fbea6c113f0"
+
+[[files]]
+file = "config/questlog/quests/create/compressor.json"
+hash = "e156e2e821de61231bd814b530c3b9164156b45c7412e308c017fb7aa410d8b2"
+
+[[files]]
+file = "config/questlog/quests/create/contraption_controls.json"
+hash = "ba69c6f5f23f2ec237ee8295a490c0a5cd85d8464c9b627552abbdaa75a74b72"
+
+[[files]]
+file = "config/questlog/quests/create/copycat_panel.json"
+hash = "b7c8e0a3e5bf4dc079ae0204ccd2f88526f5853e447ae9537c16d39532723e07"
+
+[[files]]
+file = "config/questlog/quests/create/crushing_wheel.json"
+hash = "a9c35e46aa8b1df8fe5d6f5f0b4de5f816ca852af2f9bfda2b31a7521b1a4018"
+
+[[files]]
+file = "config/questlog/quests/create/deployer.json"
+hash = "00a0a9e2c15e0273d678fe34b9c1fb1c1084b22e3c5ed8683d13a59ef062e382"
+
+[[files]]
+file = "config/questlog/quests/create/depot.json"
+hash = "696ec113a36ae3adefceed655aec8a5d6315c537029dfd80017dff91d9e5ff49"
+
+[[files]]
+file = "config/questlog/quests/create/desk_bell.json"
+hash = "bbfb818e6a46ef0a137188c05e6aa08a048ee1f98e3961da8d7cbd5a71bdeabe"
+
+[[files]]
+file = "config/questlog/quests/create/display_board.json"
+hash = "188b4ddb45f74baeba5ee0c1d598617924ea63cb9953ebf1ba1d522454fb0435"
+
+[[files]]
+file = "config/questlog/quests/create/display_link.json"
+hash = "ceeca73361cb8ac1ab26ec779627fdfb2d6d7eca4d7e3a60630451e53c62425f"
+
+[[files]]
+file = "config/questlog/quests/create/elevator_pulley.json"
+hash = "ef22dd43dd3adfb2f3b1f2cf4caa04fab98576c9ecea523a2200bad7ca5de397"
+
+[[files]]
+file = "config/questlog/quests/create/encased_chain_drive.json"
+hash = "cc41903f27b299aa76ce8e241528920d605563af28a3b868f7d9eb802dbd9231"
+
+[[files]]
+file = "config/questlog/quests/create/encased_fan.json"
+hash = "ddbb234a10573ae5586e7180334d56756375f492745ca634b4ffe0ae4dc891ab"
+
+[[files]]
+file = "config/questlog/quests/create/engineer_s_goggles.json"
+hash = "111f0c9269a1a10cb7a4bf04b63c823f8f32bb2a38659de5de51268ca939352d"
+
+[[files]]
+file = "config/questlog/quests/create/extendo_grip.json"
+hash = "4c1e1faecda0c6e47481730307a918dd1170efb2b69478e5d63065dfd60594a5"
+
+[[files]]
+file = "config/questlog/quests/create/factory_gauge.json"
+hash = "4e5dc5e356da90c878a69c83184bd3aaee135d2a1894265247df911b59dc3c7b"
+
+[[files]]
+file = "config/questlog/quests/create/gantry_carriage.json"
+hash = "a39e3edf83c1fb883f598c2c4b04a2a20841f4fcde74ab32c5dc30760ff889df"
+
+[[files]]
+file = "config/questlog/quests/create/gearbox.json"
+hash = "d09f55ac937777707f0c272372fad5b70b31cf7d649261157149bdc09483d37b"
+
+[[files]]
+file = "config/questlog/quests/create/gearshift.json"
+hash = "de56b5303cb8cfb9529491e7d379fb0a645b6a1017d50f0c9d3da5ad32761cf5"
+
+[[files]]
+file = "config/questlog/quests/create/hand_crank.json"
+hash = "e5cb228e62c454c9467b2c6629271c5f8bac5dffb8449b489170fb8749b38c0e"
+
+[[files]]
+file = "config/questlog/quests/create/hypertube_block.json"
+hash = "31f7aed015e01d49dafe6a0d25c620d8d604c705ca8359c2db498b76aff63eaa"
+
+[[files]]
+file = "config/questlog/quests/create/hypertube_entrance_block.json"
+hash = "e2938e86f85012a4f94ad23e6fe791d9edda16cdf26c2256a8045df95dc004dd"
+
+[[files]]
+file = "config/questlog/quests/create/item_hatch.json"
+hash = "ff7adb88913a48b868981b702d47c97e07a6dc4597d2bb1f4d044e5dd0b10b5f"
+
+[[files]]
+file = "config/questlog/quests/create/item_vault.json"
+hash = "6ad006cb0c49a82039dd61a82d51067e9ef64fd2dbce9384965df5999e5f23a4"
+
+[[files]]
+file = "config/questlog/quests/create/large_water_wheel.json"
+hash = "05118bd7d2ed30eea3a77a381af3e14bf63b2396e45e9718b155ada4e929d840"
+
+[[files]]
+file = "config/questlog/quests/create/lava_bucket.json"
+hash = "96bbf26e57549eb47fa013ba86e1cf8639797eab0e029ae260206702ebe7d396"
+
+[[files]]
+file = "config/questlog/quests/create/list_filter.json"
+hash = "b355b4e1ff76883ae1a7d25fbc63a0f55d847eb901a3a81a8fbc124cd3a641a7"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_arm.json"
+hash = "6b79df335fa69ad24163471bf06247394ce63851112c423289016ba046960c1f"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_bearing.json"
+hash = "2bc6869c29a8f0427ff960e2c3d8f01eb7da5d5739483d3f8fae730ac200e797"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_belt.json"
+hash = "6d9487e8fe4fec11f6aa502554402d2f129a34a048d9179346095c6e1f521967"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_crafter.json"
+hash = "fa7ad90232c8b90f122caca6be5c2b3cd1a6ea8793b4313b4f57969529fd4502"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_drill.json"
+hash = "7116baebb1561343ed02b3e28aa4f0c06006168cbf4c83e958a1131147203679"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_harvester.json"
+hash = "0480e9e134c5d026daa4762fcd0194629d18e6dcc61f8cffe134d2c56d15f065"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_mixer.json"
+hash = "0444be34d7f8279020042bf7fadbe37ad4c3c454a54bddc6d3826a1fd4e52d0f"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_plough.json"
+hash = "7c58a5696f52ec392cacfef36087af9e65f764fa336ce15c1e7853247b4e8363"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_press.json"
+hash = "a6312d2bc465a530f804b81e4c0e4fba403f75f221bc6061f4fd16f59d2fed99"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_roller.json"
+hash = "2d05ef929e3b1ca6e0cf677dc1dbe9bba85700b3c28248eea5069b52e72d50e8"
+
+[[files]]
+file = "config/questlog/quests/create/mechanical_saw.json"
+hash = "e76194afaa84ef29f61eb84d475ecae74f2b610b9a5c40ce5f043a841c61a9f2"
+
+[[files]]
+file = "config/questlog/quests/create/millstone.json"
+hash = "5370f272c6629be57742a7133082319430f5a899e026ba20c73deb9658689710"
+
+[[files]]
+file = "config/questlog/quests/create/nixie_tube.json"
+hash = "3e67b35039d086e8d304324e387a201651dc4364de692e7237f0b8d69df35720"
+
+[[files]]
+file = "config/questlog/quests/create/package_filter.json"
+hash = "4d4f3b46bcba67ea3ac4dfc0fd8a77283fb8d2c2b3664cdfc8b4b359cc9fe564"
+
+[[files]]
+file = "config/questlog/quests/create/package_frogport.json"
+hash = "12dfd58953d7ba91eb43c4816cb3477bb7e93bbbae6eab82193090ba77e046f3"
+
+[[files]]
+file = "config/questlog/quests/create/packager.json"
+hash = "59dbcb3919e8250c3e9923434d89129f421b32b1e666c5c41d71612d07be48c9"
+
+[[files]]
+file = "config/questlog/quests/create/plunger.json"
+hash = "f56f29ba23f43bb79fa294d65b3bcd11796f66f5452642598ebfb8d72fc7eb54"
+
+[[files]]
+file = "config/questlog/quests/create/powered_latch.json"
+hash = "ec30b9427dcfc3a1e27b05fd91696016ed74eebec338e07588fcd072d3d2d60a"
+
+[[files]]
+file = "config/questlog/quests/create/powered_toggle_latch.json"
+hash = "6ae1dc047e9c287477671e055a4451ca29bb6ed4c902b58dcf4546fe96cf4f56"
+
+[[files]]
+file = "config/questlog/quests/create/precision_mechanism.json"
+hash = "163ba2521ce2844354a2641d7df8be9e63578a18ac928292548319d95e29b47a"
+
+[[files]]
+file = "config/questlog/quests/create/pulse_extender.json"
+hash = "43afd93b9526b903198d1b9449c794c68ca7ca0b238a435d5791448275e43d6b"
+
+[[files]]
+file = "config/questlog/quests/create/pulse_repeater.json"
+hash = "66cc1b266207224d7df208a803c208671022c83cee2cab85d0a1f0adf813911b"
+
+[[files]]
+file = "config/questlog/quests/create/pulse_timer.json"
+hash = "4357eb1a4a0a7c8bdeb81ad2e398dfef521a8861f519ecd0575334c4a4cc9da3"
+
+[[files]]
+file = "config/questlog/quests/create/radial_chassis.json"
+hash = "350b80398f64078238ca187943d55298b18146df3890b62208660f42135448ac"
+
+[[files]]
+file = "config/questlog/quests/create/redstone_contact.json"
+hash = "ff893f3e37669d78f1cf59c8a92fdd690f8bbd2ae0320581ed47ce78f07ee012"
+
+[[files]]
+file = "config/questlog/quests/create/redstone_dust.json"
+hash = "f0466a6b5182ad24322ca3a754f057789788155a95a61343f145208b9c1b7c86"
+
+[[files]]
+file = "config/questlog/quests/create/redstone_link.json"
+hash = "12857612d6829211bd635017dfe811ebdbb34820740980cf1ef1a8d6885094f2"
+
+[[files]]
+file = "config/questlog/quests/create/redstone_requester.json"
+hash = "a66c51cb284a8a50f029db4cbfe8c52516c7708557a8597922c476da4bd05cfa"
+
+[[files]]
+file = "config/questlog/quests/create/rope_pulley.json"
+hash = "8a813db593cb741fd61278798dddf6712d400ec72d5038bb84571381e968ad02"
+
+[[files]]
+file = "config/questlog/quests/create/rotation_speed_controller.json"
+hash = "66a6d36fdfd45e5f4ab341247b53b8ba152ea8e1f920fc95179168b1db9ee7b4"
+
+[[files]]
+file = "config/questlog/quests/create/rotational_power.json"
+hash = "f0e2f3ed05621cfa0e1f0fd76cca6ff937cba2f6683d78dff4725d8f3858b41e"
+
+[[files]]
+file = "config/questlog/quests/create/rubber.json"
+hash = "e2d2d881aac2612af7176952bed1dc79f1b0957ed1abf97bd4afd79a97a188bf"
+
+[[files]]
+file = "config/questlog/quests/create/rubber_sheet.json"
+hash = "cf3170f640a5ce09307ed7412b0c294572efe2c0b8cd570ecabf36ba2dd5101a"
+
+[[files]]
+file = "config/questlog/quests/create/sapper.json"
+hash = "7fd2307e8613b51eb51873c5f8dccfb61693f83e94692eb7b85b116714682a36"
+
+[[files]]
+file = "config/questlog/quests/create/schematicannon.json"
+hash = "7847d1b45711b307250887a35e2a5b01d4f23fbf5187055bf4a934aca8de559c"
+
+[[files]]
+file = "config/questlog/quests/create/sequenced_gearshift.json"
+hash = "449b6fa0e4c908d965b202cfc1775fb33cb6e3e47fa59f340c5837bca0758723"
+
+[[files]]
+file = "config/questlog/quests/create/shaft.json"
+hash = "7927e3ccf88103f75c662ca9f8bf5167714f06e88952006df9bdf0df1caffd59"
+
+[[files]]
+file = "config/questlog/quests/create/smart_chute.json"
+hash = "4ad56dfbe5738eb225af99d26d7f045ed9a91db9b5f78af2d134e556b57162a5"
+
+[[files]]
+file = "config/questlog/quests/create/smart_observer.json"
+hash = "773331d093c20280378b9395544f55e9580de10060d6497bf5e4b7c666a8a8c8"
+
+[[files]]
+file = "config/questlog/quests/create/soul_campfire.json"
+hash = "202df0f9fbf54e1f38b259dd177f451cce19d750e37fa3800731dcb738d621a6"
+
+[[files]]
+file = "config/questlog/quests/create/speedometer.json"
+hash = "55efa10635ae1c37890b2b289a67e778da83ea0e20a9c286d3e72ca7e95bcad7"
+
+[[files]]
+file = "config/questlog/quests/create/steam_engine.json"
+hash = "07da39f1d9118e0c2687604f435617a6e2e1c0705b14341ecea8c639b41c5a8f"
+
+[[files]]
+file = "config/questlog/quests/create/sticker.json"
+hash = "666eb70301708547a23a0f666e8c1f39ec2373f4399426e6650372531028ac5e"
+
+[[files]]
+file = "config/questlog/quests/create/sticky_mechanical_piston.json"
+hash = "a020125af86e622e747d97fdc607e718db5bc73e10c8b3797d9e60fc1344fdf1"
+
+[[files]]
+file = "config/questlog/quests/create/stock_link.json"
+hash = "64d04c55859836d9f313bc0ec681cd8fbb6e8c46925e9aeca0ecbcdc4fd61cac"
+
+[[files]]
+file = "config/questlog/quests/create/stock_ticker.json"
+hash = "f5e93a821e1936c58ed46bd1a595ce2488420cfb6af54efe24ccac061fe76fce"
+
+[[files]]
+file = "config/questlog/quests/create/stressometer.json"
+hash = "874a336556e6458aaa6e18a4afc9feebfb1796e75f235330e944a48bae06a3ce"
+
+[[files]]
+file = "config/questlog/quests/create/super_glue.json"
+hash = "0089c2d6bd916375a912bb64abc0406d9deb084d3edeacfa5438bd0d8aef6a17"
+
+[[files]]
+file = "config/questlog/quests/create/threshold_switch.json"
+hash = "2d8ce9372193678cb639576a0537caa6b43902f5b1d93a9fb429c6d11d9ad371"
+
+[[files]]
+file = "config/questlog/quests/create/train_casing.json"
+hash = "faa26c0293b68efda7d53d21a1e49d43cd69d3cbecc9111f62879c8f44cdb113"
+
+[[files]]
+file = "config/questlog/quests/create/train_controls.json"
+hash = "a8b99856ad03d0695800804491a820ce4c7c194b9d419de68a906e038eec5f6f"
+
+[[files]]
+file = "config/questlog/quests/create/train_observer.json"
+hash = "79102b7640c55e63fba8eeb1a83f7a5589a0109538ff4439035f4e0eb9eaf8c4"
+
+[[files]]
+file = "config/questlog/quests/create/train_schedule.json"
+hash = "d3f67d4ab43a6d0771b65428ce008193ead4fc95c8d8bffb8a93f48039cfabe0"
+
+[[files]]
+file = "config/questlog/quests/create/train_signal.json"
+hash = "02dec8f0674e3407d42366e170b8807c669a725155f9dbe6093cd2eb3fbd817a"
+
+[[files]]
+file = "config/questlog/quests/create/train_station.json"
+hash = "147d055b1f114298ba5fd9c5d8ca9275d9e95a51508c36182595369795156058"
+
+[[files]]
+file = "config/questlog/quests/create/train_track.json"
+hash = "b3eb6baa7d089860e06ebcec96d8802553058fb9d0fb9700ed72bb0a4d685f4b"
+
+[[files]]
+file = "config/questlog/quests/create/water_bucket.json"
+hash = "4975667ee5597c310f62e7585ac8d94e2e028c9ab2fd1146664cb3e8a60381bb"
+
+[[files]]
+file = "config/questlog/quests/create/water_wheel.json"
+hash = "69d6eec1ee44aac410755a8f71675354625a3b4619a0d3299b8cc8235e5e5273"
+
+[[files]]
+file = "config/questlog/quests/create/weighted_ejector.json"
+hash = "5440aeaec86264fc4f0dd13c2fbddc0875bf704aae640bf97f530e4e735c57f5"
+
+[[files]]
+file = "config/questlog/quests/create/welcome_to_create.json"
+hash = "36bf65bde9cd017065d077ccd371fb65758e619913a40e56cc601946d0997376"
+
+[[files]]
+file = "config/questlog/quests/create/white_postbox.json"
+hash = "9e983e1331d27154aadb24414c19bc144759966c9af4c174eff2fa665b33e29e"
+
+[[files]]
+file = "config/questlog/quests/create/white_seat.json"
+hash = "04687a63889f065cf3385920b653bd2411b529b3d7bf8b8597a57156bd0a1188"
+
+[[files]]
+file = "config/questlog/quests/create/white_table_cloth.json"
+hash = "8b03715ac444bea429e7c2b98bc3481c800e1a1de71fa21d60f864398163c9c7"
+
+[[files]]
+file = "config/questlog/quests/create/windmill_sail.json"
+hash = "be7b2d20721360b9b319280f1dda896a10ccbe3810b4f09827f297c825e8aeb2"
+
+[[files]]
+file = "config/questlog/quests/create/wrench.json"
+hash = "a14df0b228beb4a4022cd94b57e5faa4baf3067be2626426613f3b43d441b455"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/about_create_big_cannons.json"
+hash = "2b63fd0464cdba594ba77526c85e19a0ba4458f88a9db139a34885d38622f68c"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/advanced_cannon_tech.json"
+hash = "4e497ff775a2e274f1cbcf6140cae301d4a4d71d2b32eb24f7607a86f8248a34"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_ap_autocannon_round.json"
+hash = "e06decbbfa3b0e5baa57e3a838c2ab572db189d78894d75caad2227d0c2c4c15"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_ap_heavy_autocannon_round.json"
+hash = "fe198acd6185ece45d57258ec9feb84d80b85eb8f0d698806b33ff28cdc36be3"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_ap_shell.json"
+hash = "b60bf096623760c203758fd9832d8eac17dd7b926afbbac4d4952467e32cde5a"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_ap_shot.json"
+hash = "67dffc50c14448743c926b0420d031ab3226efda569f2924e30d5c0a165b029e"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_discarding_sabot_apds_autocannon.json"
+hash = "c0f571ad9fd88cefeb6c6038d8b36e3a41d16ec2c903d0bab02e27466fbdd6aa"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_discarding_sabot_apds_heavy_autoc.json"
+hash = "7fbbbde104b69c596838f2f63d1d563e6166d5194857b3e2cb58122a202f03c5"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_discarding_sabot_fin_stabilised_a.json"
+hash = "8c3ff20ee1915689965a54f945a303f2ca3a8df6f7ef8a996c1272cc6901c776"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/armor_piercing_discarding_sabot_fin_stabilized_a.json"
+hash = "3459d1c16a051942a2cc8cafa45507d7a2f053bc738f05ef1f952e8714201deb"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/auto_cannon.json"
+hash = "b42c718d5bf5da41772e3bb62bbd195b6e7f6fb862ef2b1f16426b01c98caed5"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/autocannon_ammo_container.json"
+hash = "f42d0b53fc00e77530e1a36ccce66b1ad7a3af5f0515779111893552d8def818"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/bag_of_grapeshot.json"
+hash = "fcc63f53761cbb279b71b01cad9e575625a19f1603e78d3b3de188821c49e191"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/basin_foundry_lid.json"
+hash = "dd03260c6d5d4108c9160739b1fbef2490079404a4e01fd47a801a0efe10925d"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/big_ap_rocket.json"
+hash = "05ca506eeec60ea33ed7489eea1baef623e5596a76a439db60db17cc55dbc122"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/big_cartridge.json"
+hash = "8c27bd7b574698a664c64ca7deb4aa2c45458976d260c170ead16496262a11be"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/big_he_rocket.json"
+hash = "c74f585c679cb468eb3adf9ac64f2524c2847489fb89e8f22a63bce6296a577d"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/big_heat_rocket.json"
+hash = "403b6e6b1d9ad5939044aa0e8c0636998e958d181d85676e846dd35de7a76f81"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/binoculars.json"
+hash = "198f0139782ba3c6656487b72a8f2ca0670217da1d59860f51b50d0a3bbf6edd"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon.json"
+hash = "0665d5df0e08f05137d964e459e48dbc9d6f066305000d0efeeb056b604f62f2"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon_builder.json"
+hash = "34848e9ae24765ff7777e284713d7108486f91711e2355505d899ddda992c853"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon_drill.json"
+hash = "f78f1c36e39a3c100da0ad1bc430e0cf9e4e535208741d79a96cdae8a2b4b868"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon_loader.json"
+hash = "46c2232db6937146a440590b6fcdf893b07893f34367bdbd763d77e44da5c279"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon_mount.json"
+hash = "a82618f1b205bf472b1179f33171d6460dd392e6c14a9a67e17077cc9c788ba9"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/cannon_mount_extension.json"
+hash = "62868048e07c06c252651f379081771d38806839c5a2c8876b7aff4e4212e897"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/caseless_ap_shell.json"
+hash = "e456f4c5b6a0127126411f026ab09ac35ad0aa7e75138351441e7b1330f9d800"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/caseless_fluid_shell.json"
+hash = "c2fa310c137cbe98aca0e173e77bde991e409677cf33a5df563bf8acf02d3f64"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/caseless_he_shell.json"
+hash = "d48d1041d59de3cefea3cb4b0ac0c96542868d83b5e3df535d330acf994dc822"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/caseless_smoke_shell.json"
+hash = "60687301cbc38ee67be2fe4d5baa232357c1e975afd52ad0709760f1ebbabb78"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/casting_sand.json"
+hash = "4a2e33a1ecc1b6d85771d2b57e6296e4407cda7620179ca571bab57553031db5"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/charged_ap_shell.json"
+hash = "a69aaddf7101edbb14e95b42d366944fdb8acfc1954510729b005a22d4c94b4e"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/charged_fluid_shell.json"
+hash = "02387979d382f77c64bcc659b08c971d67d58b7c3c8d7511c8825d92c1d297b8"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/charged_he_shell.json"
+hash = "147fcb37b679513da770678dd45f98de975e22cc148925b0b3c64b3ac84fc5c0"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/charged_shrapnel_shell.json"
+hash = "6f2b35c1172c2999f3df13919f7cc67ba74688aa90980e94eb3d7b6d5345b222"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/charged_smoke_shell.json"
+hash = "79e4ad070b94c4adeaa0b98d315cb0b987fa3c76fdcb3224426c01252ebc4864"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/drop_mortar_shell.json"
+hash = "e031f4e76ec520ac0d261e2d77e64c681367b14ebcc3d26b921fdc0b8e1aa482"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/empty_heavy_autocannon_cartridge.json"
+hash = "508840413b693b21182b5e9e2ea69c9f761c6e77a8fd61d3bc65be1017e74e59"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/empty_machine_gun_round.json"
+hash = "3953df977d1b7e94f340e36bd00e738dfa574a5144ca6652951591427aa70073"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/filled_autocannon_cartridge.json"
+hash = "21aaed8c8bf8355f22a1d644dde1df8a850bfec500afd47bf619d5cf752610f6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/fire_control.json"
+hash = "36f9c009dafab7996c3ed9857783f66482cb53be78ae6302829189ec40b964d2"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/fixed_cannon_mount.json"
+hash = "935dd797594bfbdb744ac67e1b51b7a5c5ff14d39abda7ea59b7b9bbed193426"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/flak_autocannon_round.json"
+hash = "ae031fe0b9620b1878b3f913171e4cfc7644d015007a656ff88127021a43abe6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/flak_shell.json"
+hash = "70fe15ca8258082a2020127ebcab3d304594f90bd8517d6c690bd762abb45ab6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/fluid_shell.json"
+hash = "0c0b3b8ab9d30da1bedab3add4de1517e2f747e83a1f1b7f8cc3c3dd0a6d605f"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/heat_shell.json"
+hash = "8e787feff02dfe95c46df89ea98c92fe550fbbb6163ddc19bdddd914373d3365"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/heavy_auto_cannon.json"
+hash = "4847f1c066086757912d860d02b79402945a3d589965baa3f9bb7061276e8ebe"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/heavy_autocannon_ammo_container.json"
+hash = "83f306a051792b050574581beeb894202a458e1f5a92f0503ef99d6f99c99e53"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/heavy_he_shell.json"
+hash = "ad85003ce8b7f2b6fa8e937850e595b907d387508db1eb8fc0139e5631b668d1"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_anti_tank_heat_heavy_autocannon_r.json"
+hash = "cf932288ba28eeafe145a85bd5b80c38d1223423c67dabedcab9a979310562aa"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_fragmentation_he_f_heavy_autocann.json"
+hash = "9623a79b17be97ff288cc6b886af55d32897121f6b0937763e0634663a996d95"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_he_autocannon_round.json"
+hash = "6c41d00ddc25b732415bbd9eace581f4c040e678b958165e37a86e8f193cf303"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_he_heavy_autocannon_round.json"
+hash = "0ba1b7788b4636e5c6adbc47ef5b4b6657d5a692467f4c50731b943421e00173"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_he_shell.json"
+hash = "c0816a9c1098fe3dbcf6e78daf366e752a8aeb828fa9e0a1ec36a2889d54dad6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/high_explosive_incendiary_he_i_autocannon_round.json"
+hash = "bc20f9bb2c6d94e634b51a6f9c32cdd9816ff3cdafe639c8be90aa194eacc3c6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/medium_ap_rocket.json"
+hash = "428ec0958d0342a3e051a4ada19403006d1e4ad3b51f582c87ebde52a4f45053"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/medium_he_rocket.json"
+hash = "7f1b9fbc5241a7d1097f5734bc069477ae4bf1799bf8381eeeeab263a923e8d8"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/medium_heat_rocket.json"
+hash = "dba358f8051070f7d2bbf8ddd509f0b16bee20d6798d029aa5aec7351bb10ce2"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/medium_hef_rocket.json"
+hash = "53f1d6f06943a8be3f156fb6c3f356bf7e1b105653cd7801b910865195e890f3"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/medium_hef_rocket_2.json"
+hash = "6aab0746b0749b1d4865090b583550e1e9f43a952bbc0a212e65d1ffee9fe55e"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/mortar_stone.json"
+hash = "bc1a1f065228f4c115e9899dd6832b4e953ee150132cb60ea183bb0c95770f86"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/radar.json"
+hash = "ad158f395b0f66d3f98b26df129220887297a8149fd72603eb155b3f167b3a24"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/radar_monitor.json"
+hash = "8297b91cc47330c944a3c2865e3ee77ac91a98fa2c86b43cbd5e07f6f9b87947"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/ram_head.json"
+hash = "0d8ee322742dbeab37f67be389583bf028fd2ff59634909fc76b6cbfc6003f78"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/rocket_pod.json"
+hash = "86e13abb9068d0e6d6e406d8001d084f251e30abfbd128fdff73e7ee0bc7e2ec"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/shrapnel_shell.json"
+hash = "20cbf59b3c50b5c8bc38d34ee8167a544c38867722f68ab6a0f04d7f677fa117"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/small_ap_rocket.json"
+hash = "77b0cbcd41811398b13c042723c90d39475e4fd76f06c3170cdcb01516fc4f5a"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/small_flak_rocket.json"
+hash = "72f7ff51a61cd357a05c13c6eef6aa1819d51ff12175fe0d885e270f1dbb8478"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/small_he_rocket.json"
+hash = "a18c7d831c8e993cd41018198a76a6a23e371f484429758af0d51a34bd15179b"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/small_hei_rocket.json"
+hash = "d5b2c52f19c9fc8b6ceab90389d71b0f3a9060b224c86d7f7d8ebaf8caf02fd3"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/smart_fuzes.json"
+hash = "200d62b7e70270a35c4b5159ee4b0a5bea3b75f3fd08f1e0eda4415da8f4fec6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/smoke_heavy_autocannon_round.json"
+hash = "2602ba26299e2345c3905571418b68b4ec0ccd090ac38245897ed78aab70eb0c"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/smoke_shell.json"
+hash = "666c99a2102cbbee9161a57b6a878e9c831b35138f15f1970f545f9514c43bb6"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/solid_shot.json"
+hash = "f3afcc680994771a4ee477cb3eec6a2c5f81c3b0d342da57d7f9c4ad6d930a7e"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/twin_auto_cannon.json"
+hash = "7410afbe3747aa8ef5b063cc5725ed04dc6fd603eca051b8d5366737ba1883b1"
+
+[[files]]
+file = "config/questlog/quests/create_big_cannons/worm_head.json"
+hash = "95639f62aa37d62b8167f261d311ca565fea7d71642a2c68ebc4c470a14adcb2"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/about_create_deep_seas.json"
+hash = "70eb9bae33864d241559c3f7f00fff7246de4188d29a9e9003a7b4a80c024879"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/arresting_hook.json"
+hash = "47960d008b0ff6b3b11a3a7aeb61a4f3bd9598c5cc5f12d28b49c70adf663830"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/ballast_vent.json"
+hash = "b00bf96ae90556591da9e08f6bce99ce1b397f6216fde5d58f907ba2c03419f6"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/copper_diving_boots.json"
+hash = "b638b45275ea820c9d66d6e1306e0ee38a55fd217cc7b34493d39c66d726678d"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/copper_diving_helmet.json"
+hash = "8582cb294c7148a07bbafb27842189c598bc1986131cb87ffb536741eaf31a52"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/decompression_chamber.json"
+hash = "50d7d99f9b63302b36d18539cfe0060bc66dc100d373094d51386ed97e3814f2"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/diving_chestplate.json"
+hash = "57377016504d77b5340e4308c5e9739d37e594f4243cee17efce85ed2a2a617d"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/diving_leggings.json"
+hash = "ed7921200f05c883c7b3af0c6800be1735135d7f8b2d8e1d5a6ae99dc936ab46"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/electrolyzer.json"
+hash = "6091f5235353088060e530f3f3f3f33f3e0ce69fc41a4989595adf61606896d9"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/floater.json"
+hash = "88e6776a1a16edef1a74aeda377cb70a7ddc8b80b5f9ca5ea58280e58750d2eb"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/industrial_alarm.json"
+hash = "8810284ff10d27eb7cb9d20f1d278315943c479d6cf9c60d703f9de4f4cbc359"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/iron_pressurized_glass.json"
+hash = "668ee65822b9b6344c557098033138615dc723853a9b7d16370a1b6a3b634ddb"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/onboard_computer.json"
+hash = "988d838878822676b4a48c6f996aab8e7cbbface3e62df7cb0cf861ef8359987"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/oxygen_diffuser.json"
+hash = "3b5683702d84105903f6da0320cc67fc9a6a94400913245c25aa0427138b15a1"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/pressure_barometer.json"
+hash = "b9d117da03a9bb3eac81689d191742b1c247f7c1e64a0a005c20b14918d239c6"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/pressure_goggles.json"
+hash = "7a858f7365d79dcb2c33aff95f0bf4b58e994a6e4745793a083a73479b24201f"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/pulley.json"
+hash = "de3313ef2f56f4937ee0e0430d012bca48dabb6d0c4a44910241f303361a3e3b"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/pump_controller.json"
+hash = "10546babd5c82c26a9650e6eb62d70eff14e0929b71053fad785b3e66ea8f725"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/sonar.json"
+hash = "467d6ed908dc0a1e53b4d78aa80d8a4c60f78dbf246b581b70c500bc9782b2ba"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/submarine_ballast_tank.json"
+hash = "c0179fe858297b975f03f73f78b5fe2657ea790bcec667481c5cc805d73ece92"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/submarine_propeller.json"
+hash = "429c8635802827d8660455fff555b13d2b441b35234ba6b7c1b74456a7154e36"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/underwater_mine.json"
+hash = "820271fd706abe649d27b36dd71e0482c8c821d9259b878bf41fa99ee0bccd35"
+
+[[files]]
+file = "config/questlog/quests/create_deep_seas/water_thruster.json"
+hash = "d235ba84821c1acca65117bf733568d4997adda4440adb912a194d89fada24bc"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/basin_lid.json"
+hash = "8c55f0349c4e40ef78fba5cfa7285a5e60ca987085d820613714c54dc7730af6"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/burner.json"
+hash = "9789a3b10cec8585a386e22fb34d66d3ce66c1aa2194ee9d625f475bd6c84737"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/canister.json"
+hash = "ac5d6c92e58f07d2fa1a380176c684306237dc9adbc02a7dd58fd1db456a7efc"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/chemical_sprayer.json"
+hash = "f12e203cc668c7c185e42b062633bac0fe718b6b7c9c0223afe31c44866fc78b"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/chemical_sprayer_with_lighter.json"
+hash = "16698e7e9b3f301b62d98ea3e151ac55e8edd69acb8e9136ed3965ea71e166be"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/chemical_turret.json"
+hash = "2d23d07a7d0729f7e85a5d2b0561cd389cb2edb6a4376323627c2c440f8f45e8"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/diesel_engine.json"
+hash = "11a831b6e0bbae099f3d03dc9ab647cdd870d9ee39ec4c155c988715961fa4a4"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/distillation_controller.json"
+hash = "c756adf96e993132ca029011fc5bc166b3483788ad8c2024f8e9eebb5db55c82"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/engine_silencer.json"
+hash = "13a09b3ae6adaffcb5be6e4d014082d0265b2818f088a690a714883c34db5992"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/engine_turbocharger.json"
+hash = "c9eaddffc9c89ca48a8ef4cf870d270ddacf1fabc62df52e6a266bd77b3e605a"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/entity_filter.json"
+hash = "8fc719a30e321304bc4f9a7f6eb938dafbe4f44d57e00a63d67cec72c77ea4fb"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/hammer.json"
+hash = "1fc5e82159c3d7b3c5a65f2351db4ac9b42ce37c43df8516acfc1587a4eab537"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/huge_diesel_engine.json"
+hash = "ae6ce512b9dab85d25b7cef0466c7562f7358243193a298d97c8080977c94c5e"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/lighter.json"
+hash = "239ab15856d8a637237239876dc2c2ab994f00c400537437e4819bb3c1a9c283"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/modular_diesel_engine.json"
+hash = "f87134e2ddbf958adabc21de99ad0efdb2d057de7b6a1bac090a3b7f57abd27e"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/oil_barrel.json"
+hash = "ae18d268f3db8f8bc6609591b259cdae69d29a8e196bd81755ed5a62725e7849"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/oil_scanner.json"
+hash = "5c15d69ee4f2729c0b19c4f966179973a60b0bbe93525a01d39fe051302af896"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/pumpjack_bearing.json"
+hash = "ea7327ec959664fe16f10668afa9e0e6568ab40703677acde97e9bbbb833aeed"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/pumpjack_crank.json"
+hash = "2bda7873936c0818b926b746ea2a70178ea2fe6058c64b8e3d4a006f1a24c6c3"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/pumpjack_head.json"
+hash = "d198ac11dfdb825aa4933d1bcd7cf73e4437f910231910722adb80bf2aca27f4"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/pumpjack_hole.json"
+hash = "3c8e1d0c059a09d1a08c2d61eb4a423219173e84ea8f3996732433c66fb904e7"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/track_layer_s_bag.json"
+hash = "ea4cf9bcb59a92df28d0f9fbb35387c1d3e21afdf01672a5c348aeaecf02e9a8"
+
+[[files]]
+file = "config/questlog/quests/create_diesel_generators/wire_cutters.json"
+hash = "db3fc1e10b2b0593b696fa07c8b37a5826a68d6fc705d7889ad41c02b1fa659e"
+
+[[files]]
+file = "config/questlog/quests/create_extras/catalyst_sails.json"
+hash = "3b73725acafc42cad4b73c874e00c0f923fb7b8218b2ef1005022be18f40a9e4"
+
+[[files]]
+file = "config/questlog/quests/create_extras/chain_pulley.json"
+hash = "27d764a0facb6bea58bb4bec1940f915e14b4298d24f259016eb4174d0625173"
+
+[[files]]
+file = "config/questlog/quests/create_extras/copycats.json"
+hash = "372280572d5ced04fa3dd8979e79eaaad155917cf2ea4a1b03c5b550e821c17b"
+
+[[files]]
+file = "config/questlog/quests/create_extras/extra_gauges.json"
+hash = "65d964ea8279faaf4bd09800a9da20aef96cb8f4092ef46c5082eb00bb941aaa"
+
+[[files]]
+file = "config/questlog/quests/create_extras/flywheel_bearing.json"
+hash = "501e7563ad84583985ee07fbd66cb29f2bffd859dade5c34cf52de3cde9d4bd0"
+
+[[files]]
+file = "config/questlog/quests/create_extras/gear_upgrades.json"
+hash = "6b3a6060edd35476d9ebb60e9bda03e7e3abcfde149a20af62991c54ad06f76f"
+
+[[files]]
+file = "config/questlog/quests/create_extras/girder_strut.json"
+hash = "fcc17aafb4be2227c691686b8e319030cbdb784aa4e031ca3e806e1dd57a0763"
+
+[[files]]
+file = "config/questlog/quests/create_extras/gold_mixer.json"
+hash = "f067b4a63b7e12e81f9efdb01add43a25b933c0ee21e40733c2f4c7f073bace2"
+
+[[files]]
+file = "config/questlog/quests/create_extras/handheld_tools.json"
+hash = "28a5a8deb71be4a7d6a8d93bdecad0f972d9a79af6decea5c0867001ac9dfc42"
+
+[[files]]
+file = "config/questlog/quests/create_extras/hydraulic_press.json"
+hash = "86498e09e66b54ffc08898a3e7af449765f09258d7be65dbdb9e7147102385f0"
+
+[[files]]
+file = "config/questlog/quests/create_extras/industrial_fan.json"
+hash = "d76876a502d4e4c6d2db6abcbd83a771c4049b39d0f48e04600dc0b262f005b5"
+
+[[files]]
+file = "config/questlog/quests/create_extras/nixie_board.json"
+hash = "32ee99672b0293dcdbdd6b760b2cfb06bd61c70b00349fdad9cacb1c0d06c9ec"
+
+[[files]]
+file = "config/questlog/quests/create_extras/pattern_schematics.json"
+hash = "1cc4f31393bdc29c7dc68c70f754fb6c16f4d1c7d1f970a52d0f77bff47def08"
+
+[[files]]
+file = "config/questlog/quests/create_extras/robo_bees.json"
+hash = "cd8454a416dfa4be7ee5fe1d5b5e2c489e7f0f22cee24dc423e316bf9462a003"
+
+[[files]]
+file = "config/questlog/quests/create_extras/shipping_containers.json"
+hash = "22d71e915fabaf45e6b8f8c16f300469c4a95771da7ce76dbf75fc692d039f77"
+
+[[files]]
+file = "config/questlog/quests/create_extras/shuffle_filter.json"
+hash = "9cb5dd17fe85534a3f552ce628fdec4ffd4b0f433e789c087853b320870d1bd5"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/anti_radiation_suit.json"
+hash = "e6bc18b6d3880642b73374c2686fd16710c9649f2d54f8061f108f84188de091"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/coolant.json"
+hash = "046d0919bc1745e2bb9558d335aae84a77c620e4109a4eddd6011e5dbf9c47d4"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/enriched_yellowcake.json"
+hash = "6ccf2f5002f2c619a1ba39f184e2878788633752d44a2c3aa7c22bfe162e44be"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/enriching_fire.json"
+hash = "8a09bd4a2c708229f8d5727010ea521acb8fa588be32cbe64ea38c27fee1a4c9"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/going_critical.json"
+hash = "01c496e16a92a689aa322530d2b42e354cccdef636547e4d7e4c4be76159dedd"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/graphite_rod.json"
+hash = "9cb833bfc840a99f14aa5dda58d9b752bf51cc649aa6a578df2b6a4f82e758b9"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/lead.json"
+hash = "9ae1cb48400d464706a8f5cc1b4e295d73d378f610ba35299f5e0fe119deb699"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/reactor_blueprint.json"
+hash = "c6731dcde0ef1cb715a800814e385ff4defe6b9401a913f3a1e041b86e2c46d4"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/reactor_casing.json"
+hash = "d91c2601e0bdfbfc1b5065a6d7fa19971e910ed2534c42f925bfac735e4bb542"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/reactor_core.json"
+hash = "b0afc46d907def728a46f182cbd8e0439d67ceae33386ab9dd6095bf91a2bf7c"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/reactor_io.json"
+hash = "aef9a0844f26840898eaf87449162c0416a701c65380a40d0bb240f4ce7a163d"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/steel.json"
+hash = "26b97ed30d8b24aa3f22acaa80279ef968c3df44efd18e378e8e483f62d855fc"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/uranium.json"
+hash = "31f18f6e4ea2a17a8dc9269d9a82a3ad41c077fe10b049d1cd6249dd4a554fdd"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/uranium_rod.json"
+hash = "115158bc225c4a36bbc0b9a4b58d09e5338b430d8af84c34d43ee594ebf7bcb5"
+
+[[files]]
+file = "config/questlog/quests/create_nuclear/yellowcake.json"
+hash = "0ebf1b4933b28dee2f156c15e6ea40da14ec68ec0a96a40e3c7e6a75411d504e"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/about_create_stuff_and_additions.json"
+hash = "d9aa7bdd06e86f9409a190a5dfc9d5ec3592aebf2fbceef61f101e08ea6f32f8"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/andesite_exoskeleton.json"
+hash = "cead0e4f0dcebcdb8307482ad1329ff27b1bc8da68d648b2545afdc291164b9e"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/andesite_jetpack.json"
+hash = "950dfc43e3f264e5e877109a88c10d9b16841904040f4c426ca8a8ae614cafab"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/block_picker.json"
+hash = "2d2c087ab806f9a44caa60dc05adfd7aa7800a3f151e156a7ca2a07c92dbbf60"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/brass_drill_head.json"
+hash = "7d983737485cd1fc521a263797d969564a825cb8915645b9f0cecf97bf6f39e4"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/brass_drone.json"
+hash = "4bb1e597e96ad788b414966fadd225832600b9df3e919bd672bbedafb407a2d1"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/brass_exoskeleton.json"
+hash = "ccf7e3a23117e9989b70bbad8a91a4149fa0a32dd0b86e66ae32d2b3542a6080"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/brass_helmet.json"
+hash = "05d2f859a8a7fcdd0dc71495625d41d5a6df323ae1eecdf38f56f67c11ca98a8"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/brass_jetpack.json"
+hash = "2087a7d801e9b914e23f26828dbc11ca2e5f8ff0f6a1609fc5bf4ce2478c7bb3"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/copper_exoskeleton.json"
+hash = "ecf551dce3ac4029055a4777430dfa8fb56ac8b0cc39c46713b642eaec012c56"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/copper_helmet.json"
+hash = "a8e8b751521ee450fe321dbe25f361bf33d2e818eeb531fc65e2b2cca22ce8bb"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/copper_jetpack.json"
+hash = "cea13dffd840188c52d689866e60ece8f6fd966b7593f21be7692a9d4353569c"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/copper_magnet.json"
+hash = "3fbc28584781fd310f4adddaa66b6991a0b4fc25bd5b26509eb10af52397470d"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/drone_controller.json"
+hash = "5106b0fbe2967b48e97bc23bec18781953bfaba61ad2c3ed3d7452edb0e22559"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/fan_component.json"
+hash = "569532d31ca64d7a41b9cfea0cf0b6a246373ccebbc2f7c94c8dd47e259f433a"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/flamethrower.json"
+hash = "9832bfae0b18a365a2929a14fd2f4965ca5ca24ee44f1f94f6c9155abbfe5a4a"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/grapplin_whisk.json"
+hash = "ff94d351413bd5a0221e4ab993435fba2ae0e8701e454c591f601a8e7531e6d4"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/large_filling_tank.json"
+hash = "4ce4ad014de87ca95d2f1a68a47b367e857fca0703aa53accc83175089b05d74"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/large_fueling_tank.json"
+hash = "ce9c51b8ded06a168fa241e35d20a6b60c7221111c863510aeabb160fb5ffb14"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/netherite_jetpack.json"
+hash = "f568818496154655085a8c5c9df86fc92e172cd463b3f18fe8bcf812987019f2"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/portable_drill.json"
+hash = "ea29f09118e9ecc6cd198546c2d8ec756a12bdc780faf583b931ed88483f46b7"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/vault_component.json"
+hash = "635a3eb9286acc1033616aa9467ee7b0b92020df5e3f63eb7ae52ef5deb1470e"
+
+[[files]]
+file = "config/questlog/quests/create_stuff_and_additions/zinc_helmet.json"
+hash = "bc003732f3ade36a4694c07a220527e9364a5424c46e6ce52fca8b94b12287f5"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/blaze_enchanter.json"
+hash = "184df8ac49d74452646537a97945cb40f32fdb01f45717f58c512f3d1a341710"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/blaze_forger.json"
+hash = "0138ebd1fa92ed6f56d3470913e8b6644bfca649354a82090e5c9e95e153dadb"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/block_of_experience.json"
+hash = "2c1c0995946a21551732eab03b9ea9d6540831772ed9136fd25e0990e4502aab"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/block_of_super_experience.json"
+hash = "cf0586f9a5e2fb208f53258d6e0dcfc4f0af4ba0e623512bf515180d12d45b12"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/bottle_o_enchanting.json"
+hash = "8277f8a59e00f7a43398253d623837cc31f8cd93d92e9afd9a79e13d80207036"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/cake_o_enchanting.json"
+hash = "c001dc3d22dea357df6e8e50b37aad93dde827e0d2e0bcf011b34e871b487112"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/dispensing_xp_onto_the_player.json"
+hash = "3ca1ef3a91db6761a528317ec40b05cd03b5353d543911cfec057e90ecdbcae1"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/experience_hatch.json"
+hash = "f660ff8b786604a9312c8b259bd004402f781ed9174736216ec823214de3c1f2"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/experience_lantern.json"
+hash = "5fa7413af8d8a52702a11abee8cff71d7eb3122493d79e0c52aa7374e2ff321c"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/item_drain.json"
+hash = "38addf36c2ac71613a0317dd0478370f8b6953d2ba5a4bf4943aa995a6a96b67"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/mechanical_grindstone.json"
+hash = "987d2edb2b28abedca847cea30a77abcf932b0ebc9793f30591988f59918ae58"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/nugget_of_experience.json"
+hash = "ceef4ad753c0e7181b39d021a73054ecbaa302226cc0256785933e409c3b5b80"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/printer.json"
+hash = "f0ddffcc4821fc3ee23b802cf02f9d9b647b1bcc90650bed61664993733122e9"
+
+[[files]]
+file = "config/questlog/quests/enchantment_industry/spouting_xp_back_into_bottles.json"
+hash = "4141a0f09ebe8351df2f2746d26bab4754f60b9da45a4b15dda404425be45a76"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/a_morning_brew_coffee.json"
+hash = "43809abbbd7d8756aeb676d83cb75bb7559351d49e43bf795d4795e293db42e5"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/a_quick_fry.json"
+hash = "f3abce23f7358ecb9f6a0e00b544bfdcd1cdc5b495d12cfac3aad9efe4ddac67"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/a_simple_byproduct.json"
+hash = "f33f618464451f2197dd0f4e9a9b92f28dff8cb7b144987cc4f461769e62777b"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/a_tasty_cut.json"
+hash = "a70060e6fd7f1bcf9442898976f534ecc328103a790a5bec4fa2e13efae96237"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/barista_s_best.json"
+hash = "d93dd244a9707dd3a9dcc67196ea9b1a68f48cb3e3ba5b3ad0072bebb97aaa9d"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/basic_sustenance.json"
+hash = "47bc0c637baad71514e9cb589fcb0bb96cba17d8804dfe6fabf36a163a6177cb"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/chef_s_precision.json"
+hash = "e83f7773f7fc97cbb5628abeab1163e06cc133a83e0739e3bc78145e6c449d1a"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/efficient_farming_slice_and_dice.json"
+hash = "fa678832d88d6388e78f9cb7485bfb48ca7820214f430964659155193c7275c0"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/farmstead_ropework.json"
+hash = "6d96f3efcf719f817ae3b296fb3ff4288d74775adee6e0c523313c9d9a37381c"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/food_storage.json"
+hash = "9bf0286575574acb8ad00f9905f73a304363e627c97a5bceca7c1c4f1651863e"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/frying_up_dinner.json"
+hash = "8586867ad1b19b1b8a500909fff4fa60d4d2005b2f28ca1817d006875348c176"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/heat_source.json"
+hash = "34093c4dd829298b90c22c0cf3329f64b17571d1b596df91ee7e36d079fa87fc"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/liquid_gold_syrup.json"
+hash = "dd3f22eb016ace08a23440021ce61d8549e2c725657975b5403e92268a90213f"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/mechanical_slicing_slice_and_dice.json"
+hash = "4f6a2be53c0e24b1253b9eeb3c3260e1437db7b08299dc2c71b92d20a39c3302"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/new_exotic_crops_rustic_delight.json"
+hash = "f2b63647cc90895c02fe0d012d5201c8f984c944d45a98c83654d7f6861d68da"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/new_harvests.json"
+hash = "1c7a5d5cc7d945517f73c25461c8973fc3bff35df3fb02f8bbe2018df1ea988c"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/ocean_harvest.json"
+hash = "d406ec8434cfe84137e3eb10fa0684ef073e0932fdb49aa5fb246be7c293fbe7"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/the_cutting_edge.json"
+hash = "7499c4682b42938ae40aa60e84950b83524f75dd2b285f489d95f7b9808ee17c"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/the_essential_pot.json"
+hash = "a0d3babf93d63ad1aaaff5d81ef56268a6a01f3a3f5e5dd7bcb6e1ac6965d91b"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/the_feast_block.json"
+hash = "3466fe65e0e4128558b2731d8643dc2e64d6767df390e00b1de6390d33b46c35"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/the_perfect_stack_pancakes.json"
+hash = "289739d17c2bbf8d13a8d8d331ed976937c0bec214333e825ca4a8a8d0e20473"
+
+[[files]]
+file = "config/questlog/quests/farmers_delight/welcome_to_the_farm.json"
+hash = "7fa421465236211ee96d9f6d3090296767fd1b27ebdf37178b48f7ae72bb02a1"
+
+[[files]]
+file = "config/questlog/quests/flight_control/about_flight_control.json"
+hash = "bad0899c429b1bb54a0b00d342be7faa35bec4e2e17a3c874310c7c1c0193cd7"
+
+[[files]]
+file = "config/questlog/quests/flight_control/aerodynamic_trail_creator.json"
+hash = "40b2ce33cc8dc3f54890298fac733d6de5b8120f6b3b766c9011bc295e619310"
+
+[[files]]
+file = "config/questlog/quests/flight_control/altitude_stabilizer.json"
+hash = "888c2c850dfe2bccd3d7ba155e1942c73b5899ce3d62f520430f1907dd9e90a0"
+
+[[files]]
+file = "config/questlog/quests/flight_control/angular_velocity_coupler.json"
+hash = "71dc6be5496dfa3a1a9852aacafa58e590482856351fe9f8c19a6113fce69a4d"
+
+[[files]]
+file = "config/questlog/quests/flight_control/arresting_cable_anchor.json"
+hash = "cc53acfd28a506935d30c3ced9f212e70157814e048e1c5fed7e34200dedad5e"
+
+[[files]]
+file = "config/questlog/quests/flight_control/attitude_display.json"
+hash = "a03a95e3b1a93f590cc079234d400a2c92f126ab1fcf48e08cc9b61cc914e5bd"
+
+[[files]]
+file = "config/questlog/quests/flight_control/attitude_stabilizer.json"
+hash = "a55044680966e8684aa73b773df53380b65026dc70180eba4a138bd0c5424e1f"
+
+[[files]]
+file = "config/questlog/quests/flight_control/calculator.json"
+hash = "382b2c707b175538eba645e8162c72f359ec1c6c7210be69eb8cde300b2a2e4e"
+
+[[files]]
+file = "config/questlog/quests/flight_control/copycat_integrated_sail_i.json"
+hash = "70d7b460a3682b2a7f999c4199d9803bed2e0df5f8ce0a3cac2ad8b6194b190d"
+
+[[files]]
+file = "config/questlog/quests/flight_control/distance_coupler.json"
+hash = "2c2533d4046a2664843de35ccb3aaa47d4d701dcd2f058ac99f49ce893b37dbe"
+
+[[files]]
+file = "config/questlog/quests/flight_control/flight_control_computer.json"
+hash = "e2f05c0b9ca47acbf6ed267888ea1a12c7430c95ee5cd52bcaf8400152f2e5c5"
+
+[[files]]
+file = "config/questlog/quests/flight_control/flight_control_redstone_proxy.json"
+hash = "fddeba182eb6056631a9dc834a69eff13adc0c74b79a6ab9dbdad7d53b221c98"
+
+[[files]]
+file = "config/questlog/quests/flight_control/flight_control_terminal.json"
+hash = "6e01228c55b7f1e78026a81ac380523fefacfb715614109b1c1ddfa8a375d271"
+
+[[files]]
+file = "config/questlog/quests/flight_control/flight_control_tool_gun.json"
+hash = "7d72862794b4afa91d2c56daf650e645c5aa2c913661fba42d2e0dac170ade5c"
+
+[[files]]
+file = "config/questlog/quests/flight_control/flight_hud_projector.json"
+hash = "baa00fa22a0dfc81e62d88c6ec3c0fd364e68440da7d512c8e9423a0c0167759"
+
+[[files]]
+file = "config/questlog/quests/flight_control/forward_indicator.json"
+hash = "c6671ac8334aed5b450fa4f1e00145d9155f6aa2096bf9a971474310a36ee064"
+
+[[files]]
+file = "config/questlog/quests/flight_control/navigation_profile.json"
+hash = "31c4a01b6572e85cdd91d1fb6372783f501edb9c0e2141ac4c67e20fd65dfa99"
+
+[[files]]
+file = "config/questlog/quests/flight_control/navigation_profile_builder.json"
+hash = "2bd6bbfae20864167a2d5e26762c06f1ac3305c1a0636f1a2e705130c7ec3b25"
+
+[[files]]
+file = "config/questlog/quests/flight_control/navigation_terminal.json"
+hash = "b7d5fc0394b1ee45f6ff5da94a2c2dc2c52a469a637f6e7b45b9cfa99d2811af"
+
+[[files]]
+file = "config/questlog/quests/flight_control/small_smart_vector_thruster.json"
+hash = "1193b2fbdc5aec4777b15f368ad7318ddf8372fd6bac78642e8dd213df06eebc"
+
+[[files]]
+file = "config/questlog/quests/flight_control/smart_vector_thruster.json"
+hash = "69efe89efacfc986387476076b653ecbbeb5564dfe5abfcc33d6e287458bd0a5"
+
+[[files]]
+file = "config/questlog/quests/flight_control/tailhook.json"
+hash = "7df805a667518aa8ecbd9347caf576ef97db384b20ae06c8e30b061223fe12da"
+
+[[files]]
+file = "config/questlog/quests/flight_control/velocity_coupler.json"
+hash = "5352d9e0f3afb29e1f6d482c6df0c7ac71e00a08efd32f5ff20d4e04431f2f1f"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/acc_display_board.json"
+hash = "c148ab6f31d914da44aed3ae605ed1c9d590924e6be763b766d52dc0c7278022"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/advanced_control_computer.json"
+hash = "777063f44dd30f3a12c20695446d514faadee8efa4ad47630735694309b0f5a4"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/advanced_data_link.json"
+hash = "0639c2690fdf6c41be7a7387adedc6f19ecf112c8182ea6ddc13c462a15cb2e1"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/advanced_navigation_table.json"
+hash = "e9efc88d29dcbaa736760ba3b4d25f84bda0c62675f0eaebbafd403024019c94"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/aileron_bearing.json"
+hash = "c53d98324f494674fc2ec3ffe8b6fdda8e2d88ffe6cf2058d59a05a21f6889f6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/analogue_joystick.json"
+hash = "1dd2bd476ab7e92297121bf076b1457aa4e45ada02f56e9dce59718b5f143741"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/andesite_cable.json"
+hash = "489ab270b4121fb0730b19a2fda33972522b484e5b9cf8f9d1a2d64b3ffcc579"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/basic_control_computer.json"
+hash = "6d6b963cd117da1477dec9275d28f9e15f8713735fd05e2f374b45bea6f839fa"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/belt_wheel.json"
+hash = "a3f050a88720f4b84eb5899eb71239853c113bb3f9ed66906acc4b3c3df185e0"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/bi_directional_gearshift.json"
+hash = "60751f74e73fff9029c8d4adfd70dcadb618a1e65d9bd95b8205cad4de735ea3"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/blackstone_alloy.json"
+hash = "f9d7f47fe4ccf671f4fbdfb43fec48361902cfe671e89b22035cd53b10c57a09"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/blackstone_casing.json"
+hash = "70e24f5405340893c81d90920fed5084a982024bda5702e5a81a7ad26efccd18"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/blackstone_sheet.json"
+hash = "fb1511bbea5dbdc854a223c091a092c15923127315fd4f9441724b91254bc0cf"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/camera.json"
+hash = "a8980b621db8f9e14e5d4947b44afe0542a7fdba54f7ce27a54473372e5413c6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/claw.json"
+hash = "718e0f052e56062fd6bbe8e877071e918741c6ae818d655129eb5e1e4246c431"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/computation_mechanism.json"
+hash = "39e18a7029fc19331f63795babbe92dfaa5eba618a017437d1da073c84669675"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/computation_mechanism_2.json"
+hash = "1bc6f9f2ee39c942c48385e65e6db7777e7d763c30a6181970c98463db955ca0"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/contraption_network_linker.json"
+hash = "4f4e57b91f2cac55721fc4f871df3ba700154308f8b4263cde70c0fd1332e37b"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/copper_backtank.json"
+hash = "fffb08a0930ec0f19fc1dc294f3c1a4a89b4372e7d3d4c833710d26bbc2a75e3"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/entity_launcher.json"
+hash = "c6b54faaa2e4129487feda20d6fe7783eecb3d6a871c33f9948fb5dd2c707eb0"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/fuel_oxidizer.json"
+hash = "d07293159c4f259851e3c2637e5fa2c10f95e1343a8f1ac6043723cf1cb99ce7"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/industrial_alternator.json"
+hash = "8b337e4ba4a77f8440ba3c565d02a3618385985343b613d74a67d4d97e479be2"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/industrial_motor.json"
+hash = "713eb559c3c2f76ae4f0f2f601ea1650301fc480313c49b05ef46f0fe3f49856"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/large_ratchet_cogwheel.json"
+hash = "5b9bad27283db6a668b37a47f031ae26735bce95ed21af701a94a673c2b77348"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/physics_gantry_carriage.json"
+hash = "17c67b3e146118febdb13527bd8fe6a0b9c38ff7bab1b4b0e264b3b0e6838165"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/physics_gantry_shaft.json"
+hash = "7d85f8cd60f3021acc1abfd1a3fbbe0c8105ecc7c7ed22b341d5ecdfac2c2db1"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/physics_staff.json"
+hash = "078ea190107886e927c5d0f5c51076ef56c2ddc1c7a279c532f99373352398e6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/pilot_cap.json"
+hash = "c6003b010f6923bbe7a35cff1eaca6f10b003b1d65652a5f83d441bfd4366f88"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/powered_zipline.json"
+hash = "a07f7dd8bf90977d804d7245287feaee2e1716d64c14b981a2d30e597d32d147"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/pressurized_air_upgrade.json"
+hash = "36ee440c2f7eb6cde58fe3cdc70937d9d1c64337dbb524e3efd798843f2665d4"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/processing_upgrade_smelting_tier_1.json"
+hash = "ed46d0cc2809664555a24ca56575cc1c237a7319fd322428907100507aa51073"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/propulsion_upgrade_tier_1.json"
+hash = "f60455ef82a51cfa3c29bee91c16346e281c42a81e5631ec1ebf6f0989b9ad0b"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/propulsion_upgrade_tier_4.json"
+hash = "27c282f61fc6eefd964a8256d4cac5be93aa426da66d38814fdc99a1454530a6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/ratchet_cogwheel.json"
+hash = "00753c356a1914afaadde300f113c94b9d18420f9dd7e811c465fe3a7a21856a"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/rcs_thruster.json"
+hash = "1a8080878142d3f16381eec8cd19126b498deeb3edbf865fb13ef08c1e465158"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/scissor_piston.json"
+hash = "deab0d09fd8be7796d2c62e4d29e105dd0d68bf782251a6d205fe4f45ada1a80"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/servo_bearing.json"
+hash = "051fb8a243fc8ef32476939f5b5550389f56bc7faabbaad6cf5aa5e6ee108083"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/ship_control_module.json"
+hash = "e9e93f3631df912eec5a42723093d0b6678c0318acaab67f384de34e9c5b4871"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/ship_coupler.json"
+hash = "cf27be18fc1ad4ed7448dce442bcc0d18dab4d45ad0fc733d9a9dd662dc107d6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/ship_dock.json"
+hash = "41a0ede7dfca686e885a9a0609acdf69a9d2ebb0745b484cdb78be478a1bb971"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/shipping_manifest.json"
+hash = "5aac12577a54d7695da900d6dd49daf5d87f23ce04cc07c2a22f5a4786005893"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/shipping_schedule.json"
+hash = "4a52f07148144ce5ec6ba59c3aac1bb2db533cfa18259350dc7ac2365255100a"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_battery.json"
+hash = "e8ec0cb202009e1af5ad98d996f36f8402dabd372fd6b59e0df9f6560fcbd2e6"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_gearbox.json"
+hash = "0a3177b1a22aac3d8e870e9df792935ff8ea7ac9aeaa0c742b32cb957eb3367b"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_glasses.json"
+hash = "1271e71761ae263a807e6a12e475ea16381328f3fcda40f0a14ac31c92d9d606"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_tablet.json"
+hash = "8ec6166ce53ddd758d4412c7c353bf140b7f74a18dcadbc8e2110e3ac08afeae"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_tank.json"
+hash = "74d6ce5a07f1fb750cabd476b53f286e85442e51a63ca16dba2cdf0c1a62400e"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/smart_vault.json"
+hash = "265d73d5f7a93ed7be714f589127f34d9b2164357fa39352383f6540bae9a054"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/thruster.json"
+hash = "fe10235cd2f9af885da86b47594a5cec589421bc08a74daaa99cddd021eb7b32"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/thruster_lens.json"
+hash = "fab17db8b1f8e978c981e21262222c9ce209700059a523d24032ab431faa6fcf"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/universal_display_adapter.json"
+hash = "3b1ba4dff590e849be6ad5bfe7b76a30ec37e1e806483cc02812c5711788ad94"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/variable_transmission.json"
+hash = "0031df10a20a9e497565d268719b2a1cff0901b0839bafe055af8ccb438d906d"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/vector_bearing.json"
+hash = "80ffe59ef0dcfbce22f2c8683b4fbc99bcf6c7f989d625b69026909964270b3f"
+
+[[files]]
+file = "config/questlog/quests/gadgets_and_gizmos/video_guide.json"
+hash = "a09b2100bb1d2830e5593c38629714798f64392832ae22af1c4011fbad5b2d05"
+
+[[files]]
+file = "config/questlog/quests/getting_started/better_storage.json"
+hash = "5efa90d8c6ae3cb9c2de406e6b1a5e99c98401f126d9a06cebc476089c92e5e3"
+
+[[files]]
+file = "config/questlog/quests/getting_started/blaze_rods.json"
+hash = "75fe8d0ec092130804f8070ddccdeb0d15eb85be4e1e65f10bdb07b37cb5c102"
+
+[[files]]
+file = "config/questlog/quests/getting_started/copper_zinc.json"
+hash = "d364112a3813e161e403af8ce96e7090101520e5fe6e035432e5f40eebffe08f"
+
+[[files]]
+file = "config/questlog/quests/getting_started/diamond_time.json"
+hash = "2f4a0e1feeadd518be614b170d28d097892c100f827cb2e7ec00d2951dc2b062"
+
+[[files]]
+file = "config/questlog/quests/getting_started/first_storage.json"
+hash = "b5495b54ee429a77a3fa30ab0516946dd2a999d704b10d834c3f15b5a6957a28"
+
+[[files]]
+file = "config/questlog/quests/getting_started/iron_tools.json"
+hash = "e795c2c3e17c338c2577054a27b730bdd5970d9f4600c703fb59bc6e00964244"
+
+[[files]]
+file = "config/questlog/quests/getting_started/nether.json"
+hash = "172fc3f3d85692145992ee02dceef61f43aad225ed8ca68eabfe464f8f78d168"
+
+[[files]]
+file = "config/questlog/quests/getting_started/ready_for_create.json"
+hash = "240af5a09f6580efc4117865ebbeb2df06259de118709614a2b4ca0ec737c46d"
+
+[[files]]
+file = "config/questlog/quests/getting_started/stone_age.json"
+hash = "62291e379fbeaac8aed219006d15704792ec5638754acf0d8f35ced47188ab18"
+
+[[files]]
+file = "config/questlog/quests/getting_started/welcome.json"
+hash = "2d081c79ae7a6e68e0c7af2ea2bab127fe79f2a6b315b8be8ba055120cbc1edf"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/cable_hub.json"
+hash = "fa56331481adaa85e2eb1eea6c47bcaea8c968e25cd4b91a63f771910871cd67"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/connector_block.json"
+hash = "73cbf25a50147841755c06ffe72ce1239c51edeb02a177380ebc7f115bffcf0d"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/contraption_lift.json"
+hash = "1421fd0372365bd5ca31fe7151e8f25a10e7c9b9fe600f5f2d7c84d01f40ad20"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/control_desk.json"
+hash = "cb2908842f6dd61a2252d8b4361822103b5ba5693dcf03514107812d2a1c382b"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/control_panel.json"
+hash = "1fbce2a9e01fcdd786c33803ac3113b3ae01cd752473cab17895ae4ce9219cd5"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/klaxium.json"
+hash = "f900f1ec097d7273c2710e445ba0364060eb31180188049e4b11881850eab606"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/large_tracks.json"
+hash = "edfc5c0290ddf6a3817e589a53d1a1009e3f4f32503e579176e7ce15999f88ad"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/legs.json"
+hash = "08164928d2a0c99575ceabe6177937bfada5c767712a907236955474c637eb27"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/multi_channel.json"
+hash = "0abf23e935197853ad6865a29746bf933e30b327ea191d3b1d84756e0b528995"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/narrow_roads.json"
+hash = "b02af67aece63847fa8ddffd3e66a2c7dfe80136445f9fed7406499ae386f3c1"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/panel_modules.json"
+hash = "5190a153fbdf3d0ba732febcd027237fae441f6bae3d7c902e252bf0df12d31f"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/physic_welder.json"
+hash = "acdd312f68cc60bcade29f94559df2f9cd31023d637f269e5ac926814d58fe77"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/remote_pilot.json"
+hash = "a26f360f8875c3cab25277f5ac218f7c19c67b43fc7465c516ab652cd60e5d83"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/slime_tires.json"
+hash = "bfd856a06cc892a02cb19d15b0c856d5e536e607bd35dbf0150ebede0ca73361"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/special_feet.json"
+hash = "a66fe3052e25661805a2813f51b02a47a18f273117fc5715b3e2f80cd77db412"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/suspension_key.json"
+hash = "a7eaf816c2fd3652ce6b46ed3a15ff312574bdbec716c51e0959478ec5328d14"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/track_drive_wheel.json"
+hash = "f6323266e55a3d92b4c02efb51965de9b6a73435d804b8a3ce666e5db55b173c"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/track_mount.json"
+hash = "ba7300ba8ec43bec471a7f043b2f3193ffde4506924d67e60b895b3b0b83ecae"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/tweaked_controller.json"
+hash = "14d7ba4d3edab0c6454e29a3ccca48f489761002f1305fb4e37699f2129f66c3"
+
+[[files]]
+file = "config/questlog/quests/ground_vehicles/typewriter.json"
+hash = "dc72cfb1c49b1a668cc76f178c28e03b8e165930ef607d5eab6d6aa474d08987"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/better_horses.json"
+hash = "56283d1419692e10e06b5d6e8ee44c980dc595be0c94c4760c5714b0c43df56b"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/botanist_workbench.json"
+hash = "dfa1bd25f667de846866305ed62197d70adc426e3a34d4c2d54521ea82c6531b"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/building_gadgets.json"
+hash = "5f720e2cb5a6177e3c7498b299769d1d11d8bc6e6fa74bf3a72cedcc08b074a5"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/capture_net.json"
+hash = "b6064e52cd8166229aec5a9abff5e39f49fa4dd4658e344a0abca9c468752233"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/chipped_botanist_workbench_upgrade.json"
+hash = "1c7823d67b953efc8d8abe75fc58f5f8abee7b9eb601ef85a8525202839cab9c"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/chisel.json"
+hash = "915c052d004eb07fa5accf1af0fbd0365ad8b2fb26a2a024865a6ca259314489"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/construction_wands.json"
+hash = "d3b96b82a1644464db82bebe2b4ebdab5e13cc6c52006d0834835e9ae286a2b8"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/creator_s_sword.json"
+hash = "714b0599af76710b6241a0318ca0325131b44e899b13838650500d024d507b20"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/energy_trash_can.json"
+hash = "1c9822437b314f5d38c5d378745dceeb8c15d6beafdfa6fd2638346e2f5990f7"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/explorer_s_compass.json"
+hash = "5429e4e848cae6f21a828c7722650719105ce9d0963f95a90c19c82b23049400"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/go_prone.json"
+hash = "16750ffd2ad379d7101b499cbc5de059bd873851a01b80d1eb785134bdf3f356"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/horse_cart.json"
+hash = "8c036212a4fa7978b5604a3839b2d241c96243db671775bee19d219ece44d866"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/item_trash_can.json"
+hash = "3ce19882fcf7318f2c7c91fc41caaf54822a8e42b95fa60d71d00a6f161fb6b7"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/liquid_trash_can.json"
+hash = "0f76e618da16b2a8489a90049e2420c54ce86c3768005401752e17c04ca4f01e"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/mechanical_saw.json"
+hash = "8c3c86294772c13a5d5fe8e35e2ea07910b4a80dff8fff7036acccf1dd4cd06f"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/mega_torch.json"
+hash = "2ba45f9ad291ea88570b21f43577d046f7e9c8d806cfd7728806b1b7c6a8a81c"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/nature_s_compass.json"
+hash = "687fc8d2aee0bc10b5be151cd1b7ccbe68721acad65f1ba3bb29c92ed929344a"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/pack_animal.json"
+hash = "81d0fa4279e22e4e0de59e915704a6b90f201576ab340094c8dbc5506454f14b"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/portable_structure_container.json"
+hash = "e1420dd4bd214d4406e288f6399a5664d49bf927320f3509c4ae8305dfcf4508"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/rope_tricks.json"
+hash = "8f6e45d34c9bfda8f89947c8774c3357c0dfe21b20b73821f558f2e8b97de354"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/so_many_blocks.json"
+hash = "f5f1bbd1ff39d829d7bd63dd1e4908ac263acdd09d506f5d3f5761f53409e2e4"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/tape_measure.json"
+hash = "3b4285b75408b63fd455f1de05a83df7f01a39e5ca5ebe37a4cc4d6c62b87591"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/throwables.json"
+hash = "34aff912c7ca4756bc97b628e010581da3c36de2557591e7dd607538adab8c1a"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/tiny_redstone.json"
+hash = "08e716e4f0a4c2a4c5e1c66d34bf579b80afabee7bfd74f5db3a7a91db9600b1"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/ultimate_trash_can.json"
+hash = "a86fdacd62aeeb34e277bf89e698256d93178f4b2b90967acb6b55b6c48b64aa"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/white_hammock_cloth.json"
+hash = "a200b2c91b834ea2354a38c73a42eb43418d1d7a4f03d5657104b8082e0033d4"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/white_sleeping_bag.json"
+hash = "c29628d270bf3df054bfd7d5672ea603504e2509e6eaa945eee07699feba9b54"
+
+[[files]]
+file = "config/questlog/quests/handy_stuff/wooden_paxel.json"
+hash = "5d6e8177f096003dca5160ee2965cbc841908bf774a62dddc5b37a63a7efa42f"
+
+[[files]]
+file = "config/questlog/quests/kitchen/appliances.json"
+hash = "4280351530784c23e07ab044f70908e13a185452aae06b718a86bd093e3ef8ff"
+
+[[files]]
+file = "config/questlog/quests/kitchen/cheese.json"
+hash = "7059dbd502f4b069d11b4756b4cca2488031f316f057e70327379170c6cf3bed"
+
+[[files]]
+file = "config/questlog/quests/kitchen/cooking_table.json"
+hash = "e1a9857844e6fcca42448b9e226ad45411f0f579e40e342bd88693583482afc4"
+
+[[files]]
+file = "config/questlog/quests/kitchen/cow_in_a_jar.json"
+hash = "1f94cca599c7806c4c1047e175998678eeda93a247a06dc5fcf07be0c13ea0bf"
+
+[[files]]
+file = "config/questlog/quests/kitchen/juicer.json"
+hash = "800084d7a0200ce799b84c6152c22098c49d122e99d096196b8713540599a9fb"
+
+[[files]]
+file = "config/questlog/quests/kitchen/mechanical_cutter.json"
+hash = "a9a1be717703f7435fea1cd8741f63b5566003fc4d329a46b76de7000a603f31"
+
+[[files]]
+file = "config/questlog/quests/kitchen/networked_kitchen.json"
+hash = "a4a60c74e506a73cdda438b3261ce1f5618955cf1e08a6eb59ce063c752e3b60"
+
+[[files]]
+file = "config/questlog/quests/kitchen/new_crops.json"
+hash = "56de36f84569d21b92ecb2bfd7ef3ef0aad8a34152dcb31f28657d849bb83713"
+
+[[files]]
+file = "config/questlog/quests/kitchen/pantry.json"
+hash = "e63c6ddd855d407598e8336b28846f5d64d86e9fd62c5823cb4013ea2c708305"
+
+[[files]]
+file = "config/questlog/quests/kitchen/racks.json"
+hash = "7fb4d5d8f185a79aecf908d11ec5ff00a9a46778bb8fabb8cc38ca639cb2dc43"
+
+[[files]]
+file = "config/questlog/quests/kitchen/recipe_book.json"
+hash = "178a9ede931295c022f0ff00a3d814f9e72d2bf7d10816db2b2551bacf49a574"
+
+[[files]]
+file = "config/questlog/quests/kitchen/salt.json"
+hash = "3a10345a391e083c004f5b5fa7a6d497f66114d227f7c25f8fab584891f5b5b9"
+
+[[files]]
+file = "config/questlog/quests/kitchen/soup_factory.json"
+hash = "2e135071b76a911d94f30090c5ba929db7ba038ed849f5516b0ed5417b3eb6ca"
+
+[[files]]
+file = "config/questlog/quests/main/performance.json"
+hash = "93e6981b85385306375e3836f12358f8e582c63df65bf3dc14a59aa3dfefbec4"
+
+[[files]]
+file = "config/questlog/quests/main/welcome.json"
+hash = "10575c6ac726feabccd91fb0eea4a3e7612cf618338ecb60be8d1c3ab37b4b5a"
+
+[[files]]
+file = "config/questlog/quests/mob_spawners/a_new_tool_the_empty_soul_catcher.json"
+hash = "b207c1915ba1db7a4c5a2734963add5ff0fd8647d087c18473931bf02c8b3535"
+
+[[files]]
+file = "config/questlog/quests/mob_spawners/catching_souls.json"
+hash = "0244a214915594dea767fab9af2d4c9464708822b8aae6e06500b43fe2a9f23f"
+
+[[files]]
+file = "config/questlog/quests/mob_spawners/first_spawn.json"
+hash = "b95d3b4b5d1fc483ba7fc49f728d46e6a8b4936c6a7229c36357bc9b68acc689"
+
+[[files]]
+file = "config/questlog/quests/mob_spawners/the_mechanical_spawner.json"
+hash = "c2f6ccf34715ad8bc54f82859bd0c5de5fbd0c077ad78e89966e22c474428698"
+
+[[files]]
+file = "config/questlog/quests/numismatics/bank_card.json"
+hash = "13d432fd3ae3f2e2b27080dd9cd3c4b8c5477c6721c5d4241c0bef6a0dde8072"
+
+[[files]]
+file = "config/questlog/quests/numismatics/bank_terminal.json"
+hash = "ba6d6edd7051684703a6d826e89a8ef2e19159a5f00f7badcc323bfbfff06778"
+
+[[files]]
+file = "config/questlog/quests/numismatics/blaze_banker.json"
+hash = "076fe3c94a243fa582b42fa739a92f538743a34b91da0b7de9132d303d0b5e56"
+
+[[files]]
+file = "config/questlog/quests/numismatics/depositor.json"
+hash = "4cdecd46b7f7175ca7f0b4a22bc94e24baeb5afbc6e34c7262faccb6f1a9e919"
+
+[[files]]
+file = "config/questlog/quests/numismatics/vendor.json"
+hash = "638329213ac2173d00eb239dc6a05263548766caf7a3b12fb34c23cb9f15e491"
+
+[[files]]
+file = "config/questlog/quests/oritech/assembler.json"
+hash = "1a846798b38753205c087a1e502177c6cce65d2475e8f4b84bcfce1ea926e2bc"
+
+[[files]]
+file = "config/questlog/quests/oritech/centrifuge.json"
+hash = "2b265f0086004d0156d54d208ff1a8571d2ec6b3ffaa5818618b1db4a0afb3d0"
+
+[[files]]
+file = "config/questlog/quests/oritech/drone_port.json"
+hash = "4a02d3d80b351dcebfee0d4cdcfe269181320ce383daadc81f71421a4d68880a"
+
+[[files]]
+file = "config/questlog/quests/oritech/exo_suit.json"
+hash = "46cc58cb2d52fb83a3e694263850f4d3446c1fefe55f62f77687f2db809a57f5"
+
+[[files]]
+file = "config/questlog/quests/oritech/foundry.json"
+hash = "07ba1754ea53939c4f0b8c3061cfaa72f98f9af5b2f041ea9bb030a34d52d6c8"
+
+[[files]]
+file = "config/questlog/quests/oritech/generator.json"
+hash = "fa56f4dcc1304f60d89b80f3315345f22a584bca1119f39502bc5788b56d3fe2"
+
+[[files]]
+file = "config/questlog/quests/oritech/laser.json"
+hash = "9311ed71e35f13dc1bd69196be047150c1076f20a852a12798e2ea91cc6b0a30"
+
+[[files]]
+file = "config/questlog/quests/oritech/machine_frame.json"
+hash = "a2ba0f0ee88adbb3c0328bb9d7fe44ff46f1c595a8f8dc4d225142b9ef2f68aa"
+
+[[files]]
+file = "config/questlog/quests/oritech/motor.json"
+hash = "455ce2aa81de3c30090d3e63b42e34d14f86116b7641b180ff13894421d01db8"
+
+[[files]]
+file = "config/questlog/quests/oritech/nickel.json"
+hash = "c4883a26f1327e3095238bbf378a322d148e2059048e9ae33c3f72d3e748f820"
+
+[[files]]
+file = "config/questlog/quests/oritech/pulverizer.json"
+hash = "219bf007d8c7344358a98e91a8972b2f9690914368a0d05a0f891657d74f021f"
+
+[[files]]
+file = "config/questlog/quests/propulsion/about_propulsion.json"
+hash = "6bd1aec27a403d61b88ab6e90e105e4cde57dde5ac0f25b954469e5a7da89b75"
+
+[[files]]
+file = "config/questlog/quests/propulsion/cable.json"
+hash = "a3d7ad53f2348e8123ff1fbacf255b6e1311db1a5de7d6ccd41f0e14610ef5fd"
+
+[[files]]
+file = "config/questlog/quests/propulsion/coral_generator.json"
+hash = "3fa6fab39e5e9f24030fcd74fe39ba9c2f0090cb8c3052a8d3f340c7d4310dc2"
+
+[[files]]
+file = "config/questlog/quests/propulsion/ion_thruster.json"
+hash = "7c1bd80c7cf93be1240dec6802a41c827459a219140dbaf5a213bae0f8dd5ad4"
+
+[[files]]
+file = "config/questlog/quests/propulsion/liquid_burner.json"
+hash = "fbbf54db2115fdedbc303c60e58078243f9d30cea22829d640655a558fa664b2"
+
+[[files]]
+file = "config/questlog/quests/propulsion/liquid_vector_thruster.json"
+hash = "713d83fe95e0515c3c632b32885e9c507e7f0f3ca569aee9107c6c7dda8a4268"
+
+[[files]]
+file = "config/questlog/quests/propulsion/platinum_casing.json"
+hash = "505ff9fe472119ebd2018eeaf910c182f0193acd678ef45c380af39f8fdd51a0"
+
+[[files]]
+file = "config/questlog/quests/propulsion/platinum_fluid_tank.json"
+hash = "ee74e8079460ce17525c817224ba93caf0627f83cf8e69758ce67e9adb6e365a"
+
+[[files]]
+file = "config/questlog/quests/propulsion/platinum_ingot.json"
+hash = "d42e1c53f8e3918625a570aa2e5db669b8012a820699fd0a0c5d110386fdc740"
+
+[[files]]
+file = "config/questlog/quests/propulsion/redstone_converter.json"
+hash = "77c797f30bab793389642b59a1d7758a94fb6ca51d1e26022d42ac8850e26511"
+
+[[files]]
+file = "config/questlog/quests/propulsion/redstone_transmission.json"
+hash = "c7b536d0f37b5b2ef586ca109e7b1a1b22ebeb5e42b28fb71b7ef2da22cf92b2"
+
+[[files]]
+file = "config/questlog/quests/propulsion/solid_burner.json"
+hash = "aa7616b9bd142bed4bbbb693ba632b1cb0611943ab5f1b16c8abb79c1f3f5630"
+
+[[files]]
+file = "config/questlog/quests/propulsion/stirling_engine.json"
+hash = "01026c15de018c0da5c068cfd2951e0641ba1d861131fa7178b85561342f0153"
+
+[[files]]
+file = "config/questlog/quests/propulsion/thruster.json"
+hash = "6752b619280e80b06d9e9814cb85b032a85c0065a31b263a17976ebbb810231d"
+
+[[files]]
+file = "config/questlog/quests/propulsion/vector_thruster.json"
+hash = "502e1383598c1d431d1e1a8baf258122b027518d90d826eadce44a4fa8a88fde"
+
+[[files]]
+file = "config/questlog/quests/propulsion/wing.json"
+hash = "78d397ce5050641d2964c5e008e119690aa4524a4fce8a10fe50a13f2910c3aa"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/autocrafting.json"
+hash = "e0fd60860b1d07a03361c1a0254fe957c165501a0955e212c2c407fbcbc2142a"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/big_disks.json"
+hash = "86d05115cff3bed82bd284f0d246bd2032df202fe2287dc8471cd179e52acadc"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/controller.json"
+hash = "111ae563006091e233a03e02d57981a7525a7919374a72832846b85586767ae1"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/disk_drive.json"
+hash = "5a27d30de35e9f40e8e33522385b44d3bd1458edf70244862523e1a03fdf0e1c"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/grid.json"
+hash = "8957101e7ef7a28d86fb0ed366b940120304415f75fbfbf14087eb42034364ed"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/import_export.json"
+hash = "7879afd7b5e7ebf9f8bcb4633dc2aa9fa367f06f28f0e4638fbcfdfdca39e01c"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/processors.json"
+hash = "8744f2e09c082c4674b0d754c2acd1ffd59f157df1609889db25c6c2d621cbda"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/quartz_enriched_iron.json"
+hash = "30fb6f6a7b0b1d1ea42b687cd467d26702a84992a76d02ed6234a42d01f9c9f5"
+
+[[files]]
+file = "config/questlog/quests/refined_storage/wireless.json"
+hash = "fbe1b9889426b5678c27d05ef6b27d92cbc260d267dc732f7e706a81f2b9bf3e"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/alchemy_upgrades.json"
+hash = "a111558629adbf469d2e48a38d2a1e1b8f20d4952182da9228598f2aac49b824"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/backpack_upgrade_base.json"
+hash = "4565abc223e3a9453d831e75162030445470c99b653eb4b2df429a2061381cf5"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/blasting_upgrades.json"
+hash = "6b17b967fe0d365d074c162f64a7ad6117795926ed4db89458455e7b0ec7d12e"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/chipped_workbenches.json"
+hash = "26ea3f7ec7d6475ce9705053d6c297880034b721614c08693f2e63682ade0d1f"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/chipped_workbenches_i.json"
+hash = "18d5547d3e592041a2b13ed7e96c8b4bfa54770f837341e597183080cda09fc9"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/chipped_workbenches_ii.json"
+hash = "45eb9c0cbf1e798fd49de96ff52268929a6f6067138deb95428e63ec2616a939"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/compacting_upgrades.json"
+hash = "fcd2968528fd4022bf114bedeb2f082ee88ee4f8008c5a169ea64f5e768a0a6c"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/compacting_upgrades_2.json"
+hash = "a8bb9f15e1c99dd84fa4b83f31e6787d5576dd19447291eb377b0991ad07cef2"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/compression_upgrade.json"
+hash = "f14869947faa6333948ce80d59ff99b378a5e182bc99db138f939318a5c15505"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/copper_backpack.json"
+hash = "b120bc75b75cff564574e58217354a76ebc2fed1cba51e490a3fc187f603afc1"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/crafting_and_stonecutter.json"
+hash = "2c2f558133bc5421f2f5ead6f53b9aa770b8558814434062b85e0dde03b323a2"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/crafting_upgrade.json"
+hash = "2bd9fbf693520ae119198f4303285a84ce06c9b16c99d506b51013407605869f"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/deposit_upgrades.json"
+hash = "412cee9884d60de196ce4a636b1cb26266342e24fa139173e2f1fece152ca518"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/diamond_backpack.json"
+hash = "df6990bf7afc34966c0e1028e138a0dea2ec5b7f5c69867849d4e71a0ccfbfd6"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/everlasting_upgrade.json"
+hash = "9b6e37827a777989fe29732f84c9636223d287fe37c11a3eb41d94238076f0bd"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/feeding_upgrades.json"
+hash = "cc902eac51899fdc8530f42258e00e124fb85bd2f16a3ff925989a924f253b35"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/feeding_upgrades_2.json"
+hash = "17a2a9cf89d9b63c5d9ba21cd3ac93af5ebc67deb98beb2b174e0d4d8e770ec6"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/filter_upgrades.json"
+hash = "ea614715a8730d89189cc129ff74e1940211b66eefdd21f4185d432fcee43414"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/filter_upgrades_2.json"
+hash = "b3d3ceb9b9cd5854a6b27243111db11c7f5fd60dc88babf469422cb1b0cd84d9"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/gold_backpack.json"
+hash = "54394a8a15b18c352ebf9c7fba85104e0e2945c7c94b8f07b977d221d3f661cb"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/hopper_upgrades.json"
+hash = "d02da6d95f8eeb56a0a327addc79a5629ec0d8cc2b698213e6d97937365cab24"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/i_o_ports_and_decoration.json"
+hash = "f3fc0431b3da1fd3c54163c38d99872332b24fd7e3e066331caf7887eac37ff1"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/inception_upgrade.json"
+hash = "f41e473bce41fdf50fd64dac40b610dfd68137685227cfcda65fb793d23e01d3"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/iron_backpack.json"
+hash = "34186e9dfb2010f62b850e53b109210818153b8f8d647ca4c5ee9fa5268b37b1"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/jukebox_and_anvil_upgrades.json"
+hash = "4034b013e438797ef85dde899414ac708cef7ca268b912288954087e5bfb6193"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/jukebox_upgrades.json"
+hash = "1af931a66701e6930391473b22b185b738463e1a036e5832499ab30abadb98da"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/limited_barrels.json"
+hash = "b545f692d0ec2b0bf14db1ab5633a13688201814f56db551e81874831d4416b5"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/magnet_upgrades.json"
+hash = "ea8b7c6aeb4be1b6122c0c4c6fbd4ed6a1139173e8b844f54ca21742a33505dd"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/magnet_upgrades_2.json"
+hash = "1fcd1c64605b7cfa61d3e47733f5e1a1da7c8efae5adc28c39842717cb139ee7"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/netherite_backpack.json"
+hash = "34e7bf3c317740a23e60c56c661a0a851b478b431d51eabb351fceea4a97b828"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/pickup_upgrades.json"
+hash = "67229ea81d4c89468ecdf6175fb02e8dc9543271369928ca629cb1ceaf79b63b"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/pickup_upgrades_2.json"
+hash = "ca39f1d9cc71af5268348da3acb2f198acbe9412bea1e1d1003016034db07daa"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/pump_and_xp_pump.json"
+hash = "ab9fa9a7256d64e254c7ea7a66dd6124c02609addd2282d7b74d6414d6507adb"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/refill_upgrades.json"
+hash = "693f97dd3aedf80d44b8ede9f3dfd8816719942453a3bb23d2ca6e40f0b6da2f"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/restock_upgrades.json"
+hash = "aa3ca556a98add0befc15405795b2ba1d0d43b47e7933f08c63ebb26d4ab22ac"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/smelting_and_auto_smelting.json"
+hash = "1ae7d7c915c1f33346801258c00bed7cc22d048fa7d97c100754fd3658464581"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/smelting_and_smoking_upgrades.json"
+hash = "003162b7787ca94a653773da2131bf058c45ecbd2912a2a0bfcdbeef85c242d2"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/smithing_and_alchemy_upgrades.json"
+hash = "903361cc6457ea5d6e8316b99870723e131a79caeb9c31f1178fbbc35b18dfbd"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/smoking_and_blasting_upgrades.json"
+hash = "da441a56be1a149bb59193051b7eefdfe3bbfacdd2095b494b22591f4b92cd9d"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/sophisticated_chests_and_barrels.json"
+hash = "497e83f3e5f262c47ee9b38bd81f8d8ef2c561de74bee34ebefb1959f0159227"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/sophisticated_systems_introduction.json"
+hash = "57c4f13795ffa80e6b9ec776ecbea5952a7a8fadf334958a1cd02cca406e307a"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/stack_downgrades.json"
+hash = "1158a414564245d3afae4f44657f1fcf415a4eabc20f3d008ebc6de22f5bc448"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/stack_upgrades_starter_to_t4.json"
+hash = "bb9eadf7fa400cd66a51a4ee50dcb317b77bf9848238acaf6b73a2cff5cba7c8"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/stack_upgrades_t1_to_omega.json"
+hash = "80c90e33ef544fbf81c0733ec4e5ab6a46738eac1498893f0176a82f905f57f3"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/stonecutter_upgrade.json"
+hash = "44c9b2223bf90c994a628eac3f551add7b7185775ea7c52ef002a8b24ddd8c1d"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/storage_controller_and_network_tools.json"
+hash = "4f2fd9c73f697f9bad60a532481e4929756d60069af70fbf3cf97ddb425dc6a9"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/storage_tier_upgrades.json"
+hash = "ab1f7a988bbbc36376f6cdbd4b5223099f4d229ff6955bc1e57335be3734380a"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/storage_upgrade_base.json"
+hash = "282ffbf0063dc7c4f239e9879963d4ddae7adcbe068a0b9eec35a11ec5b104bd"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/tank_pump_battery_upgrades.json"
+hash = "330e2a6e497486790c9a5b4beec16f344047c534d47926274277ea0a227e1f33"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/the_basic_backpack.json"
+hash = "30ed3a8c12baa8ccfcd6a8ab4d144be9abf9ac6d88ec04cb02de9d162163a753"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/tool_swapper_upgrades.json"
+hash = "f446c4c8ba185fa386965901613a7a6ca3fde53f12e60dcf3bc6fc3dd770bdbe"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/void_upgrades.json"
+hash = "088066a99a45da287751fa8b2d62d869944343be11475e4effdf4cab56f89d7c"
+
+[[files]]
+file = "config/questlog/quests/sophisticated_systems/void_upgrades_2.json"
+hash = "b843fd9bf269bf9eb15235692dfc74922f0e8baf266dc5bf23febcb2139135c7"
+
+[[files]]
+file = "config/questlog/quests/synaxis/camera.json"
+hash = "14ae4ae387315b82a8308818b11e987ae3c560510e3b962112bb270b1cf349a3"
+
+[[files]]
+file = "config/questlog/quests/synaxis/compact_flap.json"
+hash = "99d163193db0100c9cb4ac41627b5c5bd7fd2baaa7ed2ee768456306ddbcdeba"
+
+[[files]]
+file = "config/questlog/quests/synaxis/control_chair.json"
+hash = "3682178162c242fbb2676ed6c935e05533ea2e68f1dbc4e347a054324a484ec7"
+
+[[files]]
+file = "config/questlog/quests/synaxis/dynamic_joint_motor.json"
+hash = "913d3ec91a2e24f3793dc3b3e766930e8b4874cc6eff4084206aa434f219535f"
+
+[[files]]
+file = "config/questlog/quests/synaxis/dynamic_revolute_motor.json"
+hash = "741636ec602127361127d2fd16a4ecb2821883e65ef7cafa54bf9b6b68dcad19"
+
+[[files]]
+file = "config/questlog/quests/synaxis/hydraulic_linear_actuator.json"
+hash = "a71d6c2a43a1666d09e8115842874306eac5cd1873be663c1ffcca2fc5fa2f5d"
+
+[[files]]
+file = "config/questlog/quests/synaxis/kinetic_resistor.json"
+hash = "e038f60fa8602ef3c22dccc99d25623c4085aed5bacbb4c495d1adf855e86a38"
+
+[[files]]
+file = "config/questlog/quests/synaxis/sequenced_gearshift.json"
+hash = "0648103ff590376cbef42d890320b97af84cb9a7dda4116cf245661249c7e7f5"
+
+[[files]]
+file = "config/questlog/quests/synaxis/synaxis_basics.json"
+hash = "c743f2d6d5a53ee23b0757e02b9c534a59ff1ff5a49707986839778607caeab9"
+
+[[files]]
+file = "config/questlog/quests/synaxis/video_guide.json"
+hash = "e8cf2da64fea811bd84513737f8313f2bc8f3926117820e581cdee44e999186d"
+
+[[files]]
+file = "config/questlog/quests/tinkers/anvil.json"
+hash = "d4e4bc42c26019cd30b6f14e9ed8ea5231b7c856d26da670b41b1ecd79bf9519"
+
+[[files]]
+file = "config/questlog/quests/tinkers/casting.json"
+hash = "d3632d2d0090e365e9da2000113891f28424fea19d16575d523ae4568e5df6a4"
+
+[[files]]
+file = "config/questlog/quests/tinkers/cobalt.json"
+hash = "1309020e18f2c97dda418dea66f6972f388eb31aaf973085554c20ad83ea39cb"
+
+[[files]]
+file = "config/questlog/quests/tinkers/first_tool.json"
+hash = "4ad1e75140835c5f7b45ea28eb44bf641ef12fe62bee9e8fc74934a16a9702e7"
+
+[[files]]
+file = "config/questlog/quests/tinkers/foundry.json"
+hash = "9f2a950480e1e4f1bcc0992cce31eb39c86546af1354da80100dc9ce0159355b"
+
+[[files]]
+file = "config/questlog/quests/tinkers/gold_casts.json"
+hash = "2a9d68d355e2398e9047d9c2548f7d8c19a67701cb2e509fb2d55bf131630d49"
+
+[[files]]
+file = "config/questlog/quests/tinkers/grout.json"
+hash = "759c9b7dfc450a563767edca152183088629b4ed8fb79708bf1f1516f01f20ec"
+
+[[files]]
+file = "config/questlog/quests/tinkers/manyullyn.json"
+hash = "13c8a70404dbf60df3430bc7b9b1b21af706579e60f7bbf721cdc5b4821d700d"
+
+[[files]]
+file = "config/questlog/quests/tinkers/materials_and_you.json"
+hash = "16bd987b1731f365e23aa482aa4480563eae2239ed9cfce6e41f2be361274a49"
+
+[[files]]
+file = "config/questlog/quests/tinkers/melter.json"
+hash = "ff2629469e4b604807fbb90fd356764c13c942f7427e4ea2eb48bacc171cc2a5"
+
+[[files]]
+file = "config/questlog/quests/tinkers/part_builder.json"
+hash = "95d65731caa5642412df37649499c72186c1b25985d3d441a84118b693c11631"
+
+[[files]]
+file = "config/questlog/quests/tinkers/patterns.json"
+hash = "87417b6dfca3d9797e3e8b02a7a8097050d215302995470f2b2506b0075b712a"
+
+[[files]]
+file = "config/questlog/quests/tinkers/slimesteel.json"
+hash = "830d59f073b56598e6b4431c119c02c8398c568556e4e0795c5015bdb7b54ce8"
+
+[[files]]
+file = "config/questlog/quests/tinkers/smeltery_frame.json"
+hash = "d363ba936098ffc92d46b0b4d48244c35f949539d631d820bdde7931bb9133f6"
+
+[[files]]
+file = "config/questlog/quests/trains/buffer.json"
+hash = "cd1edd6856b04606d731ba8e946547684413b5ad8cfe9119323477df52fbcc17"
+
+[[files]]
+file = "config/questlog/quests/trains/conductor.json"
+hash = "15419cede3494e6879296968c184c8f6d77c1b83ace15cd8df0cf634677cb291"
+
+[[files]]
+file = "config/questlog/quests/trains/coupler.json"
+hash = "eeac53615d1aab42a37de5740af2938550453ae23572a862aa591a1eb397a25a"
+
+[[files]]
+file = "config/questlog/quests/trains/fuel_tank.json"
+hash = "c3f72af1cfb943c3f32098de9c35fe57d9579ff5f253c3a950dcf715831f9fe9"
+
+[[files]]
+file = "config/questlog/quests/trains/gauges.json"
+hash = "72f756263ce7a2fc4e2dafaab738a13e6a7a0a9ab3f9de906bcca6c3b1181c02"
+
+[[files]]
+file = "config/questlog/quests/trains/handcar.json"
+hash = "c6441342facd5db6d4cf316ad88d714c2f5e73c680fc2651e819e1fba902a6ec"
+
+[[files]]
+file = "config/questlog/quests/trains/locometal.json"
+hash = "a8a84d38c115db39ff518d54eadade27696f8b099abb4ddf3fa641b00636b286"
+
+[[files]]
+file = "config/questlog/quests/trains/monorail.json"
+hash = "144369dcf3d278694ae9f073df10ee5f8288a36c9edcfe244f0537cfaf81c187"
+
+[[files]]
+file = "config/questlog/quests/trains/portable_fuel_interface.json"
+hash = "53bf5f46faadefdee7bf60fd2c9f68ca2aa2db14c1741a70a262ccf91e851f44"
+
+[[files]]
+file = "config/questlog/quests/trains/remote_lens.json"
+hash = "b39a4dec1e77afeeb2630b2ee35f081aaeed79b35568b5e44d442a762a290d9e"
+
+[[files]]
+file = "config/questlog/quests/trains/semaphore.json"
+hash = "c28fb990db535a67dd616638b7117706b56b519b4971d7f08ccb5e13fd777443"
+
+[[files]]
+file = "config/questlog/quests/trains/switches.json"
+hash = "b472c7a2936cfefa523545432bb8f28025ed24dfb7ddf7482f53bade5d4ec8dd"
+
+[[files]]
+file = "config/questlog/quests/trains/whistle.json"
+hash = "2c0801674373c8f0aad1e0f3aa05bd53d233f9fa322f8492ff4ba280ed6c776a"
+
+[[files]]
+file = "config/questlog/quests/weather/aluminum.json"
+hash = "af34cc152d10f91602702731dcc713cf2a0e65174f1d393912e3d22847248724"
+
+[[files]]
+file = "config/questlog/quests/weather/calibration.json"
+hash = "1688a452bef03d144d76557c560a3e68e84e5b3184966f132e8ac73ee166d328"
+
+[[files]]
+file = "config/questlog/quests/weather/cinnabar.json"
+hash = "7e53d83d06b7e6e40faf178739cfa9e03121310b5a5f1c378ba39c54cb39abb2"
+
+[[files]]
+file = "config/questlog/quests/weather/crystals.json"
+hash = "c1e46e8ea97a9e256c40c5ac101f2a96dcaa5e8e566eb5974434ad23b519c8bb"
+
+[[files]]
+file = "config/questlog/quests/weather/instruments.json"
+hash = "4b53be8009b49e12bf9c1e3011b4f297654b78d78c1a9c64581bdf05ecfd6568"
+
+[[files]]
+file = "config/questlog/quests/weather/mercury.json"
+hash = "0110bd9b2b72252a0a37ed4729e1f2426392c91464ff032b83e43610de160203"
+
+[[files]]
+file = "config/questlog/quests/weather/seeding_rockets.json"
+hash = "3822fbf16210431d079ffe584d79797bcf28c22950abefdea163063e02e485bb"
+
+[[files]]
+file = "config/questlog/quests/weather/weather_station.json"
+hash = "5de2de3bcf47bf1a37a559e7a473164bf10d5bbbe549de1e99af26a95c14b3f8"
+
+[[files]]
 file = "config/quickskin-client.json"
 hash = "1c8deec01590421dcdf3e4ab9c822da32073dcb57f170f66b662c8a05edd802d"
 
@@ -2089,12 +6289,20 @@ file = "config/serilum/stackrefill.json"
 hash = "571b4ff7b80ea488c601071526099b7d7561987b7811646cccd129826c24ff49"
 
 [[files]]
+file = "config/serilum/starterkit/descriptions/Settler.txt"
+hash = "cef1e1529831307e775821b9d9b0b91fda8e23cd984e9ef031d492b58d2cbc29"
+
+[[files]]
+file = "config/serilum/starterkit/kits/Settler.txt"
+hash = "5d74f7a334e733e7493ebda9444b551ff183a176f1bacfcd0e607a2ed15170d0"
+
+[[files]]
 file = "config/serilum/starterstructure.json"
 hash = "ffdada207fe73265e0dd9ff49020baf879361a365b5f15ac32c8a7a94ecffe16"
 
 [[files]]
 file = "config/serilum/starterstructure/schematics/brokenbot.nbt"
-hash = "0b8e42ebf0d4895f93aa3983c2617a32d332c79353e3847a22d763ad43659b43"
+hash = "6aaef155211313058553c66e3415c620fedd272e60c0c916d6990cabb2b6f0d4"
 
 [[files]]
 file = "config/simpleradio-client.toml"
@@ -2222,19 +6430,11 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725"
+hash = "06ae3496422814a527dc53abbc1ba40dfb2042d86b288ad0b46a197c55e37c2b"
 
 [[files]]
 file = "config/ssrd-common.toml"
 hash = "69c8a1bbbd60cf870e316bbcc47afff88453fe68dd8994b7366c62b5fb3fb862"
-
-[[files]]
-file = "config/stellarcreateoptimization-client.toml"
-hash = "5ceb52378a2023e374a0e0f22bc30c545d6c35490d7148f8ac0495a6f85d3d72"
-
-[[files]]
-file = "config/stellarcreateoptimization-server.toml"
-hash = "c2a32ff8e40e6078e8849312603b5e33b9f54eab40bb327458b7ffb879e09937"
 
 [[files]]
 file = "config/stockbridge-client.toml"
@@ -2341,20 +6541,8 @@ file = "config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json"
 hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
 
 [[files]]
-file = "config/structure_generation_improver.json"
-hash = "0b91fca543717e10cd6846a50f9bbb340a477784abe670b7c4fc6427c4cc227d"
-
-[[files]]
-file = "config/structure_generation_improver.templates.txt"
-hash = "17f51af5385136d043f5eaa6f351ee2c63ede8a893cce40cc822a9b87a1e89fe"
-
-[[files]]
 file = "config/structureessentials.json"
 hash = "2e3d420f5c42b2f52489c30155c4a0c2ba588f08c582a5dac4c32b8695235b85"
-
-[[files]]
-file = "config/structurify.json"
-hash = "0c84b5b0b47d3dd0fafd83a27156c1835585abe73f402b0c9bb2a6a822e5c8ba"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -2387,10 +6575,6 @@ hash = "3839d53572708d4ff40eda96982c59e484d904b969597b23ad045af608db2f9b"
 [[files]]
 file = "config/tconstruct-common.toml"
 hash = "c084ba0db9ce00d375f183a939451fd6a6c3c7bb4c82e64432afd6791b929a10"
-
-[[files]]
-file = "config/tectonic.json"
-hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
 
 [[files]]
 file = "config/tinkerstoolevolution-client.toml"
@@ -2529,12 +6713,20 @@ file = "config/zfastnoise.mixin.properties"
 hash = "323be97f22e0b02458a4df8cb3222528e61f064de9e7803c69a3dcf9aa6ef64c"
 
 [[files]]
+file = "datapacks/CreateRubberworks_Compat_v8.zip"
+hash = "27175a008709a006ec10ac0b2b8f9dbc5510d216b4ec24ee9e27bffa89e0f7d4"
+
+[[files]]
 file = "datapacks/craftablenametag-1.21.1-0.1.jar"
 hash = "5df432a3d8fa77f1f18d29c3507b70f5daf9860e041875907f0d78ff551b83fe"
 
 [[files]]
 file = "datapacks/saddle-crafting-backport-v1.0.1.jar"
 hash = "4b7e2ae7228e21f02d9ccb06f765c89d7da85db80726a3419d0820fd745cd86d"
+
+[[files]]
+file = "datapacks/shvairPressure.zip"
+hash = "6a548c932c0a061eb1a1744eb41a440ca55de27cf317ba763008d7570d1e9b0f"
 
 [[files]]
 file = "datapacks/shvairPressure/data/shvair_pressure/dimension_physics/overworld.json"
@@ -2545,16 +6737,16 @@ file = "datapacks/shvairPressure/pack.mcmeta"
 hash = "4a4ce1e5f8332e98238b01f79a376b5c5c869fca113130085acf26441b6c4ef9"
 
 [[files]]
+file = "datapacks/sturdy_leaves.zip"
+hash = "de08db2e23d6b43823a4fe465f97a1e1e7ac1be16e99168a9cae993f40b13ea5"
+
+[[files]]
 file = "datapacks/sturdy_leaves/data/sturdy_leaves/physics_block_properties/leaves.json"
 hash = "5f4805d0715aab6bf4e6655b9c6c52fb2afb0b06bdce9b10f0a61809b78eb823"
 
 [[files]]
 file = "datapacks/sturdy_leaves/pack.mcmeta"
 hash = "ad3469b9a418c22cf9bb041367f5a6cce98b50937c9257e678f2d40651ad583d"
-
-[[files]]
-file = "datapacks/tectonic-3.0.28-neoforge-21.1.jar"
-hash = "cf188c70e7dd94f6e3a81cef9fe99f1151f13217809f7576aaedb0c3e6547ae1"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -2646,7 +6838,7 @@ hash = "5bc699921aa4481db49e50c75136e229448b59610226364151e73afb6ef4442c"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "c66ec2e6cf7c0527306e702407394341436f14303b3ed1a348d8e6770b79dd79"
+hash = "cdb109f1fc9d5d0701fa67e26a58d88861a2a98c378dd3edc74deec79315c734"
 
 [[files]]
 file = "kubejs/data/create/recipe/crushing/prismarine.json"
@@ -2702,8 +6894,13 @@ hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
 metafile = true
 
 [[files]]
+file = "mods/advanced-finders.pw.toml"
+hash = "f853439a1d0bef5b2e8c0ca942a7c79026b66464320f37f70989c6c74d6b247a"
+metafile = true
+
+[[files]]
 file = "mods/advanced-weather.pw.toml"
-hash = "65b38c21c9a5ff7b42722eb7aa7c9887101d92ceecfeb1744026fc4b334ff47c"
+hash = "9649ec6e0a96dc908c6a8b79878d62dad6c53109cf71636aa31a9a7aa066dbc4"
 metafile = true
 
 [[files]]
@@ -2728,7 +6925,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "e511d068e43fd6d1f3e1db102a5e54906342e052b97baf9bc46b86fe0232bd3d"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
 
 [[files]]
@@ -2738,7 +6935,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
+hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
 metafile = true
 
 [[files]]
@@ -2748,17 +6945,12 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "187eafde5974beee1263538b462b7b8fe2fc8948c5d413980d9796d55928580b"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
-metafile = true
-
-[[files]]
-file = "mods/ati-structures-fabricforge.pw.toml"
-hash = "489f70d4d99d9746b3fe825560175a809e6aa016422a4140bc31fac9b2101bfc"
 metafile = true
 
 [[files]]
@@ -2783,7 +6975,12 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "603cdc47142b5aa5729cbbf265a473574c9e2b55561de4318e9842d3d4b3b995"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "36a9ff7b84e3b3cd2cffa8cecdafd262c9e6f06ef96808deed21e31c273d1c72"
 metafile = true
 
 [[files]]
@@ -2812,13 +7009,28 @@ hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
 
 [[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "3aed389655bcea2cb145cab80316fe04b007af80bcbd5e0478ac2d23236ad611"
+metafile = true
+
+[[files]]
 file = "mods/betterf3.pw.toml"
 hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
 metafile = true
 
 [[files]]
+file = "mods/betternether-neoforge.pw.toml"
+hash = "9d5dfd3316a833596461f9cb96d8e77dd36e65a90083bf6a4e765eec8438d9de"
+metafile = true
+
+[[files]]
+file = "mods/biolith.pw.toml"
+hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
+metafile = true
+
+[[files]]
 file = "mods/biome-spawn-point.pw.toml"
-hash = "5bb34d5e0e34ea2c77556e25bd4a39644d41250cee8fa536ff7d11bb86b6cc4f"
+hash = "f89cca4911d0118567b4161a40a6ab3eea177cedcb17a757356eb85fa96df65d"
 metafile = true
 
 [[files]]
@@ -2827,8 +7039,18 @@ hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
 metafile = true
 
 [[files]]
+file = "mods/blur-plus.pw.toml"
+hash = "a73d8679c4bfd8fcb09b3c1397ee437fe22486db2a5819fad0a5a09fb281d952"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/boundless-quests.pw.toml"
+hash = "303bdfd0990d3ee0034f1f455ab3aa6753f6874ca52b666616cf82487b538323"
 metafile = true
 
 [[files]]
@@ -2853,7 +7075,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "e42363c32c9b6323eea977283c928cec373bfc415534ec92e9c3367ee8c54256"
+hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
@@ -2883,7 +7105,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -2898,7 +7120,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "0378ba7affc918f664e7001d8adeaab5bea39d45a001ddd58a6d4af1123e97e6"
+hash = "a8e1e3ed1e12e7913cd7a95393572f697f2c9c59c0374767223835695a13cbb3"
 metafile = true
 
 [[files]]
@@ -2908,7 +7130,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "c7f9286eabbfd298a73a92dc91031a27a8551a7cda8656f2173a4ba8cc0ac1a2"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -2927,8 +7149,13 @@ hash = "cee812e4fd2739fadae28e5d697c17b625da1ffcf943f4de7616f1cf596a31ff"
 metafile = true
 
 [[files]]
+file = "mods/controlify.pw.toml"
+hash = "e753411e53ae58f46754b5ef60e70af81a9ec6b5e31f99c47777cc59fbbc5fe4"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
-hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
@@ -2973,7 +7200,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "6250537704964c607af12706fb213affe686ac39f0316b880fb47f90aa20efba"
+hash = "7a6b5682d1b22fedd21fd4b0833d8baea70fd229640cf2035c124b57598ff130"
 metafile = true
 
 [[files]]
@@ -2998,7 +7225,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
-hash = "ede459754df771b7fed0268f983b67f9f98ccccd60df8958ffa49d28f0481106"
+hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
 metafile = true
 
 [[files]]
@@ -3153,7 +7380,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-let-the-adventure-begin.pw.toml"
-hash = "3a99e0babeb75872334ed2abd96949fb9e993690f27eb51dcb30ec376186c719"
+hash = "3335da2dab4b7ce03ed925ca3c4237bc2a6b2b410109c14b1b1b5a3fef1221b9"
 metafile = true
 
 [[files]]
@@ -3208,12 +7435,17 @@ metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "8b0901e2817876e7f6af0d92ad3fc442895d0744bf65734c939f17052266b217"
+hash = "4abbae1354bc8e14a1235d3bdace8dad59fab9a760c45ca03a6f12f40e1f84a9"
+metafile = true
+
+[[files]]
+file = "mods/create-rancher.pw.toml"
+hash = "2b569ab500222782459eaf6687d8dadeba330a075ab9deb25b6ce2cbdb8f1489"
 metafile = true
 
 [[files]]
 file = "mods/create-redstone-link-gui.pw.toml"
-hash = "ad1f77e1c24b2b07474122e1f14113531cf8fe63b16668e1dbe237920cbf099c"
+hash = "7db61d90602e0c1e75329b4a41514a950bb97b63c0159e7caa01e34adfc1e3b6"
 metafile = true
 
 [[files]]
@@ -3303,7 +7535,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "b6a535a801939a78f255203f7b28319773becca20cc88348f8764f4078816300"
+hash = "fc8bd339da642f099cf0c964940e9b69d0059440f0ccd925e800179326b659a8"
 metafile = true
 
 [[files]]
@@ -3338,7 +7570,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -3363,12 +7595,12 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
+hash = "36564fdc92c0d31376e4996f196b274a5994a48e378aed28b88570f207713034"
 metafile = true
 
 [[files]]
 file = "mods/despawn-tweaks.pw.toml"
-hash = "735622c7d6324d76352409c270d8068e3c2613411a8ceff56fab8625e4b3a484"
+hash = "4076e321b27336e46cc72efe822d3725e60815705421510b10658093d1eb5403"
 metafile = true
 
 [[files]]
@@ -3388,7 +7620,7 @@ metafile = true
 
 [[files]]
 file = "mods/drive-by-sable.pw.toml"
-hash = "97396ce6497542310eeaba1171c606ce461bfc0b8b6bf0c22bd44a45bfed1c5c"
+hash = "21891f8974583556bc32d58c79f504d013505d6994f45e28c5897ea99b53fc1a"
 metafile = true
 
 [[files]]
@@ -3423,12 +7655,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
+hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
+hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
 metafile = true
 
 [[files]]
@@ -3443,12 +7675,12 @@ metafile = true
 
 [[files]]
 file = "mods/extra-gauges.pw.toml"
-hash = "0a9dd2a94da8c6577d4317536217b1276137c596cc379c70110ff748068d0278"
+hash = "c6b533f8f665eed2fbfacc0a0cb4db1cc671c8e0d3409fa7ffe845ef066cb094"
 metafile = true
 
 [[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
-hash = "7a60a9640f09e527a7d2bef362ee0e950dc5047a549a2afcb802f266818b7cd4"
+hash = "4cfe001731eb349782c964641fb58ffa1e785feea49e0bf89012b08ab9b3012f"
 metafile = true
 
 [[files]]
@@ -3469,6 +7701,11 @@ metafile = true
 [[files]]
 file = "mods/fix-gpu-memory-leak.pw.toml"
 hash = "962f814c2d04b4e878ef6241c56658b4b71ef513fc1c4963ddb22c0fe17a1de9"
+metafile = true
+
+[[files]]
+file = "mods/forgeendertech.pw.toml"
+hash = "baed51f84f9bb105946b1902178a5d42df871daa28f03300b922bcc8ea3f2a46"
 metafile = true
 
 [[files]]
@@ -3508,7 +7745,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "108739f2fdaa6a885a3217ae692b2521ab10b8e71fa1222c67274ea0562649a5"
+hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
 
 [[files]]
@@ -3518,7 +7755,12 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
@@ -3548,17 +7790,17 @@ metafile = true
 
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
-hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
+hash = "ddf1892eef3ee557d3219433edd0133f910b20c5c14fb90e81be6aa2c25acb1f"
 metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "91e64f115f316af85a1162f327d2b14b4669e6f6dffafc468f633be4317cf3b4"
+hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
 metafile = true
 
 [[files]]
 file = "mods/integrated-villages.pw.toml"
-hash = "6119f4a28b047a9a1b47d5dd505ad43f407ab400dc94eb5d6d3d5189fea24ed3"
+hash = "db54cb927f9cd27005bd0eff8ca9567153982fd3953da4e33a1b0c89bfb421f2"
 metafile = true
 
 [[files]]
@@ -3573,12 +7815,12 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "58333a1b7c35bd5940e63b498cf44da16b1f2464c73d72203d1fed84ccfd352a"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
@@ -3588,7 +7830,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
-hash = "fe1354d34df356e42dbea734d30c44b46a4484dcd68a23045927277dafefab9d"
+hash = "e869a63e93994ff0254ab63c7e5c14a713a0249fb06ed7c0ad35824ec31c8efc"
 metafile = true
 
 [[files]]
@@ -3598,7 +7840,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
-hash = "173b864c8e86c8c2a1b4e80d5610d9bf2c00e8266cd59648de029d3be85c7a4e"
+hash = "397f35d7eccfd938827dc2e16fad9619213604b5e9f81d0d54f0674b1d3df6b6"
 metafile = true
 
 [[files]]
@@ -3613,7 +7855,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "1506a3d749a45bc760b3ad57ef1fbb959f0c166b6d1d4955114fd66db7a4855d"
+hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
 metafile = true
 
 [[files]]
@@ -3623,7 +7865,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-hash = "00bacfc5a98d9b0dff90bbad503def28abf970a2061c9456f721e442bc32ab29"
+hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
 metafile = true
 
 [[files]]
@@ -3632,8 +7874,13 @@ hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
+file = "mods/large-ore-deposits.pw.toml"
+hash = "8603d1535791c912dafccf7d165e21d0a50fc942dd02795848252c0ab12e97a9"
+metafile = true
+
+[[files]]
 file = "mods/ldlib.pw.toml"
-hash = "b5b6587e134af00d356d4e7c8d16f189540d778e2e214063e1cc7a5baffd5481"
+hash = "e0d71c7d8b7861f5dcb05df5243dd26492a52e58d42cb44317ace47ee7ec1797"
 metafile = true
 
 [[files]]
@@ -3668,7 +7915,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "e95a7c54f936eda33a548766784f806aef2195204864a79e8535ce132c94e0f1"
+hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
@@ -3693,12 +7940,17 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "1bf9a73f7f3879aeed5e6d482a5e864b036e5659cc0e2d0c1f8a8ac8d67507c0"
+hash = "a09eb54213f40143d6620fdbac4268c6b03d0863f5a6b7e2d794dc52e86de9f8"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfiggui.pw.toml"
 hash = "d8afd0a5c81821405d41d4df8de6944f74b5264b486f8e5c481488073f447741"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "2f41a9e7ec737f03e34a668a435123bc0fe0e9007a334241678bb447895b1f43"
 metafile = true
 
 [[files]]
@@ -3718,7 +7970,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -3742,13 +7994,23 @@ hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
+file = "mods/natures-delight.pw.toml"
+hash = "da7f4de25d9376a5ea8beac1b2b9a79c04b46e93e6754261acb1a8a1da69cd6f"
+metafile = true
+
+[[files]]
+file = "mods/natures-spirit.pw.toml"
+hash = "63135851fff299b0cc1f0f616e20742a1629b2ed3f6e5f99955a2bb7e0b45597"
+metafile = true
+
+[[files]]
 file = "mods/nearby-crafting.pw.toml"
 hash = "6bd8afd9085b6620049bd0ebfc9680b6f86a80436b9d13da4439455777376665"
 metafile = true
 
 [[files]]
 file = "mods/neomantle.pw.toml"
-hash = "37f4c6e163e03cfb62b4cf783f308484bddbbf57a41401b9097b0676b05fea42"
+hash = "ca25cce9cf0fd0083eca6ff5d1b8553f9bd3059dcbc5cee187e4712204584ed2"
 metafile = true
 
 [[files]]
@@ -3758,12 +8020,17 @@ metafile = true
 
 [[files]]
 file = "mods/neotinkers.pw.toml"
-hash = "9df2bf85146d3c673f4a1198b1441bde9f236672bad50dcc5aeab33a89c5dc84"
+hash = "acba46ee892abcad57438a893b50c8e1c6812f5e4c59a2ae184925774258b645"
+metafile = true
+
+[[files]]
+file = "mods/no-mans-land.pw.toml"
+hash = "6ca5887511732d634a0540c1368ad709b1f7d66a16929c4c1af8ba64efe4791e"
 metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "fd84fcf376910b659fdfbcc2401aa545400b0d7c65834eb2fe22bae3a3c921c2"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
@@ -3773,7 +8040,7 @@ metafile = true
 
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
-hash = "a50655001b949eb799fb0e4870da2ac1dc9f77511761038c8b6bce59171b8af9"
+hash = "7c189fd86f510fc5697335a4a5f4b4bf8b1b7c301924477035795a5d139b64a0"
 metafile = true
 
 [[files]]
@@ -3794,6 +8061,11 @@ metafile = true
 [[files]]
 file = "mods/oritech.pw.toml"
 hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+metafile = true
+
+[[files]]
+file = "mods/overquartz.pw.toml"
+hash = "b3eb506a190515fc9debf632a545d0d4b285386d4094373c01cd04e09c3fd555"
 metafile = true
 
 [[files]]
@@ -3838,7 +8110,7 @@ metafile = true
 
 [[files]]
 file = "mods/quick-skin.pw.toml"
-hash = "8d0b5e871234d860d4a351043b53cb73886cd2cd3b2ab51d4ca70ee297477417"
+hash = "5a3ac481a6981fbb3609f7f54bff40335182740a403a10d8ef185640a499942e"
 metafile = true
 
 [[files]]
@@ -3863,12 +8135,12 @@ metafile = true
 
 [[files]]
 file = "mods/redirected.pw.toml"
-hash = "b0038c775e22fa883d474eb1ef0f686cc544091844e24a8a4b5774838059e808"
+hash = "07c1b609e9ceddaf99ba9c3d3ac62de669ed6b69e33dab2b189545c07d08fa5c"
 metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "8690379014fbba53059759936c7deb4d62aabc7a2006da3d45929dc582b119b7"
+hash = "20140ed1edd0a9208a9c6cc4d88b49a92f5800f9ff159c3efcabe2552985ea71"
 metafile = true
 
 [[files]]
@@ -3908,7 +8180,7 @@ metafile = true
 
 [[files]]
 file = "mods/rhino.pw.toml"
-hash = "2e8064e6ac6f707d6df65ee2738279ec31802ef70514584bb8c8a8ed2010f5f6"
+hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
@@ -3923,7 +8195,12 @@ metafile = true
 
 [[files]]
 file = "mods/sable-cleanup.pw.toml"
-hash = "a853620e7a9fff71bb22f2e467b5861bafdea792d4e679709800c587c98ae95c"
+hash = "4af6d85f4b2030e6e5edec34d65cf490a8c82f9d46631546bd5cb18c4ea16b6a"
+metafile = true
+
+[[files]]
+file = "mods/sable-ragdoll-corpse.pw.toml"
+hash = "9c418d8a79d2e1cbe199b2e1e78d36dd51e18a0858c7de90de4e64ac7dc5484f"
 metafile = true
 
 [[files]]
@@ -3952,18 +8229,28 @@ hash = "b9ceb0fa4707ced2e0467f334ce8b6cb2fd60c729b47aee065e2bb0d5b905189"
 metafile = true
 
 [[files]]
+file = "mods/sableragdoll-patch.pw.toml"
+hash = "efc8b5b43e91b42a3374db2619557db039e6431464051276f2a87ff1e2bbcf78"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
 
 [[files]]
 file = "mods/simplest-paxels.pw.toml"
 hash = "9c90beb1ab954aee90197ea8f7d9d834e4a166f8636f97f5c5b8aa04984db6f5"
+metafile = true
+
+[[files]]
+file = "mods/simpletoolbelt.pw.toml"
+hash = "7fec90b6d85756118344f677377bf8bf38d0acb2132c2045d3e45a998b853a51"
 metafile = true
 
 [[files]]
@@ -3993,17 +8280,22 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "7ece7b8e65ac74bc1c705a3e25948ce5772c26ddf148514f29d90920ca1c3866"
+hash = "b2652a820301e1f47c3e6f37e217a30e9b2560f50823412ac73af7092bcd2233"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+metafile = true
+
+[[files]]
+file = "mods/sooty-chimneys.pw.toml"
+hash = "924b292f54a9a8c7196773b03e1f503a0eb70af4c0aa06a02bfb6c8f4617c660"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-air-tank.pw.toml"
-hash = "378884ec507735110ab51a7446699d565bf1e5ac503f898e0d3c21ae04616b4b"
+hash = "91dcd355cd0a2717e8b6c9081244313cf4c15f62d686bdd738dbff7ba657ad4f"
 metafile = true
 
 [[files]]
@@ -4013,22 +8305,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8a6203521324d8359947340a6b39466e266d95998ebca7db3781d4439ad4fafe"
+hash = "15ad2ded0f4396add5c0174129d8e6ce8660ceffda560b734a7bdd04ad102809"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "de0d3c65a2a8c796dce223b73e76677d3976de19491ba0cb8d801fc6b45f002d"
+hash = "082d6240dde738b17d1d928400884455e3e5c04c2f67e25af131d89bcd871628"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "0ef48baddd8f67f923ed3e82beca19f583d85f171fd6c7fd8e42ac822c85a7ce"
+hash = "b51b32cc38b8cd8b4ac93c849f66d271f65d897b41226ee9943fe2f0a6ed7104"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "5fb2ee1d02b9f7de257b181194069b0f687e52c49fac35b908d0debe4416c06a"
+hash = "ae5639680eb173a9d319191a58fc858e77b5f73d1080b8d5bfe3df77074edbc0"
 metafile = true
 
 [[files]]
@@ -4042,6 +8334,11 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/sparsestructures.pw.toml"
+hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
+metafile = true
+
+[[files]]
 file = "mods/spider-overhaul.pw.toml"
 hash = "0a3eb13dcb17341686dd5e19869d05dffb5d72faa3b411d0f6e4e2f3dc5b558f"
 metafile = true
@@ -4049,6 +8346,11 @@ metafile = true
 [[files]]
 file = "mods/stack-refill.pw.toml"
 hash = "1986d4303ca24193e2ccfaa19e3c902872bb69582ede061b270269e3f404f84f"
+metafile = true
+
+[[files]]
+file = "mods/starter-kit.pw.toml"
+hash = "77b2d508b48df93ddb98153a3587d708160611ace4bb062f6e8eaa15b7379789"
 metafile = true
 
 [[files]]
@@ -4068,7 +8370,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-essentials-forge-fabric.pw.toml"
-hash = "7eef3e77e4800e7d58cf79919e67b7f4ed10db8ed66e54aca64340657639168e"
+hash = "83efb8e1faff655a1dc5db68924249da62d0159ec89d1e6759102312a6919d5a"
 metafile = true
 
 [[files]]
@@ -4083,7 +8385,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "5e8133fa52350f0b4a468c0db32aef9ab0abfdc88765c9a2baac4f9422e13493"
+hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
 metafile = true
 
 [[files]]
@@ -4093,7 +8395,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+hash = "5f43daeca7f7fd7c869fd5722d2eb46f8feb31d9fbff108b921042903bdaff4c"
 metafile = true
 
 [[files]]
@@ -4127,18 +8429,28 @@ hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
 metafile = true
 
 [[files]]
+file = "mods/travelers-titles.pw.toml"
+hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
+metafile = true
+
+[[files]]
+file = "mods/travelers-waystones.pw.toml"
+hash = "cda4581cb990f21300c7e18a087d82fb22c790a10c08651195f4a5569377fe0e"
+metafile = true
+
+[[files]]
 file = "mods/treeplacer.pw.toml"
 hash = "41e96a1b8f41a18fce986d64aed9c826fa6e7a9fd239943b2766ae815c9c3483"
 metafile = true
 
 [[files]]
 file = "mods/txnilib.pw.toml"
-hash = "bbf8f2ba1e4bba18c1f61b2f003063052f56dd9951ceae3e227b6cbf9affd29f"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]
 file = "mods/village-reputation-gossip.pw.toml"
-hash = "c1a47c7bce1958a495b5b9252e3d61f33eeb6f28ecb67e355647b3088784b719"
+hash = "86c0927604314a5367776c332c67768f83efebea4c78f2c1bed15e72937fca7a"
 metafile = true
 
 [[files]]
@@ -4157,8 +8469,18 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "fa532e53940af4a025002df6fb3c6cbe1ec6fe21655b361a3933e1e21ab4fdb5"
+metafile = true
+
+[[files]]
 file = "mods/worn-path.pw.toml"
 hash = "68f65057fac19c2fe39b673f659ffda11980b378eb2b4148e6eacf4584ee4f2e"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "98bb64a128df01ee47e8814acba00c72c298b3f69bb543de90e915b111c2b4ac"
 metafile = true
 
 [[files]]
@@ -4229,4 +8551,33 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Create LootR Chest.zip"
+hash = "04bfc424629cbbeeb0d2cfa88cfee388da893b84f55906aba2e8f8136368941c"
+
+[[files]]
+file = "resourcepacks/Create Style Interface 1.21 - v0.3.zip"
+hash = "fa8404b91545f33b8b1e0ad9c91b19c5e42d4ecfc93769f2e2d4b3f6dd656eb9"
+
+[[files]]
+file = "resourcepacks/CreateSophBackpacks.zip"
+hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+
+[[files]]
+file = "resourcepacks/CreateSophiStorage.zip"
+hash = "cea881b7e94723237391ef5075afc68e15bad74d124bb98220804fed1d48e580"
+
+[[files]]
+file = "resourcepacks/JustExpressions_v1.2.1.zip"
+hash = "33483ae3e6149aaa353c0d472afc7c8fdc3232c0e714666e246b9efb7a43aac5"
+
+[[files]]
+file = "resourcepacks/create-trash-cans-1.2.zip"
+hash = "532a8e930427821d506435a54e1a606c08d0ff8fdcc9ca016801cb2b0db7af59"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
 metafile = true

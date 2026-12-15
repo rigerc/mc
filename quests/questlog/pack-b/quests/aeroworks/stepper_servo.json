@@ -1,0 +1,22 @@
+{
+  "title": "Stepper Servo",
+  "description": "§9Controlling Rotational Angles using Stepper Servos§r\n• Stepper Servos rotate to an angle proportional to the signal strength\n• Right-click to set the angle of each step\n• A stronger signal rotates the Stepper more\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Precision Mechanism, Sequenced Gearshift, Brass Ingot and Electron Tube.§r",
+  "icon": {
+    "item": "aeroworks:stepper_servo"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:stepper_servo"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "status": "validated"
+}

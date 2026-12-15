@@ -1,0 +1,48 @@
+{
+  "title": "Ruby Gear",
+  "description": "Nether Ruby tools and armour. Combine them with Cincinnasite for the flaming versions.",
+  "icon": {
+    "item": "betternether:nether_ruby_pickaxe"
+  },
+  "chapter": "beyond",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/nether_ruby"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a Nether Ruby tool or armour piece",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:nether_ruby_pickaxe"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:nether_ruby_sword"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "betternether:nether_ruby_chestplate"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "betternether:nether_ruby",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

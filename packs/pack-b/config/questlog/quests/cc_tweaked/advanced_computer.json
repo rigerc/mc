@@ -1,0 +1,28 @@
+{
+  "title": "Advanced Computer",
+  "description": "The §6Advanced Computer§r adds a colour screen and mouse support, which lets you build real GUIs.\n\n§7Crafted from any gold ingots, any Connecting Black Stained Glass Pane and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:computer_advanced"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:computer_advanced"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

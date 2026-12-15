@@ -1,0 +1,22 @@
+{
+  "title": "Slimeball",
+  "description": "glue two simulated contraptions together",
+  "icon": {
+    "item": "minecraft:slime_ball"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 170,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:slime_block"
+    }
+  ],
+  "status": "validated"
+}

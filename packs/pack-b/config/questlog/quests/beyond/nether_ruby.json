@@ -1,0 +1,25 @@
+{
+  "title": "Nether Ruby",
+  "description": "§6Nether Rubies§r are rare gems from Nether ruby ore. They make the best BetterNether gear.",
+  "icon": {
+    "item": "betternether:nether_ruby"
+  },
+  "chapter": "beyond",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betternether:nether_ruby",
+      "required_amount": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

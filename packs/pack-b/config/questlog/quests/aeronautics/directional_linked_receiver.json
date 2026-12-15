@@ -1,0 +1,22 @@
+{
+  "title": "Directional Linked Receiver",
+  "description": "A redstone link with a visual cone, it can only see links infont.",
+  "icon": {
+    "item": "simulated:directional_linked_receiver"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:directional_linked_receiver"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:redstone_link"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "White Hammock Cloth",
+  "description": "Sleep the day away!",
+  "icon": {
+    "item": "comforts:hammock_white"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 170,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "comforts:hammock_white"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "comforts:rope_and_nail"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

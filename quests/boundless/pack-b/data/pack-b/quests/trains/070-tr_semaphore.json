@@ -1,0 +1,34 @@
+{
+  "id": "tr_semaphore",
+  "name": "Semaphores",
+  "icon": "railways:semaphore",
+  "description": "A /wSemaphore/x shows a signal's state with a classic arm. Mount it on a pole beside a signal.",
+  "category": "trains",
+  "sub-category": "railways",
+  "dependencies": [
+    "tr_signals",
+    "tr_conductor_whistle"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "railways:semaphore",
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "railways:track_switch_andesite",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 192
+}

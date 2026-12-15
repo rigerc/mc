@@ -1,0 +1,29 @@
+{
+  "title": "Pumpjack Crank",
+  "description": "Use ponder to help you make the Pumpjack\n\n(you can pump oil from stone)",
+  "icon": {
+    "item": "createdieselgenerators:pumpjack_crank"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 150,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/oil_scanner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:pumpjack_crank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:metal_girder",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

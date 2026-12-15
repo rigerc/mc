@@ -1,0 +1,25 @@
+{
+  "title": "Cinnabar",
+  "description": "§6Advanced Weather§r gives the world real weather. Measuring it starts with §6Cinnabar§r ore, which is the source of mercury.",
+  "icon": {
+    "item": "advancedweather:raw_cinnabar"
+  },
+  "chapter": "weather",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:raw_cinnabar",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

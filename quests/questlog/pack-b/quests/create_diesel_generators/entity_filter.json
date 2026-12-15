@@ -1,0 +1,22 @@
+{
+  "title": "Entity Filter",
+  "description": "§6Matches entities§r against a set of §6attributes§r or §6categories§r.\n\n§7Crafted from any Copper Nugget and any Black Wool.§r",
+  "icon": {
+    "item": "createdieselgenerators:entity_filter"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 50,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:entity_filter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Tailhook",
+  "description": "A §6Tailhook§r catches an Arresting Cable when you land on a carrier.\n\n§7Crafted from Iron Ingot and Control Unit.§r",
+  "icon": {
+    "item": "create_flight_control:arrester_hook"
+  },
+  "chapter": "flight_control",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:arrester_hook"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

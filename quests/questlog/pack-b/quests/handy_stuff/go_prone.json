@@ -1,0 +1,22 @@
+{
+  "title": "GO PRONE!!",
+  "description": "You can go prone with (Default key: C) \n\nTo get in those tight spaces around your machines!",
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "CARRY ON"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

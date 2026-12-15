@@ -1,0 +1,22 @@
+{
+  "title": "Limited Barrels",
+  "description": "High density bulk storage.\n\nThe §lLimited Barrel§r series sacrifices inventory slots for enormous stack capacity, ideal for bulk storage of single item types like stone, wood, or dirt.",
+  "icon": {
+    "item": "sophisticatedstorage:limited_barrel_1"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:limited_barrel_1"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:limited_barrel_4"
+    }
+  ],
+  "status": "validated"
+}

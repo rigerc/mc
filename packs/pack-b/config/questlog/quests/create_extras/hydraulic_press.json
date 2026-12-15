@@ -1,0 +1,29 @@
+{
+  "title": "Hydraulic Press",
+  "description": "The §6Hydraulic Press§r is Dreams n' Desires' heavy press for jobs a Mechanical Press can't do.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "dndesires:hydraulic_press"
+  },
+  "chapter": "create_extras",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_extras/gold_mixer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "dndesires:hydraulic_press"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

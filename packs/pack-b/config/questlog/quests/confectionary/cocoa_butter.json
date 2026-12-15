@@ -1,0 +1,28 @@
+{
+  "title": "Cocoa Butter",
+  "description": "§6Cocoa Butter§r comes from processing cocoa beans: press beans into Crushed Cocoa, then crush that to get Cocoa Powder and Cocoa Butter. It's the base for dark, white and ruby chocolate.",
+  "icon": {
+    "item": "create_confectionery:cocoa_butter"
+  },
+  "chapter": "confectionary",
+  "sort_order": 70,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:cocoa_butter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:cocoa_powder",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

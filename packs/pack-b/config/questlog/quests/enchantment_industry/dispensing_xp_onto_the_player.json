@@ -1,0 +1,23 @@
+{
+  "title": "Dispensing XP onto the player",
+  "description": "Getting back the xp\n\nOnce you have the xp stored in a tank, all you need to get the xp orbs to fall back onto the player all you need is a pump and pipe with nothing on the end this will pull the liquid xp down and dispense the orbs for the player to pick up",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Dispencing XP"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 5
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Wooden Paxel",
+  "description": "Paxels provide an eas way to break almost ANY block with one tool!",
+  "icon": {
+    "item": "simplest_paxels:wooden_paxel"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:wooden_paxel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:stone_paxel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:iron_paxel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:golden_paxel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:diamond_paxel"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "simplest_paxels:netherite_paxel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:netherite_ingot"
+    }
+  ],
+  "status": "validated"
+}

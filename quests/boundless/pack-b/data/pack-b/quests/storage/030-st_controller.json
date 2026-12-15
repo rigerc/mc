@@ -1,0 +1,37 @@
+{
+  "id": "st_controller",
+  "name": "Storage Controller",
+  "icon": "sophisticatedstorage:controller",
+  "description": "A /wController/x joins touching chests and barrels into one network you can search and insert into from a single block. Storage links extend its reach.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_tier"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:controller",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedstorage:storage_link",
+        "count": 4
+      },
+      {
+        "item": "sophisticatedstorage:storage_io",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

@@ -1,0 +1,43 @@
+{
+  "id": "st_tier",
+  "name": "Tier Up",
+  "icon": "sophisticatedstorage:iron_chest",
+  "description": "Right-click a placed chest or barrel with a /wTier Upgrade/x to upgrade it without emptying it.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_chest"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:iron_chest",
+        "acceptedItems": [
+          "sophisticatedstorage:iron_chest",
+          "sophisticatedstorage:iron_barrel",
+          "sophisticatedstorage:copper_chest",
+          "sophisticatedstorage:copper_barrel"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedstorage:iron_to_gold_tier_upgrade",
+        "count": 2
+      },
+      {
+        "item": "sophisticatedstorage:stack_upgrade_tier_1",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

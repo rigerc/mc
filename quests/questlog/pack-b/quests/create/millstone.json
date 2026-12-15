@@ -1,0 +1,33 @@
+{
+  "title": "Millstone",
+  "description": "§9Processing Items in the Millstone§r\n• Millstones process items by grinding them\n• They can be powered from the side using cogwheels\n• Throw or Insert items at the top\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Cogwheel, any Andesite and Andesite Casing.§r",
+  "icon": {
+    "item": "create:millstone"
+  },
+  "chapter": "create",
+  "sort_order": 300,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/andesite_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:millstone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:millstone",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

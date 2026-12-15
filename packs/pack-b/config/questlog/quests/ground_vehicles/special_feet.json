@@ -1,0 +1,43 @@
+{
+  "title": "Specialist Feet",
+  "description": "Swap the plain foot for a special one: §6Climbing Feet§r grip walls and ceilings, §6Jet Feet§r have a jet built in, and §6Claw Feet§r grab hold.",
+  "icon": {
+    "item": "let_it_walk:climbing_foot"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 180,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/legs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a special foot",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "let_it_walk:climbing_foot"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "let_it_walk:jet_foot"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "let_it_walk:claw_foot"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

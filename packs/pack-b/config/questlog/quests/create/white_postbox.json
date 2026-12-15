@@ -1,0 +1,33 @@
+{
+  "title": "White Postbox",
+  "description": "§6Postboxes§r send and receive packages for Frogports and trains.\n\n§7Crafted from Andesite Alloy, Barrel and White Dye.§r",
+  "icon": {
+    "item": "create:white_postbox"
+  },
+  "chapter": "create",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:white_postbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

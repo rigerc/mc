@@ -1,0 +1,39 @@
+{
+  "title": "Terminite",
+  "description": "Alloy Thallasium with Ender Dust in the End Stone Smelter to make §6Terminite§r, a strong metal for tools, hammers and armour.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "betterend:terminite_ingot"
+  },
+  "chapter": "beyond",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/thallasium"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/end_stone_smelter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:terminite_ingot",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "betterend:terminite_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

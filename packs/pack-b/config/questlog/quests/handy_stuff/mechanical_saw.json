@@ -1,0 +1,28 @@
+{
+  "title": "Mechanical Saw",
+  "description": "Chipped blocks can be automated with a mechanical saw!",
+  "icon": {
+    "item": "create:mechanical_saw"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 270,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/chisel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_saw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

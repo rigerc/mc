@@ -1,0 +1,85 @@
+{
+  "title": "Read the Sky",
+  "description": "Build the four basic instruments: §6Thermometer§r (temperature), §6Barometer§r (pressure), §6Hygrometer§r (humidity) and §6Anemometer§r (wind). Placed or portable versions both count.",
+  "icon": {
+    "item": "advancedweather:portable_barometer"
+  },
+  "chapter": "weather",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/mercury"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/aluminum"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Thermometer",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:thermometer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:portable_thermometer"
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "name": "Barometer",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:barometer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:portable_barometer"
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "name": "Hygrometer",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:hygrometer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:portable_hygrometer"
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "name": "Anemometer",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:anemometer"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:portable_anemometer"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

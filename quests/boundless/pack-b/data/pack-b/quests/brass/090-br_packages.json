@@ -1,0 +1,41 @@
+{
+  "id": "br_packages",
+  "name": "Packages",
+  "icon": "create:packager",
+  "description": "Create's logistics ship items as /wPackages/x. A Packager boxes items, addressed with a name on a sign or label. A /wFrogport/x sends and receives them along Chain Conveyors, and packages also travel on belts.\n\nCraft two packagers and a frogport.",
+  "category": "brass",
+  "sub-category": "logistics",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:packager",
+        "count": 2
+      },
+      {
+        "collect": "create:package_frogport",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:cardboard",
+        "count": 32
+      },
+      {
+        "item": "create:chain_conveyor",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 168
+}

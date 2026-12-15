@@ -1,0 +1,8 @@
+{
+  "name": "BIG CANNONS",
+  "icon": {
+    "item": "createbigcannons:solid_shot"
+  },
+  "order": 190,
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "A Simple Byproduct",
+  "description": "§lStraw§r is obtained by harvesting tall grass with a knife, and is used for crafting §lRope§r and decorating your farm.",
+  "icon": {
+    "item": "farmersdelight:straw"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/chef_s_precision"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:straw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:straw",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

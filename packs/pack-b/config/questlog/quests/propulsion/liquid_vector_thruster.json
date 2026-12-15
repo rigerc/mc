@@ -1,0 +1,28 @@
+{
+  "title": "Liquid Vector Thruster",
+  "description": "A thruster that burns liquid fuel and can steer its thrust direction.\n\n§7Crafted from Copper Sheet, Thruster, Sturdy Sheet, Redstone Link and Gyroscopic Mechanism.§r",
+  "icon": {
+    "item": "createpropulsion:liquid_vector_thruster"
+  },
+  "chapter": "propulsion",
+  "sort_order": 110,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:propulsion/thruster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:liquid_vector_thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createpropulsion:liquid_vector_thruster"
+    }
+  ],
+  "status": "validated"
+}

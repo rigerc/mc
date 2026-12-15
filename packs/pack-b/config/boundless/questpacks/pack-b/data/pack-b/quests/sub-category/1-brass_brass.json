@@ -1,0 +1,9 @@
+{
+  "id": "brass",
+  "category": "brass",
+  "name": "Brass",
+  "icon": "create:brass_ingot",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

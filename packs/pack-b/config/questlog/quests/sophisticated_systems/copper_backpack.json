@@ -1,0 +1,29 @@
+{
+  "title": "Copper Backpack",
+  "description": "Upgrade your backpack in a crafting grid. It keeps all its items and upgrades and gains more slots and upgrade slots.\n\n§7Made via backpack upgrade (see JEI for the recipe).§r",
+  "icon": {
+    "item": "sophisticatedbackpacks:copper_backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/the_basic_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:copper_backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

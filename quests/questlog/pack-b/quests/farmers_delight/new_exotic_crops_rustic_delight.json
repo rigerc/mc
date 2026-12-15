@@ -1,0 +1,41 @@
+{
+  "title": "New Exotic Crops (Rustic Delight)",
+  "description": "Begin cultivating §lBell Peppers§r, §lCotton§r, and §lCoffee Beans§r to unlock the unique recipes offered by §lRustic Delight§r.",
+  "icon": {
+    "item": "rusticdelight:bell_pepper_seeds"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/new_harvests"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:bell_pepper_seeds"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:cotton_seeds"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:coffee_beans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:bell_pepper_red",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

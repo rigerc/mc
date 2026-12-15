@@ -1,0 +1,33 @@
+{
+  "title": "§eGingerbread Man",
+  "description": "§9Resistance (0:20)",
+  "icon": {
+    "item": "create_confectionery:gingerbread_man"
+  },
+  "chapter": "confectionary",
+  "sort_order": 250,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/gingerdough"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:gingerbread_man"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:gingerdough",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

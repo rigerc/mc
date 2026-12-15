@@ -1,0 +1,37 @@
+{
+  "title": "Core Components",
+  "description": "The rotating heart of a jet: §6Compressor Components§r, §6Turbine Components§r and §6Aviation Blades§r.",
+  "icon": {
+    "item": "aeroengineering:turbine_component"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/engine_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:compressor_component"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:turbine_component"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:aviation_blade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Narrow Roads",
+  "description": "Offroad: Narrow Roads adds compact wheel mounts and a §6Tiny Tire§r for small cars that need to fit on paved roads.",
+  "icon": {
+    "item": "offroadstepup:compact_wheel_mount"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 50,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a compact wheel mount",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "offroadstepup:compact_wheel_mount"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "offroadstepup:centered_wheel_mount"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "offroadstepup:lateral_wheel_mount"
+        }
+      ]
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "offroadstepup:tiny_tire"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "offroadstepup:tiny_tire",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150
+    }
+  ],
+  "status": "validated"
+}

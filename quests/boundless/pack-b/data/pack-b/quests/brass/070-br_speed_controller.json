@@ -1,0 +1,37 @@
+{
+  "id": "br_speed_controller",
+  "name": "Speed Control",
+  "icon": "create:rotation_speed_controller",
+  "description": "The /wRotation Speed Controller/x sets an exact output speed, up to 256 RPM. Fast machines make fast factories, as long as your stress capacity keeps up.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_precision"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:rotation_speed_controller",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:large_cogwheel",
+        "count": 8
+      },
+      {
+        "item": "create:brass_casing",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 96
+}

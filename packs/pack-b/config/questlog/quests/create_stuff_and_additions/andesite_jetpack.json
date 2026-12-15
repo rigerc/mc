@@ -1,0 +1,28 @@
+{
+  "title": "Andesite Jetpack",
+  "description": "Andesite jetpack: more thrust and fuel than copper.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_sa:andesite_jetpack_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/copper_jetpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:andesite_jetpack_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

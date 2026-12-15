@@ -1,0 +1,29 @@
+{
+  "title": "Flywheel Bearing",
+  "description": "A §6Flywheel Bearing§r spins a heavy flywheel contraption to store and smooth out rotation.",
+  "icon": {
+    "item": "bits_n_bobs:flywheel_bearing"
+  },
+  "chapter": "create_extras",
+  "sort_order": 90,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_extras/girder_strut"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "bits_n_bobs:flywheel_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

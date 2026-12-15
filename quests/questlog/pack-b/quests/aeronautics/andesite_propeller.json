@@ -1,0 +1,23 @@
+{
+  "title": "Andesite Propeller",
+  "description": "A propeller for generating thrust",
+  "icon": {
+    "item": "aeronautics:andesite_propeller"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 450,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:andesite_propeller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeronautics:andesite_propeller",
+      "count": 3
+    }
+  ],
+  "status": "validated"
+}

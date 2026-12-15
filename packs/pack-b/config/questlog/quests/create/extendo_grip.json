@@ -1,0 +1,28 @@
+{
+  "title": "Extendo Grip",
+  "description": "Greatly §6increases reach distance§r of the wielder. Can be powered with §6Air§r §6Pressure§r from a §6Backtank§r\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create:extendo_grip"
+  },
+  "chapter": "create",
+  "sort_order": 990,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_crafter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:extendo_grip"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

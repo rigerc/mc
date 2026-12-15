@@ -1,0 +1,10 @@
+{
+  "name": "Oritech",
+  "icon": {
+    "item": "oritech:basic_generator_block"
+  },
+  "order": 300,
+  "default_chapter": false,
+  "hidden": false,
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Backpack Upgrade Base",
+  "description": "For Backpacks\n\nUpgrade bases are required to craft all functional upgrades. This is the §lBackpack-specific§r version (distinguished by its §lLeather§r texture).",
+  "icon": {
+    "item": "sophisticatedbackpacks:upgrade_base"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/the_basic_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:upgrade_base"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

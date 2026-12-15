@@ -1,0 +1,33 @@
+{
+  "title": "Weather Station",
+  "description": "A §6Weather Station§r collects readings, and a §6Weather Display§r shows the forecast so you can see storms coming.",
+  "icon": {
+    "item": "advancedweather:weather_station"
+  },
+  "chapter": "weather",
+  "sort_order": 60,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/calibration"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:weather_station"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "advancedweather:weather_display"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400
+    }
+  ],
+  "status": "validated"
+}

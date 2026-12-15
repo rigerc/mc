@@ -1,0 +1,33 @@
+{
+  "title": "Redstone Contact",
+  "description": "§9Redstone Contacts§r\n• Redstone Contacts facing each other will emit a redstone signal\n• This still applies when one of them is part of a moving Contraption\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Cobblestone, Iron Sheet and any redstone dusts.§r",
+  "icon": {
+    "item": "create:redstone_contact"
+  },
+  "chapter": "create",
+  "sort_order": 360,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:redstone_contact"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

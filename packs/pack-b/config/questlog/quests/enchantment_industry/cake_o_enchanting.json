@@ -1,0 +1,29 @@
+{
+  "title": "Cake o' Enchanting",
+  "description": "Turn your blaze into a SUPER BLAZE, just be careful of the explosion...\n\n§7Pack eggs, sugar and lapis in a Basin to make a Cake Base, then fill it with 1000 mB of liquid experience using a Spout.§r",
+  "icon": {
+    "item": "create_enchantment_industry:experience_cake"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 140,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:enchantment_industry/blaze_enchanter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_enchantment_industry:experience_cake"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

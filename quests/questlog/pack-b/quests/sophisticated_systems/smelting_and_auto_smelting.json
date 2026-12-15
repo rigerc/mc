@@ -1,0 +1,32 @@
+{
+  "title": "Smelting and Auto-Smelting",
+  "description": "A furnace on your back.\n\nThe §lSmelting Upgrade§r adds a portable Furnace to your backpack. The §lAuto-Smelting§r tier can pull fuel and run automatically.",
+  "icon": {
+    "item": "sophisticatedbackpacks:smelting_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 400,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:smelting_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:auto_smelting_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:auto_smelting_upgrade"
+    }
+  ],
+  "status": "validated"
+}

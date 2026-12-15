@@ -1,0 +1,9 @@
+{
+  "id": "power",
+  "category": "create",
+  "name": "Rotation",
+  "icon": "create:water_wheel",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cr_fan",
+  "name": "Bulk Processing",
+  "icon": "create:encased_fan",
+  "description": "An /wEncased Fan/x blowing through a block processes items in its air stream:\n- through lava or fire: smelting\n- through a campfire: smoking\n- through water: washing\n- through soul fire: haunting\n\nWashing crushed ores gives extra nuggets. Process any item with a fan.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [
+    "cr_millstone"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:encased_fan",
+        "count": 1
+      },
+      {
+        "achieve": "create:fan_processing"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:encased_fan",
+        "count": 2
+      },
+      {
+        "item": "create:chute",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 192
+}

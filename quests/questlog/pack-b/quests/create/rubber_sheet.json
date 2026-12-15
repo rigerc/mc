@@ -1,0 +1,35 @@
+{
+  "title": "Rubber Sheet",
+  "description": "Press Rubber into §6Rubber Sheets§r with a Mechanical Press (on a Depot works fine). Belts take three sheets. Funnels, Tunnels and the Spout take one each. Elevator and Hose Pulleys use a §6Rubber Block§r instead.",
+  "icon": {
+    "item": "rubberworks:rubber_sheet"
+  },
+  "chapter": "create",
+  "sort_order": 272,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rubber"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rubberworks:rubber_sheet",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "rubberworks:rubber_sheet",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

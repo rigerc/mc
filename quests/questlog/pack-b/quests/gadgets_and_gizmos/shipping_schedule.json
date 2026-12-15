@@ -1,0 +1,28 @@
+{
+  "title": "Shipping Schedule",
+  "description": "Programs §6ship routes§r between named Ship Docks, with instructions for stops, cargo handling and refuelling.\n\n§7Crafted from Train Schedule and Compass.§r",
+  "icon": {
+    "item": "createthrusters:shipping_schedule"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 530,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/ship_control_module"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:shipping_schedule"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

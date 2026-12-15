@@ -1,0 +1,27 @@
+{
+  "title": "Joystick Module",
+  "description": "The §6Joystick Module§r gives two axes of control. Each direction transmits on its own Redstone Link frequency. Sneak-right-click to configure the frequencies.\n\n§7Crafted from Analog Lever, Brass Casing and Transmitter.§r\n\nAlso collect: Copper Joystick Module.",
+  "icon": {
+    "item": "aeroworks:joystick_module"
+  },
+  "chapter": "aeroworks",
+  "sort_order": 80,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:joystick_module"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroworks:copper_joystick_module"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

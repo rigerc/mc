@@ -1,0 +1,22 @@
+{
+  "title": "Armor Piercing (AP) Heavy Autocannon Round",
+  "description": "Heavy-autocannon round that pierces armour.\n\n§7Crafted from any ingot cast iron, any ingot iron and any Acacia Slab.§r",
+  "icon": {
+    "item": "cbc_at:ha_ap_item"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 300,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbc_at:ha_ap_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder"
+    }
+  ],
+  "status": "validated"
+}

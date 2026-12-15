@@ -1,0 +1,45 @@
+{
+  "title": "Seeing Your Stuff",
+  "description": "The Grid is how you view and pull items from the network. A Crafting Grid adds a crafting table right inside the interface - highly recommended as your main terminal.",
+  "icon": {
+    "item": "refinedstorage:grid"
+  },
+  "chapter": "questlog:refined_storage",
+  "sort_order": 4,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:refined_storage/disk_drive"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "refinedstorage:crafting_grid",
+      "required_amount": 1,
+      "name": "Craft a Crafting Grid"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:grid",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "refinedstorage:cable",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "create:item_vault",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

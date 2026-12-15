@@ -1,0 +1,23 @@
+{
+  "title": "Cannon Mount Extension",
+  "description": "Extensions let you drive a Cannon Mount's yaw from further away.\n\n§7Crafted from Andesite Casing, any gunpowder and Shaft.§r",
+  "icon": {
+    "item": "createbigcannons:cannon_mount_extension"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 550,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:cannon_mount_extension"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

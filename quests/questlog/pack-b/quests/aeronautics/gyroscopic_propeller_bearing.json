@@ -1,0 +1,23 @@
+{
+  "title": "Gyroscopic Propeller Bearing",
+  "description": "a stable propeller bearing for helicopters. the bearing tries to keep the propeller upright",
+  "icon": {
+    "item": "aeronautics:gyroscopic_propeller_bearing"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 440,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeronautics:gyroscopic_propeller_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:white_sail",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

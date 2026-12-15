@@ -1,0 +1,45 @@
+{
+  "title": "Assembly Line",
+  "description": "The Assembler crafts complex components automatically. Many advanced Oritech parts are best made here. Feed it power and the ingredients, and let it work.",
+  "icon": {
+    "item": "oritech:assembler_block"
+  },
+  "chapter": "questlog:oritech",
+  "sort_order": 6,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:oritech/motor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "oritech:assembler_block",
+      "required_amount": 1,
+      "name": "Craft an Assembler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "oritech:adamant_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:electrum_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "oritech:motor",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

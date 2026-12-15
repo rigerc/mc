@@ -1,0 +1,37 @@
+{
+  "title": "A Quick Fry",
+  "description": "Use your new §lSkillet§r to prepare a §lFried Egg§r or cook some §lBacon§r. Skillet recipes are quick ways to cook small meals.",
+  "icon": {
+    "item": "farmersdelight:fried_egg"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/frying_up_dinner"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:fried_egg"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:cooked_bacon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:fried_egg",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

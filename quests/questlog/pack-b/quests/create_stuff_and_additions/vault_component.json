@@ -1,0 +1,28 @@
+{
+  "title": "Vault Component",
+  "description": "A storage upgrade for your Brass Drone, so it can carry items.\n\n§7Crafted from Item Vault.§r",
+  "icon": {
+    "item": "create_sa:vault_component"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/brass_drone"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:vault_component"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

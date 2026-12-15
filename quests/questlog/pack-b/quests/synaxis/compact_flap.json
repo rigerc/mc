@@ -1,0 +1,28 @@
+{
+  "title": "Compact Flap",
+  "description": "A §6Compact Flap§r is a small control surface for steering a flying or swimming craft.\n\n§7Crafted from Sequenced Gearshift and Windmill Sail.§r",
+  "icon": {
+    "item": "synaxis:compact_flap"
+  },
+  "chapter": "synaxis",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/sequenced_gearshift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:compact_flap"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

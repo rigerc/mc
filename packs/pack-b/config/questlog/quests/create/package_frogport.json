@@ -1,0 +1,33 @@
+{
+  "title": "Package Frogport",
+  "description": "§9Transporting packages between Frogports§r\n• Right-click a Chain Conveyor and place the Frogport nearby\n• Assign it an address in the inventory UI\n• If the address of an inserted package does not match it..\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Item Vault, any Slimeball and Andesite Alloy.§r",
+  "icon": {
+    "item": "create:package_frogport"
+  },
+  "chapter": "create",
+  "sort_order": 120,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:package_frogport"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cardboard",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

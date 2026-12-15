@@ -1,0 +1,22 @@
+{
+  "title": "White Sleeping Bag",
+  "description": "Sleep anywhere without changing your spawnpoint!",
+  "icon": {
+    "item": "comforts:sleeping_bag_white"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 160,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "comforts:sleeping_bag_white"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

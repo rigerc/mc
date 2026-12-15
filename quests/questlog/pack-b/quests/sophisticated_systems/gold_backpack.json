@@ -1,0 +1,33 @@
+{
+  "title": "Gold Backpack",
+  "description": "The gold tier: even more room.\n\n§7Made via backpack upgrade (see JEI for the recipe).§r",
+  "icon": {
+    "item": "sophisticatedbackpacks:gold_backpack"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 510,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/iron_backpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:gold_backpack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    }
+  ],
+  "status": "validated"
+}

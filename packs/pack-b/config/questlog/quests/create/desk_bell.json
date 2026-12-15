@@ -1,0 +1,28 @@
+{
+  "title": "Desk Bell",
+  "description": "Ring for Service! Emits a §6redstone signal§r when activated.\n\n§7Crafted from Andesite Casing and Golden Sheet.§r",
+  "icon": {
+    "item": "create:desk_bell"
+  },
+  "chapter": "create",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/block_of_cardboard"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:desk_bell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

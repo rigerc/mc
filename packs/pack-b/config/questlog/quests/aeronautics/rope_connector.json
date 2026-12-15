@@ -1,0 +1,22 @@
+{
+  "title": "Rope Connector",
+  "description": "A sturdy spot for connecting a rope",
+  "icon": {
+    "item": "simulated:rope_connector"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 230,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:rope_connector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:industrial_iron_block"
+    }
+  ],
+  "status": "validated"
+}

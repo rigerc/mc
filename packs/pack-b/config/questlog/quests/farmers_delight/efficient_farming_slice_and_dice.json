@@ -1,0 +1,33 @@
+{
+  "title": "Efficient Farming (Slice and Dice)",
+  "description": "The Sprinkler automates crop watering",
+  "icon": {
+    "item": "sliceanddice:sprinkler"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/mechanical_slicing_slice_and_dice"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sliceanddice:sprinkler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 45
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:rich_soil",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Aviation Alloy",
+  "description": "Real jet engines start with §6Aviation Alloy§r: mix iron with §6Netherite Powder§r in a Basin.\n\n§8Check JEI for the exact recipe.§r",
+  "icon": {
+    "item": "aeroengineering:aviation_alloy_ingot"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:aviation_alloy_ingot",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeroengineering:netherite_powder",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

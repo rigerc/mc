@@ -1,0 +1,28 @@
+{
+  "title": "Shipping Manifest",
+  "description": "Shows the items, fluids, and FE stored in whatever container it's attached to.\n\n§7Crafted from Clipboard and Chest.§r",
+  "icon": {
+    "item": "createthrusters:shipping_manifest"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 540,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/ship_control_module"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:shipping_manifest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

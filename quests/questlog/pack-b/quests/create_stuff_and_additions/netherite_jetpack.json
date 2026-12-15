@@ -1,0 +1,28 @@
+{
+  "title": "Netherite Jetpack",
+  "description": "The Netherite jetpack is the top tier. It's fast, tough and fire-resistant.\n\n§7Upgraded at a Smithing Table (see JEI for the recipe).§r",
+  "icon": {
+    "item": "create_sa:netherite_jetpack_chestplate"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_stuff_and_additions/brass_jetpack"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:netherite_jetpack_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

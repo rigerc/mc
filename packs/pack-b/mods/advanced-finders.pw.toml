@@ -1,0 +1,13 @@
+name = "Advanced Finders"
+filename = "AdFinders-1.21.1-10.1.4.0-NeoForge-build.1161.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SqCie2yJ/versions/Y8IKqZWT/AdFinders-1.21.1-10.1.4.0-NeoForge-build.1161.jar"
+hash-format = "sha512"
+hash = "478c30f11dba6a7881ed0ee13c8b9f24740bd5d9dfc1e54270a00b41eb1349fc61f83fa2068c2a3ff8190738c4010e09d3b17556463e477530fbed754ce9667a"
+
+[update]
+[update.modrinth]
+mod-id = "SqCie2yJ"
+version = "Y8IKqZWT"

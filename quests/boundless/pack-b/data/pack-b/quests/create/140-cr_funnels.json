@@ -1,0 +1,41 @@
+{
+  "id": "cr_funnels",
+  "name": "Funnels and Chutes",
+  "icon": "create:andesite_funnel",
+  "description": "/wFunnels/x pull items out of, or push items into, inventories and belts. /wChutes/x drop items straight down and, with a fan, push them up.\n\nTogether they connect machines without hoppers.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_belts"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:andesite_funnel",
+        "count": 4
+      },
+      {
+        "collect": "create:chute",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:item_vault",
+        "count": 4
+      },
+      {
+        "item": "create:depot",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 250
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 312
+}

@@ -1,0 +1,35 @@
+{
+  "title": "The Melter",
+  "description": "The Seared Melter is a one-block smeltery: it melts one metal at a time, and with a casting table and faucet it is enough to start casting. Build it before the full multiblock - it is cheap and gets you moving.",
+  "icon": {
+    "item": "tconstruct:seared_melter"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 4,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/grout"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_melter",
+      "required_amount": 1,
+      "name": "Craft a Seared Melter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_brick",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

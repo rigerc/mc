@@ -1,0 +1,23 @@
+{
+  "title": "Nugget of Experience",
+  "description": "Start of the exp journey\n\nGet some nuggers of experiance by crushing stuff! like ores or mobs.",
+  "icon": {
+    "item": "create:experience_nugget"
+  },
+  "chapter": "enchantment_industry",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:experience_nugget"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:experience_nugget",
+      "count": 5
+    }
+  ],
+  "status": "validated"
+}

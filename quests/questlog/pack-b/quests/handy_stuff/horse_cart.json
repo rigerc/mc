@@ -1,0 +1,39 @@
+{
+  "title": "Horse Cart",
+  "description": "A §6Horse Cart§r is pulled by your horse and carries riders, a chest or a plough. The §6Glidewing Harness§r slows big falls. Refuel it on an anvil with a Canister.",
+  "icon": {
+    "item": "icys-better-horses:horse_cart_gear"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 360,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:handy_stuff/better_horses"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a horse cart or a glidewing harness",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "icys-better-horses:horse_cart_gear"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "icys-better-horses:horse_stabilizer_gear"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

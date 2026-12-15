@@ -1,0 +1,39 @@
+{
+  "id": "gs_paxel",
+  "name": "One Tool to Dig Them All",
+  "icon": "simplest_paxels:stone_paxel",
+  "description": "/oSimplest Paxels/x combines a pickaxe, axe and shovel into a single /wPaxel/x. It saves hotbar slots and switching tools while you dig out your first base.\n\nCraft any paxel. An iron one is waiting as the reward.",
+  "category": "gs",
+  "dependencies": [
+    "gs_wood"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "simplest_paxels:stone_paxel",
+        "acceptedItems": [
+          "simplest_paxels:stone_paxel",
+          "simplest_paxels:iron_paxel",
+          "simplest_paxels:golden_paxel",
+          "simplest_paxels:diamond_paxel",
+          "simplest_paxels:netherite_paxel"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "simplest_paxels:iron_paxel",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 100
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

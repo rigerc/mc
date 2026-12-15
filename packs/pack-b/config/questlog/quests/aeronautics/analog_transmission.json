@@ -1,0 +1,22 @@
+{
+  "title": "Analog Transmission",
+  "description": "An encased cogwheen that can slow down the cog when powrered wth redstone when the cog is givin rotational power the shaft speeds up.",
+  "icon": {
+    "item": "simulated:analog_transmission"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 130,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:analog_transmission"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:electron_tube"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Variable Transmission",
+  "description": "Uses redstone to smoothly scale the rotation passing through it from completely stopped to full speed.\n\n§7Crafted from Andesite Alloy, Shaft, Redstone Dust and Gearbox.§r",
+  "icon": {
+    "item": "createthrusters:variable_transmission"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:variable_transmission"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:gearbox"
+    }
+  ],
+  "status": "validated"
+}

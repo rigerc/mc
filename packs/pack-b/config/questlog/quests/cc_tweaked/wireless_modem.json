@@ -1,0 +1,28 @@
+{
+  "title": "Wireless Modem",
+  "description": "§6Wireless Modems§r send messages between computers through §7rednet§r, without cables, within a limited range.\n\n§7Crafted from Stone and any Ancient Pearl.§r",
+  "icon": {
+    "item": "computercraft:wireless_modem_normal"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 100,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:wireless_modem_normal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:ender_pearl"
+    }
+  ],
+  "status": "validated"
+}

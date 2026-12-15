@@ -1,0 +1,22 @@
+{
+  "title": "Synaxis Basics",
+  "description": "§lSynaxis§r adds powered joints and controls for physics contraptions: motors that turn or swing a joint, hydraulic actuators that push, flaps for steering, and a control chair to fly the result.\n\nMost pieces are driven by Create rotation or redstone, so a §6Sequenced Gearshift§r is the key part for timing their movements.",
+  "icon": {
+    "item": "synaxis:control_chair"
+  },
+  "chapter": "synaxis",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read this quest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

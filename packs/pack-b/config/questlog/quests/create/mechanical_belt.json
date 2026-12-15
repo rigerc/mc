@@ -1,0 +1,37 @@
+{
+  "title": "Mechanical Belt",
+  "description": "§9Using Mechanical Belts§r\n• Right-Clicking two shafts with a belt item will connect them together\n• Accidental selections can be canceled with Right-Click while Sneaking\n• Additional Shafts can be added throughout the Belt\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from three Rubber Sheets (Rubberworks).§r",
+  "icon": {
+    "item": "create:belt_connector"
+  },
+  "chapter": "create",
+  "sort_order": 280,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/shaft"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/rubber_sheet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:belt_connector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:belt_connector",
+      "count": 5
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

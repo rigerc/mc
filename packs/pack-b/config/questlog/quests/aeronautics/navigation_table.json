@@ -1,0 +1,26 @@
+{
+  "title": "Navigation Table",
+  "description": "Provides redstone signal for navigation. Use a compas to link it to a lodestone",
+  "icon": {
+    "item": "simulated:navigation_table"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:navigation_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:compass"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lodestone"
+    }
+  ],
+  "status": "validated"
+}

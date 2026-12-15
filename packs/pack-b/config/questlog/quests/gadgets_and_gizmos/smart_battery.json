@@ -1,0 +1,29 @@
+{
+  "title": "Smart Battery",
+  "description": "Stores §6FE§r across a connected multiblock. Capacity grows with its size, and its tablet display shows stored energy and transfer rates.\n\n§7Crafted from Blackstone Alloy, Andesite Cable and Item Vault.§r",
+  "icon": {
+    "item": "createthrusters:smart_battery"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 410,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/andesite_cable"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:smart_battery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:andesite_cable",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

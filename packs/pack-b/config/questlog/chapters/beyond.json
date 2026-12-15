@@ -1,0 +1,8 @@
+{
+  "name": "Beyond",
+  "icon": {
+    "item": "betterend:eternal_crystal"
+  },
+  "order": 8,
+  "status": "validated"
+}

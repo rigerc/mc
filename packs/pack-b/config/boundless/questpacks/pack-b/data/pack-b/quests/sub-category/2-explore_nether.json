@@ -1,0 +1,9 @@
+{
+  "id": "nether",
+  "category": "explore",
+  "name": "The Nether",
+  "icon": "minecraft:netherrack",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

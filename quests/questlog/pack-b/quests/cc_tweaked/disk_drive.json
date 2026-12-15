@@ -1,0 +1,28 @@
+{
+  "title": "Disk Drive",
+  "description": "The §6Disk Drive§r reads and writes floppy disks, which is the easiest way to copy programs between computers.\n\n§7Crafted from Stone and any redstone dusts.§r",
+  "icon": {
+    "item": "computercraft:disk_drive"
+  },
+  "chapter": "cc_tweaked",
+  "sort_order": 50,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:cc_tweaked/computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "computercraft:disk_drive"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

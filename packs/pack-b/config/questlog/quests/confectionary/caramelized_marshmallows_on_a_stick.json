@@ -1,0 +1,33 @@
+{
+  "title": "Caramelized Marshmallows on a Stick",
+  "description": "§9Speed (0:10)\n\n§7Smoked from Marshmallows on a Stick.§r",
+  "icon": {
+    "item": "create_confectionery:caramelized_marshmellow_on_a_stick"
+  },
+  "chapter": "confectionary",
+  "sort_order": 220,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/marshmallows_on_a_stick"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:caramelized_marshmellow_on_a_stick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:marshmallow",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

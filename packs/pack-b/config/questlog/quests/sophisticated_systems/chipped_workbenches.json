@@ -1,0 +1,52 @@
+{
+  "title": "Chipped Workbenches",
+  "description": "Add the full range of §lChipped§r decoration workbenches directly to your static storage blocks for easy access while crafting.",
+  "icon": {
+    "item": "sophisticatedstorage:chipped/botanist_workbench_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 270,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/storage_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/botanist_workbench_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/glassblower_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/carpenters_table_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/loom_table_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/mason_table_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/alchemy_bench_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:chipped/tinkering_table_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:chipped/tinkering_table_upgrade"
+    }
+  ],
+  "status": "validated"
+}

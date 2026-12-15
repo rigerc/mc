@@ -1,0 +1,28 @@
+{
+  "title": "Hydraulic Linear Actuator",
+  "description": "A §6Hydraulic Linear Actuator§r pushes and pulls in a straight line, like a piston for physics contraptions.\n\n§7Crafted from Shaft, Mechanical Piston, Piston Extension Pole, Brass Casing and Sequenced Gearshift.§r",
+  "icon": {
+    "item": "synaxis:hydraulic_linear_actuator"
+  },
+  "chapter": "synaxis",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:synaxis/sequenced_gearshift"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "synaxis:hydraulic_linear_actuator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

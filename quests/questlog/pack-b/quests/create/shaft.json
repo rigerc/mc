@@ -1,0 +1,29 @@
+{
+  "title": "Shaft",
+  "description": "§9Relaying rotational force using Shafts§r\n• Shafts will relay rotation in a straight line.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Cut with a Mechanical Saw from Andesite Alloy.§r",
+  "icon": {
+    "item": "create:shaft"
+  },
+  "chapter": "create",
+  "sort_order": 80,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:shaft"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:shaft",
+      "count": 10
+    }
+  ],
+  "status": "validated"
+}

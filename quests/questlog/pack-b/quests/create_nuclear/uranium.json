@@ -1,0 +1,30 @@
+{
+  "title": "Glowing Rocks",
+  "description": "§6Uranium§r and §6Lead§r ores generate deep underground. Uranium fuels the reactor, and lead protects you from it.\n\nRaw uranium is §cradioactive§r. Carrying a lot of it hurts, so don't hoard it in your inventory.",
+  "icon": {
+    "item": "createnuclear:raw_uranium"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 10,
+  "hidden": false,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:raw_uranium",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createnuclear:lead_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

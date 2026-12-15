@@ -1,0 +1,32 @@
+{
+  "id": "storage",
+  "name": "Storage",
+  "icon": "sophisticatedstorage:chest",
+  "order": 90,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Sophisticated Storage",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Backpacks",
+      "x": -16,
+      "y": 90,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Refined Storage",
+      "x": -16,
+      "y": 162,
+      "scale": 1.0
+    }
+  ]
+}

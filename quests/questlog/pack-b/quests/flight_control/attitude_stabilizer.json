@@ -1,0 +1,28 @@
+{
+  "title": "Attitude Stabilizer",
+  "description": "Computes the torque required to maintain craft attitude. Power and Flight Computer Bottom shaft supplies stress while the controller is active. Link to a Flight Control Computer with the Tool Gun.\n\n§7Crafted from Brass Ingot, Brass Casing, Flywheel, Shaft and Control Unit.§r",
+  "icon": {
+    "item": "create_flight_control:attitude_hold"
+  },
+  "chapter": "flight_control",
+  "sort_order": 90,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:attitude_hold"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

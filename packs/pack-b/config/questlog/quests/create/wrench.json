@@ -1,0 +1,28 @@
+{
+  "title": "Wrench",
+  "description": "Multi-purpose tool for working with your kinetic contraptions.\n\n§7Crafted from Golden Sheet, Cogwheel and any wooden rods.§r",
+  "icon": {
+    "item": "create:wrench"
+  },
+  "chapter": "create",
+  "sort_order": 500,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:wrench"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Inputs and Outputs",
+  "description": "The reactor needs three ports:\n• §6Reactor Rod Input§r takes uranium and graphite rods\n• §6Reactor Fluid Input§r takes coolant (water or liquid nitrogen)\n• §6Reactor Output§r gives power: attach a shaft to it",
+  "icon": {
+    "item": "createnuclear:reactor_output"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 110,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/reactor_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_rod_input"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_fluid_input"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_output"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

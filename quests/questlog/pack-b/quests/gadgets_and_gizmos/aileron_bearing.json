@@ -1,0 +1,28 @@
+{
+  "title": "Aileron Bearing",
+  "description": "Controls separate assemblies from its cyan top head and orange bottom head.\n\n§7Crafted from Servo Bearing and Gearbox.§r",
+  "icon": {
+    "item": "createthrusters:aileron_bearing"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 340,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/servo_bearing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:aileron_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createthrusters:thruster_bearing"
+    }
+  ],
+  "status": "validated"
+}

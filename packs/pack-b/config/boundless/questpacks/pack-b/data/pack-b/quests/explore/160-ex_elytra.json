@@ -1,0 +1,33 @@
+{
+  "id": "ex_elytra",
+  "name": "Wings",
+  "icon": "minecraft:elytra",
+  "description": "Find an End City ship and claim its /wElytra/x.",
+  "category": "explore",
+  "sub-category": "end",
+  "dependencies": [
+    "ex_dragon"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:elytra",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:firework_rocket",
+        "count": 64
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 288
+}

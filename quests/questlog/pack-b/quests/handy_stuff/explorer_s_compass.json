@@ -1,0 +1,22 @@
+{
+  "title": "Explorer's Compass",
+  "description": "Looking for a specific structure?",
+  "icon": {
+    "item": "explorerscompass:explorerscompass"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "explorerscompass:explorerscompass"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    }
+  ],
+  "status": "validated"
+}

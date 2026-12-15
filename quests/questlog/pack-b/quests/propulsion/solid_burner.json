@@ -1,0 +1,23 @@
+{
+  "title": "Solid Burner",
+  "description": "§9Generating heat with Solid Burner§r\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Alloy, Copper Sheet, Blast Furnace and Iron Sheet.§r",
+  "icon": {
+    "item": "createpropulsion:solid_burner"
+  },
+  "chapter": "propulsion",
+  "sort_order": 10,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createpropulsion:solid_burner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

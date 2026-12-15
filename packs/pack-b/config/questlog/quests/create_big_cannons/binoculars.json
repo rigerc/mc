@@ -1,0 +1,29 @@
+{
+  "title": "Binoculars",
+  "description": "§6Binoculars§r let you pick targets by hand for cannons on the paired network.",
+  "icon": {
+    "item": "create_radar:binoculars"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 730,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_big_cannons/radar_monitor"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_radar:binoculars"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Empty Fan Catalyst",
+  "description": "An §6Empty Fan Catalyst§r goes in front of an Encased Fan. Fill it with a catalyst and the fan processes items without open lava, water or fire.",
+  "icon": {
+    "item": "create_connected:empty_fan_catalyst"
+  },
+  "chapter": "connected",
+  "sort_order": 130,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:empty_fan_catalyst"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_connected:empty_fan_catalyst",
+      "count": 3
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

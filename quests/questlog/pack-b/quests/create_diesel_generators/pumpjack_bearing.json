@@ -1,0 +1,28 @@
+{
+  "title": "Pumpjack Bearing",
+  "description": "PONDER!",
+  "icon": {
+    "item": "createdieselgenerators:pumpjack_bearing"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 210,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/pumpjack_head"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:pumpjack_bearing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "status": "validated"
+}

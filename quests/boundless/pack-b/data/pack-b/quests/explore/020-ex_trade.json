@@ -1,0 +1,32 @@
+{
+  "id": "ex_trade",
+  "name": "Make a Deal",
+  "icon": "minecraft:emerald",
+  "description": "Trade with a villager. /oSmart Villagers/x gives them a reputation system: treat them well for better prices.",
+  "category": "explore",
+  "sub-category": "overworld",
+  "dependencies": [
+    "ex_compasses"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/trade"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:emerald",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 200
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Andesite Casing",
+  "description": "§6Andesite Casing§r is the first casing tier. Apply §6Andesite Alloy§r to stripped logs or wood (right-click), or use a Deployer. Most early machines need it.\n\n§7Made by using one item on another: any stripped logs and Andesite Alloy.§r",
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "chapter": "create",
+  "sort_order": 70,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/welcome_to_create"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:andesite_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_casing",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

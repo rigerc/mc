@@ -1,0 +1,42 @@
+{
+  "id": "or_exosuit",
+  "name": "Exosuit",
+  "icon": "oritech:exo_chestplate",
+  "description": "Oritech's powered /wExosuit/x and /wJetpacks/x. Charge them in a charger.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_power"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:exo_chestplate",
+        "acceptedItems": [
+          "oritech:exo_chestplate",
+          "oritech:jetpack",
+          "oritech:exo_jetpack"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:exo_boots",
+        "count": 1
+      },
+      {
+        "item": "oritech:exo_helmet",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1000
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 240
+}

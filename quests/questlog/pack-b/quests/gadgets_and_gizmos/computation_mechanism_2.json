@@ -1,0 +1,35 @@
+{
+  "title": "Computation Mechanism",
+  "description": "Mass-produce Computation Mechanisms. 64 of them proves your assembly line works.\n\n§7Made by Sequenced Assembly, starting from Blackstone Sheet.§r",
+  "icon": {
+    "item": "createthrusters:computation_mechanism"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 460,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:gadgets_and_gizmos/computation_mechanism"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:computation_mechanism",
+      "required_amount": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:pancakes",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

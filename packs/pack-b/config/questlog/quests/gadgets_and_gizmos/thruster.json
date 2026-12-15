@@ -1,0 +1,31 @@
+{
+  "title": "Thruster",
+  "description": "Burns supported fuel to generate thrust away from the nozzle.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "createthrusters:thruster"
+  },
+  "chapter": "gadgets_and_gizmos",
+  "sort_order": 30,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createthrusters:thruster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:fluid_pipe",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 25
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lava_bucket"
+    }
+  ],
+  "status": "validated"
+}

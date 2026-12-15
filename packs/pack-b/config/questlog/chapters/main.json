@@ -1,0 +1,9 @@
+{
+  "name": "Welcome",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "order": 0,
+  "default_chapter": true,
+  "status": "validated"
+}

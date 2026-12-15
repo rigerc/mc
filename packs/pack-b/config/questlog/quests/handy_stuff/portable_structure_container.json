@@ -1,0 +1,22 @@
+{
+  "title": "Portable Structure Container",
+  "description": "Put physics objects in your pocket! ",
+  "icon": {
+    "item": "create_aeronautics_toolgun:portable_structure_container"
+  },
+  "chapter": "handy_stuff",
+  "sort_order": 190,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_aeronautics_toolgun:portable_structure_container"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Candy Cane Tools",
+  "description": "Candy canes make a full set of working tools (pickaxe, axe, shovel, hoe and sword). Craft any of them.",
+  "icon": {
+    "item": "create_confectionery:candy_cane_pickaxe"
+  },
+  "chapter": "confectionary",
+  "sort_order": 160,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/candy_cane"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft any candy cane tool",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:candy_cane_pickaxe"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:candy_cane_axe"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:candy_cane_shovel"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:candy_cane_hoe"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "create_confectionery:candy_cane_sword"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:candy_cane",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

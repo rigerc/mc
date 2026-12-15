@@ -1,0 +1,9 @@
+{
+  "id": "advanced",
+  "category": "flight",
+  "name": "Advanced Propulsion",
+  "icon": "createpropulsion:thruster",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

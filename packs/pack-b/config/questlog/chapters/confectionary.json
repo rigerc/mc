@@ -1,0 +1,8 @@
+{
+  "name": "Confectionary",
+  "icon": {
+    "item": "minecraft:sugar"
+  },
+  "order": 180,
+  "status": "validated"
+}

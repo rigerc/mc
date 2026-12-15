@@ -1,0 +1,8 @@
+{
+  "name": "Enchantment Industry",
+  "icon": {
+    "item": "create:experience_block"
+  },
+  "order": 170,
+  "status": "validated"
+}

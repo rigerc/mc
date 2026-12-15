@@ -1,0 +1,9 @@
+{
+  "id": "metals",
+  "category": "tinkers",
+  "name": "Alloys and Metals",
+  "icon": "tconstruct:manyullyn_ingot",
+  "order": 2,
+  "default_open": true,
+  "status": "validated"
+}

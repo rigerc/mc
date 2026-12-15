@@ -1,0 +1,28 @@
+{
+  "title": "Big HEAT Rocket",
+  "description": "The big HEAT rocket.\n\n§7Built on Mechanical Crafters (see JEI for the recipe).§r",
+  "icon": {
+    "item": "cbcatfix:big_heat_rocket"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 540,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "cbcatfix:big_heat_rocket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "levels": true
+    }
+  ],
+  "status": "validated"
+}

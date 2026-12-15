@@ -1,0 +1,33 @@
+{
+  "title": "Analog Lever",
+  "description": "§9Controlling signals using the Analog Lever§r\n• Analog Levers make for a compact and precise source of redstone power\n• Right-click to increase its analog power output\n• Right-click while Sneaking to decrease the power output again\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from any wooden rods and Andesite Casing.§r",
+  "icon": {
+    "item": "create:analog_lever"
+  },
+  "chapter": "create",
+  "sort_order": 370,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/redstone_dust"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:analog_lever"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Extra Gauges",
+  "description": "§6Extra Gauges§r adds logic, comparator, counter and other gauges that plug into factory gauge networks, so your factories can make simple decisions.",
+  "icon": {
+    "item": "extra_gauges:logic_gauge"
+  },
+  "chapter": "create_extras",
+  "sort_order": 160,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/packager"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft an extra gauge",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "extra_gauges:logic_gauge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "extra_gauges:comparator_gauge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "extra_gauges:counter_gauge"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "extra_gauges:integer_gauge"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Underwater Mine",
+  "description": "When attached to a Create Aeronautics contraption, this mine will detonate if entities or boats get too close.\n\n§7Crafted from Block of Industrial Iron and TNT.§r",
+  "icon": {
+    "item": "create_submarine:underwater_mine"
+  },
+  "chapter": "create_deep_seas",
+  "sort_order": 170,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_submarine:underwater_mine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:gunpowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

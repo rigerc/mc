@@ -1,6 +1,7 @@
 name = "Neo Mantle"
 filename = "NeoMantle-1.21.1-1.21.0-v29.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

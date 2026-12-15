@@ -1,0 +1,22 @@
+{
+  "title": "Iron Handle",
+  "description": "RIGHT CLICK to move you SHIFT HOLD RIGHT CLICK to move IT",
+  "icon": {
+    "item": "simulated:iron_handle"
+  },
+  "chapter": "aeronautics",
+  "sort_order": 180,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "simulated:iron_handle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:orange_dye"
+    }
+  ],
+  "status": "validated"
+}

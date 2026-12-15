@@ -1,0 +1,23 @@
+{
+  "title": "Modular Diesel Engine",
+  "description": "convert diesel into rotational energy! but with upgrades!",
+  "icon": {
+    "item": "createdieselgenerators:large_diesel_engine"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 120,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:large_diesel_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_sheet",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Train Signal",
+  "description": "§6Signals§r split a rail network into blocks, so several trains can share a line without crashing.\n\n§7Crafted from Train Casing and Electron Tube.§r",
+  "icon": {
+    "item": "create:track_signal"
+  },
+  "chapter": "create",
+  "sort_order": 1020,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/train_casing"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:track_signal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:track",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

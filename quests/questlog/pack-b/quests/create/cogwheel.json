@@ -1,0 +1,33 @@
+{
+  "title": "Cogwheel",
+  "description": "§9Relaying rotational force using Cogwheels§r\n• Cogwheels will relay rotation to other adjacent cogwheels\n• Neighbouring shafts connected like this will rotate in opposite directions\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Shaft and any Acacia Planks.§r",
+  "icon": {
+    "item": "create:cogwheel"
+  },
+  "chapter": "create",
+  "sort_order": 260,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/shaft"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:cogwheel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:cogwheel",
+      "count": 10
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 10
+    }
+  ],
+  "status": "validated"
+}

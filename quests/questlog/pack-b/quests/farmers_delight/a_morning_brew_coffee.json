@@ -1,0 +1,33 @@
+{
+  "title": "A Morning Brew (Coffee)",
+  "description": "Roast your §lCoffee Beans§r and craft a simple §lCoffee§r. This provides a temporary boost to speed and focus.",
+  "icon": {
+    "item": "rusticdelight:coffee"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 180,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/new_exotic_crops_rustic_delight"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "rusticdelight:coffee"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 45
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:roasted_coffee_beans",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

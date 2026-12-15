@@ -1,0 +1,8 @@
+{
+  "name": "Create Extras",
+  "icon": {
+    "item": "dndesires:gold_mixer"
+  },
+  "order": 115,
+  "status": "validated"
+}

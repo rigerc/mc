@@ -1,0 +1,29 @@
+{
+  "title": "End Stone Smelter",
+  "description": "The §6End Stone Smelter§r is a two-input alloy furnace. BetterEnd's alloys are made in it.",
+  "icon": {
+    "item": "betterend:end_stone_smelter"
+  },
+  "chapter": "beyond",
+  "sort_order": 80,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:beyond/the_end"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "betterend:end_stone_smelter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "tc_slime",
+  "name": "Slime Islands",
+  "icon": "tconstruct:sky_slime_ball",
+  "description": "Floating /wSlime Islands/x drift high above the Overworld, and others hide in the Nether and the End. Their slime, wood and dirt are tool materials. Collect sky slime balls.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_stations"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:sky_slime_ball",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:sky_slime_ball",
+        "count": 16
+      },
+      {
+        "item": "tconstruct:ender_slime_ball",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 400
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 144
+}

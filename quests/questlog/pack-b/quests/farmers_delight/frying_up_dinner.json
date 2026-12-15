@@ -1,0 +1,33 @@
+{
+  "title": "Frying up Dinner",
+  "description": "The §lSkillet§r is used for recipes requiring frying or sautéing ingredients, often yielding delicious cooked patties and vegetable medleys.",
+  "icon": {
+    "item": "farmersdelight:skillet"
+  },
+  "chapter": "farmers_delight",
+  "sort_order": 60,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:farmers_delight/heat_source"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "farmersdelight:skillet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 28
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:beef_patty",
+      "count": 4
+    }
+  ],
+  "status": "validated"
+}

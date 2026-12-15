@@ -1,0 +1,23 @@
+{
+  "title": "Drop Mortar Shell",
+  "description": "Light anti-entity §6explosive§r shell that deals a bit of structural damage. Fired by §6dropping into a drop mortar-type§r big cannon, although it can also be §6conventionally fired.§r\n\n§7Crafted from Powder Charge, Iron Sheet, Shaft and Packed Guncotton.§r",
+  "icon": {
+    "item": "createbigcannons:drop_mortar_shell"
+  },
+  "chapter": "create_big_cannons",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createbigcannons:drop_mortar_shell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "createbigcannons:nitropowder",
+      "count": 16
+    }
+  ],
+  "status": "validated"
+}

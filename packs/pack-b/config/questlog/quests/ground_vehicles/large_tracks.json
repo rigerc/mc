@@ -1,0 +1,35 @@
+{
+  "title": "Full Set of Treads",
+  "description": "A big vehicle needs a lot of track. Build a full run of §6Small Suspension Tracks§r and a pair of §6Small Track Drive Wheels§r.\n\n§8The regular and large track parts have their recipes disabled in this pack.§r",
+  "icon": {
+    "item": "tracks:small_suspension_track"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/track_drive_wheel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:small_suspension_track",
+      "required_amount": 8
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tracks:small_track_drive_wheel",
+      "required_amount": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

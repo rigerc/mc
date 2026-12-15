@@ -1,0 +1,39 @@
+{
+  "id": "rs_silicon",
+  "name": "Silicon and Quartz Iron",
+  "icon": "refinedstorage:silicon",
+  "description": "/oRefined Storage/x is a digital network that holds everything you own and crafts on request. Smelt quartz into /wSilicon/x and craft /wQuartz Enriched Iron/x to begin.",
+  "category": "storage",
+  "sub-category": "refined",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:silicon",
+        "count": 8
+      },
+      {
+        "collect": "refinedstorage:quartz_enriched_iron",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:quartz_enriched_iron",
+        "count": 16
+      },
+      {
+        "item": "refinedstorage:processor_binding",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 192
+}

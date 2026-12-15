@@ -1,0 +1,37 @@
+{
+  "id": "or_assembler",
+  "name": "Assembler",
+  "icon": "oritech:assembler_block",
+  "description": "The /wAssembler/x builds Oritech's advanced components, such as motors, processing units and better cores.",
+  "category": "oritech",
+  "sub-category": "processing",
+  "dependencies": [
+    "or_pulverizer"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:assembler_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:silicon",
+        "count": 16
+      },
+      {
+        "item": "oritech:plastic_sheet",
+        "count": 8
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 120
+}

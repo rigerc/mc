@@ -1,0 +1,22 @@
+{
+  "title": "§eBlock Picker",
+  "description": "The §6Block Picker§r lets you pick up and move a block in your hand.\n\n§7Crafted from Copper Ingot, Cogwheel, Hydraulic Engine and Copper Magnet.§r",
+  "icon": {
+    "item": "create_sa:block_picker"
+  },
+  "chapter": "create_stuff_and_additions",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_sa:block_picker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5
+    }
+  ],
+  "status": "validated"
+}

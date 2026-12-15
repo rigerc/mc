@@ -1,0 +1,28 @@
+{
+  "title": "Chemical Turret",
+  "description": "Fill with any §6fluid§r using a §6spout§r to spray your §6friends§r or §6enemies§r with it!\n\n§9Setting up a chemical turret§r\n• Chemical turrets are standalone versions of chemical sprayers.\n• They need to be supplied with a fluid, and powered by a cogwheel.\n• When powered with redstone, the turret will start spraying with the fluid in its tank.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Cogwheel, Chemical Sprayer, Copper Sheet, Copper Casing and Precision Mechanism.§r",
+  "icon": {
+    "item": "createdieselgenerators:chemical_turret"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 200,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_diesel_generators/chemical_sprayer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:chemical_turret"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

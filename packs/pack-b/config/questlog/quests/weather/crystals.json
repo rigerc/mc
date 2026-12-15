@@ -1,0 +1,47 @@
+{
+  "title": "Weather Crystals",
+  "description": "A §6Dormant Crystal§r wakes up in the right conditions, and each place gives a different crystal:\n• Lava (in the Nether, during a hellfire): Fire Crystal\n• The void (in the End, during an enderstorm): Frost Crystal\n• The ground, struck by lightning in a thunderstorm: Rain Crystal\n• Released at the height limit under a clear sky: Clear Crystal\n\nThe crystals' tooltips give hints.",
+  "icon": {
+    "item": "advancedweather:fire_crystal"
+  },
+  "chapter": "weather",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:weather/cinnabar"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Charge a weather crystal",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:fire_crystal"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:frost_crystal"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:rain_crystal"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "advancedweather:clear_crystal"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

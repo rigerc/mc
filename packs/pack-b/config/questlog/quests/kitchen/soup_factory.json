@@ -1,0 +1,51 @@
+{
+  "title": "Soup by the Bucket",
+  "description": "Delightful Creators makes stews and drinks as fluids: mix the ingredients in a heated Basin, then fill buckets (or bowls and bottles) with a Spout. That's mass-produced dinner.",
+  "icon": {
+    "item": "delightfulcreators:bone_broth_bucket"
+  },
+  "chapter": "kitchen",
+  "sort_order": 130,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:kitchen/mechanical_cutter"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Fill a bucket with a soup or drink",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "delightfulcreators:bone_broth_bucket"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "delightfulcreators:noodle_soup_bucket"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "delightfulcreators:apple_cider_bucket"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "delightfulcreators:hot_cocoa_bucket"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "delightfulcreators:pumpkin_soup_bucket"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

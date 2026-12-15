@@ -1,0 +1,8 @@
+{
+  "name": "Sophisticated",
+  "icon": {
+    "item": "sophisticatedbackpacks:netherite_backpack"
+  },
+  "order": 20,
+  "status": "validated"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Gearbox",
+  "description": "§9Relaying rotational force using Gearboxes§r\n• Jumping between axes of rotation can get bulky quickly\n• A gearbox is the more compact equivalent of this setup\n• Shafts around corners rotate in mirrored directions\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Andesite Casing and Cogwheel.§r",
+  "icon": {
+    "item": "create:gearbox"
+  },
+  "chapter": "create",
+  "sort_order": 450,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/cogwheel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:gearbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:gearbox",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

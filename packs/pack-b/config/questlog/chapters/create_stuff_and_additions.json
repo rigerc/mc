@@ -1,0 +1,8 @@
+{
+  "name": "Stuff and Additions",
+  "icon": {
+    "item": "create_sa:brass_jetpack_chestplate"
+  },
+  "order": 110,
+  "status": "validated"
+}

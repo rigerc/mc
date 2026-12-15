@@ -1,0 +1,23 @@
+{
+  "title": "Wire Cutters",
+  "description": "Can be used to §6cut§r items.\n\n§7Crafted from any wooden rods, Andesite Alloy and Iron Sheet.§r",
+  "icon": {
+    "item": "createdieselgenerators:wire_cutters"
+  },
+  "chapter": "create_diesel_generators",
+  "sort_order": 20,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createdieselgenerators:wire_cutters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:iron_sheet",
+      "count": 2
+    }
+  ],
+  "status": "validated"
+}

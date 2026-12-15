@@ -1,0 +1,23 @@
+{
+  "title": "Brake",
+  "description": "A §6Brake§r stops the whole network by overstressing it when it gets a redstone signal. It's an emergency stop for dangerous machines.",
+  "icon": {
+    "item": "create_connected:brake"
+  },
+  "chapter": "connected",
+  "sort_order": 180,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:brake"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:andesite_alloy",
+      "count": 8
+    }
+  ],
+  "status": "validated"
+}

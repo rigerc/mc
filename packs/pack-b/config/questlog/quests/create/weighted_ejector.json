@@ -1,0 +1,33 @@
+{
+  "title": "Weighted Ejector",
+  "description": "§9Using Weighted Ejectors§r\n• Sneak and Right-Click holding an Ejector to select its target location\n• The placed ejector will now launch objects to the marked location\n• A valid target can be at any height or distance within range\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Golden Sheet, Depot and Cogwheel.§r",
+  "icon": {
+    "item": "create:weighted_ejector"
+  },
+  "chapter": "create",
+  "sort_order": 760,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/depot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:weighted_ejector"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:weighted_ejector",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}

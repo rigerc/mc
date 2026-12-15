@@ -1,0 +1,46 @@
+{
+  "title": "Grout and Seared Bricks",
+  "description": "Grout is clay, sand and gravel mixed together; smelt it into Seared Bricks. Every smeltery block is built from these bricks, so make a stack - you will need far more than you think.",
+  "icon": {
+    "item": "tconstruct:grout"
+  },
+  "chapter": "questlog:tinkers",
+  "sort_order": 3,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tinkers/part_builder"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:grout",
+      "required_amount": 8,
+      "name": "Mix 8 grout"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "tconstruct:seared_brick",
+      "required_amount": 8,
+      "name": "Smelt 8 seared bricks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:grout",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tconstruct:seared_brick",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200
+    }
+  ],
+  "status": "validated"
+}

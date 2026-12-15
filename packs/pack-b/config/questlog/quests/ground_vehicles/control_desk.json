@@ -1,0 +1,37 @@
+{
+  "title": "Steering a Walker",
+  "description": "A §6Control Desk§r steers a walker. Put modules on it with a Panel Wrench, then wire each slot with Cord to a §6Control Board§r (or a Redstone Socket).",
+  "icon": {
+    "item": "let_it_walk:control_desk"
+  },
+  "chapter": "ground_vehicles",
+  "sort_order": 190,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/connector_block"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:ground_vehicles/control_panel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:control_desk"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "let_it_walk:control_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

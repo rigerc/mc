@@ -1,0 +1,28 @@
+{
+  "title": "Angular Velocity Coupler",
+  "description": "Computes torque to track a target body-frame angular velocity. Power and Flight Computer Bottom shaft must supply stress while the controller is active. Link to a Flight Control Computer with the Tool Gun.\n\n§7Crafted from Andesite Casing, Control Unit, Cogwheel and Shaft.§r",
+  "icon": {
+    "item": "create_flight_control:angular_velocity_coupler"
+  },
+  "chapter": "flight_control",
+  "sort_order": 110,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:flight_control/flight_control_computer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_flight_control:angular_velocity_coupler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_flight_control:control_unit"
+    }
+  ],
+  "status": "validated"
+}

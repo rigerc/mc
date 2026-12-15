@@ -1,6 +1,7 @@
 name = "Improved Village Placement"
 filename = "improved-village-placement-1.2.0-neoforge-21.1.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/KA0MllEw/versions/IcUlcX5J/improved-village-placement-1.2.0-neoforge-21.1.jar"

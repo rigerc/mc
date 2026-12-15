@@ -1,0 +1,30 @@
+{
+  "title": "Storage Controller and Network Tools",
+  "description": "The key to your storage network.\n\nThe §lStorage Controller§r links all *physically connected* Sophisticated storage blocks into a single network for automation. The §lStorage Tool§r allows you to view, configure, and link §lStorage Links§r wirelessly to the network.",
+  "icon": {
+    "item": "sophisticatedstorage:controller"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 40,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:controller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedstorage:storage_link"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:controller"
+    },
+    {
+      "type": "questlog:item",
+      "item": "sophisticatedstorage:storage_tool"
+    }
+  ],
+  "status": "validated"
+}

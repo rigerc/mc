@@ -1,0 +1,8 @@
+{
+  "name": "Connected",
+  "icon": {
+    "item": "create_connected:fan_seething_catalyst"
+  },
+  "order": 130,
+  "status": "validated"
+}

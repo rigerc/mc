@@ -1,0 +1,33 @@
+{
+  "title": "Mechanical Saw",
+  "description": "The §6Mechanical Saw§r fells trees and cuts blocks on contraptions. Placed flat, it processes items like a stonecutter.\n\n§7Crafted from Iron Sheet, Andesite Casing and Iron Ingot.§r",
+  "icon": {
+    "item": "create:mechanical_saw"
+  },
+  "chapter": "create",
+  "sort_order": 510,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/mechanical_press"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_saw"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:mechanical_saw",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 15
+    }
+  ],
+  "status": "validated"
+}

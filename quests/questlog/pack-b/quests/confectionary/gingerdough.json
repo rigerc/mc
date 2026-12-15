@@ -1,0 +1,33 @@
+{
+  "title": "§eGingerdough",
+  "description": "requires HONEY! (Its worth it trust me)",
+  "icon": {
+    "item": "create_confectionery:gingerdough"
+  },
+  "chapter": "confectionary",
+  "sort_order": 130,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:confectionary/wheat_flour"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_confectionery:gingerdough"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create_confectionery:gingerdough",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 50
+    }
+  ],
+  "status": "validated"
+}

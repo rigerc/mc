@@ -1,0 +1,83 @@
+{
+ "category": "create:automatic_shaped",
+ "recipes": [
+  {
+   "id": "minecraft:stick",
+   "source_ids": [
+    "minecraft:stick"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:stick",
+       "count": 4
+      }
+     ]
+    }
+   ],
+   "index": 0
+  },
+  {
+   "id": "create:automatic/iron_sword",
+   "source_ids": [
+    "create:automatic/iron_sword"
+   ],
+   "slots": [
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:oak_planks",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "INPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_ingot",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "role": "OUTPUT",
+     "alternatives": [
+      {
+       "type": "item_stack",
+       "id": "minecraft:iron_sword",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "index": 1
+  }
+ ]
+}

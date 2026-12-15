@@ -1,0 +1,35 @@
+{
+  "title": "Engine Casing",
+  "description": "§6Engine Casing§r is the shell every AeroEngine part is built into.",
+  "icon": {
+    "item": "aeroengineering:engine_casing"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 30,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/alloy_sheet"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "aeroengineering:engine_casing",
+      "required_amount": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "aeroengineering:aviation_alloy_sheet",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250
+    }
+  ],
+  "status": "validated"
+}

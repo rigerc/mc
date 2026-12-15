@@ -1,0 +1,41 @@
+{
+  "title": "The Heart of the Reactor",
+  "description": "The multiblock is built from §6Reactor Frames§r, §6Reactor Coolers§r and §6Reactor Cores§r, run by one §6Reactor Controller§r. The controller is the most important block: it checks the structure and runs the reaction.\n\nPlace the controller and use its Ponder scene to see the full layout.\n\n§8Hover the item in JEI and hold §7[W]§8 to watch its Ponder scene.§r",
+  "icon": {
+    "item": "createnuclear:reactor_controller"
+  },
+  "chapter": "create_nuclear",
+  "sort_order": 120,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create_nuclear/reactor_io"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_controller"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_core"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_cooler"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "createnuclear:reactor_frame"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 500
+    }
+  ],
+  "status": "validated"
+}

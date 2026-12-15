@@ -1,0 +1,43 @@
+{
+  "title": "Nozzles",
+  "description": "Shape the exhaust with an §6Exhaust Nozzle§r, an §6Exhaust Cone§r or an §6Airflow Nozzle§r.",
+  "icon": {
+    "item": "aeroengineering:engine_exhaust_nozzle"
+  },
+  "chapter": "aeroengine",
+  "sort_order": 70,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aeroengine/jet_engine"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Craft a nozzle",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:engine_exhaust_nozzle"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:engine_exhaust_cone"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "aeroengineering:airflow_nozzle"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300
+    }
+  ],
+  "status": "validated"
+}

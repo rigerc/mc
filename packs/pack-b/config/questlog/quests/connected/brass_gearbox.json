@@ -1,0 +1,27 @@
+{
+  "title": "Brass Gearbox",
+  "description": "The §6Brass Gearbox§r lets you choose which sides output rotation. Wrench a side to switch it on or off.",
+  "icon": {
+    "item": "create_connected:brass_gearbox"
+  },
+  "chapter": "connected",
+  "sort_order": 70,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_connected:brass_gearbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "create_connected:brass_gearbox"
+    }
+  ],
+  "status": "validated"
+}

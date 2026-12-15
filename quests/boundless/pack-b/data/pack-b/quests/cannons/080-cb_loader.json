@@ -1,0 +1,37 @@
+{
+  "id": "cb_loader",
+  "name": "Autoloader",
+  "icon": "createbigcannons:cannon_loader",
+  "description": "A /wCannon Loader/x is a piston that rams ammunition in for you. With deployers it fully automates the reload.",
+  "category": "cannons",
+  "sub-category": "firing",
+  "dependencies": [
+    "cb_ammo"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:cannon_loader",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:ram_head",
+        "count": 1
+      },
+      {
+        "item": "createbigcannons:worm_head",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 500
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 120
+}

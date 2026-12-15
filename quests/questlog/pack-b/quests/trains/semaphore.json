@@ -1,0 +1,29 @@
+{
+  "title": "Semaphores",
+  "description": "Place a §6Semaphore§r on a pole next to a train signal: its arm shows the signal state from far away, like a real railway.",
+  "icon": {
+    "item": "railways:semaphore"
+  },
+  "chapter": "trains",
+  "sort_order": 40,
+  "hidden": false,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:trains/gauges"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "railways:semaphore"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100
+    }
+  ],
+  "status": "validated"
+}

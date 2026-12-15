@@ -1,0 +1,40 @@
+{
+  "title": "Chipped Workbenches II",
+  "description": "The remaining Chipped workbench upgrades for your backpack.\n\n§7Crafted from Upgrade Base, Iron Ingot, any redstone dusts and Loom Table.§r\n\nAlso collect: Chipped mason Table Upgrade, Chipped alchemy Bench Upgrade, Chipped tinkering Table Upgrade.",
+  "icon": {
+    "item": "sophisticatedbackpacks:chipped/loom_table_upgrade"
+  },
+  "chapter": "sophisticated_systems",
+  "sort_order": 500,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:sophisticated_systems/backpack_upgrade_base"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/loom_table_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/mason_table_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/alchemy_bench_upgrade"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "sophisticatedbackpacks:chipped/tinkering_table_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35
+    }
+  ],
+  "status": "validated"
+}

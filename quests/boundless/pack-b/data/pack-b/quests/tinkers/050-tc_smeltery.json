@@ -1,0 +1,40 @@
+{
+  "id": "tc_smeltery",
+  "name": "The Smeltery",
+  "icon": "tconstruct:smeltery_controller",
+  "description": "A /wSmeltery/x is a seared brick floor and walls with a /wController/x, a /wDrain/x and a fuel tank of lava. It melts ores at a better rate than a furnace and mixes alloys automatically.\n\nBuild one and get it working.",
+  "category": "tinkers",
+  "sub-category": "smeltery",
+  "dependencies": [
+    "tc_grout"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:smeltery/structure"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:seared_faucet",
+        "count": 2
+      },
+      {
+        "item": "tconstruct:seared_table",
+        "count": 1
+      },
+      {
+        "item": "tconstruct:seared_basin",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 72
+}

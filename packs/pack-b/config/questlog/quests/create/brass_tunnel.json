@@ -1,0 +1,33 @@
+{
+  "title": "Brass Tunnel",
+  "description": "§9Using Brass Tunnels§r\n• Brass Tunnels can be used to cover up your belts\n• Brass Tunnels have filter slots on each open side\n• Filters on inbound connections simply block non-matching items\n\n§8Hover the item in JEI and hold §7[W]§8 to watch the full Ponder scene.§r\n\n§7Crafted from Brass Ingot, Electron Tube and Rubber Sheet.§r",
+  "icon": {
+    "item": "create:brass_tunnel"
+  },
+  "chapter": "create",
+  "sort_order": 770,
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:create/andesite_tunnel"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:brass_tunnel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "create:brass_ingot",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 20
+    }
+  ],
+  "status": "validated"
+}
