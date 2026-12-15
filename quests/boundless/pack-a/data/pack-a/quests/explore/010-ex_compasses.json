@@ -1,0 +1,40 @@
+{
+  "id": "ex_compasses",
+  "name": "Pathfinder",
+  "icon": "explorerscompass:explorerscompass",
+  "description": "The /wNature's Compass/x finds any biome. The /wExplorer's Compass/x finds any structure: villages, YUNG's dungeons, fortresses and more.",
+  "category": "explore",
+  "sub-category": "overworld",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "naturescompass:naturescompass",
+        "count": 1
+      },
+      {
+        "collect": "explorerscompass:explorerscompass",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:golden_carrot",
+        "count": 24
+      },
+      {
+        "item": "minecraft:spyglass",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

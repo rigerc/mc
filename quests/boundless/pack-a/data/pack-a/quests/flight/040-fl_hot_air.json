@@ -1,0 +1,37 @@
+{
+  "id": "fl_hot_air",
+  "name": "Hot Air",
+  "icon": "aeronautics:adjustable_burner",
+  "description": "Envelopes filled by an /wAdjustable Burner/x (or a steam vent) give lift. Turn the burner up to climb and down to sink: that is a hot air balloon.",
+  "category": "flight",
+  "sub-category": "air",
+  "dependencies": [
+    "fl_propeller"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "aeronautics:adjustable_burner",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "aeronautics:steam_vent",
+        "count": 1
+      },
+      {
+        "item": "aeronautics:aviators_goggles",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 72
+}

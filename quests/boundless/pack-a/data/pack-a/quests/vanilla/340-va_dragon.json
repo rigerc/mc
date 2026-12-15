@@ -1,0 +1,36 @@
+{
+  "id": "va_dragon",
+  "name": "Free the End",
+  "icon": "minecraft:dragon_head",
+  "description": "Destroy the End crystals on the obsidian towers, then defeat the /wEnder Dragon/x. Its exit portal takes you home; the gateway it opens leads to the outer islands.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_end"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:end/kill_dragon"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 64
+      },
+      {
+        "item": "minecraft:diamond_block",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 4500
+  },
+  "status": "validated",
+  "tree_x": 640,
+  "tree_y": 624
+}

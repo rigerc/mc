@@ -1,0 +1,33 @@
+{
+  "id": "tc_ender_island",
+  "name": "Ender Slime",
+  "icon": "tconstruct:ender_slime_ball",
+  "description": "Ender slime islands float above the outer End. Their slime and enderbark wood are top-tier tool materials. Step onto one.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_slime",
+    "va_end"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:world/ender_island"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:ender_slime_ball",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 384
+}

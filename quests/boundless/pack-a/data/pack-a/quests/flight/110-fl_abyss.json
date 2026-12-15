@@ -1,0 +1,32 @@
+{
+  "id": "fl_abyss",
+  "name": "The Abyss",
+  "icon": "create_submarine:sonar",
+  "description": "Deep Seas adds /wthe Abyss/x, a dimension in the deep ocean. Find your way down. JEI and the mod's Ponder scenes show the way.",
+  "category": "flight",
+  "sub-category": "ground",
+  "dependencies": [
+    "fl_submarine"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "dimension": "create_abyss:abyss"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_submarine:command_sub",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 2250
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 288
+}

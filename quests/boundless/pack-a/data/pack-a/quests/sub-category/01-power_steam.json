@@ -1,0 +1,9 @@
+{
+  "id": "steam",
+  "category": "power",
+  "name": "Steam",
+  "icon": "create:steam_engine",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

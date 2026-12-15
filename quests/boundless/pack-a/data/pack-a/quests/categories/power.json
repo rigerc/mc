@@ -1,0 +1,39 @@
+{
+  "id": "power",
+  "name": "Power and Fuel",
+  "icon": "create:steam_engine",
+  "order": 30,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Steam",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Electricity",
+      "x": -16,
+      "y": 42,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Oil and Diesel",
+      "x": -16,
+      "y": 162,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Nuclear",
+      "x": -16,
+      "y": 234,
+      "scale": 1.0
+    }
+  ]
+}

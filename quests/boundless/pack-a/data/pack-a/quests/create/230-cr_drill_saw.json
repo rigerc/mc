@@ -1,0 +1,45 @@
+{
+  "id": "cr_drill_saw",
+  "name": "Automated Mining and Logging",
+  "icon": "create:mechanical_drill",
+  "description": "Put a /wMechanical Drill/x or /wSaw/x on a contraption and it breaks blocks as it moves: tunnel bores, quarries and tree farms. A stationary saw on a belt also cuts logs into planks.\n\nMechanical Harvesters on a moving contraption reap crops without breaking the farmland.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_contraption"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_drill",
+        "count": 1
+      },
+      {
+        "collect": "create:mechanical_saw",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:mechanical_harvester",
+        "count": 3
+      },
+      {
+        "item": "create:mechanical_plough",
+        "count": 1
+      },
+      {
+        "item": "create:andesite_casing",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 576
+}

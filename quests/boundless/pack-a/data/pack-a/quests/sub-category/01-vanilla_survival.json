@@ -1,0 +1,9 @@
+{
+  "id": "survival",
+  "category": "vanilla",
+  "name": "Survival",
+  "icon": "minecraft:iron_pickaxe",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

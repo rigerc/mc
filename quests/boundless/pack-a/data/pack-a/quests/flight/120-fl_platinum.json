@@ -1,0 +1,37 @@
+{
+  "id": "fl_platinum",
+  "name": "Platinum",
+  "icon": "createpropulsion:platinum_ingot",
+  "description": "/oCreate Propulsion/x uses /wPlatinum/x, from platinum ore deep underground, for its thrusters and fuel lines.",
+  "category": "flight",
+  "sub-category": "advanced",
+  "dependencies": [
+    "fl_propeller"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createpropulsion:platinum_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createpropulsion:platinum_sheet",
+        "count": 12
+      },
+      {
+        "item": "createpropulsion:platinum_casing",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 360
+}

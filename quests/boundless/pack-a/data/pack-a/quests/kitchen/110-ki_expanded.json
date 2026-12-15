@@ -1,0 +1,37 @@
+{
+  "id": "ki_expanded",
+  "name": "Expanded Delight",
+  "icon": "expandeddelight:cheese_wheel",
+  "description": "/oExpanded Delight/x adds juicers, cheese, cinnamon, peanuts and more. Build a /wJuicer/x.",
+  "category": "kitchen",
+  "sub-category": "addons",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "expandeddelight:juicer",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "expandeddelight:cheese_wheel",
+        "count": 1
+      },
+      {
+        "item": "expandeddelight:apple_juice",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 336
+}

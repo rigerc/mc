@@ -1,0 +1,37 @@
+{
+  "id": "pw_accumulator",
+  "name": "Store Energy",
+  "icon": "createaddition:modular_accumulator",
+  "description": "The /wModular Accumulator/x is a multiblock battery: stack them to grow capacity. It smooths out windmill power and keeps a base running at night.",
+  "category": "power",
+  "sub-category": "electric",
+  "dependencies": [
+    "pw_alternator"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createaddition:modular_accumulator",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createaddition:capacitor",
+        "count": 12
+      },
+      {
+        "item": "createaddition:electrum_ingot",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 72
+}

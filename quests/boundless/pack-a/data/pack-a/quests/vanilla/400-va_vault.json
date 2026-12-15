@@ -1,0 +1,36 @@
+{
+  "id": "va_vault",
+  "name": "Under Lock and Key",
+  "icon": "minecraft:vault",
+  "description": "Use a trial key on a /wVault/x to get its loot. Each vault opens once per player. Ominous vaults need ominous keys, from trial spawners beaten while you carry Bad Omen.",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_trial"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/under_lock_and_key"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:trial_key",
+        "count": 5
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 744
+}

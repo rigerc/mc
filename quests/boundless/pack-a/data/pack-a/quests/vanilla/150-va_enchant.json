@@ -1,0 +1,36 @@
+{
+  "id": "va_enchant",
+  "name": "Enchanter",
+  "icon": "minecraft:enchanting_table",
+  "description": "An /wEnchanting Table/x takes a book, two diamonds and four obsidian. Enchant any item with lapis and levels. Create: Enchantment Industry later automates this with liquid experience.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_obsidian"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/enchant_item"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:lapis_lazuli",
+        "count": 48
+      },
+      {
+        "item": "minecraft:bookshelf",
+        "count": 9
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 336
+}

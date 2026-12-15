@@ -1,0 +1,37 @@
+{
+  "id": "va_elytra",
+  "name": "Wings",
+  "icon": "minecraft:elytra",
+  "description": "Some End Cities have a ship. Its item frame holds an /wElytra/x: wings you glide with, and fly with firework rockets.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_end_city"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:elytra",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:firework_rocket",
+        "count": 64
+      },
+      {
+        "item": "minecraft:phantom_membrane",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 768,
+  "tree_y": 672
+}

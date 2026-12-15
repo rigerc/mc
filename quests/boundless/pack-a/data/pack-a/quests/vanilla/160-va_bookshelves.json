@@ -1,0 +1,37 @@
+{
+  "id": "va_bookshelves",
+  "name": "Full Library",
+  "icon": "minecraft:bookshelf",
+  "description": "Fifteen /wBookshelves/x around the table, with one block of air between, unlock level 30 enchantments. Collect 15.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_enchant"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:bookshelf",
+        "count": 15
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 24
+      },
+      {
+        "item": "minecraft:lapis_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 336
+}

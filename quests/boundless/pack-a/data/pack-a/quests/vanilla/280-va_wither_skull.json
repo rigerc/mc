@@ -1,0 +1,36 @@
+{
+  "id": "va_wither_skull",
+  "name": "Spooky Scary Skeleton",
+  "icon": "minecraft:wither_skeleton_skull",
+  "description": "Wither skeletons patrol fortresses and sometimes drop their /wSkull/x. A Looting weapon helps. You need three to summon the Wither.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_fortress"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/get_wither_skull"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:soul_sand",
+        "count": 6
+      },
+      {
+        "item": "minecraft:bone_block",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 504
+}

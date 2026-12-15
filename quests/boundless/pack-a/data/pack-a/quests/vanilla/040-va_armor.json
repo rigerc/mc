@@ -1,0 +1,36 @@
+{
+  "id": "va_armor",
+  "name": "Suit Up",
+  "icon": "minecraft:iron_chestplate",
+  "description": "Craft any piece of iron armour. Caves, structures and the mobs from /oCreeper Overhaul/x and /oEnderman Overhaul/x hit harder than you expect.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_iron_tools"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/obtain_armor"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:shield",
+        "count": 1
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

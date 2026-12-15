@@ -1,0 +1,38 @@
+{
+  "id": "tc_manyullyn",
+  "name": "Manyullyn",
+  "icon": "tconstruct:manyullyn_ingot",
+  "description": "/wManyullyn/x is the hardest-hitting Tinkers metal. Alloy molten cobalt with molten ancient debris.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_cobalt",
+    "tc_alloys"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:manyullyn_ingot",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:manyullyn_block",
+        "count": 1
+      },
+      {
+        "item": "tconstruct:hepatizon_ingot",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 1800
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 288
+}

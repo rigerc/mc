@@ -1,0 +1,41 @@
+{
+  "id": "fl_submarine",
+  "name": "Under the Sea",
+  "icon": "create_submarine:ballast_tank",
+  "description": "/oCreate Deep Seas/x takes contraptions underwater. /wBallast Tanks/x fill and empty to dive and surface, and the submarine propeller drives you forward.",
+  "category": "flight",
+  "sub-category": "ground",
+  "dependencies": [
+    "fl_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_submarine:ballast_tank",
+        "count": 1
+      },
+      {
+        "collect": "create_submarine:submarine_propeller",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_submarine:pressure_goggles",
+        "count": 1
+      },
+      {
+        "item": "create_submarine:sonar",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 192
+}

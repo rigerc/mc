@@ -1,0 +1,37 @@
+{
+  "id": "cr_ejector",
+  "name": "Weighted Ejector",
+  "icon": "create:weighted_ejector",
+  "description": "A /wWeighted Ejector/x launches items (or you) to a target you set with right-click. It is a cheap way to move items across gaps without belts.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_belts"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:weighted_ejector",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:depot",
+        "count": 6
+      },
+      {
+        "item": "create:andesite_alloy",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 408
+}

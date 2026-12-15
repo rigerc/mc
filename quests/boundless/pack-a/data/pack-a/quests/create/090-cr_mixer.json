@@ -1,0 +1,41 @@
+{
+  "id": "cr_mixer",
+  "name": "Mechanical Mixer",
+  "icon": "create:mechanical_mixer",
+  "description": "The /wMechanical Mixer/x stirs everything in the Basin below it into new recipes, andesite alloy included. Use Mechanical Funnels or a hopper to pull the results out.\n\nMixing with a Blaze Burner under the basin unlocks brass: see the Brass tab.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [
+    "cr_press"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_mixer",
+        "count": 1
+      },
+      {
+        "collect": "create:basin",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:basin",
+        "count": 3
+      },
+      {
+        "item": "create:andesite_alloy",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 240
+}

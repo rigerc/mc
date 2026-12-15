@@ -1,0 +1,37 @@
+{
+  "id": "tc_hepatizon",
+  "name": "Hepatizon",
+  "icon": "tconstruct:hepatizon_ingot",
+  "description": "/wHepatizon/x alloys copper, quartz and obsidian in the smeltery. It is a strong, magical tool metal and goes into the Foundry's scorched blocks.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_alloys"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:hepatizon_ingot",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:obsidian",
+        "count": 24
+      },
+      {
+        "item": "minecraft:quartz",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 336
+}

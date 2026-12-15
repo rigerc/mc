@@ -1,0 +1,36 @@
+{
+  "id": "va_lava",
+  "name": "Hot Stuff",
+  "icon": "minecraft:lava_bucket",
+  "description": "Scoop up a /wLava Bucket/x. One bucket smelts a hundred items, and lava is the fuel of the Tinkers' smeltery.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_iron_tools"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/lava_bucket"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:bucket",
+        "count": 1
+      },
+      {
+        "item": "minecraft:fire_charge",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 48
+}

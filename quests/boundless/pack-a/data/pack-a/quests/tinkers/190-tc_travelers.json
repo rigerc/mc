@@ -1,0 +1,36 @@
+{
+  "id": "tc_travelers",
+  "name": "Travelers' Gear",
+  "icon": "tconstruct:travelers_chestplate",
+  "description": "/wTravelers' Gear/x is Tinkers armour made of leather and copper. It never breaks for good and takes modifiers like tools. Craft any piece of it.",
+  "category": "tinkers",
+  "sub-category": "gear",
+  "dependencies": [
+    "tc_stations"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:tools/travelers_gear"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:leather",
+        "count": 24
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 456
+}

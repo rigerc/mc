@@ -1,0 +1,38 @@
+{
+  "id": "va_mace",
+  "name": "Heavy Hitter",
+  "icon": "minecraft:mace",
+  "description": "The /wMace/x deals more damage the further you fall before hitting. Craft it from a breeze rod and a heavy core, found in ominous vaults (Oritech's particle accelerator can make one too).",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_vault",
+    "va_breeze"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:mace",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:wind_charge",
+        "count": 48
+      },
+      {
+        "item": "minecraft:ominous_trial_key",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 744
+}

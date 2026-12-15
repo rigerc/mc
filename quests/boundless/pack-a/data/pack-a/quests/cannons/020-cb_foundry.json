@@ -1,0 +1,37 @@
+{
+  "id": "cb_foundry",
+  "name": "Molten Metal",
+  "icon": "createbigcannons:basin_foundry_lid",
+  "description": "Put a /wBasin Foundry Lid/x on a heated basin with a press above it to melt metal. Pipe the molten cast iron out, or fill a bucket.",
+  "category": "cannons",
+  "sub-category": "casting",
+  "dependencies": [
+    "cb_cast_iron"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:basin_foundry_lid",
+        "count": 1
+      },
+      {
+        "collect": "createbigcannons:molten_cast_iron_bucket",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:cast_iron_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

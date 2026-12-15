@@ -1,0 +1,36 @@
+{
+  "id": "gs_wood",
+  "name": "Timber!",
+  "icon": "minecraft:oak_log",
+  "description": "Every early tool, shaft and water wheel starts as wood. Collect a stack and a half of logs of any kind.\n\nTip: trees from Oh The Trees You'll Grow are bigger than usual, so one tree goes a long way.",
+  "category": "gs",
+  "dependencies": [
+    "gs_welcome"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "#minecraft:logs",
+        "count": 32
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:chest",
+        "count": 6
+      },
+      {
+        "item": "minecraft:crafting_table",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

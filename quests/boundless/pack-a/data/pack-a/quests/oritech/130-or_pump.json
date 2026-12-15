@@ -1,0 +1,33 @@
+{
+  "id": "or_pump",
+  "name": "Pump",
+  "icon": "oritech:pump_block",
+  "description": "The /wPump/x drains fluids from below it in a wide area: oil, lava or water for your machines.",
+  "category": "oritech",
+  "sub-category": "utility",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:pump_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:fluid_pipe",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 384
+}

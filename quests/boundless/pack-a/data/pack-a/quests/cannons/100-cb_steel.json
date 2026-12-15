@@ -1,0 +1,37 @@
+{
+  "id": "cb_steel",
+  "name": "Steel Cannons",
+  "icon": "createbigcannons:steel_ingot",
+  "description": "/wSteel/x cannons are built-up in layers instead of cast. They hold far more powder and use a screw breech.",
+  "category": "cannons",
+  "sub-category": "advanced",
+  "dependencies": [
+    "cb_mount"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:steel_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:steel_block",
+        "count": 3
+      },
+      {
+        "item": "createbigcannons:steel_screw_lock",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 192
+}

@@ -1,0 +1,37 @@
+{
+  "id": "or_foundry",
+  "name": "Foundry",
+  "icon": "oritech:foundry_block",
+  "description": "The /wFoundry/x alloys metals: electrum, adamant, energite, duratium and more.",
+  "category": "oritech",
+  "sub-category": "processing",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:foundry_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:electrum_ingot",
+        "count": 24
+      },
+      {
+        "item": "oritech:adamant_ingot",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 168
+}

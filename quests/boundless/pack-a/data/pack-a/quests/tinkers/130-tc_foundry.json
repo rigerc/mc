@@ -1,0 +1,36 @@
+{
+  "id": "tc_foundry",
+  "name": "The Foundry",
+  "icon": "tconstruct:foundry_controller",
+  "description": "The /wFoundry/x is a smeltery made of scorched bricks. It does not alloy, but it gives ore byproducts that the smeltery throws away.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_smeltery"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:foundry/structure"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:scorched_alloyer",
+        "count": 1
+      },
+      {
+        "item": "tconstruct:scorched_drain",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 336
+}

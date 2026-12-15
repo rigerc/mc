@@ -1,0 +1,41 @@
+{
+  "id": "br_schematics",
+  "name": "Schematics",
+  "icon": "create:schematicannon",
+  "description": "Save any build with the Schematic and Quill, load it at the /wSchematic Table/x, and the /wSchematicannon/x prints it block by block from a chest of materials, powered by gunpowder.",
+  "category": "brass",
+  "sub-category": "logistics",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:schematic_table",
+        "count": 1
+      },
+      {
+        "collect": "create:schematicannon",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:empty_schematic",
+        "count": 12
+      },
+      {
+        "item": "minecraft:gunpowder",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 264
+}

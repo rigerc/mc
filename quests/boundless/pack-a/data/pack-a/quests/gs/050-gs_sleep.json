@@ -1,0 +1,54 @@
+{
+  "id": "gs_sleep",
+  "name": "Sleep Anywhere",
+  "icon": "comforts:sleeping_bag_red",
+  "description": "/oComforts/x adds /wSleeping Bags/x that skip the night without moving your spawn point, perfect for mining trips and long train rides. Hammocks (made with Rope and Nail) skip the day instead.\n\nCraft a sleeping bag of any colour.",
+  "category": "gs",
+  "dependencies": [
+    "gs_wood"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "comforts:sleeping_bag_white",
+        "acceptedItems": [
+          "comforts:sleeping_bag_white",
+          "comforts:sleeping_bag_orange",
+          "comforts:sleeping_bag_magenta",
+          "comforts:sleeping_bag_light_blue",
+          "comforts:sleeping_bag_yellow",
+          "comforts:sleeping_bag_lime",
+          "comforts:sleeping_bag_pink",
+          "comforts:sleeping_bag_gray",
+          "comforts:sleeping_bag_light_gray",
+          "comforts:sleeping_bag_cyan",
+          "comforts:sleeping_bag_purple",
+          "comforts:sleeping_bag_blue",
+          "comforts:sleeping_bag_brown",
+          "comforts:sleeping_bag_green",
+          "comforts:sleeping_bag_red",
+          "comforts:sleeping_bag_black"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "comforts:rope_and_nail",
+        "count": 3
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 96
+}

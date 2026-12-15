@@ -1,0 +1,36 @@
+{
+  "id": "va_bastion",
+  "name": "Those Were the Days",
+  "icon": "minecraft:gilded_blackstone",
+  "description": "Find a /wBastion Remnant/x: a blackstone ruin full of piglins and gold. Its chests hold netherite upgrade templates, scrap and enchanted gear, but piglin brutes guard them and ignore gold armour.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_nether"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/find_bastion"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:gold_ingot",
+        "count": 24
+      },
+      {
+        "item": "minecraft:gilded_blackstone",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 504
+}

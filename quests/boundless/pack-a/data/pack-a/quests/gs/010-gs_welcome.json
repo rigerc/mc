@@ -1,0 +1,34 @@
+{
+  "id": "gs_welcome",
+  "name": "Welcome to Pack A",
+  "icon": "minecraft:writable_book",
+  "description": "This pack is built around /oCreate/x: machines, trains, airships and cannons, with /oTinkers' Construct/x, /oOritech/x, /oRefined Storage/x and /oFarmer's Delight/x alongside.\n\nEach tab of this book follows one part of the pack: the /wVanilla/x tab walks the base game from stone tools to the Ender Dragon, and every other tab teaches one mod family. Tabs are independent: start wherever you like. Quests in this tab claim their rewards by themselves; everywhere else, press /wClaim/x to collect rewards and unlock the next quests.\n\nStuck on a recipe? Press R or U over any item to look it up in JEI. Hold W over a Create block to watch its Ponder scene.",
+  "category": "gs",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "check": "Let's go"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:bread",
+        "count": 24
+      },
+      {
+        "item": "minecraft:torch",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 75
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rs_portable",
+  "name": "Portable Grid",
+  "icon": "refinedstorage:portable_grid",
+  "description": "A /wPortable Grid/x holds one disk and needs no network: a pocket chest of thousands of items. Charge it with energy.",
+  "category": "refined",
+  "sub-category": "disks",
+  "dependencies": [
+    "rs_disks"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:portable_grid",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:4k_storage_disk",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 216
+}

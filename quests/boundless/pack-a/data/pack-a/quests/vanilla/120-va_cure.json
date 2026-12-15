@@ -1,0 +1,36 @@
+{
+  "id": "va_cure",
+  "name": "Zombie Doctor",
+  "icon": "minecraft:golden_apple",
+  "description": "Hit a zombie villager with a splash potion of Weakness, then feed it a golden apple. A cured villager gives deep discounts to the player who cured it.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [
+    "va_trade"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/cure_zombie_villager"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:golden_apple",
+        "count": 3
+      },
+      {
+        "item": "minecraft:emerald",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 216
+}

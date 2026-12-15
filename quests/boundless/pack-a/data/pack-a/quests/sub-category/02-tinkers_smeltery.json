@@ -1,0 +1,9 @@
+{
+  "id": "smeltery",
+  "category": "tinkers",
+  "name": "Smeltery",
+  "icon": "tconstruct:smeltery_controller",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

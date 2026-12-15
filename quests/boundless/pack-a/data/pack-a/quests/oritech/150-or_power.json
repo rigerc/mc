@@ -1,0 +1,40 @@
+{
+  "id": "or_power",
+  "name": "Better Power",
+  "icon": "oritech:fuel_generator_block",
+  "description": "Upgrade from the basic generator: fuel, lava, bio, steam or solar generators all produce far more energy.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:fuel_generator_block",
+        "acceptedItems": [
+          "oritech:fuel_generator_block",
+          "oritech:lava_generator_block",
+          "oritech:steam_engine_block",
+          "oritech:bio_generator_block",
+          "oritech:big_solar_panel_block"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:advanced_battery",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 456
+}

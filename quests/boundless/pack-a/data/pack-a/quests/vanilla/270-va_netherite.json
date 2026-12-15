@@ -1,0 +1,37 @@
+{
+  "id": "va_netherite",
+  "name": "Netherite",
+  "icon": "minecraft:netherite_ingot",
+  "description": "Smelt debris into scrap, then combine four scrap with four gold ingots into a /wNetherite Ingot/x. A smithing table and an upgrade template (found in bastions) turn diamond gear into netherite.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_debris"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:netherite_ingot",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:netherite_upgrade_smithing_template",
+        "count": 1
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 552
+}

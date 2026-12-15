@@ -1,0 +1,45 @@
+{
+  "id": "pw_hazmat",
+  "name": "Anti-Radiation Suit",
+  "icon": "createnuclear:default_anti_radiation_chestplate",
+  "description": "Radiation hurts. Wear the full /wAnti-Radiation Armour/x set before you work with enriched fuel or stand near a running reactor.",
+  "category": "power",
+  "sub-category": "nuclear",
+  "dependencies": [
+    "pw_uranium"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createnuclear:default_anti_radiation_helmet",
+        "count": 1
+      },
+      {
+        "collect": "createnuclear:default_anti_radiation_chestplate",
+        "count": 1
+      },
+      {
+        "collect": "createnuclear:default_anti_radiation_leggings",
+        "count": 1
+      },
+      {
+        "collect": "createnuclear:default_anti_radiation_boots",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createnuclear:lead_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 312
+}

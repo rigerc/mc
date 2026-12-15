@@ -1,0 +1,37 @@
+{
+  "id": "or_charger",
+  "name": "Charger",
+  "icon": "oritech:charger_block",
+  "description": "The /wCharger/x charges and fills equipment: batteries, jetpacks, the exosuit and Oritech's power tools.",
+  "category": "oritech",
+  "sub-category": "basics",
+  "dependencies": [
+    "or_generator"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:charger_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:basic_battery",
+        "count": 3
+      },
+      {
+        "item": "oritech:energy_pipe",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 48
+}

@@ -1,0 +1,33 @@
+{
+  "id": "va_eyes",
+  "name": "Eyes of Ender",
+  "icon": "minecraft:ender_eye",
+  "description": "Craft /wEyes of Ender/x from blaze powder and ender pearls. Up to 12 fill the End portal.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_blaze"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:ender_eye",
+        "count": 12
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 16
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 624
+}

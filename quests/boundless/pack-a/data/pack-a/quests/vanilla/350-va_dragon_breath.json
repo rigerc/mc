@@ -1,0 +1,36 @@
+{
+  "id": "va_dragon_breath",
+  "name": "You Need a Mint",
+  "icon": "minecraft:dragon_breath",
+  "description": "Catch the dragon's purple breath in a glass bottle during the fight. It turns potions into lingering clouds.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_dragon"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:end/dragon_breath"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:glass_bottle",
+        "count": 24
+      },
+      {
+        "item": "minecraft:end_crystal",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 704,
+  "tree_y": 624
+}

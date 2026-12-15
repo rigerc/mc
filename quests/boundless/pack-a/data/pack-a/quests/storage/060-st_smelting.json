@@ -1,0 +1,37 @@
+{
+  "id": "st_smelting",
+  "name": "Smelt in Storage",
+  "icon": "sophisticatedstorage:smelting_upgrade",
+  "description": "A /wSmelting Upgrade/x turns a chest or barrel into a furnace for what is put in it. The auto version smelts its contents with no input at all.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_tier"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:smelting_upgrade",
+        "acceptedItems": [
+          "sophisticatedstorage:smelting_upgrade",
+          "sophisticatedstorage:smoking_upgrade"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:coal_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 144
+}

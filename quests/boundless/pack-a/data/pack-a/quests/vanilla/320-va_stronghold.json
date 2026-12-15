@@ -1,0 +1,36 @@
+{
+  "id": "va_stronghold",
+  "name": "Eye Spy",
+  "icon": "minecraft:end_portal_frame",
+  "description": "Throw an eye into the air and follow it to a /wStronghold/x, remade by /oYUNG's Better Strongholds/x. Step inside to complete the quest, then find the portal room.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_eyes"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/follow_ender_eye"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 12
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 512,
+  "tree_y": 624
+}

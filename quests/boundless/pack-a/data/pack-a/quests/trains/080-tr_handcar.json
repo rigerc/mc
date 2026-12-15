@@ -1,0 +1,33 @@
+{
+  "id": "tr_handcar",
+  "name": "Handcar",
+  "icon": "railways:handcar",
+  "description": "A /wHandcar/x is a tiny, muscle-powered train. It is handy for maintaining your line.",
+  "category": "trains",
+  "sub-category": "railways",
+  "dependencies": [
+    "tr_conductor_whistle"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "railways:handcar",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:track",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 240
+}

@@ -1,0 +1,33 @@
+{
+  "id": "st_bp_tank",
+  "name": "Backpack Tank",
+  "icon": "sophisticatedbackpacks:tank_upgrade",
+  "description": "A /wTank Upgrade/x stores fluids in your backpack: carry water and lava, or fuel for your jetpack.",
+  "category": "storage",
+  "sub-category": "backpacks",
+  "dependencies": [
+    "st_bp_upgrades"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedbackpacks:tank_upgrade",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedbackpacks:upgrade_base",
+        "count": 4
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 264
+}

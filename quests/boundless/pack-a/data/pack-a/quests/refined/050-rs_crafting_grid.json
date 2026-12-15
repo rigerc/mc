@@ -1,0 +1,37 @@
+{
+  "id": "rs_crafting_grid",
+  "name": "Crafting Grid",
+  "icon": "refinedstorage:crafting_grid",
+  "description": "The /wCrafting Grid/x is a grid with a crafting table built in: it pulls ingredients straight from the network and refills the recipe as you craft.",
+  "category": "refined",
+  "sub-category": "basics",
+  "dependencies": [
+    "rs_controller"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:crafting_grid",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:cable",
+        "count": 48
+      },
+      {
+        "item": "refinedstorage:basic_processor",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 48
+}

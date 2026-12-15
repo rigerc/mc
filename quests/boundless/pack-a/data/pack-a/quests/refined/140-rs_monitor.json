@@ -1,0 +1,33 @@
+{
+  "id": "rs_monitor",
+  "name": "Autocrafting Monitor",
+  "icon": "refinedstorage:autocrafting_monitor",
+  "description": "The /wAutocrafting Monitor/x lists running crafting tasks and what each is waiting for. Cancel a stuck task here.",
+  "category": "refined",
+  "sub-category": "automation",
+  "dependencies": [
+    "rs_autocrafting"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:autocrafting_monitor",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:improved_processor",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 336
+}

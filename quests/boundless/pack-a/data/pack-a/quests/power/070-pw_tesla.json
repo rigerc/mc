@@ -1,0 +1,33 @@
+{
+  "id": "pw_tesla",
+  "name": "Tesla Coil",
+  "icon": "createaddition:tesla_coil",
+  "description": "Items charged by a /wTesla Coil/x have their batteries filled, and some recipes need charging. Careful: entities near an active coil get zapped.",
+  "category": "power",
+  "sub-category": "electric",
+  "dependencies": [
+    "pw_electric_motor"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createaddition:tesla_coil",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createaddition:capacitor",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 120
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rs_controller",
+  "name": "Controller and Grid",
+  "icon": "refinedstorage:controller",
+  "description": "The /wController/x powers the network with energy (FE): an Alternator from the Power tab works well. A /wGrid/x is your window into everything stored.",
+  "category": "refined",
+  "sub-category": "basics",
+  "dependencies": [
+    "rs_processors"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:controller",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:grid",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:cable",
+        "count": 48
+      },
+      {
+        "item": "refinedstorage:machine_casing",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

@@ -1,0 +1,37 @@
+{
+  "id": "rs_16k",
+  "name": "16k Disk",
+  "icon": "refinedstorage:16k_storage_disk",
+  "description": "Storage parts stack up: four 1k parts make a 4k part, four 4k parts a 16k part, and so on. Put the part in a storage housing for a /w16k Disk/x.",
+  "category": "refined",
+  "sub-category": "disks",
+  "dependencies": [
+    "rs_disks"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:16k_storage_disk",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:storage_housing",
+        "count": 6
+      },
+      {
+        "item": "refinedstorage:advanced_processor",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 120
+}

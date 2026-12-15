@@ -1,0 +1,33 @@
+{
+  "id": "br_cobblegen",
+  "name": "Cobblestone on Demand",
+  "icon": "createcobblestone:mechanical_generator",
+  "description": "The /wMechanical Generator/x from /oCreate: Cobblestone/x makes cobblestone from rotation, with no lava and water setup and no lag.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createcobblestone:mechanical_generator",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:item_vault",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 384
+}

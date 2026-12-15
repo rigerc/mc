@@ -1,0 +1,36 @@
+{
+  "id": "va_end_city",
+  "name": "The City at the End of the Game",
+  "icon": "minecraft:purpur_block",
+  "description": "Throw an ender pearl into the gateway beside the exit portal and explore the outer islands until you find an /wEnd City/x. Watch out for shulkers.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_dragon"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:end/find_end_city"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 16
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 704,
+  "tree_y": 672
+}

@@ -1,0 +1,53 @@
+{
+  "id": "vanilla",
+  "name": "Vanilla",
+  "icon": "minecraft:grass_block",
+  "order": 5,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Survival",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Farms and Villages",
+      "x": -16,
+      "y": 90,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Enchanting and Brewing",
+      "x": -16,
+      "y": 306,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "The Nether",
+      "x": 240,
+      "y": 426,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "The End",
+      "x": 432,
+      "y": 594,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Trials and Depths",
+      "x": 112,
+      "y": 714,
+      "scale": 1.0
+    }
+  ]
+}

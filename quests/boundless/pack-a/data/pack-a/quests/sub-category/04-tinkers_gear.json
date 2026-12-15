@@ -1,0 +1,9 @@
+{
+  "id": "gear",
+  "category": "tinkers",
+  "name": "Armour and Gear",
+  "icon": "tconstruct:plate_chestplate",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

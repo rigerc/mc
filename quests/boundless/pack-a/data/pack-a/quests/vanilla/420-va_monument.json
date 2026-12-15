@@ -1,0 +1,37 @@
+{
+  "id": "va_monument",
+  "name": "Ocean Depths",
+  "icon": "minecraft:prismarine_shard",
+  "description": "Ocean monuments, remade by /oYUNG's Better Ocean Monuments/x, guard their gold with three /wElder Guardians/x. Defeat one. Bring water breathing and expect Mining Fatigue.",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_armor"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "kill": "minecraft:elder_guardian",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:sponge",
+        "count": 6
+      },
+      {
+        "item": "minecraft:golden_apple",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 840
+}

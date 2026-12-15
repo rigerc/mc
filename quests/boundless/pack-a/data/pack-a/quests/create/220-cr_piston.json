@@ -1,0 +1,45 @@
+{
+  "id": "cr_piston",
+  "name": "Mechanical Piston",
+  "icon": "create:mechanical_piston",
+  "description": "The /wMechanical Piston/x pushes contraptions as far as its extension poles reach. Flip the rotation to pull them back.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_contraption"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_piston",
+        "acceptedItems": [
+          "create:mechanical_piston",
+          "create:sticky_mechanical_piston"
+        ],
+        "count": 1
+      },
+      {
+        "collect": "create:piston_extension_pole",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:sticky_mechanical_piston",
+        "count": 1
+      },
+      {
+        "item": "create:piston_extension_pole",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 528
+}

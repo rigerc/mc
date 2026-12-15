@@ -1,0 +1,40 @@
+{
+  "id": "gs_iron",
+  "name": "Iron Age",
+  "icon": "minecraft:iron_ingot",
+  "description": "Iron is the gateway to Create: andesite alloy, sheets, buckets and most machines need it.\n\nThis pack spawns /oLarge Ore Deposits/x: big veins that are worth tracking down instead of strip-mining. Smelt 16 iron ingots.",
+  "category": "gs",
+  "dependencies": [
+    "gs_wood"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "#c:ingots/iron",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:bucket",
+        "count": 2
+      },
+      {
+        "item": "minecraft:shield",
+        "count": 1
+      },
+      {
+        "item": "minecraft:coal",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 48
+}

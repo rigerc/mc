@@ -1,0 +1,36 @@
+{
+  "id": "or_nickel",
+  "name": "Nickel and Steel",
+  "icon": "oritech:nickel_ingot",
+  "description": "/oOritech/x is an electric tech mod with big animated machines. It runs on /wNickel/x, found underground, and steel. Smelt 16 nickel ingots.",
+  "category": "oritech",
+  "sub-category": "basics",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:nickel_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:nickel_ingot",
+        "count": 24
+      },
+      {
+        "item": "oritech:wrench",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

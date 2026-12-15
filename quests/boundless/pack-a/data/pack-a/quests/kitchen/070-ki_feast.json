@@ -1,0 +1,32 @@
+{
+  "id": "ki_feast",
+  "name": "Feast",
+  "icon": "farmersdelight:honey_glazed_ham_block",
+  "description": "/wFeasts/x are placed food blocks that serve several bowls each. Cook and place one: roast chicken, stuffed pumpkin, shepherd's pie or honey glazed ham.",
+  "category": "kitchen",
+  "sub-category": "cooking",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "farmersdelight:main/place_feast"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:honey_glazed_ham_block",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 168
+}

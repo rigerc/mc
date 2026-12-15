@@ -1,0 +1,9 @@
+{
+  "id": "disks",
+  "category": "refined",
+  "name": "Disks and Storage",
+  "icon": "refinedstorage:disk_drive",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "tc_slimesuit",
+  "name": "Slime Suit",
+  "icon": "tconstruct:slime_helmet",
+  "description": "The /wSlime Suit/x grows with slime and skulls: bouncy boots that cancel fall damage, slime wings, and a helmet built from a mob's head.",
+  "category": "tinkers",
+  "sub-category": "gear",
+  "dependencies": [
+    "tc_slime"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:world/slimesuit"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:sky_slime_ball",
+        "count": 24
+      },
+      {
+        "item": "tconstruct:ender_slime_ball",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 456
+}

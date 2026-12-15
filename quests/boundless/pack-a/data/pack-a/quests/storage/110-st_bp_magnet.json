@@ -1,0 +1,37 @@
+{
+  "id": "st_bp_magnet",
+  "name": "Item Magnet",
+  "icon": "sophisticatedbackpacks:magnet_upgrade",
+  "description": "A /wMagnet Upgrade/x pulls nearby items and experience into the backpack. Great for mining and mob farms.",
+  "category": "storage",
+  "sub-category": "backpacks",
+  "dependencies": [
+    "st_bp_upgrades"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedbackpacks:magnet_upgrade",
+        "acceptedItems": [
+          "sophisticatedbackpacks:magnet_upgrade",
+          "sophisticatedbackpacks:advanced_magnet_upgrade"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedbackpacks:advanced_pickup_upgrade",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 312
+}

@@ -1,0 +1,9 @@
+{
+  "id": "contraptions",
+  "category": "create",
+  "name": "Contraptions",
+  "icon": "create:mechanical_bearing",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

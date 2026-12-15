@@ -1,0 +1,33 @@
+{
+  "id": "rs_64k",
+  "name": "Big Storage",
+  "icon": "refinedstorage:64k_storage_disk",
+  "description": "A /w64k Storage Disk/x holds over sixty thousand items. Build one, and the reward doubles it.",
+  "category": "refined",
+  "sub-category": "disks",
+  "dependencies": [
+    "rs_16k"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:64k_storage_disk",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:64k_storage_disk",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 2250
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 120
+}

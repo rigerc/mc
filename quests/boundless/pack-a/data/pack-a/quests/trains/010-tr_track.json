@@ -1,0 +1,36 @@
+{
+  "id": "tr_track",
+  "name": "Lay Some Track",
+  "icon": "create:track",
+  "description": "Create's /wTrain Tracks/x curve and slope smoothly. Right-click a track with another to draw a curve up to its end point. Girders under the track build bridges.\n\nCraft 32 tracks.",
+  "category": "trains",
+  "sub-category": "first",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:track",
+        "count": 32
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:track",
+        "count": 48
+      },
+      {
+        "item": "create:metal_girder",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

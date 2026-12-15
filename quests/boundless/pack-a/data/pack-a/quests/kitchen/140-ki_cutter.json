@@ -1,0 +1,33 @@
+{
+  "id": "ki_cutter",
+  "name": "Delightful Creators",
+  "icon": "delightfulcreators:mechanical_cutter",
+  "description": "/oDelightful Creators/x brings Farmer's Delight meals into Create's sequenced assembly and basins. The /wMechanical Cutter/x is its centrepiece.",
+  "category": "kitchen",
+  "sub-category": "automation",
+  "dependencies": [
+    "ki_cooking_pot"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "delightfulcreators:mechanical_cutter",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "delightfulcreators:tomato_sauce_bucket",
+        "count": 2
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 504
+}

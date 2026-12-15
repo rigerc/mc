@@ -1,0 +1,40 @@
+{
+  "id": "cr_wrench_goggles",
+  "name": "Tools of the Trade",
+  "icon": "create:wrench",
+  "description": "The /wWrench/x rotates blocks with right-click and picks them up with sneak and right-click. The /wEngineer's Goggles/x show rotation speed, stress and the contents of tanks and machines when you look at them.\n\nYou will use both constantly. Put them on your toolbelt.",
+  "category": "create",
+  "dependencies": [
+    "cr_andesite_alloy"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:wrench",
+        "count": 1
+      },
+      {
+        "collect": "create:goggles",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:andesite_casing",
+        "count": 12
+      },
+      {
+        "item": "create:cogwheel",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

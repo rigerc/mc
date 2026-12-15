@@ -1,0 +1,39 @@
+{
+  "id": "tinkers",
+  "name": "Tinkers' Construct",
+  "icon": "tconstruct:smeltery_controller",
+  "order": 70,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Tool Building",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Smeltery",
+      "x": 48,
+      "y": 90,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Alloys and Metals",
+      "x": 112,
+      "y": 210,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Armour and Gear",
+      "x": 112,
+      "y": 426,
+      "scale": 1.0
+    }
+  ]
+}

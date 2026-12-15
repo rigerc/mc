@@ -1,0 +1,9 @@
+{
+  "id": "end",
+  "category": "vanilla",
+  "name": "The End",
+  "icon": "minecraft:end_stone",
+  "order": 4,
+  "default_open": true,
+  "status": "validated"
+}

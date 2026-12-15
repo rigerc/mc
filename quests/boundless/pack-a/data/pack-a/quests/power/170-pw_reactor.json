@@ -1,0 +1,40 @@
+{
+  "id": "pw_reactor",
+  "name": "Fission",
+  "icon": "createnuclear:reactor_controller",
+  "description": "Build the reactor multiblock from frames, casings, a core and a /wReactor Controller/x, load it with fuel and graphite rods following its blueprint, and get it running. Watch the heat, and keep the coolers fed.",
+  "category": "power",
+  "sub-category": "nuclear",
+  "dependencies": [
+    "pw_fuel_rod"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createnuclear:reactor_controller",
+        "count": 1
+      },
+      {
+        "achieve": "createnuclear:unlimited_power"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createnuclear:reactor_casing",
+        "count": 48
+      },
+      {
+        "item": "createnuclear:reactor_cooler",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 4500
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 264
+}

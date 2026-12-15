@@ -1,0 +1,37 @@
+{
+  "id": "br_arm",
+  "name": "Mechanical Arm",
+  "icon": "create:mechanical_arm",
+  "description": "A /wMechanical Arm/x picks items up from one place and puts them in another. Before placing it, right-click its inputs and then its outputs while holding the arm. It even feeds Blaze Burners.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_precision"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_arm",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:brass_hand",
+        "count": 3
+      },
+      {
+        "item": "create:mechanical_arm",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

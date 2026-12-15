@@ -1,0 +1,37 @@
+{
+  "id": "cr_vault",
+  "name": "Item Vaults",
+  "icon": "create:item_vault",
+  "description": "An /wItem Vault/x is a multiblock warehouse: place vaults side by side and they merge into one big inventory. Funnels and belts feed it from any side, and a Refined Storage External Storage can read it later.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_funnels"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:item_vault",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:andesite_casing",
+        "count": 12
+      },
+      {
+        "item": "create:chute",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 312
+}

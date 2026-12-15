@@ -1,0 +1,33 @@
+{
+  "id": "rs_manager",
+  "name": "Autocrafter Manager",
+  "icon": "refinedstorage:autocrafter_manager",
+  "description": "The /wAutocrafter Manager/x shows every autocrafter in the network in one screen, so you can edit patterns without walking to each one.",
+  "category": "refined",
+  "sub-category": "automation",
+  "dependencies": [
+    "rs_autocrafting"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:autocrafter_manager",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:pattern",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 288
+}

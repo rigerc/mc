@@ -1,0 +1,32 @@
+{
+  "id": "brass",
+  "name": "Create: Brass and Logistics",
+  "icon": "create:brass_ingot",
+  "order": 20,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Brass",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Logistics",
+      "x": 112,
+      "y": 186,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Create Add-ons",
+      "x": 112,
+      "y": 354,
+      "scale": 1.0
+    }
+  ]
+}

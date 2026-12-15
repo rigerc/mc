@@ -1,0 +1,41 @@
+{
+  "id": "cr_fluids",
+  "name": "Pipes and Pumps",
+  "icon": "create:mechanical_pump",
+  "description": "A /wMechanical Pump/x moves fluid through /wFluid Pipes/x. The arrow on the pump shows the direction; reverse the rotation to reverse the flow. Pumping from a pool of 10,000 blocks or more never drains it: infinite water or lava.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_press"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:fluid_pipe",
+        "count": 16
+      },
+      {
+        "collect": "create:mechanical_pump",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:fluid_tank",
+        "count": 6
+      },
+      {
+        "item": "create:fluid_valve",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 360
+}

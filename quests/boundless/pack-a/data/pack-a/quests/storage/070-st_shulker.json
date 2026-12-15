@@ -1,0 +1,34 @@
+{
+  "id": "st_shulker",
+  "name": "Upgradeable Shulkers",
+  "icon": "sophisticatedstorage:shulker_box",
+  "description": "Sophisticated /wShulker Boxes/x keep their contents when broken and take the same tier and stack upgrades as chests.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_tier",
+    "va_end_city"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:shulker_box",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:shulker_shell",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

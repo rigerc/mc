@@ -1,0 +1,45 @@
+{
+  "id": "pw_alternator",
+  "name": "Generate Electricity",
+  "icon": "createaddition:alternator",
+  "description": "An /wAlternator/x turns rotation into FE. Run wires between /wConnectors/x with a spool to carry the power, for example to Refined Storage or Oritech machines.",
+  "category": "power",
+  "sub-category": "electric",
+  "dependencies": [
+    "pw_rolling_mill"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createaddition:alternator",
+        "count": 1
+      },
+      {
+        "collect": "createaddition:connector",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createaddition:connector",
+        "count": 12
+      },
+      {
+        "item": "createaddition:copper_spool",
+        "count": 3
+      },
+      {
+        "item": "createaddition:large_connector",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 72
+}

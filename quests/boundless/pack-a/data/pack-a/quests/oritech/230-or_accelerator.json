@@ -1,0 +1,41 @@
+{
+  "id": "or_accelerator",
+  "name": "Particle Accelerator",
+  "icon": "oritech:accelerator_controller",
+  "description": "Items inserted into an /wAccelerator Controller/x become particles that race along a route of guide rings, sped up by accelerator motors. Collide them at speed for rare results, even heavy cores.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_atomic_forge"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:accelerator_controller",
+        "count": 1
+      },
+      {
+        "collect": "oritech:accelerator_ring",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:accelerator_ring",
+        "count": 12
+      },
+      {
+        "item": "oritech:accelerator_motor",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 3750
+  },
+  "status": "validated",
+  "tree_x": 512,
+  "tree_y": 600
+}

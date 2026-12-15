@@ -1,0 +1,45 @@
+{
+  "id": "rs_io",
+  "name": "Import and Export",
+  "icon": "refinedstorage:importer",
+  "description": "/wImporters/x pull from machines, /wExporters/x push into them, and /wExternal Storage/x shows a chest's contents in the network. Your Create factory can feed straight into RS.",
+  "category": "refined",
+  "sub-category": "basics",
+  "dependencies": [
+    "rs_controller"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:importer",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:exporter",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:external_storage",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:speed_upgrade",
+        "count": 6
+      },
+      {
+        "item": "refinedstorage:cable",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

@@ -1,0 +1,37 @@
+{
+  "id": "va_anvil",
+  "name": "Anvil",
+  "icon": "minecraft:anvil",
+  "description": "An /wAnvil/x combines enchanted books with gear, repairs it and renames it. Tinker tools are repaired in the Tinker Station instead.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_enchant"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:anvil",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 24
+      },
+      {
+        "item": "minecraft:iron_block",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 384
+}

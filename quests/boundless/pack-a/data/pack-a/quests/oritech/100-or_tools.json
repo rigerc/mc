@@ -1,0 +1,41 @@
+{
+  "id": "or_tools",
+  "name": "Power Tools",
+  "icon": "oritech:hand_drill",
+  "description": "The /wHand Drill/x is an unbreakable pickaxe and shovel in one, and the /wChainsaw/x fells wood fast. Both run on energy: charge them in a charger.",
+  "category": "oritech",
+  "sub-category": "utility",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:hand_drill",
+        "acceptedItems": [
+          "oritech:hand_drill",
+          "oritech:chainsaw"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:basic_battery",
+        "count": 3
+      },
+      {
+        "item": "oritech:silicon",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 240
+}

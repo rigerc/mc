@@ -1,0 +1,45 @@
+{
+  "id": "cb_ammo",
+  "name": "Load and Fire",
+  "icon": "createbigcannons:solid_shot",
+  "description": "Load /wPowder Charges/x and a /wShot/x through the breech, pushing them in with a ram rod. More charges throw further, but too many burst a weak barrel.",
+  "category": "cannons",
+  "sub-category": "firing",
+  "dependencies": [
+    "cb_mount"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:powder_charge",
+        "count": 8
+      },
+      {
+        "collect": "createbigcannons:solid_shot",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:powder_charge",
+        "count": 24
+      },
+      {
+        "item": "createbigcannons:solid_shot",
+        "count": 12
+      },
+      {
+        "item": "createbigcannons:ram_rod",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 72
+}

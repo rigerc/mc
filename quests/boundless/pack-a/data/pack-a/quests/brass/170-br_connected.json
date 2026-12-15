@@ -1,0 +1,48 @@
+{
+  "id": "br_connected",
+  "name": "Create: Connected",
+  "icon": "create_connected:six_way_gearbox",
+  "description": "/oCreate: Connected/x adds many small blocks that Create is missing: six-way gearboxes, brakes, clutches, item silos and /wFan Catalysts/x. A catalyst gives an encased fan its processing type without a block of lava or water in front.\n\nCraft any filled fan catalyst.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_connected:fan_blasting_catalyst",
+        "acceptedItems": [
+          "create_connected:fan_blasting_catalyst",
+          "create_connected:fan_smoking_catalyst",
+          "create_connected:fan_splashing_catalyst",
+          "create_connected:fan_haunting_catalyst",
+          "create_connected:fan_freezing_catalyst"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_connected:empty_fan_catalyst",
+        "count": 6
+      },
+      {
+        "item": "create_connected:six_way_gearbox",
+        "count": 3
+      },
+      {
+        "item": "create_connected:brake",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 432
+}

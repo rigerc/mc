@@ -1,0 +1,58 @@
+{
+  "id": "ex_waystones",
+  "name": "Waystones",
+  "icon": "travelerswaystones:stone_waystone",
+  "description": "/oTravelers' Waystones/x lets you teleport between waystones you have activated. Craft your own from a block and a /wDimensional Pearl/x, and place one at every base and train station.",
+  "category": "explore",
+  "sub-category": "overworld",
+  "dependencies": [
+    "ex_compasses"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "travelerswaystones:stone_waystone",
+        "acceptedItems": [
+          "travelerswaystones:stone_waystone",
+          "travelerswaystones:cobblestone_waystone",
+          "travelerswaystones:andesite_waystone",
+          "travelerswaystones:diorite_waystone",
+          "travelerswaystones:granite_waystone",
+          "travelerswaystones:sandstone_waystone",
+          "travelerswaystones:red_sandstone_waystone",
+          "travelerswaystones:cobbled_deepslate_waystone",
+          "travelerswaystones:deepslate_brick_waystone",
+          "travelerswaystones:tuff_brick_waystone",
+          "travelerswaystones:mud_brick_waystone",
+          "travelerswaystones:netherrack_waystone",
+          "travelerswaystones:nether_brick_waystone",
+          "travelerswaystones:red_nether_brick_waystone",
+          "travelerswaystones:blackstone_waystone",
+          "travelerswaystones:obsidian_waystone",
+          "travelerswaystones:crying_obsidian_waystone",
+          "travelerswaystones:end_stone_waystone",
+          "travelerswaystones:purpur_waystone"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "travelerswaystones:dimensional_pearl",
+        "count": 3
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 96
+}

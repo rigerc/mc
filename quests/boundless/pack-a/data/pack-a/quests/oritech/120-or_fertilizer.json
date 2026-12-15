@@ -1,0 +1,37 @@
+{
+  "id": "or_fertilizer",
+  "name": "Fertilizer",
+  "icon": "oritech:fertilizer_block",
+  "description": "The /wFertilizer/x speeds up the crops in its area and waters them with fluid. Biomass from the harvest feeds a Bio Generator.",
+  "category": "oritech",
+  "sub-category": "utility",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:fertilizer_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:biomass",
+        "count": 24
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 336
+}

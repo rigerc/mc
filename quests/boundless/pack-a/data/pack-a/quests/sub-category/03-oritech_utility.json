@@ -1,0 +1,9 @@
+{
+  "id": "utility",
+  "category": "oritech",
+  "name": "Utility Machines",
+  "icon": "oritech:treefeller_block",
+  "order": 2,
+  "default_open": true,
+  "status": "validated"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kitchen",
+  "name": "Farming and Kitchen",
+  "icon": "farmersdelight:cooking_pot",
+  "order": 100,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Farming",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Cooking",
+      "x": 48,
+      "y": 90,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "More Delights",
+      "x": 112,
+      "y": 258,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Kitchen Automation",
+      "x": 112,
+      "y": 426,
+      "scale": 1.0
+    }
+  ]
+}

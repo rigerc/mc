@@ -1,0 +1,36 @@
+{
+  "id": "cb_cast_iron",
+  "name": "Cast Iron",
+  "icon": "createbigcannons:cast_iron_ingot",
+  "description": "/oCreate Big Cannons/x builds artillery from cast metal. Start with /wCast Iron/x: look it up in JEI, it is a Create processing recipe.",
+  "category": "cannons",
+  "sub-category": "casting",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:cast_iron_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:cast_iron_ingot",
+        "count": 24
+      },
+      {
+        "item": "create:basin",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

@@ -1,0 +1,45 @@
+{
+  "id": "fl_jet",
+  "name": "Jet Age",
+  "icon": "aeroengineering:engine_turbine",
+  "description": "/oAero Engineering/x builds real jet engines from a compressor, combustor and turbine, burning aviation kerosene. This is the top of the flight tree.",
+  "category": "flight",
+  "sub-category": "advanced",
+  "dependencies": [
+    "fl_thruster"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "aeroengineering:engine_compressor",
+        "count": 1
+      },
+      {
+        "collect": "aeroengineering:engine_combustor",
+        "count": 1
+      },
+      {
+        "collect": "aeroengineering:engine_turbine",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "aeroengineering:aviation_alloy_ingot",
+        "count": 24
+      },
+      {
+        "item": "aeroengineering:engine_casing",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 4500
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 360
+}

@@ -1,0 +1,37 @@
+{
+  "id": "or_pulverizer",
+  "name": "Pulverizer",
+  "icon": "oritech:pulverizer_block",
+  "description": "The /wPulverizer/x grinds ores into dusts for extra yield. Smelt the dusts, or send them to a Powered Furnace.",
+  "category": "oritech",
+  "sub-category": "processing",
+  "dependencies": [
+    "or_cores"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:pulverizer_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:item_pipe",
+        "count": 48
+      },
+      {
+        "item": "oritech:energy_pipe",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 120
+}

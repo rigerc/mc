@@ -1,0 +1,9 @@
+{
+  "id": "basics",
+  "category": "refined",
+  "name": "Getting Connected",
+  "icon": "refinedstorage:controller",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

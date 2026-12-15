@@ -1,0 +1,37 @@
+{
+  "id": "fl_flight_control",
+  "name": "Flight Computer",
+  "icon": "create_flight_control:flight_control_computer",
+  "description": "/oCreate Flight Control/x adds autopilot: the /wFlight Control Computer/x with attitude and altitude hold keeps an airship level.",
+  "category": "flight",
+  "sub-category": "air",
+  "dependencies": [
+    "fl_smart_prop"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_flight_control:flight_control_computer",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_flight_control:attitude_hold",
+        "count": 1
+      },
+      {
+        "item": "create_flight_control:control_unit",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 120
+}

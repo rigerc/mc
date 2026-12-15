@@ -1,0 +1,36 @@
+{
+  "id": "va_full_beacon",
+  "name": "Full Power",
+  "icon": "minecraft:diamond_block",
+  "description": "Build the full four-layer pyramid (164 blocks) to unlock the second effect. Create's crushing wheels and washing make the metal for it.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_beacon"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/create_full_beacon"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:diamond_block",
+        "count": 3
+      },
+      {
+        "item": "minecraft:emerald_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 3000
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 384
+}

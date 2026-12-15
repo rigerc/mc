@@ -1,0 +1,37 @@
+{
+  "id": "rs_network_link",
+  "name": "Network Bridge",
+  "icon": "refinedstorage:network_transmitter",
+  "description": "A /wNetwork Transmitter/x with a /wNetwork Card/x bound to a /wNetwork Receiver/x joins two networks without cables, even across dimensions.",
+  "category": "refined",
+  "sub-category": "wireless",
+  "dependencies": [
+    "rs_wireless"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:network_transmitter",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:network_receiver",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:network_card",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 504
+}
