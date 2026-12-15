@@ -29,6 +29,8 @@ import json
 import re
 from pathlib import Path
 
+import riven_resolve as rvn  # shared; locates a Riven pack's overrides/ game folders
+
 SUBCATEGORY_DIRS = ("sub-category", "subcategories", "sub_category", "subcategory")
 IGNORED_FILES = ("example.json", "_example.json")
 # Plan-progress values for the optional "status" key (the mod ignores it).
@@ -201,6 +203,16 @@ def find_questpacks(target):
             packs = sorted(d for d in root.iterdir()
                            if d.is_dir() and is_questpack_dir_name(d.name))
             return packs, "instance"
+    # a Riven pack keeps the live book under overrides/{common,client,server}/config
+    found = {}
+    for cand in rvn.game_dirs(p):
+        root = questpacks_root(cand)
+        if root.is_dir():
+            for d in sorted(root.iterdir()):
+                if d.is_dir() and is_questpack_dir_name(d.name):
+                    found.setdefault(d.name, d)
+    if found:
+        return sorted(found.values()), "instance"
     if p.name == "questpacks" and p.is_dir():
         return sorted(d for d in p.iterdir() if d.is_dir() and is_questpack_dir_name(d.name)), "instance"
     if is_questpack(p):

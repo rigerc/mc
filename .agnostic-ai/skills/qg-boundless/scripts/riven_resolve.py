@@ -8,7 +8,23 @@ mod jars. `pack_graph.py` needs the jars, so this script:
   2. runs `riven export riven --out <stage>/<id>.riven --json` in the pack;
   3. runs `riven install <file> --dir <stage>/instance --side <side> --headless --json` to
      download and hash-verify every file into a plain game folder;
-  4. writes `riven_manifest.json` and prints the staged instance directory (last stdout line).
+  4. checks every content entry that applies to the staged side is present in the instance
+     (missing ones are `unresolved`);
+  5. writes `riven_manifest.json` (with the riven.json / overrides signatures) and prints the
+     staged instance directory (last stdout line).
+
+Sides: riven 1.3.2 only installs `client` or `server`. `--side both` (the default) installs the
+client side into the instance, which already holds every `both` and `client` entry. Only when
+riven.json has `server`-only content entries is the server side installed as well, into a
+throw-away sibling dir (`<stage>/server-instance`); just those entries' files are copied into the
+instance at the same paths and the sibling is removed (two installs into one dir would make
+riven prune the other side's files). The manifest records `side` (requested) and
+`install_sides` (what was actually installed). `--side client|server` installs just that side.
+
+Reuse: `--reuse-stage` reuses the staged instance only when the manifest's `signature`
+(sha256 of riven.json), `overrides_signature` (overrides/ files), `side` and a clean install
+all match the pack now; otherwise the pack is restaged. `mods_signature(root)` is the
+graph-freshness signature (callers compare it with the graph's `riven.signature`).
 
 Usage:
     python3 riven_resolve.py <pack-dir | riven.json> [--side both|client|server]
@@ -92,10 +108,22 @@ def load_mods(root):
             "group": entry.get("group"),
             "optional": bool(entry.get("group")),
             "source_type": str(source.get("type") or ""),
+            "project_id": str(source.get("project") or ""),
             "hashes": file_info.get("hashes") or {},
             "url": file_info.get("url"),
         })
     return mods
+
+
+def game_dirs(target):
+    """Game-folder roots inside a Riven pack that carry its live config: overrides/common first,
+    then overrides/client and overrides/server (side-specific files), existing ones only.
+    `target` must be the pack dir itself (the one holding riven.json); [] for anything else,
+    so instance dirs and packwiz packs are unaffected."""
+    p = Path(target).expanduser()
+    if not (p.is_dir() and (p / "riven.json").is_file()):
+        return []
+    return [p / "overrides" / s for s in ("common", "client", "server") if (p / "overrides" / s).is_dir()]
 
 
 def _sha256_file(path):
@@ -103,6 +131,28 @@ def _sha256_file(path):
     with open(path, "rb") as fh:
         for chunk in iter(lambda: fh.read(1 << 16), b""):
             h.update(chunk)
+    return h.hexdigest()
+
+
+def mods_signature(root):
+    """Graph-freshness signature of a Riven pack: sha256 of riven.json (it pins every
+    content entry, the loader and the Minecraft version)."""
+    return _sha256_file(Path(root) / "riven.json")
+
+
+def overrides_signature(root):
+    """Hash of the pack's overrides/ files (relative path, size, content). The staged
+    instance carries them (configs, KubeJS scripts), so a stage built before an edit is
+    outdated. Empty string when there is no overrides/ folder."""
+    base = Path(root) / "overrides"
+    if not base.is_dir():
+        return ""
+    h = hashlib.sha256()
+    for p in sorted(base.rglob("*")):
+        if p.is_file():
+            h.update(p.relative_to(base).as_posix().encode())
+            h.update(b"\0%d\0" % p.stat().st_size)
+            h.update(_sha256_file(p).encode())
     return h.hexdigest()
 
 
@@ -125,6 +175,40 @@ def _riven_cmd(riven_arg):
     return riven_arg or os.environ.get("RIVEN_BIN") or "riven"
 
 
+def entry_applies(entry, side):
+    """Does a content entry get installed for `side` (client|server|both) with no optional
+    groups chosen? Disabled and grouped (optional) entries are not installed."""
+    if entry.get("disabled") or entry.get("group"):
+        return False
+    return side == "both" or entry.get("side", "both") in ("both", side)
+
+
+def missing_entries(mods, instance_dir, side):
+    """Content entries that apply to `side` but whose file is not in the instance."""
+    out = []
+    for m in mods:
+        if m.get("path") and entry_applies(m, side) and not (Path(instance_dir) / m["path"]).is_file():
+            out.append({"id": m["id"], "filename": m["filename"], "path": m["path"],
+                        "reason": "not installed"})
+    return out
+
+
+def _json_or_raw(proc):
+    if not proc.stdout.strip():
+        return {}
+    try:
+        return json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        return {"raw": proc.stdout[:500]}
+
+
+def _install(riven_bin, pack_file, target, side):
+    target.mkdir(parents=True, exist_ok=True)
+    proc = _run([riven_bin, "install", str(pack_file), "--dir", str(target),
+                 "--side", side, "--headless", "--json"])
+    return proc, _json_or_raw(proc)
+
+
 def stage_pack(pack_root, side="both", stage=None, riven=None, reuse_stage=False):
     """Stage a Riven pack into a game instance. Returns the manifest dict."""
     if side not in SIDES:
@@ -138,11 +222,16 @@ def stage_pack(pack_root, side="both", stage=None, riven=None, reuse_stage=False
     instance_dir = stage_dir / "instance"
     manifest_out = stage_dir / "riven_manifest.json"
     pack_file = stage_dir / f"{pack_root.name}.riven"
+    signature = mods_signature(pack_root)
+    ov_signature = overrides_signature(pack_root)
 
     if reuse_stage and instance_dir.is_dir() and manifest_out.is_file():
         data = _read_json(manifest_out)
-        data["reused"] = True
-        return data
+        if (data.get("signature") == signature and data.get("overrides_signature") == ov_signature
+                and data.get("side") == side and not data.get("error")):
+            data["reused"] = True
+            return data
+        # outdated stage (riven.json, overrides or side changed): restage below
 
     riven_bin = _riven_cmd(riven)
     if shutil.which(riven_bin) is None and not Path(riven_bin).is_file():
@@ -151,75 +240,85 @@ def stage_pack(pack_root, side="both", stage=None, riven=None, reuse_stage=False
         )
 
     stage_dir.mkdir(parents=True, exist_ok=True)
-    # Export
-    export = _run([riven_bin, "export", "riven", "--out", str(pack_file), "--json"], cwd=str(pack_root))
-    if export.returncode != 0:
-        msg = (export.stderr or export.stdout or "").strip()
-        raise RivenError(f"riven export failed: {msg[:800]}")
-    try:
-        export_info = json.loads(export.stdout) if export.stdout.strip() else {}
-    except json.JSONDecodeError:
-        export_info = {"raw": export.stdout[:500]}
-
-    # Install (fresh dir so removed files don't linger)
-    if instance_dir.exists():
-        # keep it incremental? riven install handles updates; but reuse_stage covers that.
-        pass
-    instance_dir.mkdir(parents=True, exist_ok=True)
-    install = _run([riven_bin, "install", str(pack_file), "--dir", str(instance_dir),
-                    "--side", side, "--headless", "--json"])
-    install_info = {}
-    if install.stdout.strip():
-        try:
-            install_info = json.loads(install.stdout)
-        except json.JSONDecodeError:
-            install_info = {"raw": install.stdout[:500]}
-    if install.returncode != 0:
-        msg = (install.stderr or install.stdout or "").strip()
-        # Keep a partial manifest for diagnosis.
-        partial = {
-            "format": 1,
-            "kind": "riven",
-            "generated_at": datetime.now(timezone.utc).isoformat(),
-            "pack_root": str(pack_root),
-            "stage": str(stage_dir),
-            "instance": str(instance_dir),
-            "side": side,
-            "pack": load_pack(pack_root),
-            "mods": load_mods(pack_root),
-            "export": export_info,
-            "install": install_info,
-            "error": msg[:1000],
-            "unresolved": [],
-        }
-        manifest_out.write_text(json.dumps(partial, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        raise RivenError(f"riven install failed: {msg[:800]}")
-
-    unresolved = []
-    # riven install json doesn't list per-file failures the same way; surface what we can.
-    for k in ("problems", "errors", "unresolved"):
-        for item in (install_info.get(k) or []):
-            if isinstance(item, dict):
-                unresolved.append(item)
-            else:
-                unresolved.append({"reason": str(item)})
-
-    manifest = {
-        "format": 1,
+    mods = load_mods(pack_root)
+    base = {
+        "format": 2,
         "kind": "riven",
-        "generated_at": datetime.now(timezone.utc).isoformat(),
         "pack_root": str(pack_root),
         "stage": str(stage_dir),
         "instance": str(instance_dir),
         "side": side,
+        "signature": signature,
+        "overrides_signature": ov_signature,
         "pack": load_pack(pack_root),
-        "mods": load_mods(pack_root),
-        "export": export_info,
-        "install": install_info,
-        "unresolved": unresolved,
+        "mods": mods,
     }
+
+    def fail(message, export_info, install_info, sides):
+        # Keep a partial manifest for diagnosis (never reused: it carries `error`).
+        partial = dict(base, generated_at=datetime.now(timezone.utc).isoformat(),
+                       export=export_info, install=install_info, install_sides=sides,
+                       error=message[:1000], unresolved=[])
+        manifest_out.write_text(json.dumps(partial, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        raise RivenError(message[:800])
+
+    export = _run([riven_bin, "export", "riven", "--out", str(pack_file), "--json"], cwd=str(pack_root))
+    if export.returncode != 0:
+        msg = (export.stderr or export.stdout or "").strip()
+        raise RivenError(f"riven export failed: {msg[:800]}")
+    export_info = _json_or_raw(export)
+
+    # riven install only knows client|server: `both` = the client install (all both+client
+    # entries) plus the server-only entries copied over from a server install.
+    first = "server" if side == "server" else "client"
+    server_only = [m for m in mods if side == "both" and entry_applies(m, "server") and m["side"] == "server"]
+    sides = [first]
+    proc, install_info = _install(riven_bin, pack_file, instance_dir, first)
+    if proc.returncode != 0:
+        fail("riven install failed: " + (proc.stderr or proc.stdout or "").strip(), export_info, install_info, sides)
+    if server_only:
+        sides.append("server")
+        sibling = stage_dir / "server-instance"
+        shutil.rmtree(sibling, ignore_errors=True)
+        sproc, sinfo = _install(riven_bin, pack_file, sibling, "server")
+        install_info = {"client": install_info, "server": sinfo}
+        try:
+            if sproc.returncode != 0:
+                fail("riven install (server side) failed: " + (sproc.stderr or sproc.stdout or "").strip(),
+                     export_info, install_info, sides)
+            for m in server_only:
+                src = sibling / m["path"]
+                if src.is_file():
+                    dst = instance_dir / m["path"]
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(src, dst)
+        finally:
+            shutil.rmtree(sibling, ignore_errors=True)
+
+    # riven 1.3.2 `install --json` reports updated/version/installed/removed/kept/groups/changes,
+    # no per-file failures, so check riven.json against what is on disk.
+    unresolved = missing_entries(mods, instance_dir, "client" if side == "both" else side)
+    unresolved += [u for u in missing_entries(server_only, instance_dir, "server")]
+
+    manifest = dict(base, generated_at=datetime.now(timezone.utc).isoformat(),
+                    export=export_info, install=install_info, install_sides=sides,
+                    unresolved=unresolved)
     manifest_out.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return manifest
+
+
+def graph_section(manifest):
+    """Compact `riven` section for quest_graph.json."""
+    return {
+        "pack": manifest.get("pack"),
+        "stage": manifest.get("stage"),
+        "instance": manifest.get("instance"),
+        "side": manifest.get("side"),
+        "install_sides": manifest.get("install_sides"),
+        "signature": manifest.get("signature"),
+        "overrides_signature": manifest.get("overrides_signature"),
+        "unresolved": manifest.get("unresolved") or [],
+    }
 
 
 def summarize(manifest):

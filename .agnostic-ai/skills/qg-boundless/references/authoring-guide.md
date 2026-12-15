@@ -12,7 +12,14 @@ dependency lines). Quests unlock through `dependencies` on other quests'
 - Outline the route before writing: list mods, mark main-path vs optional,
   define stages (early: hand tools, limited ores, starter food; mid: machines
   or magic, nether travel, automation; late: high-tier power, bosses).
-- Each mod's own advancement tree is a good guide to its intended order.
+- Each mod's own advancement tree is a good guide to its intended order:
+  `discover.py adv <graph> <ns>` prints it with the tier of each step's
+  items (or of its icon, for custom triggers such as Create's `*_builtin`).
+  Steps the tree puts late but the recipe graph tiers low are candidates for
+  an earlier quest. A long chain of only children (`> ` lines) is a natural
+  quest chain. `[goal]`/`[challenge]` frames are milestones or optional
+  extras. `hidden` advancements are secrets: don't spoil them in main-path
+  quests.
 - Wherever a player needs outside knowledge, plan a quest that explains it —
   the quest book substitutes for a wiki.
 - Decide pacing across mods: finish one mod before the next, or reach a
@@ -342,8 +349,11 @@ why the fork is bundled) and produces one JSON with:
 - `boundless` — the Boundless: Quests jar and version (or `{"jar": null}`
   and a loud warning when the mod is not in the pack: questpacks would not
   load), the IDs of its built-in vanilla quests, whether the LevelUp mod is
-  present, and the entity / effect / biome / dimension / advancement /
-  loot-table IDs found in the jars. `validate.py` checks `kill`, `effect`,
+  present, the entity / effect / biome / dimension / advancement /
+  loot-table IDs found in the jars, and `advancement_tree` (every
+  advancement outside `recipes/`: `parent`, `title`, `description`, `icon`,
+  `frame`, `hidden`, `display: false` for technical ones, `triggers`, and the
+  item / block / tag IDs its criteria name). `validate.py` checks `kill`, `effect`,
   `biome`, `dimension`, `achieve` targets and loot-table rewards against it
   (`minecraft:` IDs from the vanilla client jar when the scan finds it in the
   Prism libraries, or from `--vanilla-dir`).

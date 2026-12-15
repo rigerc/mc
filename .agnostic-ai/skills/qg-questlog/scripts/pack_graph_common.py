@@ -154,12 +154,12 @@ def render_mod_context(data: dict, scope: str = "content") -> str:
             if len(depends) > 12:
                 deps += ", ..."
             facts.append("- Depends: %s" % deps)
-        pwz_info = m.get("packwiz")
+        pwz_info = m.get("packwiz") or m.get("riven")
         if pwz_info:
             bits = ["side %s" % pwz_info.get("side", "both"), "source %s" % pwz_info.get("source", "?")]
             if pwz_info.get("optional"):
                 bits.append("OPTIONAL (players may disable it - don't hard-require its items)")
-            facts.append("- Packwiz: %s" % ", ".join(bits))
+            facts.append("- %s: %s" % ("Packwiz" if m.get("packwiz") else "Riven", ", ".join(bits)))
         if jar:
             facts.append("- Jar: `%s`" % jar)
         if facts:
@@ -243,6 +243,20 @@ def annotate_packwiz(data: dict, manifest: dict) -> None:
         m = by_file.get(e.get("jar"))
         if m:
             e["packwiz"] = {k: m[k] for k in tag_keys}
+
+def annotate_riven(data: dict, manifest: dict) -> None:
+    """Riven counterpart of annotate_packwiz: attach side/optional/group/source to each
+    scanned mod under `riven`, joined on the jar filename. Grouped entries are optional
+    (players pick the group), but riven does not stage them, so they only show up here
+    when a graph is built with their group installed."""
+    by_file = {m["filename"]: m for m in manifest["mods"] if m.get("filename")}
+    entries = list(data.get("mods") or []) + list((data.get("mod_metadata") or {}).values())
+    for e in entries:
+        m = by_file.get(e.get("jar"))
+        if m:
+            e["riven"] = {"side": m.get("side", "both"), "optional": bool(m.get("optional")),
+                          "group": m.get("group"), "source": m.get("source_type"),
+                          "project_id": m.get("project_id")}
 
 def _default_context_out(graph_out: Path) -> Path:
     """Default mod-context path next to the graph output."""

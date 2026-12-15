@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build the pack reports locally and put them on the gh-pages branch. HTML is never built in CI.
 #
-#   tools/reports/publish.sh [--push] [<pack id> ...]     (no ids: every packs/<id>)
+#   tools/reports/publish.sh [--push] [<pack id> ...]     (no ids: every packwiz or Riven pack under packs/)
 #
 # Uses a git worktree of gh-pages at tools/local/.cache/gh-pages (created on first run, from
 # origin/gh-pages if it exists, else as a new orphan branch). For each pack it runs
@@ -29,10 +29,17 @@ for a in "$@"; do
   esac
 done
 if [ "${#ids[@]}" = 0 ]; then
-  for f in "$ROOT"/packs/*/pack.toml; do [ -f "$f" ] && ids+=("$(basename "$(dirname "$f")")"); done
+  for d in "$ROOT"/packs/*/; do
+    [ -f "$d/pack.toml" ] || [ -f "$d/riven.json" ] || continue
+    ids+=("$(basename "$d")")
+  done
 fi
 [ "${#ids[@]}" -gt 0 ] || die "no packs found under packs/"
-for id in "${ids[@]}"; do [ -f "$ROOT/packs/$id/pack.toml" ] || die "no pack packs/$id"; done
+for id in "${ids[@]}"; do
+  pd="$ROOT/packs/$id"
+  if [ -f "$pd/pack.toml" ] && [ -f "$pd/riven.json" ]; then die "packs/$id has both pack.toml and riven.json"; fi
+  [ -f "$pd/pack.toml" ] || [ -f "$pd/riven.json" ] || die "no pack packs/$id (needs pack.toml or riven.json)"
+done
 
 # the gh-pages worktree
 git -C "$ROOT" worktree prune

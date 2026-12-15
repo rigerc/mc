@@ -42,7 +42,9 @@ version (or `{"jar": null}` plus a loud warning when the mod is not in the
 pack) and the entity / effect / biome / dimension / advancement / loot-table
 IDs found in the mod jars (and the vanilla client jar), which the validator
 uses to check `kill`, `effect`, `biome`, `dimension`, `achieve` targets and
-loot-table rewards.
+loot-table rewards, plus `advancement_tree`: every advancement outside
+`recipes/` with its parent, title, icon, frame, triggers and the items its
+criteria name (`discover.py adv` prints one mod's tree with item tiers).
 
 The modules other than this file are shared verbatim with the qg-questlog skill
 (graph_model, graph_metrics, jar_source, jei_source, packwiz_resolve, palette);
@@ -74,6 +76,7 @@ from pack_graph_common import (  # noqa: E402,F401  (shared with the other quest
     classify_mod_context_scope,
     render_mod_context,
     annotate_packwiz,
+    annotate_riven,
     _default_context_out,
     _default_out,
 )
@@ -87,7 +90,106 @@ build_graph = gm.build_graph
 MAX_TIER = gm.MAX_TIER
 
 
-def _registry_ids_from_jar(zf, out):
+ADV_ITEM_KEYS = ("items", "item", "blocks", "block")
+ADV_MAX_ITEMS = 16
+
+
+def _adv_text(value):
+    """(text, lang key) of an advancement title/description text component."""
+    if isinstance(value, str):
+        return value, None
+    if isinstance(value, list):
+        parts = [_adv_text(v) for v in value]
+        return "".join(t for t, _k in parts if t), next((k for _t, k in parts if k), None)
+    if isinstance(value, dict):
+        if isinstance(value.get("translate"), str):
+            fb = value.get("fallback")
+            return (fb if isinstance(fb, str) else ""), value["translate"]
+        if isinstance(value.get("text"), str):
+            return value["text"], None
+    return "", None
+
+
+def _adv_items(node, out, depth=0):
+    """Item / block / tag IDs named anywhere in a criterion's conditions."""
+    if depth > 8 or len(out) >= ADV_MAX_ITEMS:
+        return
+    if isinstance(node, list):
+        for v in node:
+            _adv_items(v, out, depth + 1)
+        return
+    if not isinstance(node, dict):
+        return
+    for key, v in node.items():
+        if key in ADV_ITEM_KEYS:
+            vals = v if isinstance(v, list) else [v]
+            for s in vals:
+                if isinstance(s, str) and ":" in s and len(out) < ADV_MAX_ITEMS:
+                    out.add(s)
+                elif isinstance(s, (dict, list)):
+                    _adv_items(s, out, depth + 1)
+        elif key == "tag" and isinstance(v, str) and ":" in v and len(out) < ADV_MAX_ITEMS:
+            out.add("#" + v.lstrip("#"))
+        elif isinstance(v, (dict, list)):
+            _adv_items(v, out, depth + 1)
+
+
+def advancement_record(data):
+    """Tree facts of one advancement JSON: parent, display (title, description,
+    icon, frame, hidden), criterion triggers and the items they name. Titles that
+    are lang keys are kept in `title_key` until resolve_advancement_text().
+    Advancements without `display` never show in the advancement screen
+    (`display: false`). None when the JSON is not an object."""
+    if not isinstance(data, dict):
+        return None
+    rec = {}
+    if isinstance(data.get("parent"), str) and data["parent"]:
+        rec["parent"] = data["parent"]
+    disp = data.get("display")
+    if isinstance(disp, dict):
+        for field in ("title", "description"):
+            text, key = _adv_text(disp.get(field))
+            if text:
+                rec[field] = text
+            if key:
+                rec[field + "_key"] = key
+        icon = disp.get("icon")
+        if isinstance(icon, dict):
+            icon = icon.get("id") or icon.get("item")
+        if isinstance(icon, str) and icon:
+            rec["icon"] = icon
+        if disp.get("frame") in ("goal", "challenge"):
+            rec["frame"] = disp["frame"]
+        if disp.get("hidden") is True:
+            rec["hidden"] = True
+    else:
+        rec["display"] = False
+    triggers, items = set(), set()
+    crit = data.get("criteria")
+    for c in (crit.values() if isinstance(crit, dict) else ()):
+        if isinstance(c, dict):
+            if isinstance(c.get("trigger"), str):
+                t = c["trigger"]
+                triggers.add(t[len("minecraft:"):] if t.startswith("minecraft:") else t)
+            _adv_items(c.get("conditions"), items)
+    if triggers:
+        rec["triggers"] = sorted(triggers)
+    if items:
+        rec["items"] = sorted(items)
+    return rec
+
+
+def resolve_advancement_text(records, lang):
+    """Replace `title_key`/`description_key` with the en_us text (or the component's
+    fallback, else the key itself) in every record."""
+    for rec in records.values():
+        for field in ("title", "description"):
+            key = rec.pop(field + "_key", None)
+            if key:
+                rec[field] = lang.get(key) or rec.get(field) or key
+
+
+def _registry_ids_from_jar(zf, out, adv=None):
     """Collect non-item registry IDs a Boundless objective can name.
 
     entity / effect / biome IDs come from en_us lang keys (`entity.<ns>.<id>`,
@@ -95,6 +197,11 @@ def _registry_ids_from_jar(zf, out):
     `data/<ns>/worldgen/biome/`, dimensions from `data/<ns>/dimension/`,
     advancements from `data/<ns>/advancement(s)/`, loot tables from
     `data/<ns>/loot_table(s)/`.
+
+    With `adv` ({"records": {}, "lang": {}}), also parses every advancement
+    outside `recipes/` into adv["records"] (advancement_record; the first jar to
+    define an ID wins, so call mods before vanilla) and keeps the en_us lang
+    entries whose key mentions an advancement in adv["lang"].
     """
     try:
         names = zf.namelist()
@@ -107,6 +214,10 @@ def _registry_ids_from_jar(zf, out):
             except Exception:
                 continue
             _registry_ids_from_lang(lang, out)
+            if adv is not None and isinstance(lang, dict):
+                for k, v in lang.items():
+                    if isinstance(v, str) and "advancement" in k.lower():
+                        adv["lang"].setdefault(k, v)
             continue
         if not (n.startswith("data/") and n.endswith(".json")):
             continue
@@ -115,7 +226,15 @@ def _registry_ids_from_jar(zf, out):
             continue
         ns, kind, rest = parts[1], parts[2], "/".join(parts[3:])[: -len(".json")]
         if kind in ("advancement", "advancements"):
-            out["advancements"].add("%s:%s" % (ns, rest))
+            aid = "%s:%s" % (ns, rest)
+            out["advancements"].add(aid)
+            if adv is not None and not rest.startswith("recipes/") and aid not in adv["records"]:
+                try:
+                    rec = advancement_record(json.loads(zf.read(n)))
+                except Exception:
+                    rec = None
+                if rec is not None:
+                    adv["records"][aid] = rec
         elif kind == "dimension":
             out["dimensions"].add("%s:%s" % (ns, rest))
         elif kind == "worldgen" and len(parts) >= 5 and parts[3] == "biome":
@@ -188,13 +307,16 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
 
     Returns {"jar": None, ...} when no Boundless jar is in the pack, else
       {jar, version, builtin_quests (IDs of the mod's own vanilla questpack),
-       levelup_loaded, vanilla_registries, registries}
+       levelup_loaded, vanilla_registries, registries, advancement_tree}
     where `registries` maps entities/effects/biomes/dimensions/advancements/
     loot_tables to sorted ID lists (mod jars, plus vanilla when --vanilla-dir
     holds the vanilla lang file and data). `vanilla_registries` says whether
-    `minecraft:` IDs are covered.
+    `minecraft:` IDs are covered. `advancement_tree` maps every advancement
+    outside `recipes/` to its advancement_record() (parent, title, description,
+    icon, frame, hidden, display, triggers, items): each mod's intended order.
     """
     reg = {k: set() for k in ("entities", "effects", "biomes", "dimensions", "advancements", "loot_tables")}
+    adv = {"records": {}, "lang": {}}
     jar_path, version, builtin = None, "", []
     mod_ids = set()
     for m in mods_meta or []:
@@ -206,7 +328,7 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
                     jar_path = Path(mods_dir) / str(m["jar"])
     for label, zf in js._collect_jars(Path(mods_dir)):
         try:
-            _registry_ids_from_jar(zf, reg)
+            _registry_ids_from_jar(zf, reg, adv)
             if jar_path is None or not jar_path.is_file():
                 names = zf.namelist()
                 if any(n.startswith("net/revilodev/boundless/") for n in names[:4000]):
@@ -235,7 +357,7 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
         try:
             with zipfile.ZipFile(vanilla_jar) as vzf:
                 before = sum(len(v) for v in reg.values())
-                _registry_ids_from_jar(vzf, reg)
+                _registry_ids_from_jar(vzf, reg, adv)
                 vanilla = sum(len(v) for v in reg.values()) > before
         except (OSError, zipfile.BadZipFile):
             pass
@@ -244,8 +366,12 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
         lang = vd / "assets" / "minecraft" / "lang" / "en_us.json"
         if lang.is_file():
             try:
-                _registry_ids_from_lang(json.loads(lang.read_text(encoding="utf-8")), reg)
+                vlang = json.loads(lang.read_text(encoding="utf-8"))
+                _registry_ids_from_lang(vlang, reg)
                 vanilla = True
+                for k, v in (vlang.items() if isinstance(vlang, dict) else ()):
+                    if isinstance(v, str) and "advancement" in k.lower():
+                        adv["lang"].setdefault(k, v)
             except Exception:
                 pass
         data = vd / "data" / "minecraft"
@@ -254,12 +380,22 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
             base = data / kind
             if base.is_dir():
                 for f in base.rglob("*.json"):
-                    reg[key].add("minecraft:" + f.relative_to(base).with_suffix("").as_posix())
+                    rid = "minecraft:" + f.relative_to(base).with_suffix("").as_posix()
+                    reg[key].add(rid)
+                    if (key == "advancements" and not rid.startswith("minecraft:recipes/")
+                            and rid not in adv["records"]):
+                        try:
+                            rec = advancement_record(json.loads(f.read_text(encoding="utf-8")))
+                        except Exception:
+                            rec = None
+                        if rec is not None:
+                            adv["records"][rid] = rec
     # dimensions every game has (they are hardcoded, not data files)
     reg["dimensions"].update({"minecraft:overworld", "minecraft:the_nether", "minecraft:the_end"})
     if jar_path is not None and jar_path.is_file() and not version:
         mv = re.search(r"-(\d[\w.-]*)\.jar$", jar_path.name)
         version = mv.group(1) if mv else ""
+    resolve_advancement_text(adv["records"], adv["lang"])
     return {
         "jar": jar_path.name if jar_path is not None and jar_path.is_file() else None,
         "version": version,
@@ -267,6 +403,7 @@ def extract_boundless_info(mods_dir, mods_meta=None, vanilla_dir=None, vanilla_j
         "levelup_loaded": "levelup" in mod_ids,
         "vanilla_registries": vanilla,
         "registries": {k: sorted(v) for k, v in reg.items()},
+        "advancement_tree": {k: adv["records"][k] for k in sorted(adv["records"])},
     }
 
 
@@ -565,8 +702,14 @@ def main():
     if packwiz_manifest:
         data["packwiz"] = pwz.graph_section(packwiz_manifest)
         annotate_packwiz(data, packwiz_manifest)
+        unresolved_names = " ".join(u["filename"].lower() for u in (packwiz_manifest.get("unresolved") or []))
+    elif riven_manifest:
+        data["riven"] = rvn.graph_section(riven_manifest)
+        annotate_riven(data, riven_manifest)
+        unresolved_names = " ".join(str(u.get("filename") or u.get("id") or "").lower() for u in (riven_manifest.get("unresolved") or []))
+    else:
+        unresolved_names = ""
     if not bq.get("jar"):
-        unresolved_names = " ".join(u["filename"].lower() for u in (packwiz_manifest or {}).get("unresolved", []))
         print(
             "warning: the Boundless: Quests mod is not among the scanned mods%s - "
             "questpacks will not load in this pack (packwiz modrinth add boundless-quests)"
@@ -603,7 +746,7 @@ def main():
     if bq.get("jar"):
         r = bq.get("registries") or {}
         print(
-            "  boundless mod: %s (v%s) | entities %d, effects %d, biomes %d, advancements %d%s"
+            "  boundless mod: %s (v%s) | entities %d, effects %d, biomes %d, advancements %d (%d in trees)%s"
             % (
                 bq["jar"],
                 bq.get("version") or "?",
@@ -611,6 +754,7 @@ def main():
                 len(r.get("effects", [])),
                 len(r.get("biomes", [])),
                 len(r.get("advancements", [])),
+                len(bq.get("advancement_tree") or {}),
                 "" if bq.get("vanilla_registries") else " (no vanilla IDs: pass --vanilla-dir or --vanilla-jar)",
             )
         )
@@ -640,10 +784,10 @@ def main():
             print("  unclassified categories (default production): %s"
                   % ", ".join(c["unclassified_categories"]))
     if c["unresolved_tags"] and data["source"] != "jei":
-        print(
-            "  unresolved tags: %d (the vanilla client jar was not found: pass --vanilla-jar to resolve #minecraft: tags)"
-            % len(c["unresolved_tags"])
-        )
+        hint = ""
+        if not base_jars.get("vanilla"):
+            hint = " (the vanilla client jar was not found: pass --vanilla-jar to resolve #minecraft: tags)"
+        print("  unresolved tags: %d%s" % (len(c["unresolved_tags"]), hint))
 
 
 if __name__ == "__main__":

@@ -42,6 +42,7 @@ sys.dont_write_bytecode = True  # keep skill folders free of __pycache__
 from pathlib import Path
 
 # Reuse book loading when available (same folder). Fallback keeps script standalone.
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I does not add the script dir
 try:
     from validate import find_questlog_dir, load_book, norm_type
 except Exception:  # pragma: no cover
@@ -51,7 +52,12 @@ except Exception:  # pragma: no cover
 
     def find_questlog_dir(target):
         p = Path(target)
-        for cand in (p, p / "config", p / "minecraft" / "config", p / ".minecraft" / "config"):
+        try:
+            import riven_resolve as rvn
+            riven_cfgs = [d / "config" for d in rvn.game_dirs(p)]
+        except Exception:
+            riven_cfgs = []
+        for cand in (p, p / "config", p / "minecraft" / "config", p / ".minecraft" / "config", *riven_cfgs):
             if (cand / "questlog").is_dir():
                 return cand / "questlog"
         if p.is_dir() and ((p / "quests").is_dir() or (p / "chapters").is_dir()):
@@ -1203,12 +1209,17 @@ def is_plan_dir(qdir):
 def default_output(qdir, plan):
     """Default HTML path: never inside a committed plan dir."""
     p = Path(qdir)
-    if not plan:
-        return p / "book_preview.html"
     try:
         parts = p.resolve().parts
     except Exception:  # pragma: no cover
         parts = p.parts
+    if not plan:
+        # a book inside packs/<id>/ (packwiz pack.toml or Riven riven.json, e.g.
+        # overrides/common/config/questlog) must not get its preview written into the pack
+        for i in range(len(parts) - 1):
+            if parts[i] == "packs" and any((Path(*parts[: i + 2]) / m).is_file() for m in ("pack.toml", "riven.json")):
+                return Path(*parts[:i]) / "quests" / ".work" / parts[i + 1] / "book_preview.html"
+        return p / "book_preview.html"
     for i in range(len(parts) - 2):
         if parts[i] == "quests" and parts[i + 1] in ("questlog", "plans"):
             root = Path(*parts[:i]) if i else Path(".")

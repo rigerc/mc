@@ -14,6 +14,7 @@ sys.path.insert(0, str(HERE))
 import jei_source as jei  # noqa: E402
 import pack_graph as pg  # noqa: E402
 import packwiz_resolve as pwz  # noqa: E402
+import riven_resolve as rvn  # noqa: E402
 from validate import is_junk  # noqa: E402
 
 
@@ -52,7 +53,43 @@ def locate(target):
     repo = root.parent.parent if root.parent.name == "packs" else None
     return root, pack_root, mods, repo
 
-def graph_state(graph_path, pack_root, mods_dir, kube_dirs, export_dir=None):
+def locate_riven(target):
+    """Riven pack root (the dir holding riven.json) for a pack dir or riven.json, else None.
+    Only the target itself counts: a Riven pack is never found by searching upward."""
+    return rvn.find_pack_root(Path(target).expanduser().resolve(), search_up=0)
+
+
+def stage_section(graph):
+    """The graph's `packwiz` or `riven` staging section ({} for a plain instance)."""
+    graph = graph or {}
+    return graph.get("packwiz") or graph.get("riven") or {}
+
+
+def pack_line(root, pack_root, riven_root, mods_dir):
+    """The `pack: ...` status line for a packwiz pack, a Riven pack or a plain instance."""
+    if pack_root:
+        return "pack: %s | packwiz | %d mod metafiles" % (root, len(list(pwz._iter_metafiles(pack_root))))
+    if riven_root:
+        return "pack: %s | riven | %d content entries" % (root, len(rvn.load_mods(riven_root)))
+    return "pack: %s | instance | %d jars in %s" % (root, len(list(mods_dir.glob("*.jar"))), mods_dir)
+
+
+def stage_outdated(work, pack_root, riven_root=None):
+    """Reason string when <work>/stage was staged from other pack content than the pack has now."""
+    if not work or not (pack_root or riven_root):
+        return ""
+    name, current = ("packwiz_manifest.json", pwz.mods_signature(pack_root)) if pack_root else (
+        "riven_manifest.json", rvn.mods_signature(riven_root))
+    try:
+        staged_sig = json.loads((Path(work) / "stage" / name).read_text(encoding="utf-8")).get("signature")
+    except (OSError, ValueError):
+        return ""
+    if staged_sig and staged_sig != current:
+        return "the stage predates the pack's current mods"
+    return ""
+
+
+def graph_state(graph_path, pack_root, mods_dir, kube_dirs, export_dir=None, riven_root=None):
     """(state, reasons, graph). state: missing | stale | unknown | fresh."""
     if not graph_path.is_file():
         return "missing", [], None
@@ -67,6 +104,13 @@ def graph_state(graph_path, pack_root, mods_dir, kube_dirs, export_dir=None):
             reasons.append("pack mod set changed")
         # jars added by hand to the stage (blocked CurseForge downloads)
         staged = Path((graph.get("packwiz") or {}).get("instance", "")) / "mods"
+        if staged.is_dir() and inputs.get("jars") != pg.jar_signature(staged):
+            reasons.append("staged jars changed")
+    elif riven_root:
+        built = (graph.get("riven") or {}).get("signature")
+        if built != rvn.mods_signature(riven_root):
+            reasons.append("pack mod set changed")
+        staged = Path((graph.get("riven") or {}).get("instance", "")) / "mods"
         if staged.is_dir() and inputs.get("jars") != pg.jar_signature(staged):
             reasons.append("staged jars changed")
     elif inputs.get("jars") != pg.jar_signature(mods_dir):

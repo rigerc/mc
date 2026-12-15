@@ -937,6 +937,15 @@ def _prism_data() -> Path:
     return Path(os.environ.get("PRISM_DATA") or Path.home() / ".local/share/PrismLauncher")
 
 
+def config_root(data: dict) -> Path:
+    """Folder holding the game config/kubejs files: the source root, except a Riven
+    project keeps them under overrides/common (client-only files in overrides/client)."""
+    root = data["root"]
+    if data["kind"] == "riven" and (root / "overrides" / "common").is_dir():
+        return root / "overrides" / "common"
+    return root
+
+
 def find_asset_layers(data: dict, extra: list[Path] | None = None, *,
                       mods_dir: Path | None = None,
                       vanilla_jar: Path | None = None) -> tuple[list[Path], str]:
@@ -953,8 +962,12 @@ def find_asset_layers(data: dict, extra: list[Path] | None = None, *,
         path = Path(path).expanduser()
         jars = sorted(path.glob("*.jar")) if path.is_dir() else []
         layers += jars or [path]  # a folder of jars, a jar, or an assets folder
-    if (root / "kubejs" / "assets").is_dir():
-        layers.append(root / "kubejs" / "assets")
+    asset_roots = [root]
+    if data["kind"] == "riven":  # client overrides win over common
+        asset_roots = [root / "overrides" / "client", config_root(data)]
+    for base in asset_roots:
+        if (base / "kubejs" / "assets").is_dir():
+            layers.append(base / "kubejs" / "assets")
     candidates = [Path(mods_dir).expanduser()] if mods_dir else [root / "mods"]
     if data["kind"] == "packwiz" and not mods_dir:
         candidates.append(_prism_data() / "instances" / f"{root.name}-dev" / "minecraft" / "mods")
@@ -1884,9 +1897,10 @@ def build_html(
     """
     data = detect_source(source, source_type)
     root = data["root"]
-    quests = read_questlog(root)
-    boundless = read_boundless(root)
-    kubejs = read_kubejs(root)
+    cfg = config_root(data)
+    quests = read_questlog(cfg)
+    boundless = read_boundless(cfg)
+    kubejs = read_kubejs(cfg)
 
     assets = None
     sprite = _NO_ASSETS

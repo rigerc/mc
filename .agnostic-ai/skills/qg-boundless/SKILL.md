@@ -107,7 +107,9 @@ Scripts (each has `--help`):
   display names, recipe graph, tiers, per-mod palettes, loot, and a
   `boundless` section (mod jar/version, built-in quest IDs, LevelUp presence,
   entity / effect / biome / dimension / advancement / loot-table IDs, vanilla
-  ones read from the vanilla client jar when it is in the Prism libraries).
+  ones read from the vanilla client jar when it is in the Prism libraries,
+  and `advancement_tree`: each advancement's parent, title, icon, frame,
+  triggers and criterion items).
   Recipes come from a JEI export (`quests/.work/<pack>/jei_export`, made by
   `mcdev export-recipes --pack <id>`; `source: "jei"`, adds
   `fluids`, `machines`, `world_sources`, `categories`, `progression_tier`,
@@ -203,6 +205,7 @@ validate as usual. There is no offline converter in this skill.
    | How is it obtained and used? | `discover.py item <graph> <id>` |
    | Every item of one mod (decor variants folded) | `discover.py items <graph> <ns> [--filter w] [--all]` |
    | Valid entity / effect / biome / dimension / advancement / loot-table IDs | `discover.py ids <graph> <kind> [--ns m] [--filter w]` |
+   | A mod's intended order (its advancement tree, with item tiers) | `discover.py adv <graph> [ns] [--filter w] [--all]` |
    | What the mod itself says (Ponder scenes, tooltips, guidebooks) | `discover.py docs <graph> <ns> [--grep w] [--page p]` |
    | Reward candidates by tier | `palette.py <graph> <modid> [max_tier]` |
    | Existing quests in a category | `discover.py status <pack> --category <id>` |
@@ -237,7 +240,11 @@ validate as usual. There is no offline converter in this skill.
 
 2. **Plan before writing.** List the mods and features on the critical path,
    split the game into stages, and note every place a player needs outside
-   knowledge: each gets a quest that explains it.
+   knowledge: each gets a quest that explains it. For each content mod, read
+   its advancement tree (`discover.py adv <graph> <ns>`): it is the author's
+   intended order. Follow it unless the recipe tiers say otherwise. Where a
+   step's tier is lower than the step before it, reorder or regroup those
+   quests and say why in the plan.
 3. **Create categories** — one per mod or stage, each with `id`, `name`,
    `icon`, `order`; add sub-category files for big list categories.
 4. **Build the skeleton in the plan dir** (`quests/boundless/<id>/`): a

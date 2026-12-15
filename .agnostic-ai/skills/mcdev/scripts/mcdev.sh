@@ -646,8 +646,11 @@ cmd_report() {
   local output="${1:-$CACHE_DIR/pack-report.html}"
   [ "$#" -le 1 ] || die "usage: mcdev report [file.html]"
   if [ "$BACKEND" = riven ]; then
-    [ -d "$MC_DIR/mods" ] || die "the Riven pack is not installed yet: run 'mcdev sync --pack $PACK' first"
-    python3 -I "$TOOL_DIR/pack_report_builder.py" "$MC_DIR" --source-type instance --mods-dir "$MC_DIR/mods" -o "$output"
+    # mod list and metadata come from riven.json; the dev instance's mods/ only feeds item icons
+    # (it also holds dev-only jars: mc-mcp bridge, questgen-export, spark/JEI)
+    local mods_args=()
+    [ -d "$MC_DIR/mods" ] && mods_args=(--mods-dir "$MC_DIR/mods")
+    python3 -I "$TOOL_DIR/pack_report_builder.py" "$PACK_DIR" --source-type riven ${mods_args[@]+"${mods_args[@]}"} -o "$output"
   else
     python3 -I "$TOOL_DIR/pack_report_builder.py" "$PACK_DIR" -o "$output"
   fi
