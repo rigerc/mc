@@ -1,0 +1,36 @@
+{
+  "id": "cr_clockwork",
+  "name": "Tick Tock",
+  "icon": "create:cuckoo_clock",
+  "description": "A /wClockwork Bearing/x turns its contraption like the hands of a clock, matching the in-game time. Build a clock tower.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_contraption"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "create:clockwork_bearing"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:cuckoo_clock",
+        "count": 1
+      },
+      {
+        "item": "create:andesite_casing",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 528
+}

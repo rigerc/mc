@@ -1,0 +1,30 @@
+{
+  "id": "va_trade",
+  "name": "Make a Deal",
+  "icon": "minecraft:emerald",
+  "description": "Trade with a villager. /oSmart Villagers/x gives them a reputation system: treat them well for better prices, and they remember if you don't.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/trade"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:emerald",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 168
+}

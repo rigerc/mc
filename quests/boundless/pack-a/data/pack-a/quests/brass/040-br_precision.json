@@ -1,0 +1,40 @@
+{
+  "id": "br_precision",
+  "name": "Precision Mechanism",
+  "icon": "create:precision_mechanism",
+  "description": "/wPrecision Mechanisms/x come from /wSequenced Assembly/x: a golden sheet passes along a belt through a deployer with cogwheels, another with large cogwheels, and a third with iron nuggets. It loops several times, and a few attempts fail into scrap.\n\nLook up the steps in JEI, then build a line.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:precision_mechanism",
+        "count": 4
+      },
+      {
+        "achieve": "create:precision_mechanism"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:precision_mechanism",
+        "count": 6
+      },
+      {
+        "item": "create:golden_sheet",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

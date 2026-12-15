@@ -1,0 +1,33 @@
+{
+  "id": "br_linked",
+  "name": "Remote Control",
+  "icon": "create:linked_controller",
+  "description": "A /wLinked Controller/x is a handheld keypad for redstone links: bind its six buttons to frequencies and drive pistons, doors or contraptions from anywhere in range.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_display"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:linked_controller",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:redstone_link",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 144
+}

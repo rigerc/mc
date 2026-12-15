@@ -1,0 +1,42 @@
+{
+  "id": "st_stack",
+  "name": "Stack It Up",
+  "icon": "sophisticatedstorage:stack_upgrade_tier_2",
+  "description": "/wStack Upgrades/x multiply how many items fit in each slot. A barrel full of tier 3 or 4 stack upgrades holds a whole farm's output.",
+  "category": "storage",
+  "sub-category": "sophisticated",
+  "dependencies": [
+    "st_tier"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "sophisticatedstorage:stack_upgrade_tier_2",
+        "acceptedItems": [
+          "sophisticatedstorage:stack_upgrade_tier_2",
+          "sophisticatedstorage:stack_upgrade_tier_3",
+          "sophisticatedstorage:stack_upgrade_tier_4"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "sophisticatedstorage:stack_upgrade_tier_2",
+        "count": 3
+      },
+      {
+        "item": "sophisticatedstorage:upgrade_base",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 96
+}

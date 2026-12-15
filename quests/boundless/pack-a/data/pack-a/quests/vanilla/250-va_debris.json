@@ -1,0 +1,37 @@
+{
+  "id": "va_debris",
+  "name": "Hidden in the Depths",
+  "icon": "minecraft:ancient_debris",
+  "description": "/wAncient Debris/x hides low in the Nether, around the height of the lava sea floor. It survives explosions, so TNT and beds clear stone fast. Mine it with a diamond pickaxe.\n\nTinkers' Manyullyn needs it too.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_nether",
+    "va_diamond"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/obtain_ancient_debris"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:tnt",
+        "count": 12
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 552
+}

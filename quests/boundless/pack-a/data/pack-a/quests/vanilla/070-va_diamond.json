@@ -1,0 +1,36 @@
+{
+  "id": "va_diamond",
+  "name": "Cover Me with Diamonds",
+  "icon": "minecraft:diamond_chestplate",
+  "description": "Craft a piece of /wDiamond Armour/x. Diamonds sit deep underground, most often just above bedrock level. /oLarge Ore Deposits/x veins and /oJEI Ores/x (look up an ore in JEI) tell you where to dig.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_armor"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/shiny_gear"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:diamond",
+        "count": 5
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

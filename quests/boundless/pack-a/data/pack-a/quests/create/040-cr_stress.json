@@ -1,0 +1,46 @@
+{
+  "id": "cr_stress",
+  "name": "Stress and Speed",
+  "icon": "create:stressometer",
+  "description": "Every source gives a fixed amount of /wStress Units (SU)/x and every machine uses some. When a network asks for more than it has, everything stops: that is overstressing.\n\nFaster rotation means faster machines but more stress used. The Speedometer and Stressometer, or just your goggles, show where you stand.",
+  "category": "create",
+  "sub-category": "power",
+  "dependencies": [
+    "cr_water_wheel",
+    "cr_wrench_goggles"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:speedometer",
+        "count": 1
+      },
+      {
+        "collect": "create:stressometer",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:gearbox",
+        "count": 3
+      },
+      {
+        "item": "create:gearshift",
+        "count": 3
+      },
+      {
+        "item": "create:clutch",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 72
+}

@@ -1,0 +1,36 @@
+{
+  "id": "rs_fluids",
+  "name": "Fluid Storage",
+  "icon": "refinedstorage:64b_fluid_storage_disk",
+  "description": "Fluid disks store fluids by the bucket (64B holds 64 buckets) in the same disk drive. Store any fluid in your network. Importers and exporters move fluids too.",
+  "category": "refined",
+  "sub-category": "disks",
+  "dependencies": [
+    "rs_disks"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "refinedstorage:storing_fluids"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:64b_fluid_storage_disk",
+        "count": 2
+      },
+      {
+        "item": "refinedstorage:storage_housing",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 168
+}

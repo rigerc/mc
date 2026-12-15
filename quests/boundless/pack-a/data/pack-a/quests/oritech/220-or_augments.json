@@ -1,0 +1,41 @@
+{
+  "id": "or_augments",
+  "name": "Cybernetics",
+  "icon": "oritech:augment_application_block",
+  "description": "The /wCybernetic Augmentation Center/x installs permanent upgrades into your body. Attach a /wResearch Station/x to unlock augments: health, armour, speed, mining speed, reach and more. It needs huge amounts of energy.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_atomic_forge"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:augment_application_block",
+        "count": 1
+      },
+      {
+        "collect": "oritech:simple_augment_station",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_core_5",
+        "count": 6
+      },
+      {
+        "item": "oritech:fluxite",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 3000
+  },
+  "status": "validated",
+  "tree_x": 512,
+  "tree_y": 552
+}

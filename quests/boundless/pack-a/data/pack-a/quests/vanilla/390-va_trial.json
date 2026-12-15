@@ -1,0 +1,36 @@
+{
+  "id": "va_trial",
+  "name": "Minecraft: Trial(s) Edition",
+  "icon": "minecraft:trial_key",
+  "description": "/wTrial Chambers/x are copper and tuff vaults buried underground. Step inside one. Trial spawners release waves of mobs and drop /wTrial Keys/x when beaten.",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_iron_tools"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/minecraft_trials_edition"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:trial_key",
+        "count": 3
+      },
+      {
+        "item": "minecraft:cooked_beef",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 744
+}

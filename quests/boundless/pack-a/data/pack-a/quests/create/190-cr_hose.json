@@ -1,0 +1,37 @@
+{
+  "id": "cr_hose",
+  "name": "Hose Pulley",
+  "icon": "create:hose_pulley",
+  "description": "A /wHose Pulley/x lowers a hose into a lake and drains or fills it block by block. Large enough lakes of water or lava never run out.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_fluids"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:hose_pulley",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:fluid_tank",
+        "count": 6
+      },
+      {
+        "item": "create:fluid_pipe",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 408
+}

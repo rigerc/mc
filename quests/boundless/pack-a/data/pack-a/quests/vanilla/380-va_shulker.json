@@ -1,0 +1,33 @@
+{
+  "id": "va_shulker",
+  "name": "Pocket Storage",
+  "icon": "minecraft:shulker_box",
+  "description": "Shulkers drop shells. Two shells and a chest make a /wShulker Box/x that keeps its contents when broken.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_end_city"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:shulker_box",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:shulker_shell",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 768,
+  "tree_y": 624
+}

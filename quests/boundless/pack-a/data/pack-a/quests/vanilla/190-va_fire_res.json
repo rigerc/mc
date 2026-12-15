@@ -1,0 +1,36 @@
+{
+  "id": "va_fire_res",
+  "name": "Fireproof",
+  "icon": "minecraft:magma_cream",
+  "description": "Drink a potion of /wFire Resistance/x. It makes lava harmless for minutes: perfect for Nether exploration and for fixing a leaky smeltery.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_brew"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "effect": "minecraft:fire_resistance"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:magma_cream",
+        "count": 12
+      },
+      {
+        "item": "minecraft:blaze_powder",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 336
+}

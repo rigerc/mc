@@ -1,0 +1,41 @@
+{
+  "id": "br_stock",
+  "name": "Stock Keeper",
+  "icon": "create:stock_ticker",
+  "description": "Link your storage with /wStock Links/x and place a /wStock Ticker/x with a seated mob in front of it: a stock keeper. Talk to it to order any item from your network, delivered as packages.\n\nRedstone Requesters order a fixed list on a redstone pulse.",
+  "category": "brass",
+  "sub-category": "logistics",
+  "dependencies": [
+    "br_packages"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:stock_link",
+        "count": 1
+      },
+      {
+        "collect": "create:stock_ticker",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:redstone_requester",
+        "count": 3
+      },
+      {
+        "item": "create:stock_link",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 216
+}

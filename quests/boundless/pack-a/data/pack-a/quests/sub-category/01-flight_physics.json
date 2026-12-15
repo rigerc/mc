@@ -1,0 +1,9 @@
+{
+  "id": "physics",
+  "category": "flight",
+  "name": "Physics Basics",
+  "icon": "simulated:physics_assembler",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}

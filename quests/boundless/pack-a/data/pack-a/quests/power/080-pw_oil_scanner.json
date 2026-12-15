@@ -1,0 +1,35 @@
+{
+  "id": "pw_oil_scanner",
+  "name": "Find Oil",
+  "icon": "createdieselgenerators:oil_scanner",
+  "description": "/oCreate Diesel Generators/x hides crude oil under some chunks. Use the /wOil Scanner/x to find a rich deposit before you build a pumpjack.",
+  "category": "power",
+  "sub-category": "oil",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createdieselgenerators:oil_scanner",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createdieselgenerators:canister",
+        "count": 3
+      },
+      {
+        "item": "createdieselgenerators:andesite_girder",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 192
+}

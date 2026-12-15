@@ -1,0 +1,45 @@
+{
+  "id": "br_smart_logistics",
+  "name": "Smart Funnels and Tunnels",
+  "icon": "create:brass_tunnel",
+  "description": "/wBrass Funnels/x take filters and stack sizes. /wBrass Tunnels/x split belt traffic in even or round-robin modes. Use them to route a factory's output exactly where it should go.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:brass_funnel",
+        "count": 4
+      },
+      {
+        "collect": "create:brass_tunnel",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:smart_chute",
+        "count": 3
+      },
+      {
+        "item": "create:content_observer",
+        "count": 3
+      },
+      {
+        "item": "create:filter",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 48
+}

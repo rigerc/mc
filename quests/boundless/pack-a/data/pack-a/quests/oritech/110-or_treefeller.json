@@ -1,0 +1,37 @@
+{
+  "id": "or_treefeller",
+  "name": "Tree Cutter",
+  "icon": "oritech:treefeller_block",
+  "description": "The /wTree Cutter/x fells whole trees in front of it and outputs the logs. Pair it with a block placer or a deployer for an endless wood farm.",
+  "category": "oritech",
+  "sub-category": "utility",
+  "dependencies": [
+    "or_assembler"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:treefeller_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:item_pipe",
+        "count": 24
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 288
+}

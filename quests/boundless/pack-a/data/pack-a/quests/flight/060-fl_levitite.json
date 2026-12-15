@@ -1,0 +1,33 @@
+{
+  "id": "fl_levitite",
+  "name": "Levitite",
+  "icon": "aeronautics:levitite",
+  "description": "/wLevitite/x floats by itself. Build it into a hull to carry weight without burners. Check JEI for how levitite blend sets into blocks.",
+  "category": "flight",
+  "sub-category": "air",
+  "dependencies": [
+    "fl_hot_air"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "aeronautics:levitite",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "aeronautics:end_stone_powder",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 72
+}

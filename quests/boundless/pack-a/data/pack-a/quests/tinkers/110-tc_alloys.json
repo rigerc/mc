@@ -1,0 +1,43 @@
+{
+  "id": "tc_alloys",
+  "name": "Alloying",
+  "icon": "tconstruct:slimesteel_ingot",
+  "description": "Melt two metals in the smeltery and they alloy on their own. Make 8 ingots of any combination of rose gold, amethyst bronze, slimesteel or pig iron.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_smeltery"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:rose_gold_ingot",
+        "acceptedItems": [
+          "tconstruct:rose_gold_ingot",
+          "tconstruct:amethyst_bronze_ingot",
+          "tconstruct:slimesteel_ingot",
+          "tconstruct:pig_iron_ingot"
+        ],
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:slimesteel_ingot",
+        "count": 12
+      },
+      {
+        "item": "tconstruct:rose_gold_ingot",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 240
+}

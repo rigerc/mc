@@ -1,0 +1,37 @@
+{
+  "id": "fl_smart_prop",
+  "name": "Gyroscopic Flight",
+  "icon": "aeronautics:gyroscopic_propeller_bearing",
+  "description": "The /wGyroscopic Propeller Bearing/x keeps pointing up as the craft tilts, for helicopter-style stability. The Smart Propeller adjusts itself.",
+  "category": "flight",
+  "sub-category": "air",
+  "dependencies": [
+    "fl_propeller"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "aeronautics:gyroscopic_propeller_bearing",
+        "acceptedItems": [
+          "aeronautics:gyroscopic_propeller_bearing",
+          "aeronautics:smart_propeller"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "simulated:gyroscopic_mechanism",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

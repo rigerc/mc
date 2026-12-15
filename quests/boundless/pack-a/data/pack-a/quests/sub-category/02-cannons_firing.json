@@ -1,0 +1,9 @@
+{
+  "id": "firing",
+  "category": "cannons",
+  "name": "Firing",
+  "icon": "createbigcannons:solid_shot",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

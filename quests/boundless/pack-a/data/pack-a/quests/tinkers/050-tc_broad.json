@@ -1,0 +1,45 @@
+{
+  "id": "tc_broad",
+  "name": "Broad Tools",
+  "icon": "tconstruct:sledge_hammer",
+  "description": "/wBroad Tools/x mine 3 by 3 (or more), fell whole trees and swing wide. Their large parts are cast in the smeltery, and they are assembled on a /wTinker's Anvil/x instead of the station. Build any one.",
+  "category": "tinkers",
+  "sub-category": "tools",
+  "dependencies": [
+    "tc_anvil"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:sledge_hammer",
+        "acceptedItems": [
+          "tconstruct:sledge_hammer",
+          "tconstruct:vein_hammer",
+          "tconstruct:excavator",
+          "tconstruct:broad_axe",
+          "tconstruct:scythe",
+          "tconstruct:cleaver"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:iron_block",
+        "count": 6
+      },
+      {
+        "item": "tconstruct:pattern",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 48
+}

@@ -1,0 +1,40 @@
+{
+  "id": "va_brew",
+  "name": "Local Brewery",
+  "icon": "minecraft:brewing_stand",
+  "description": "A /wBrewing Stand/x needs a blaze rod and blaze powder as fuel. Start every potion with water and nether wart, then add an ingredient: sugar for speed, magma cream for fire resistance, a golden carrot for night vision.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_blaze"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/brew_potion"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:nether_wart",
+        "count": 24
+      },
+      {
+        "item": "minecraft:glass_bottle",
+        "count": 24
+      },
+      {
+        "item": "minecraft:magma_cream",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 336
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ex_wildlife",
+  "name": "Wildlife Spotter",
+  "icon": "naturalist:capture_net",
+  "description": "/oNaturalist/x fills biomes with real animals. Spot a bear, a deer and a snail.",
+  "category": "explore",
+  "sub-category": "overworld",
+  "dependencies": [
+    "ex_compasses"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "observe": "naturalist:bear"
+      },
+      {
+        "observe": "naturalist:deer"
+      },
+      {
+        "observe": "naturalist:snail"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "naturalist:capture_net",
+        "count": 1
+      },
+      {
+        "item": "naturalist:whistle",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

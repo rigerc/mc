@@ -1,0 +1,37 @@
+{
+  "id": "va_echo",
+  "name": "Into the Deep Dark",
+  "icon": "minecraft:echo_shard",
+  "description": "/wAncient Cities/x lie deep in the Deep Dark. Sneak: sculk shriekers summon the /wWarden/x, which is far too strong to fight. Loot four /wEcho Shards/x from their chests.",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_diamond"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:echo_shard",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:recovery_compass",
+        "count": 1
+      },
+      {
+        "item": "minecraft:experience_bottle",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 792
+}

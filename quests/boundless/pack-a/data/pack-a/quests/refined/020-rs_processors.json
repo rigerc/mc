@@ -1,0 +1,45 @@
+{
+  "id": "rs_processors",
+  "name": "Processors",
+  "icon": "refinedstorage:basic_processor",
+  "description": "Raw processors (iron, gold, diamond) are smelted into /wProcessors/x, the brains of every RS block.",
+  "category": "refined",
+  "sub-category": "basics",
+  "dependencies": [
+    "rs_silicon"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:basic_processor",
+        "count": 4
+      },
+      {
+        "collect": "refinedstorage:improved_processor",
+        "count": 4
+      },
+      {
+        "collect": "refinedstorage:advanced_processor",
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:basic_processor",
+        "count": 12
+      },
+      {
+        "item": "refinedstorage:improved_processor",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

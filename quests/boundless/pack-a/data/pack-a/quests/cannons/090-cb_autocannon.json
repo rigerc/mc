@@ -1,0 +1,41 @@
+{
+  "id": "cb_autocannon",
+  "name": "Autocannon",
+  "icon": "createbigcannons:cast_iron_autocannon_barrel",
+  "description": "/wAutocannons/x fire small cartridges in rapid bursts. They are ideal on airships and against other airships.",
+  "category": "cannons",
+  "sub-category": "advanced",
+  "dependencies": [
+    "cb_drill"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:cast_iron_autocannon_barrel",
+        "count": 1
+      },
+      {
+        "collect": "createbigcannons:autocannon_ammo_container",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:flak_autocannon_round",
+        "count": 48
+      },
+      {
+        "item": "createbigcannons:ap_autocannon_round",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 192
+}

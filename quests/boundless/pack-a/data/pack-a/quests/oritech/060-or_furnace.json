@@ -1,0 +1,37 @@
+{
+  "id": "or_furnace",
+  "name": "Powered Furnace",
+  "icon": "oritech:powered_furnace_block",
+  "description": "A fast electric /wFurnace/x. Pipe the pulverizer's dusts straight in.",
+  "category": "oritech",
+  "sub-category": "processing",
+  "dependencies": [
+    "or_pulverizer"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:powered_furnace_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:machine_core_1",
+        "count": 12
+      },
+      {
+        "item": "oritech:silicon",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 120
+}

@@ -1,0 +1,9 @@
+{
+  "id": "village",
+  "category": "vanilla",
+  "name": "Farms and Villages",
+  "icon": "minecraft:emerald",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

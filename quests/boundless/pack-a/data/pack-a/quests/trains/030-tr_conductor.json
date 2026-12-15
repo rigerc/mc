@@ -1,0 +1,40 @@
+{
+  "id": "tr_conductor",
+  "name": "Conductor",
+  "icon": "create:schedule",
+  "description": "A /wTrain Schedule/x lists stations and wait conditions. Give it to a seated mob or a train station and the train drives itself.",
+  "category": "trains",
+  "sub-category": "first",
+  "dependencies": [
+    "tr_station"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:schedule",
+        "count": 1
+      },
+      {
+        "achieve": "create:conductor"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:track_observer",
+        "count": 3
+      },
+      {
+        "item": "create:track",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

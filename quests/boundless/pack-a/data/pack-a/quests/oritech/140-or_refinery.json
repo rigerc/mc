@@ -1,0 +1,37 @@
+{
+  "id": "or_refinery",
+  "name": "Refinery",
+  "icon": "oritech:refinery_block",
+  "description": "The /wRefinery/x processes oil and other fluids into fuels and chemicals. Stack refinery modules on top for more outputs.",
+  "category": "oritech",
+  "sub-category": "utility",
+  "dependencies": [
+    "or_centrifuge"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:refinery_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:plastic_sheet",
+        "count": 24
+      },
+      {
+        "item": "oritech:fluid_pipe",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 240
+}

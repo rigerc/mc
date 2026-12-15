@@ -1,0 +1,33 @@
+{
+  "id": "tc_queens_slime",
+  "name": "Queen's Slime",
+  "icon": "tconstruct:queens_slime_ingot",
+  "description": "An alloy of cobalt, gold and magma cream. /wQueen's Slime/x tools regenerate as they are used.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_manyullyn"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:queens_slime_ingot",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:queens_slime_block",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 2250
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 288
+}

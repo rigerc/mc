@@ -1,0 +1,41 @@
+{
+  "id": "pw_diesel_engine",
+  "name": "Diesel Engine",
+  "icon": "createdieselgenerators:diesel_engine",
+  "description": "The /wDiesel Engine/x burns liquid fuel for compact, strong rotation. Large and huge engines, turbochargers and silencers scale it up and make it quieter.",
+  "category": "power",
+  "sub-category": "oil",
+  "dependencies": [
+    "pw_distillation"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createdieselgenerators:diesel_engine",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createdieselgenerators:engine_turbocharger",
+        "count": 1
+      },
+      {
+        "item": "createdieselgenerators:engine_silencer",
+        "count": 1
+      },
+      {
+        "item": "createdieselgenerators:diesel_engine",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 192
+}

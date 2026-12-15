@@ -1,0 +1,40 @@
+{
+  "id": "st_trash",
+  "name": "Take Out the Trash",
+  "icon": "trashcans:item_trash_can",
+  "description": "/oTrash Cans/x void items, fluids or energy that are piped into them, with filters. Every factory makes something it doesn't need.",
+  "category": "storage",
+  "sub-category": "utility",
+  "dependencies": [],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "trashcans:item_trash_can",
+        "acceptedItems": [
+          "trashcans:item_trash_can",
+          "trashcans:liquid_trash_can",
+          "trashcans:energy_trash_can"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "trashcans:liquid_trash_can",
+        "count": 1
+      },
+      {
+        "item": "trashcans:energy_trash_can",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 384
+}

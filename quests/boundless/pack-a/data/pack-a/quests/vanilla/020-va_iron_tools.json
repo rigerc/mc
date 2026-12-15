@@ -1,0 +1,36 @@
+{
+  "id": "va_iron_tools",
+  "name": "Iron Tools",
+  "icon": "minecraft:iron_pickaxe",
+  "description": "An /wIron Pickaxe/x mines diamonds, gold and redstone. Iron goes everywhere in this pack, so build a Blast Furnace: it smelts ores twice as fast as a furnace.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_stone"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/iron_tools"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 12
+      },
+      {
+        "item": "minecraft:blast_furnace",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

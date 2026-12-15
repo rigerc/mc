@@ -1,0 +1,43 @@
+{
+  "id": "br_jetpack",
+  "name": "Stuff and Additions",
+  "icon": "create_sa:copper_jetpack_chestplate",
+  "description": "/oCreate Stuff and Additions/x adds /wJetpacks/x that fly on pressurised air or fuel, plus exoskeletons, drones and portable drills.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create_sa:copper_jetpack_chestplate",
+        "acceptedItems": [
+          "create_sa:copper_jetpack_chestplate",
+          "create_sa:brass_jetpack_chestplate",
+          "create_sa:andesite_jetpack_chestplate",
+          "create_sa:netherite_jetpack_chestplate"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create_sa:copper_magnet",
+        "count": 1
+      },
+      {
+        "item": "create_sa:portable_drill",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 528
+}

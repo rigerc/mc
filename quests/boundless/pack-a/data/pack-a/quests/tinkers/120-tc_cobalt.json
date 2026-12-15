@@ -1,0 +1,33 @@
+{
+  "id": "tc_cobalt",
+  "name": "Cobalt",
+  "icon": "tconstruct:cobalt_ingot",
+  "description": "/wCobalt/x ore is found throughout the Nether. It is light and fast, and the base of Manyullyn.",
+  "category": "tinkers",
+  "sub-category": "metals",
+  "dependencies": [
+    "tc_smeltery"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:cobalt_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:cobalt_ingot",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 288
+}

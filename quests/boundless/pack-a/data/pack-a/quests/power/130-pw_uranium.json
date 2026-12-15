@@ -1,0 +1,39 @@
+{
+  "id": "pw_uranium",
+  "name": "Radioactive Rocks",
+  "icon": "createnuclear:raw_uranium",
+  "description": "/oCreate Nuclear/x adds uranium and lead ores. /wUranium/x is the reactor's fuel. /wLead/x goes into shielding and anti-radiation armour.\n\nCollect 16 raw uranium and 16 lead ingots.",
+  "category": "power",
+  "sub-category": "nuclear",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createnuclear:raw_uranium",
+        "count": 16
+      },
+      {
+        "collect": "createnuclear:lead_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createnuclear:lead_ingot",
+        "count": 24
+      },
+      {
+        "item": "createnuclear:reinforced_glass",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 264
+}

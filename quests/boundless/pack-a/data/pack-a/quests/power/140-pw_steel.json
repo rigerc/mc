@@ -1,0 +1,37 @@
+{
+  "id": "pw_steel",
+  "name": "Steel",
+  "icon": "createnuclear:steel_ingot",
+  "description": "/wSteel/x forms the reactor's frame and casing. Look up its recipe in JEI: it is processed with Create machines.",
+  "category": "power",
+  "sub-category": "nuclear",
+  "dependencies": [
+    "pw_uranium"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createnuclear:steel_ingot",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createnuclear:steel_ingot",
+        "count": 24
+      },
+      {
+        "item": "createnuclear:coal_dust",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 264
+}

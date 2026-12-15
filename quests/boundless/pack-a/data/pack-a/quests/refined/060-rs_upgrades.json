@@ -1,0 +1,36 @@
+{
+  "id": "rs_upgrades",
+  "name": "Upgrades",
+  "icon": "refinedstorage:speed_upgrade",
+  "description": "/wUpgrades/x slot into importers, exporters, constructors and destructors. Speed upgrades make them faster; a stack upgrade moves a whole stack at once.",
+  "category": "refined",
+  "sub-category": "basics",
+  "dependencies": [
+    "rs_io"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "refinedstorage:upgrading"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:speed_upgrade",
+        "count": 6
+      },
+      {
+        "item": "refinedstorage:stack_upgrade",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 0
+}

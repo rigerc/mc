@@ -1,0 +1,9 @@
+{
+  "id": "trials",
+  "category": "vanilla",
+  "name": "Trials and Depths",
+  "icon": "minecraft:trial_key",
+  "order": 5,
+  "default_open": true,
+  "status": "validated"
+}

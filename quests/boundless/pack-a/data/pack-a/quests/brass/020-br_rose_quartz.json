@@ -1,0 +1,41 @@
+{
+  "id": "br_rose_quartz",
+  "name": "Rose Quartz",
+  "icon": "create:electron_tube",
+  "description": "/wRose Quartz/x is quartz soaked in redstone. Polish it by holding sand paper with the quartz in your other hand, or let a deployer do it. Polished rose quartz and an iron sheet make /wElectron Tubes/x, needed by smart chutes, observers and the mechanical arm.",
+  "category": "brass",
+  "sub-category": "brass",
+  "dependencies": [
+    "cr_press"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:polished_rose_quartz",
+        "count": 8
+      },
+      {
+        "collect": "create:electron_tube",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:sand_paper",
+        "count": 3
+      },
+      {
+        "item": "create:rose_quartz",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 48
+}

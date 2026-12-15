@@ -1,0 +1,37 @@
+{
+  "id": "cb_rockets",
+  "name": "Rocket Artillery",
+  "icon": "cbcatfix:big_rocket_rail",
+  "description": "/oCBC: Advanced Technologies/x adds /wRocket Rails/x and pods, heavy autocannons, muzzle brakes and more.",
+  "category": "cannons",
+  "sub-category": "advanced",
+  "dependencies": [
+    "cb_mount"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "cbcatfix:big_rocket_rail",
+        "acceptedItems": [
+          "cbcatfix:big_rocket_rail",
+          "cbc_at:wrought_iron_medium_rocket_rail"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "cbcatfix:medium_rocket_propellant",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 240
+}

@@ -1,0 +1,36 @@
+{
+  "id": "va_end",
+  "name": "The End?",
+  "icon": "minecraft:end_stone",
+  "description": "Fill the portal frame with eyes and jump in. Bring a bow, blocks and food: the /wEnder Dragon/x is waiting, on an island reshaped by /oYUNG's Better End Island/x.",
+  "category": "vanilla",
+  "sub-category": "end",
+  "dependencies": [
+    "va_stronghold"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "dimension": "minecraft:the_end"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:golden_apple",
+        "count": 6
+      },
+      {
+        "item": "minecraft:spectral_arrow",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 1200
+  },
+  "status": "validated",
+  "tree_x": 576,
+  "tree_y": 624
+}

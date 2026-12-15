@@ -1,0 +1,36 @@
+{
+  "id": "tc_melter",
+  "name": "Melting Down",
+  "icon": "tconstruct:seared_melter",
+  "description": "Before the smeltery, a /wSeared Melter/x on a /wSeared Heater/x melts one ore at a time with solid fuel. It is enough to cast your first metal parts while you gather bricks.",
+  "category": "tinkers",
+  "sub-category": "smeltery",
+  "dependencies": [
+    "tc_grout"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:smeltery/melter"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:grout",
+        "count": 24
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 168
+}

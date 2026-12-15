@@ -1,0 +1,41 @@
+{
+  "id": "cb_casting",
+  "name": "Casting Moulds",
+  "icon": "createbigcannons:medium_cast_mould",
+  "description": "Build a /wCast Mould/x shape in casting sand and pour molten metal into it to cast cannon parts. Cast parts come out /wunbored/x.",
+  "category": "cannons",
+  "sub-category": "casting",
+  "dependencies": [
+    "cb_foundry"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createbigcannons:unbored_cast_iron_cannon_barrel",
+        "acceptedItems": [
+          "createbigcannons:unbored_cast_iron_cannon_barrel",
+          "createbigcannons:unbored_cast_iron_cannon_chamber"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createbigcannons:casting_sand",
+        "count": 24
+      },
+      {
+        "item": "createbigcannons:cannon_end_cast_mould",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 0
+}

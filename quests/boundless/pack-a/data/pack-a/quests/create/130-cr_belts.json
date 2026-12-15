@@ -1,0 +1,37 @@
+{
+  "id": "cr_belts",
+  "name": "Conveyor Belts",
+  "icon": "create:belt_connector",
+  "description": "/wMechanical Belts/x are crafted from dried kelp. Right-click one shaft with them, then another up to 20 blocks away. Belts move items and entities and power everything along their length.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_water_wheel"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:belt_connector",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:shaft",
+        "count": 24
+      },
+      {
+        "item": "create:andesite_tunnel",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 312
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cr_potato",
+  "name": "Potato Cannon",
+  "icon": "create:potato_cannon",
+  "description": "The /wPotato Cannon/x fires crops and food as ammunition, powered by the air in a copper backtank. Some ammo plants itself where it lands.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_fluids"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:potato_cannon",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:potato",
+        "count": 64
+      },
+      {
+        "item": "minecraft:baked_potato",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 456
+}

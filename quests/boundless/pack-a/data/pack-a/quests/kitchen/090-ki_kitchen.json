@@ -1,0 +1,49 @@
+{
+  "id": "ki_kitchen",
+  "name": "A Real Kitchen",
+  "icon": "cookingforblockheads:white_cooking_table",
+  "description": "Connect a /wCooking Table/x to fridges, counters, ovens and a sink to form a kitchen. The table then cooks with everything stored in it. A sink gives endless water.",
+  "category": "kitchen",
+  "sub-category": "cooking",
+  "dependencies": [
+    "ki_cfb"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "cookingforblockheads:white_cooking_table",
+        "count": 1
+      },
+      {
+        "collect": "cookingforblockheads:white_fridge",
+        "count": 1
+      },
+      {
+        "collect": "cookingforblockheads:white_counter",
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "cookingforblockheads:toaster",
+        "count": 1
+      },
+      {
+        "item": "cookingforblockheads:milk_jar",
+        "count": 1
+      },
+      {
+        "item": "cookingforblockheads:white_sink",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 216
+}

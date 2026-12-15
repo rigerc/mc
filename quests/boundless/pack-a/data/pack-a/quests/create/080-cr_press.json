@@ -1,0 +1,45 @@
+{
+  "id": "cr_press",
+  "name": "Mechanical Press",
+  "icon": "create:mechanical_press",
+  "description": "A /wMechanical Press/x flattens ingots into sheets. Put a Depot or belt under it and drop ingots on top.\n\nOver a Basin, the press compacts instead: nine nuggets to an ingot, or materials into blocks.\n\nPress 16 iron sheets.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [
+    "cr_water_wheel"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:mechanical_press",
+        "count": 1
+      },
+      {
+        "collect": "create:iron_sheet",
+        "count": 16
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:depot",
+        "count": 3
+      },
+      {
+        "item": "create:copper_sheet",
+        "count": 24
+      },
+      {
+        "item": "create:iron_sheet",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 240
+}

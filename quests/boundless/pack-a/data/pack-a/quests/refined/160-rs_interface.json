@@ -1,0 +1,33 @@
+{
+  "id": "rs_interface",
+  "name": "Interface",
+  "icon": "refinedstorage:interface",
+  "description": "An /wInterface/x is a network inventory for other mods: items inserted go into the network, and it keeps the items you configure in stock for pipes and Create funnels to pull.",
+  "category": "refined",
+  "sub-category": "automation",
+  "dependencies": [
+    "rs_upgrades"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:interface",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:speed_upgrade",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 432
+}

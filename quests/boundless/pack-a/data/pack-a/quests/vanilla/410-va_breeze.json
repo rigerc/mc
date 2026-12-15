@@ -1,0 +1,37 @@
+{
+  "id": "va_breeze",
+  "name": "Breeze Off",
+  "icon": "minecraft:breeze_rod",
+  "description": "The /wBreeze/x hops around and fires wind charges. Defeat five. Their rods make wind charges, which launch you into the air.",
+  "category": "vanilla",
+  "sub-category": "trials",
+  "dependencies": [
+    "va_trial"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "kill": "minecraft:breeze",
+        "count": 5
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:wind_charge",
+        "count": 24
+      },
+      {
+        "item": "minecraft:breeze_rod",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 792
+}

@@ -1,0 +1,9 @@
+{
+  "id": "wireless",
+  "category": "refined",
+  "name": "Wireless and Beyond",
+  "icon": "refinedstorage:wireless_grid",
+  "order": 3,
+  "default_open": true,
+  "status": "validated"
+}

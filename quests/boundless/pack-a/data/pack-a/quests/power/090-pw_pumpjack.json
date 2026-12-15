@@ -1,0 +1,41 @@
+{
+  "id": "pw_pumpjack",
+  "name": "Pumpjack",
+  "icon": "createdieselgenerators:pumpjack_bearing",
+  "description": "A /wPumpjack/x is a contraption: bearing, crank, head and a hole over an oil chunk. Pipe the /wCrude Oil/x out and fill a bucket.",
+  "category": "power",
+  "sub-category": "oil",
+  "dependencies": [
+    "pw_oil_scanner"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "createdieselgenerators:crude_oil_bucket",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "createdieselgenerators:pumpjack_head",
+        "count": 1
+      },
+      {
+        "item": "createdieselgenerators:pumpjack_crank",
+        "count": 1
+      },
+      {
+        "item": "create:fluid_pipe",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 192
+}

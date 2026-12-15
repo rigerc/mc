@@ -1,0 +1,38 @@
+{
+  "id": "rs_wireless_upgrades",
+  "name": "Wireless Upgrades",
+  "icon": "rsinsertexportupgrade:insert_upgrade",
+  "description": "/oRS Insert Export Upgrade/x adds upgrade cards for wireless grids: insert picked-up items into the network, keep your inventory stocked from it, or pull nearby items in. Craft any one card.",
+  "category": "refined",
+  "sub-category": "wireless",
+  "dependencies": [
+    "rs_wireless"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "rsinsertexportupgrade:insert_upgrade",
+        "acceptedItems": [
+          "rsinsertexportupgrade:insert_upgrade",
+          "rsinsertexportupgrade:export_upgrade",
+          "rsinsertexportupgrade:magnet_upgrade"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:range_upgrade",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 552
+}

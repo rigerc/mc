@@ -1,0 +1,37 @@
+{
+  "id": "cr_gantry",
+  "name": "Gantries",
+  "icon": "create:gantry_carriage",
+  "description": "A /wGantry Carriage/x rides along a powered gantry shaft, carrying a contraption with it. Gantries on gantries make 2D and 3D machines such as tree farms and quarries.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_contraption"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:gantry_carriage",
+        "count": 1
+      },
+      {
+        "collect": "create:gantry_shaft",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:gantry_shaft",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 672
+}

@@ -1,0 +1,39 @@
+{
+  "id": "refined",
+  "name": "Refined Storage",
+  "icon": "refinedstorage:controller",
+  "order": 95,
+  "layout": "tree",
+  "auto_complete": false,
+  "status": "validated",
+  "stickers": [
+    {
+      "type": "text",
+      "value": "Getting Connected",
+      "x": -16,
+      "y": -30,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Disks and Storage",
+      "x": 176,
+      "y": 90,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Automation",
+      "x": 240,
+      "y": 258,
+      "scale": 1.0
+    },
+    {
+      "type": "text",
+      "value": "Wireless and Beyond",
+      "x": 176,
+      "y": 474,
+      "scale": 1.0
+    }
+  ]
+}

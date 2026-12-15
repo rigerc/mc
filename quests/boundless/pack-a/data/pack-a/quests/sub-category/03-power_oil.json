@@ -1,0 +1,9 @@
+{
+  "id": "oil",
+  "category": "power",
+  "name": "Oil and Diesel",
+  "icon": "createdieselgenerators:diesel_engine",
+  "order": 2,
+  "default_open": true,
+  "status": "validated"
+}

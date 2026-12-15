@@ -1,0 +1,36 @@
+{
+  "id": "va_breed",
+  "name": "Animal Husbandry",
+  "icon": "minecraft:wheat",
+  "description": "Feed two animals of the same kind their favourite food to breed them: wheat for cows and sheep, seeds for chickens, carrots for pigs. A pen of each keeps you in leather, wool and meat.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [
+    "va_farm"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:husbandry/breed_an_animal"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:lead",
+        "count": 6
+      },
+      {
+        "item": "minecraft:hay_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 120
+}

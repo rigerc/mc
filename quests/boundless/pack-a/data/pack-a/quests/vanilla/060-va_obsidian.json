@@ -1,0 +1,36 @@
+{
+  "id": "va_obsidian",
+  "name": "Ice Bucket Challenge",
+  "icon": "minecraft:obsidian",
+  "description": "Pour water onto still lava to make /wObsidian/x, then mine it with a diamond pickaxe. Ten blocks make a Nether portal; three go into an enchanting table.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_lava"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/form_obsidian"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:flint_and_steel",
+        "count": 1
+      },
+      {
+        "item": "minecraft:obsidian",
+        "count": 9
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 48
+}

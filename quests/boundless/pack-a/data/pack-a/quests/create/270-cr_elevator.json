@@ -1,0 +1,37 @@
+{
+  "id": "cr_elevator",
+  "name": "Going Up",
+  "icon": "create:elevator_pulley",
+  "description": "The /wElevator Pulley/x builds a real lift: place redstone contacts at each floor and the cabin stops where you call it.",
+  "category": "create",
+  "sub-category": "contraptions",
+  "dependencies": [
+    "cr_pulley"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:elevator_pulley",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:copper_casing",
+        "count": 12
+      },
+      {
+        "item": "create:redstone_contact",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 624
+}

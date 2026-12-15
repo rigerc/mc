@@ -1,0 +1,36 @@
+{
+  "id": "va_golem",
+  "name": "Iron Guardian",
+  "icon": "minecraft:carved_pumpkin",
+  "description": "Build an /wIron Golem/x from four iron blocks in a T shape topped with a carved pumpkin. It guards your village or base.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [
+    "va_trade"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/summon_iron_golem"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:iron_block",
+        "count": 3
+      },
+      {
+        "item": "minecraft:poppy",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 300
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 168
+}

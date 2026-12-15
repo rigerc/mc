@@ -1,0 +1,41 @@
+{
+  "id": "rs_constructor",
+  "name": "Build and Break",
+  "icon": "refinedstorage:constructor",
+  "description": "A /wConstructor/x places blocks (or drops items) from the network; a /wDestructor/x breaks the block in front of it and stores the drops. Together they make simple cobblestone or stone generators.",
+  "category": "refined",
+  "sub-category": "automation",
+  "dependencies": [
+    "rs_upgrades"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "refinedstorage:constructor",
+        "count": 1
+      },
+      {
+        "collect": "refinedstorage:destructor",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "refinedstorage:construction_core",
+        "count": 3
+      },
+      {
+        "item": "refinedstorage:destruction_core",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 900
+  },
+  "status": "validated",
+  "tree_x": 320,
+  "tree_y": 384
+}

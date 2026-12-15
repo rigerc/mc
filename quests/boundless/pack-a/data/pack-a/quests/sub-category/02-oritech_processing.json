@@ -1,0 +1,9 @@
+{
+  "id": "processing",
+  "category": "oritech",
+  "name": "Processing",
+  "icon": "oritech:pulverizer_block",
+  "order": 1,
+  "default_open": true,
+  "status": "validated"
+}

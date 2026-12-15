@@ -1,0 +1,49 @@
+{
+  "id": "ki_crops",
+  "name": "Wild Crops",
+  "icon": "farmersdelight:tomato",
+  "description": "Tomatoes, cabbages, onions and rice grow wild across the world. Collect 4 of each and plant them at home. Rice grows in water, and tomatoes climb ropes.",
+  "category": "kitchen",
+  "sub-category": "farming",
+  "dependencies": [
+    "ki_knife"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "farmersdelight:tomato",
+        "count": 4
+      },
+      {
+        "collect": "farmersdelight:cabbage",
+        "count": 4
+      },
+      {
+        "collect": "farmersdelight:onion",
+        "count": 4
+      },
+      {
+        "collect": "farmersdelight:rice",
+        "count": 4
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "farmersdelight:organic_compost",
+        "count": 12
+      },
+      {
+        "item": "farmersdelight:rich_soil",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 375
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 48
+}

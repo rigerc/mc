@@ -1,0 +1,39 @@
+{
+  "id": "va_stone",
+  "name": "Stone Age",
+  "icon": "minecraft:stone_pickaxe",
+  "description": "This tab follows the base game: tools and armour, farms and villagers, enchanting, the Nether, the End and the trial chambers. Every mod tab leans on something from here, so it is worth keeping pace with it.\n\nStart small: craft a /wStone Pickaxe/x. It mines iron, and iron opens everything else.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:story/upgrade_tools"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:furnace",
+        "count": 1
+      },
+      {
+        "item": "minecraft:coal",
+        "count": 24
+      },
+      {
+        "item": "minecraft:torch",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 0,
+  "tree_origin": true
+}

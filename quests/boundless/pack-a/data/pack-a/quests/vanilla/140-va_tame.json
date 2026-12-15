@@ -1,0 +1,36 @@
+{
+  "id": "va_tame",
+  "name": "Best Friend",
+  "icon": "minecraft:bone",
+  "description": "Tame an animal: a wolf with bones, a cat with raw fish, a parrot with seeds. /oCritters and Companions/x adds more creatures worth befriending.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [
+    "va_breed"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:husbandry/tame_an_animal"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:name_tag",
+        "count": 3
+      },
+      {
+        "item": "minecraft:bone",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 225
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 120
+}

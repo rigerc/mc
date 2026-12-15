@@ -1,0 +1,37 @@
+{
+  "id": "or_generator",
+  "name": "Basic Generator",
+  "icon": "oritech:basic_generator_block",
+  "description": "The /wBasic Generator/x burns fuel for energy. Carry the energy with energy pipes. Create Crafts and Additions alternators also power Oritech machines.",
+  "category": "oritech",
+  "sub-category": "basics",
+  "dependencies": [
+    "or_nickel"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:basic_generator_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:energy_pipe",
+        "count": 48
+      },
+      {
+        "item": "oritech:basic_generator_block",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 0
+}

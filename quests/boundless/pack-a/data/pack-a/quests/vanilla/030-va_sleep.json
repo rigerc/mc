@@ -1,0 +1,36 @@
+{
+  "id": "va_sleep",
+  "name": "Sweet Dreams",
+  "icon": "minecraft:white_bed",
+  "description": "Sleep in a bed to skip the night and set your spawn point. A sleeping bag from /oComforts/x skips the night without moving your spawn.",
+  "category": "vanilla",
+  "sub-category": "survival",
+  "dependencies": [
+    "va_stone"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/sleep_in_bed"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:cooked_beef",
+        "count": 24
+      },
+      {
+        "item": "minecraft:lantern",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 150
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 48
+}

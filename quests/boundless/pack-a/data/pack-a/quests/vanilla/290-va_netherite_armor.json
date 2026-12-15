@@ -1,0 +1,36 @@
+{
+  "id": "va_netherite_armor",
+  "name": "Cover Me in Debris",
+  "icon": "minecraft:netherite_chestplate",
+  "description": "Upgrade a full set of armour to netherite. It is the toughest armour in the game and never burns in lava.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_netherite"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/netherite_armor"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:netherite_ingot",
+        "count": 1
+      },
+      {
+        "item": "minecraft:enchanted_golden_apple",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 3000
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 552
+}

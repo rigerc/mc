@@ -1,0 +1,36 @@
+{
+  "id": "va_raid",
+  "name": "Hero of the Village",
+  "icon": "minecraft:totem_of_undying",
+  "description": "Drink an ominous bottle (dropped by raid captains) near a village to start a raid, and win it. Evokers drop /wTotems of Undying/x that cheat death once.",
+  "category": "vanilla",
+  "sub-category": "village",
+  "dependencies": [
+    "va_trade"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:adventure/hero_of_the_village"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:totem_of_undying",
+        "count": 1
+      },
+      {
+        "item": "minecraft:emerald",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 264
+}

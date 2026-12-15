@@ -1,0 +1,37 @@
+{
+  "id": "or_atomic_forge",
+  "name": "Atomic Forge",
+  "icon": "oritech:atomic_forge_block",
+  "description": "The /wAtomic Forge/x, charged by laser arms, makes the most advanced Oritech materials.",
+  "category": "oritech",
+  "sub-category": "advanced",
+  "dependencies": [
+    "or_laser"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "oritech:atomic_forge_block",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "oritech:duratium_ingot",
+        "count": 12
+      },
+      {
+        "item": "oritech:machine_core_5",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 2250
+  },
+  "status": "validated",
+  "tree_x": 448,
+  "tree_y": 456
+}

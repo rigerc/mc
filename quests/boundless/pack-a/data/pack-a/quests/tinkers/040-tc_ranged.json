@@ -1,0 +1,41 @@
+{
+  "id": "tc_ranged",
+  "name": "Ranged Weapons",
+  "icon": "tconstruct:longbow",
+  "description": "Tinkers also builds /wCrossbows/x and /wLongbows/x from limbs, grips and bowstrings. Like every tinker tool they level up and take modifiers.",
+  "category": "tinkers",
+  "sub-category": "tools",
+  "dependencies": [
+    "tc_tool"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "tconstruct:crossbow",
+        "acceptedItems": [
+          "tconstruct:crossbow",
+          "tconstruct:longbow"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:string",
+        "count": 24
+      },
+      {
+        "item": "minecraft:arrow",
+        "count": 64
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 192,
+  "tree_y": 0
+}

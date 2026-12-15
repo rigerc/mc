@@ -1,0 +1,38 @@
+{
+  "id": "cr_crushing",
+  "name": "Crushing Wheels",
+  "icon": "create:crushing_wheel",
+  "description": "Two /wCrushing Wheels/x spinning towards each other crush ores into crushed ore and bonus byproducts. Washing or smelting crushed ore gives more metal than smelting raw ore.\n\nThey are expensive and hungry for stress, but they double your mining.",
+  "category": "create",
+  "sub-category": "processing",
+  "dependencies": [
+    "cr_fan",
+    "cr_zinc"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:crushing_wheel",
+        "count": 2
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:crushed_raw_iron",
+        "count": 48
+      },
+      {
+        "item": "create:crushed_raw_copper",
+        "count": 48
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 192
+}

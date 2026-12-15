@@ -1,0 +1,41 @@
+{
+  "id": "br_desires",
+  "name": "Dreams and Desires",
+  "icon": "dndesires:hydraulic_press",
+  "description": "/oCreate: Dreams and Desires/x adds heavier machines: the /wHydraulic Press/x, the /wIndustrial Fan/x and processing sails for windmill-style bulk processing.",
+  "category": "brass",
+  "sub-category": "addons",
+  "dependencies": [
+    "br_brass"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "collect": "dndesires:hydraulic_press",
+        "acceptedItems": [
+          "dndesires:hydraulic_press",
+          "dndesires:industrial_fan"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "dndesires:industrial_casing",
+        "count": 24
+      },
+      {
+        "item": "dndesires:gold_whisk",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 600
+  },
+  "status": "validated",
+  "tree_x": 128,
+  "tree_y": 480
+}

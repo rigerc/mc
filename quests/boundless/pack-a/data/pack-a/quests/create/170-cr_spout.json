@@ -1,0 +1,41 @@
+{
+  "id": "cr_spout",
+  "name": "Spout and Drain",
+  "icon": "create:spout",
+  "description": "A /wSpout/x fills items under it with fluid: buckets, bottles and recipe ingredients. An /wItem Drain/x empties them.\n\nBoth need Copper Casing, made by applying copper to stripped logs.",
+  "category": "create",
+  "sub-category": "moving",
+  "dependencies": [
+    "cr_fluids"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "create:spout",
+        "count": 1
+      },
+      {
+        "collect": "create:item_drain",
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "create:copper_casing",
+        "count": 12
+      },
+      {
+        "item": "create:fluid_pipe",
+        "count": 24
+      }
+    ],
+    "exp": "points",
+    "count": 450
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 360
+}

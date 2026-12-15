@@ -1,0 +1,45 @@
+{
+  "id": "fl_propeller",
+  "name": "Propellers",
+  "icon": "aeronautics:propeller_bearing",
+  "description": "A /wPropeller Bearing/x with a propeller gives thrust in the direction it faces. Spin it faster for more push.",
+  "category": "flight",
+  "sub-category": "air",
+  "dependencies": [
+    "fl_assembler"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "aeronautics:propeller_bearing",
+        "count": 1
+      },
+      {
+        "collect": "aeronautics:wooden_propeller",
+        "acceptedItems": [
+          "aeronautics:wooden_propeller",
+          "aeronautics:andesite_propeller"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "aeronautics:andesite_propeller",
+        "count": 3
+      },
+      {
+        "item": "aeronautics:propeller_bearing",
+        "count": 1
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 64,
+  "tree_y": 72
+}

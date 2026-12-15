@@ -1,0 +1,37 @@
+{
+  "id": "tc_plate",
+  "name": "Plate Armour",
+  "icon": "tconstruct:plate_chestplate",
+  "description": "/wPlate Armour/x is cast from metal plating and maille in the smeltery: heavy, tough and full of modifier slots. Build any piece.",
+  "category": "tinkers",
+  "sub-category": "gear",
+  "dependencies": [
+    "tc_cobalt",
+    "tc_travelers"
+  ],
+  "optional": true,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "tconstruct:foundry/plate_armor"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "tconstruct:cobalt_ingot",
+        "count": 12
+      },
+      {
+        "item": "minecraft:diamond",
+        "count": 3
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 256,
+  "tree_y": 456
+}

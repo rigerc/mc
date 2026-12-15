@@ -1,0 +1,36 @@
+{
+  "id": "va_beacon",
+  "name": "Beaconator",
+  "icon": "minecraft:beacon",
+  "description": "Craft a /wBeacon/x from the Wither's nether star and place it on a pyramid of iron, gold, emerald or diamond blocks. It gives haste, speed or regeneration to everyone nearby.",
+  "category": "vanilla",
+  "sub-category": "magic",
+  "dependencies": [
+    "va_wither"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "achieve": "minecraft:nether/create_beacon"
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:iron_block",
+        "count": 14
+      },
+      {
+        "item": "minecraft:gold_block",
+        "count": 6
+      }
+    ],
+    "exp": "points",
+    "count": 1500
+  },
+  "status": "validated",
+  "tree_x": 0,
+  "tree_y": 384
+}

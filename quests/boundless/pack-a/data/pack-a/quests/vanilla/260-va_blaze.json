@@ -1,0 +1,37 @@
+{
+  "id": "va_blaze",
+  "name": "Blaze Rods",
+  "icon": "minecraft:blaze_rod",
+  "description": "Blazes spawn in fortresses. Their /wBlaze Rods/x make brewing stands and eyes of ender, and Create's Blaze Burner needs a live blaze caught from a spawner.",
+  "category": "vanilla",
+  "sub-category": "nether",
+  "dependencies": [
+    "va_fortress"
+  ],
+  "optional": false,
+  "completion": {
+    "complete": [
+      {
+        "collect": "minecraft:blaze_rod",
+        "count": 8
+      }
+    ]
+  },
+  "reward": {
+    "items": [
+      {
+        "item": "minecraft:blaze_rod",
+        "count": 12
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 12
+      }
+    ],
+    "exp": "points",
+    "count": 750
+  },
+  "status": "validated",
+  "tree_x": 384,
+  "tree_y": 456
+}

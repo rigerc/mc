@@ -1,0 +1,9 @@
+{
+  "id": "first",
+  "category": "trains",
+  "name": "Your First Train",
+  "icon": "create:controls",
+  "order": 0,
+  "default_open": true,
+  "status": "validated"
+}
