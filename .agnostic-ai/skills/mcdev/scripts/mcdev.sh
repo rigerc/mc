@@ -26,8 +26,14 @@
 #                      --stage also deletes the regenerable staged instance. Never touches jei_export/.
 #   mcdev riven-check  packwiz: import a scratch copy and run `riven check`; Riven: `riven check` in the pack
 #   mcdev riven-install --dir <game dir> [--side client|server] [-y]   install the pack there with Riven
-#   mcdev export-recipes [--check]   launch the game once with the JEI exporter, copy the result to
+#   mcdev gui-add [--instance <id>] [--name N] [--groups G] [--own-mods]   add the pack as a lasting
+#                      instance in the Riven app (default id: the pack id), installed from
+#                      <riven data>/packs/mcdev-<id>.riven
+#   mcdev gui-update [--instance <id>] [--now]   re-export the pack to that file; Riven applies it on
+#                      the next Play (--now installs it straight away)
+#   mcdev export-recipes [--check] [--native]   launch the game once with the JEI exporter, copy the result to
 #                      <work>/<pack>/jei_export/ (NeoForge 1.21.1 only); --check: fresh/stale/missing, no launch
+#                      --native (Riven): export through `riven test` and its _dev-<id> instance instead of Prism
 #
 # packwiz packs install with packwiz-installer into the Prism instance <id>-dev.
 # Riven packs export with `riven export riven` and install with `riven install` into <id>-riven.
@@ -35,7 +41,8 @@
 #   into <id>-riven instead (the two installers never share a folder).
 # Only one game can run at a time (the MCP bridge port is fixed).
 # Environment overrides: MCDEV_PACK, MCDEV_INSTANCE, MCDEV_ACCOUNT, MCDEV_OFFLINE, MCDEV_PORT,
-# MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, MCDEV_KEEP_OPTIONS, PRISM_BIN, PRISM_DATA
+# MCDEV_MEM_MAX, MCDEV_MEM_MIN, MCDEV_REQUIRE_BRIDGE, MCDEV_KEEP_OPTIONS, MCDEV_RIVEN_DATA (Riven app
+# data folder), MCDEV_GUI_INSTANCE (gui-add/gui-update instance id), PRISM_BIN, PRISM_DATA
 # (or put them in <MCDEV_HOME>/local.env; MCDEV_LOCAL_ENV names another file).
 # MCDEV_HOME: per-project state (download cache, manual/ jars, local.env, defaults/ option overrides),
 #   default <root>/.mcdev. MCDEV_WORK_DIR: quest-tool scratch, default <root>/quests/.work.
@@ -527,13 +534,20 @@ ensure_jei_export() {
 request_export() { printf 'export=true\nquit=true\n' >"$MC_DIR/questgen-export.request"; }
 clear_export_request() { rm -f "$MC_DIR/questgen-export.request"; }
 
-# export-recipes [--check]
+# export-recipes [--check] [--native]
+# --native (Riven packs): export through Riven's own test instance (`riven test`, _dev-<id>) instead
+# of the Prism instance. The exporter (and JEI when the pack lacks it) is added to that instance for
+# the run and removed afterwards; Riven keeps files it did not install, so `riven test` leaves them.
+# No bridge, no dev options, and no quick-play: the user joins a world when the game opens.
+riven_test_dir() { echo "${MCDEV_RIVEN_TEST_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/riven/instances/_dev-$PACK/minecraft}"; }
+
 cmd_export_recipes() {
-  local check=0 out="$WORK_ROOT/$PACK/jei_export" a
+  local check=0 native=0 out="$WORK_ROOT/$PACK/jei_export" a
   for a in "$@"; do
     case "$a" in
       --check) check=1 ;;
-      *) die "usage: mcdev export-recipes [--check]" ;;
+      --native) native=1 ;;
+      *) die "usage: mcdev export-recipes [--check] [--native]" ;;
     esac
   done
   local mc loader
@@ -541,10 +555,15 @@ cmd_export_recipes() {
   if [ "$loader" != neoforge ] || [ "$mc" != 1.21.1 ]; then
     die "export-recipes needs a NeoForge 1.21.1 pack (this is ${loader:-unknown} $mc). Use the offline jar scanner instead (pack_graph.py without a JEI export)."
   fi
+  if [ "$native" = 1 ]; then
+    [ "$BACKEND" = riven ] || die "--native exports through 'riven test' and needs a Riven pack (riven.json); drop --native for this packwiz pack"
+    MC_DIR="$(riven_test_dir)"
+  fi
   if [ "$check" = 1 ]; then
     python3 -I "$TOOL_DIR/export_check.py" "$out" "$MC_DIR/mods"
     return $?
   fi
+  if [ "$native" = 1 ]; then export_recipes_native "$out"; return; fi
   bridge_busy_check
   if [ "$BACKEND" = riven ]; then
     riven_pack_sync
@@ -567,12 +586,33 @@ cmd_export_recipes() {
   fi
   trap 'clear_export_request; stop_server' EXIT INT TERM
   request_export
-  local timeout="${MCDEV_EXPORT_TIMEOUT:-3600}" waited=0 pid
+  local pid
   ( launch_game ) &
   pid=$!
+  wait_for_export "$pid" 0
+  collect_export "$out"
+}
+
+# wait_for_export <launcher pid> <native 0|1>: poll for the exporter's 'done' marker. The Prism
+# launcher runs as long as the game; `riven test` may return earlier, so in native mode a game
+# process using the instance folder also counts as running.
+wait_for_export() {
+  local pid="$1" native="$2" timeout="${MCDEV_EXPORT_TIMEOUT:-3600}" waited=0 launcher_rc=""
+  game_running() {
+    kill -0 "$pid" 2>/dev/null && return 0
+    [ "$native" = 1 ] && pgrep -f -- "$MC_DIR" >/dev/null 2>&1
+  }
   log "waiting for the export to finish (timeout ${timeout}s; the game quits itself when done)"
   while [ ! -f "$MC_DIR/questgen-export/done" ]; do
-    if ! kill -0 "$pid" 2>/dev/null; then break; fi
+    if ! game_running; then
+      # riven test may return before its game starts: allow a minute, unless it failed outright
+      if [ "$native" = 1 ] && [ "$waited" -lt 60 ]; then
+        if [ -z "$launcher_rc" ]; then wait "$pid" 2>/dev/null && launcher_rc=0 || launcher_rc=$?; fi
+        [ "$launcher_rc" = 0 ] || { warn "riven test exited with $launcher_rc"; break; }
+      else
+        break
+      fi
+    fi
     if [ "$waited" -ge "$timeout" ]; then
       clear_export_request
       die "timed out after ${timeout}s without a 'done' marker; the game is still running (close it yourself). Partial output: $MC_DIR/questgen-export"
@@ -580,10 +620,47 @@ cmd_export_recipes() {
     sleep 5; waited=$((waited + 5))
   done
   # Let the game exit on its own (questgen.quit); the instance config is restored once it is gone.
-  for _ in $(seq 1 24); do kill -0 "$pid" 2>/dev/null || break; sleep 5; done
-  if kill -0 "$pid" 2>/dev/null; then warn "export finished but the game is still open; close it when you like"; fi
+  for _ in $(seq 1 24); do game_running || break; sleep 5; done
+  if game_running; then warn "export finished but the game is still open; close it when you like"; fi
   clear_export_request
   [ -f "$MC_DIR/questgen-export/done" ] || die "the game exited without a 'done' marker; see $MC_DIR/logs/latest.log (grep questgen-export)"
+}
+
+export_recipes_native() {
+  local out="$1"
+  need riven
+  if ! (cd "$PACK_DIR" && riven test --help) >/dev/null 2>&1; then
+    die "this riven has no 'test' command; use 'mcdev export-recipes' (Prism <id>-riven) instead"
+  fi
+  [ -d "$MC_DIR/mods" ] || die "Riven's test instance does not exist yet ($MC_DIR): run 'mcdev test --pack $PACK' once, then export"
+  # jars this run adds (the exporter, and JEI when the pack lacks it); removed again afterwards
+  local before added=""
+  before="$(ls "$MC_DIR/mods" | LC_ALL=C sort)"
+  ensure_jei_export
+  added="$(comm -13 <(printf '%s\n' "$before") <(ls "$MC_DIR/mods" | LC_ALL=C sort))"
+  remove_added() {
+    local f
+    while IFS= read -r f; do [ -n "$f" ] && rm -f "$MC_DIR/mods/$f"; done <<< "$added"
+    rm -f "$MC_DIR"/mods/questgen-export-*.jar
+  }
+  trap 'clear_export_request; remove_added' EXIT INT TERM
+  ls "$MC_DIR"/mods/questgen-export-*.jar >/dev/null 2>&1 || die "the JEI exporter is not installed (build failed above); cannot export"
+  ls "$MC_DIR"/mods/jei-*.jar >/dev/null 2>&1 || die "JEI is not in Riven's test instance; cannot export"
+  rm -rf "$MC_DIR/questgen-export"
+  warn "riven test has no quick-play: when the game opens, create or join any singleplayer world. The export starts a few seconds after you are in."
+  request_export
+  log "riven test: Riven builds the pack, installs it into _dev-$PACK (keeping the exporter) and launches it"
+  local pid
+  ( cd "$PACK_DIR" && riven test ) &
+  pid=$!
+  wait_for_export "$pid" 1
+  collect_export "$out"
+  remove_added; trap - EXIT INT TERM
+  log "removed the exporter$( [ "$(printf '%s' "$added" | grep -c .)" -gt 1 ] && echo ' and the fetched JEI') from Riven's test instance"
+}
+
+collect_export() {
+  local out="$1"
   rm -rf "$out"; mkdir -p "$(dirname "$out")"
   cp -rf "$MC_DIR/questgen-export" "$out"
   log "export copied to $out"
@@ -693,7 +770,7 @@ cmd_test() {
   need riven
   # `test` landed after the latest release; probe the binary instead of failing on a bare subcommand error.
   if ! (cd "$PACK_DIR" && riven test --help) >/dev/null 2>&1; then
-    die "this riven ($(riven --version 2>/dev/null | awk '{print $2}')) has no 'test' command (it arrived after v1.3.2). Install a master/next build of riven, or use 'mcdev up' (Prism <id>-riven)."
+    die "this riven ($(riven --version 2>/dev/null | awk '{print $2}')) has no 'test' command ('riven test --help' failed; the 1.3.2 release lacks it, master/next pre-release builds have it even when they print 1.3.2). Install a master/next build of riven, or use 'mcdev up' (Prism <id>-riven)."
   fi
   local args=(test)
   [ "$pull" = 1 ] && args+=(--pull)
@@ -893,6 +970,12 @@ PY
   else
     log "installer: packwiz-installer   url: $PACK_URL"
   fi
+  if [ -f "$RIVEN_DATA/instances/$GUI_ID/instance.json" ]; then
+    gui_state "$RIVEN_DATA/instances/$GUI_ID/minecraft"
+    if [ "$GS_same_source" = 1 ]; then
+      log "riven app: instance '$GUI_ID', pack $GS_version installed$([ "$GS_pending" = 1 ] && echo ', update ready (applies on next Play)')"
+    fi
+  fi
   log "account:   ${OFFLINE:+offline $OFFLINE}${OFFLINE:-${ACCOUNT:-(Prism default)}}   memory: ${MEM_MIN}-${MEM_MAX} MB"
   if ss -ltn "sport = :$PORT" 2>/dev/null | grep -q LISTEN; then log "port $PORT: in use"; else log "port $PORT: free"; fi
   ls "$MANUAL_DIR" 2>/dev/null | sed 's/^/  manual: /' || true
@@ -954,6 +1037,17 @@ PY
 RIVEN_DIR="$CACHE_DIR/riven"
 RIVEN_FILE="$RIVEN_DIR/$PACK.riven"
 
+riven_data_default() { # the Riven app's data folder (instances/, packs/), as Riven's data_dir() picks it
+  case "$(uname -s)" in
+    Darwin) echo "$HOME/Library/Application Support/Riven" ;;
+    MINGW*|MSYS*|CYGWIN*) echo "${APPDATA:-$HOME/AppData/Roaming}/Riven" ;;
+    *) echo "${XDG_DATA_HOME:-$HOME/.local/share}/riven" ;;
+  esac
+}
+RIVEN_DATA="${MCDEV_RIVEN_DATA:-$(riven_data_default)}"
+GUI_ID="${MCDEV_GUI_INSTANCE:-${PACK//_/-}}"   # the Riven app instance gui-add makes (ids are a-z0-9-)
+GUI_FILE="$RIVEN_DATA/packs/mcdev-$PACK.riven" # fixed export it installs from (mcdev- keeps it apart from the app's own imports)
+
 riven_import() { # packwiz only: import + check into $RIVEN_DIR/pack; returns 1 when check reports problems
   need riven
   local proj="$RIVEN_DIR/pack" rc=0
@@ -976,11 +1070,11 @@ riven_check_native() { # Riven pack: `riven check` in the pack; returns 1 on iss
   python3 -I "$TOOL_DIR/riven_report.py" check "$RIVEN_DIR/check.json"
 }
 
-riven_export() { # [project dir] (default: the scratch import of a packwiz pack)
-  local proj="${1:-$RIVEN_DIR/pack}"
+riven_export() { # [project dir] [out file] (defaults: the scratch import of a packwiz pack; $RIVEN_FILE)
+  local proj="${1:-$RIVEN_DIR/pack}" out="${2:-$RIVEN_FILE}"
   mkdir -p "$RIVEN_DIR"
-  rm -f "$RIVEN_FILE"
-  (cd "$proj" && riven export riven --out "$RIVEN_FILE" --json) >"$RIVEN_DIR/export.json" 2>"$RIVEN_DIR/export.err" \
+  rm -f "$out"
+  (cd "$proj" && riven export riven --out "$out" --json) >"$RIVEN_DIR/export.json" 2>"$RIVEN_DIR/export.err" \
     || die "riven export failed; see $RIVEN_DIR/export.err"
   python3 -I "$TOOL_DIR/riven_report.py" export "$RIVEN_DIR/export.json" || die "riven export failed"
 }
@@ -1056,6 +1150,150 @@ cmd_riven_install() {
   else
     log "installed into $dir. To play it, open that folder's instance in your launcher (or the Riven app)"
   fi
+}
+
+# ---- Riven app instance (gui-add / gui-update) ----
+# A lasting instance of the pack in the Riven app, next to Riven's own test instance _dev-<id>.
+# The pack is exported to one fixed file ($GUI_FILE) and the instance installs from that path, so
+# Riven treats every re-export as an update of the same pack: pressing Play applies it first
+# (stale files removed, worlds kept). Riven compares the file's sha256 with the installed etag;
+# `riven status` cannot report it (it only checks http sources), so riven_gui.py state does.
+# No bridge, no dev options, no release: mcdev never runs riven build/publish/deploy/gc here.
+
+gui_check_id() {
+  [[ "$GUI_ID" =~ ^[a-z0-9][a-z0-9-]*$ ]] \
+    || die "invalid Riven instance id '$GUI_ID' (lowercase letters, digits and -; '_dev-*' belongs to riven test)"
+}
+
+gui_export() { # export the pack to $GUI_FILE; sets GUI_EXPORT=changed|same
+  local tmp="$RIVEN_DATA/packs/.mcdev-$PACK.partial.riven"
+  mkdir -p "$RIVEN_DATA/packs" "$RIVEN_DIR"
+  if [ "$BACKEND" = riven ]; then
+    riven_export "$PACK_DIR" "$tmp"
+  else
+    refresh_pack
+    riven_import || warn "riven check reported problems (above); exporting anyway"
+    riven_export "$RIVEN_DIR/pack" "$tmp"
+  fi
+  if [ -f "$GUI_FILE" ] && cmp -s "$tmp" "$GUI_FILE"; then
+    rm -f "$tmp"; GUI_EXPORT=same
+  else
+    mv -f "$tmp" "$GUI_FILE"; GUI_EXPORT=changed
+  fi
+}
+
+gui_state() { # <game dir>: sets GS_installed GS_source GS_same_source GS_version GS_files GS_etag GS_file_sha GS_pending
+  local k v
+  while IFS='=' read -r k v; do printf -v "GS_$k" '%s' "$v"; done \
+    < <(python3 -I "$TOOL_DIR/riven_gui.py" state "$1" "$GUI_FILE")
+}
+
+gui_sync_instance() { # <instance.json> [--own-mods]: create it, or align minecraft/loader with the pack
+  local f="$1"; shift
+  python3 -I "$TOOL_DIR/riven_gui.py" instance "$f" --name "$GUI_NAME" \
+    --mc "$(pack_get versions minecraft)" --loader-type "$(pack_loader)" \
+    --loader-version "$(pack_get versions neoforge)" "$@"
+}
+
+# gui-add [--instance <id>] [--name <name>] [--groups <groups>] [--own-mods]
+cmd_gui_add() {
+  local groups="" own=() usage="usage: mcdev gui-add [--instance <id>] [--name <name>] [--groups <groups>] [--own-mods]"
+  GUI_NAME=""
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --instance) GUI_ID="${2:?--instance needs an id}"; shift 2 ;;
+      --instance=*) GUI_ID="${1#*=}"; shift ;;
+      --name) GUI_NAME="${2:?--name needs a value}"; shift 2 ;;
+      --name=*) GUI_NAME="${1#*=}"; shift ;;
+      --groups) groups="${2:?--groups needs a list}"; shift 2 ;;
+      --groups=*) groups="${1#*=}"; shift ;;
+      --own-mods) own=(--own-mods); shift ;;
+      *) die "$usage" ;;
+    esac
+  done
+  gui_check_id
+  need riven
+  local inst="$RIVEN_DATA/instances/$GUI_ID"
+  if [ -e "$inst" ]; then
+    [ -f "$inst/instance.json" ] || die "$inst exists but is not a Riven instance; choose another id with --instance <id>"
+    gui_state "$inst/minecraft"
+    [ "$GS_same_source" = 1 ] && die "Riven instance '$GUI_ID' already follows this pack; use 'mcdev gui-update'"
+    die "Riven instance '$GUI_ID' already exists (installed from ${GS_source:-no pack}); choose another id with --instance <id>"
+  fi
+  [ -n "$GUI_NAME" ] || GUI_NAME="$(pack_get name)"
+  [ -n "$GUI_NAME" ] || GUI_NAME="$PACK"
+
+  log "exporting $PACK to $GUI_FILE"
+  gui_export
+  # Built beside instances/ and moved in at the end, so the app never lists a half-installed
+  # instance. Same filesystem: Riven hardlinks installed files from its store.
+  local tmp
+  tmp="$(mktemp -d "$RIVEN_DATA/.mcdev-new-XXXXXX")"
+  mkdir -p "$tmp/minecraft"
+  local args=(install "$GUI_FILE" --dir "$tmp/minecraft" --side client --headless --json)
+  [ -z "$groups" ] || args+=(--groups "$groups")
+  log "installing into a new Riven instance '$GUI_ID'"
+  if ! riven "${args[@]}" >"$RIVEN_DIR/install.json" 2>"$RIVEN_DIR/install.err"; then
+    python3 -I "$TOOL_DIR/riven_report.py" install "$RIVEN_DIR/install.json" || true
+    rm -rf "$tmp"; die "riven install failed; see $RIVEN_DIR/install.err"
+  fi
+  python3 -I "$TOOL_DIR/riven_report.py" install "$RIVEN_DIR/install.json" || { rm -rf "$tmp"; die "riven install failed"; }
+  gui_sync_instance "$tmp/instance.json" "${own[@]+"${own[@]}"}" >/dev/null || { rm -rf "$tmp"; die "could not write $tmp/instance.json"; }
+  mkdir -p "$RIVEN_DATA/instances"
+  [ ! -e "$inst" ] || { rm -rf "$tmp"; die "$inst appeared while installing; nothing changed"; }
+  mv -f "$tmp" "$inst"
+  log "created Riven instance '$GUI_ID' (\"$GUI_NAME\") at $inst"
+  log "open the Riven app and press Play (restart the app if the instance is not listed)"
+  log "after pack changes: mcdev gui-update; Riven applies the update the next time you press Play"
+}
+
+# gui-update [--instance <id>] [--now]
+cmd_gui_update() {
+  local now=0
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --instance) GUI_ID="${2:?--instance needs an id}"; shift 2 ;;
+      --instance=*) GUI_ID="${1#*=}"; shift ;;
+      --now) now=1; shift ;;
+      *) die "usage: mcdev gui-update [--instance <id>] [--now]" ;;
+    esac
+  done
+  gui_check_id
+  need riven
+  local inst="$RIVEN_DATA/instances/$GUI_ID"
+  [ -f "$inst/instance.json" ] || die "no Riven instance '$GUI_ID' ($inst); create it with 'mcdev gui-add'"
+  gui_state "$inst/minecraft"
+  [ "$GS_installed" = 1 ] || die "Riven instance '$GUI_ID' has no pack installed; mcdev only updates instances made by 'mcdev gui-add'"
+  [ "$GS_same_source" = 1 ] \
+    || die "Riven instance '$GUI_ID' installs from $GS_source, not $GUI_FILE; mcdev only updates instances made by 'mcdev gui-add'"
+
+  log "exporting $PACK to $GUI_FILE"
+  gui_export
+  gui_state "$inst/minecraft"
+  if [ "$GS_pending" != 1 ]; then
+    log "Riven instance '$GUI_ID' is up to date (pack $(pack_get version), $GS_files files)"
+    return 0
+  fi
+  if [ "$now" = 0 ]; then
+    log "update ready for '$GUI_ID' (installed $GS_version, pack $(pack_get version)): Riven applies it the next time you press Play"
+    log "to apply it now instead: mcdev gui-update --now"
+    return 0
+  fi
+  local pid
+  if pid="$(python3 -I "$TOOL_DIR/riven_gui.py" running "$inst")"; then
+    die "the game is running in Riven instance '$GUI_ID' (pid $pid); close it, or let Riven apply the update on the next Play"
+  fi
+  log "installing the update into '$GUI_ID'"
+  riven install --dir "$inst/minecraft" --side client --headless --json >"$RIVEN_DIR/install.json" 2>"$RIVEN_DIR/install.err" \
+    || { python3 -I "$TOOL_DIR/riven_report.py" install "$RIVEN_DIR/install.json" || true; die "riven install failed; see $RIVEN_DIR/install.err"; }
+  python3 -I "$TOOL_DIR/riven_report.py" install "$RIVEN_DIR/install.json" || die "riven install failed"
+  # A CLI install does not touch instance.json; Riven's own pre-Play update aligns these too.
+  GUI_NAME="$PACK"
+  local synced
+  synced="$(gui_sync_instance "$inst/instance.json")" || die "could not update $inst/instance.json"
+  [ "$synced" != synced ] \
+    || log "instance.json: Minecraft/loader set to the pack's ($(pack_get versions minecraft), $(pack_loader) $(pack_get versions neoforge))"
+  log "updated Riven instance '$GUI_ID'"
 }
 
 require_pack() {
@@ -1204,6 +1442,8 @@ main() {
     test)   require_pack; cmd_test "$@" ;;
     riven-check) require_pack; cmd_riven_check ;;
     riven-install) require_pack; [ "$VIA" = packwiz ] || die "riven-install takes --dir, not --via"; cmd_riven_install "$@" ;;
+    gui-add)    require_pack; require_no_via_riven gui-add; cmd_gui_add "$@" ;;
+    gui-update) require_pack; require_no_via_riven gui-update; cmd_gui_update "$@" ;;
     check)  require_pack; require_no_via_riven check; cmd_check ;;
     update-test) require_pack; require_no_via_riven update-test; cmd_update_test ;;
     logs)   cmd_logs "$@" ;;
