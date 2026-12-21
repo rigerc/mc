@@ -1,13 +1,13 @@
 name = "Traveler's Waystones"
-filename = "travelerswaystones-1.0.0-neoforge-mc1.21.1.jar"
+filename = "travelerswaystones-1.0.1-neoforge-mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eJfnEiYl/versions/Am49i4ML/travelerswaystones-1.0.0-neoforge-mc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/eJfnEiYl/versions/PgaFacmJ/travelerswaystones-1.0.1-neoforge-mc1.21.1.jar"
 hash-format = "sha512"
-hash = "b9a38eda95434251c772646b9bf90d7331ac67336a1aea9fe2f53cbf90ff6e65c4235fdb05814b010f0102aacedd7c073077c08d4378b4e7167c9372d3702dce"
+hash = "b68f0207955294bf14be5a43f10730d072dfa93635e6a149b979b1bee0ab1f5b844dcb3127cecabf48fd60fa137cdd892a1a469385d2e68a87b15eb155767aed"
 
 [update]
 [update.modrinth]
 mod-id = "eJfnEiYl"
-version = "Am49i4ML"
+version = "PgaFacmJ"
