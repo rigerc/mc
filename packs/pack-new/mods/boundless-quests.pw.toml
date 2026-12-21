@@ -1,13 +1,13 @@
 name = "Boundless: Quests"
-filename = "boundless-1.21.1-neo-12.1.jar"
+filename = "boundless-1.21.1-neo-12.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Pe7paqrv/versions/3xX7awEW/boundless-1.21.1-neo-12.1.jar"
+url = "https://cdn.modrinth.com/data/Pe7paqrv/versions/Ab2t0XMd/boundless-1.21.1-neo-12.2.jar"
 hash-format = "sha512"
-hash = "02d47b0e7c610a66876af4ad5173217daaad7d8abc923dfd334b8129f24bf25a38dbfe612d15df0cc5f91551976e680d370aca9f11c9dc6625d345b199c45125"
+hash = "92488783b2b07cad0af7906487d86c45618bbe4dce5c2f0e276af60a730c0724db13d9cf0a76fd31243e5e75cca61b3857b8ba4c2b5dc246766e77fa5f33b3e2"
 
 [update]
 [update.modrinth]
 mod-id = "Pe7paqrv"
-version = "3xX7awEW"
+version = "Ab2t0XMd"
