@@ -1,13 +1,13 @@
 name = "Simple Toolbelt"
-filename = "simpletoolbelt-1.21.1-neoforge-v1.1.1.jar"
+filename = "simpletoolbelt-1.21.1-neoforge-v1.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fpWgSx7m/versions/2QYjymmB/simpletoolbelt-1.21.1-neoforge-v1.1.1.jar"
+url = "https://cdn.modrinth.com/data/fpWgSx7m/versions/8vUyg2Y0/simpletoolbelt-1.21.1-neoforge-v1.1.2.jar"
 hash-format = "sha512"
-hash = "69b84fcf5d668be12eedd8e3a3bcc6004b52e5a125d6eaff38a070c75a867e5454d11ce05afd178b6717205760295e754d89fbd398e9aaccad344e89bd9f582f"
+hash = "1aef013da38e6d37422b84cd1b9c97603a78b9c818e828ce4f08b4354b21061861acf102642066657bfd46bc5467e314f05cf893bb15dc3d012ccc4db2e84688"
 
 [update]
 [update.modrinth]
 mod-id = "fpWgSx7m"
-version = "2QYjymmB"
+version = "8vUyg2Y0"

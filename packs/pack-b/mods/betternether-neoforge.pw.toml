@@ -1,13 +1,13 @@
 name = "BetterNether: New Dawn"
-filename = "BetterNether-21.0.34.jar"
+filename = "BetterNether-21.0.35.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/ovAYRE7e/BetterNether-21.0.34.jar"
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/l6gxiMBY/BetterNether-21.0.35.jar"
 hash-format = "sha512"
-hash = "46f0a18f1257823cbd5d8d9758dd0397d5b3255a236cc270e1260404828050bb68fcd46922b5867767f288220da553a5ac46756cb6705595851bd82dcd4f3615"
+hash = "ea9b7d56e3eee620da81f52eabd3d6e7340b4e54059b1f6878e96ad6127dfc5bfa676862052640f23fa1707d196d58b6e25307b0ca6f8fb5c2e4241d3850e1bb"
 
 [update]
 [update.modrinth]
 mod-id = "fxX3RlL5"
-version = "ovAYRE7e"
+version = "l6gxiMBY"
