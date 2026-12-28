@@ -1,13 +1,13 @@
 name = "Oritech"
-filename = "oritech-neoforge-1.21.1-1.2.14.jar"
+filename = "oritech-neoforge-1.21.1-1.2.15.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4sYI62kA/versions/tFKESmg1/oritech-neoforge-1.21.1-1.2.14.jar"
+url = "https://cdn.modrinth.com/data/4sYI62kA/versions/yx2kjvLF/oritech-neoforge-1.21.1-1.2.15.jar"
 hash-format = "sha512"
-hash = "e7ec278db2954c9a89300b3b4f1c0f96f45102c2b40ef9633a9bdaa1084c5abf5cbb6c42c606f2a69fbd2eb9d3f30eab3a08bdbd93167ac526de0a48aa00110a"
+hash = "fee40ad264960e95d504d4f91f266106b818619c64680317a024ff95a5e716ca6d9bbabb09903d96fa251c19598f28f29e4e235615c3ee5a3e9c72a298e7ab8c"
 
 [update]
 [update.modrinth]
 mod-id = "4sYI62kA"
-version = "tFKESmg1"
+version = "yx2kjvLF"

@@ -1,13 +1,13 @@
 name = "Neo Tinkers'"
-filename = "NeoTinkers-1.21.1-3.12.1-v40.jar"
+filename = "NeoTinkers-1.21.1-v42.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "46df7e8f6e212af9c768e500e5fd0c93ecf1d2ed"
+hash = "e5aeee0381b4ac8a1d28fa470f137d392275c860"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10124931
+file-id = 10596214
 project-id = 1809650
