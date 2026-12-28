@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
@@ -62,7 +62,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
@@ -82,12 +82,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
 file = "mods/neomantle.pw.toml"
-hash = "a81bf9296ba88bd64ea9d9f9aec5a75b5402ad00bfa269f5e60711a54ea043fb"
+hash = "351a8ab0de76e2f16f2bf3588fd40f9b5a79da07d14f94737a83a16eebb12b1c"
 metafile = true
 
 [[files]]
@@ -97,7 +97,7 @@ metafile = true
 
 [[files]]
 file = "mods/neotinkers.pw.toml"
-hash = "a755bffd7f503131c35d5b7cc3b1dc284d98ea90d9cfa5c15b52adc9348b978f"
+hash = "2bc5d9ea8faaf44e6e8518f128658496554e0a0932b10d03e21f3c54b1f65bbd"
 metafile = true
 
 [[files]]
@@ -107,5 +107,5 @@ metafile = true
 
 [[files]]
 file = "mods/oritech.pw.toml"
-hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
+hash = "634f9ffc8459dabfc17fab5dabe380c5f0c33c50e0c626bb7169fc552733c2c9"
 metafile = true
