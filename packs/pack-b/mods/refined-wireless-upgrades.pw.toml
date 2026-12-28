@@ -1,13 +1,13 @@
 name = "Refined Wireless Upgrades"
-filename = "refinedwirelessupgrades-neoforge-1.21.1-2.1.3.jar"
+filename = "refinedwirelessupgrades-neoforge-1.21.1-2.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/60kmgb0W/versions/a0eLLuGg/refinedwirelessupgrades-neoforge-1.21.1-2.1.3.jar"
+url = "https://cdn.modrinth.com/data/60kmgb0W/versions/ROE7a4td/refinedwirelessupgrades-neoforge-1.21.1-2.1.4.jar"
 hash-format = "sha512"
-hash = "46e55e665ba4a3bf60bf82391aef2bf76ad2edb194803cce9ed4abaf4fc2d2cda34b132b4371bd314390feb93fce2f0a4a7edc7c79642b4248d680a86a19c65d"
+hash = "0ee3044ef8810c603e2c264cc75822c2254cc51e814854a5a9ec3e10c8e06a2144522245b90adda4998f87cc9c21adb2404a457897bc55c82fc0900175aa4b63"
 
 [update]
 [update.modrinth]
 mod-id = "60kmgb0W"
-version = "a0eLLuGg"
+version = "ROE7a4td"

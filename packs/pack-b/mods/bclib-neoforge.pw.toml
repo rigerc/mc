@@ -1,13 +1,13 @@
 name = "BCLib: New Dawn"
-filename = "bclib-21.0.35.jar"
+filename = "bclib-21.0.36.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7bdKEtKC/versions/wuRioe9d/bclib-21.0.35.jar"
+url = "https://cdn.modrinth.com/data/7bdKEtKC/versions/EmmLoBQc/bclib-21.0.36.jar"
 hash-format = "sha512"
-hash = "fa0e7d0699ab6c7462dcc59553604e6af3176dca00999e643954c8b8a8a186811349b2ced9f2fb3f18129e2ac733a4a76dd668a525d1af7542a4f580d5d6a1e1"
+hash = "ee5d0ecdff8668e7f645f8ce722f10458a0f9633abeb5fe4ff178bbe2ebd9d24c0bffbb6efb4f18e071c2ef5929b74fbbbbd77ccc2e10d229dc87c7e9d273f10"
 
 [update]
 [update.modrinth]
 mod-id = "7bdKEtKC"
-version = "wuRioe9d"
+version = "EmmLoBQc"

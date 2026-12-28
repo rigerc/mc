@@ -1,13 +1,13 @@
 name = "Create: Creator Sword"
-filename = "creatorsword-1.0.9.jar"
+filename = "creatorsword-1.0.9b.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/98tjHawH/versions/zloCywRR/creatorsword-1.0.9.jar"
+url = "https://cdn.modrinth.com/data/98tjHawH/versions/BviHPe3b/creatorsword-1.0.9b.jar"
 hash-format = "sha512"
-hash = "e4cefd42d7a42528e00eb2394c1b8cefae96b0e3f144339911bca057a0bce2cbe30dd14eec7f0661aa387d9ac4c2d13af908381ad2b0161e9cae69f5190a8f45"
+hash = "246e8bada257dfe5b5783bf53c747bd2574a954202583af59d377cb1c0a6a4cc1e70c708d2b42caf2a04a2ee3d19c025c010a2e4745daa82e649d1bc808f16bb"
 
 [update]
 [update.modrinth]
 mod-id = "98tjHawH"
-version = "zloCywRR"
+version = "BviHPe3b"

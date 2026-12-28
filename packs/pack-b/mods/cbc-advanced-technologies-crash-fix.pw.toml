@@ -1,13 +1,13 @@
 name = "CBC: Advanced technologies crash fix"
-filename = "cbcatfix-1.2.0.85.jar"
+filename = "cbcatfix-1.2.0.86.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZRVMkNDQ/versions/EluQuNx9/cbcatfix-1.2.0.85.jar"
+url = "https://cdn.modrinth.com/data/ZRVMkNDQ/versions/orteBbcW/cbcatfix-1.2.0.86.jar"
 hash-format = "sha512"
-hash = "da937a39728b26ff7f012f6f4732caa29645451294150b22a09f93aabb9982e80512b669c7761796210b77c682e4d3287d38fd78ceabcdb4ba36d6eb48ef86e5"
+hash = "bed689bb331730035e22c52d27e51be083c1742558c8124025ef341c7447c5c7d592e32252a2a047f9a07c4b31573158a04190188608a51e206aa6d8ca7650ba"
 
 [update]
 [update.modrinth]
 mod-id = "ZRVMkNDQ"
-version = "EluQuNx9"
+version = "orteBbcW"

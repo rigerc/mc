@@ -1,13 +1,13 @@
 name = "MRU"
-filename = "mru-1.0.41+1.21.1-neoforge.jar"
+filename = "mru-1.0.48+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Cnyc5Slp/mru-1.0.48%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "463127834c3c0e6f4a849849640be66e5ba666bd9e00121dbd390dc368b55efc9bfd2155ba58817cc88ce0138687970e3ef2ab84273566890b15b4b4a70c6199"
+hash = "c83f4f1c4ea83a195ce487f27f89e5b304ccdb5bbc06caa141cf04b42a21443679e45a1b2c72de03c0a7f97e7b5a388cf3463e35a620301c0c0b33b4c9e4c873"
 
 [update]
 [update.modrinth]
 mod-id = "SNVQ2c0g"
-version = "Kpai1paZ"
+version = "Cnyc5Slp"

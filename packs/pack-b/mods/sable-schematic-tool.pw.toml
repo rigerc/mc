@@ -1,13 +1,13 @@
 name = "Sable Photomancy"
-filename = "sable-photomancy-1.0.1.jar"
+filename = "sable-photomancy-1.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hNGBYvQN/versions/hwxjOCxE/sable-photomancy-1.0.1.jar"
+url = "https://cdn.modrinth.com/data/hNGBYvQN/versions/jLfwzoxA/sable-photomancy-1.0.3.jar"
 hash-format = "sha512"
-hash = "3a02e10c10d96a8fde75a5e625207f5452991d48ec4b4762dff3ea870952fdb922b93ad3d0b84c66bdb7875bcf96f3c6f61076c595a13652ddf86fd9a6dc9730"
+hash = "ed4366cbfe9b25d2d4635c7e4275ef152f20acdad7ce6e1e9db5f9f2bf51b7712ae476891a42bc45e55d422020a5163157a2feb77e1b31a219f1f5ed02ab525a"
 
 [update]
 [update.modrinth]
 mod-id = "hNGBYvQN"
-version = "hwxjOCxE"
+version = "jLfwzoxA"

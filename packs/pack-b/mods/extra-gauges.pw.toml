@@ -1,13 +1,13 @@
 name = "Create: Extra Gauges"
-filename = "extra_gauges-2.4.0.jar"
+filename = "extra_gauges-2.5.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6YJgomwt/versions/FqBSRGjT/extra_gauges-2.4.0.jar"
+url = "https://cdn.modrinth.com/data/6YJgomwt/versions/6WgbwXEH/extra_gauges-2.5.0.jar"
 hash-format = "sha512"
-hash = "487bd7e2cad91974546ee1cc7da17aa8a7b6536fbf4e7629f40640b779cbca543139bfe24e233e524a8cbc9670aa40b23dc60a9aa7ab0d7f978dfbf77feba956"
+hash = "b52c8a663b1ea07ec7e95932fe310b2a4e49aaeb252aa92c1243d1ee026926ef95f9e405788fb8221347daf467e1e34beaa06dc1aa211cfae29934754ce29637"
 
 [update]
 [update.modrinth]
 mod-id = "6YJgomwt"
-version = "FqBSRGjT"
+version = "6WgbwXEH"

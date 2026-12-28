@@ -1,13 +1,13 @@
 name = "Effortless Building"
-filename = "effortlessbuilding-4.2+1.21.1.jar"
+filename = "effortlessbuilding-4.4+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DYtfQEYj/versions/YxnBXtLv/effortlessbuilding-4.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/DYtfQEYj/versions/SbiENHbF/effortlessbuilding-4.4%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "bc1fccb3b2bae54119f4fd32030d88b32bfb362e706d8c75600f7909d15ca5db9b7cbd08e9e7fa71c79275f6b19e4c1a358586fefb24008e6b002ccb482a4a18"
+hash = "9a4ebc007b77c0b58f828fc38f3f1e879bc8ab208eec9b1d1b762f3b613ce48b6f29223e85596b0bee11c48bda4fc5f90a908a4eb3322453e5028644331699ba"
 
 [update]
 [update.modrinth]
 mod-id = "DYtfQEYj"
-version = "YxnBXtLv"
+version = "SbiENHbF"
