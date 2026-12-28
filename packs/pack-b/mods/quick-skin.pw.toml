@@ -1,13 +1,13 @@
 name = "Quick Skin"
-filename = "Quick Skin - NeoForge - 1.21.1-5.0.3.jar"
+filename = "Quick Skin - NeoForge - 1.21.1-5.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zAIE84Ch/versions/l1800Ggq/Quick%20Skin%20-%20NeoForge%20-%201.21.1-5.0.3.jar"
+url = "https://cdn.modrinth.com/data/zAIE84Ch/versions/lKxOdcU0/Quick%20Skin%20-%20NeoForge%20-%201.21.1-5.1.0.jar"
 hash-format = "sha512"
-hash = "4aa22414acdf3544771adee3259e783e1334de4faa9ba58508cc8b7fb625351e389bc7ae6e0b2d579fc2ac5ece6b5774691eb47455bfbe786ee1e29e42489d9f"
+hash = "52bdddc3482ef930be7964f55f4cf67ed434c73c9dd2906f91228eeae76a940d2b24031f60a341e201e9c66f9a943399a6cce136ac7014c6cf6aa87c1168287b"
 
 [update]
 [update.modrinth]
 mod-id = "zAIE84Ch"
-version = "l1800Ggq"
+version = "lKxOdcU0"

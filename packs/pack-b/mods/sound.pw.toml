@@ -1,13 +1,13 @@
 name = "Sounds"
-filename = "sounds-2.4.22+lts+1.21.1-neoforge.jar"
+filename = "sounds-2.8.0+1.21.1-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/E2ombJFd/sounds-2.8.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "0dbfe1cd74be45241c5e95354e6466af10cb50ce780d87672337bd4de03fa708dc56eb013040bb2a02a941cf19b2b282385c6a5305695a4de3534627c645f053"
+hash = "89ac222dd2689e8887f242d8042b319f326c9418d2db23ed8303ba35b6d75777841fe2a47de37a8089932e4a91eb2d20a811ca105294e80a59897456ba81c125"
 
 [update]
 [update.modrinth]
 mod-id = "ZouiUX7t"
-version = "kti7i9SG"
+version = "E2ombJFd"
